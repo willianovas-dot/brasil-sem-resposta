@@ -1,0 +1,23 @@
+name: Colocar capa
+run-name: Capa de ${{ inputs.episodio }}
+on:
+  workflow_dispatch:
+    inputs:
+      episodio:
+        description: Pasta do episódio
+        required: true
+permissions:
+  contents: read
+jobs:
+  capa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      EP: ${{ inputs.episodio }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: '[[ "$EP" =~ ^[a-z0-9-]+$ ]]'
+      - run: pip install -q google-api-python-client google-auth
+      - run: python estudio/capa.py "$EP"
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
