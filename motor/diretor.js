@@ -16,7 +16,7 @@ const planos = [];
 R.falas.forEach((f, i) => { const tm = tempos[i]; f.planos.forEach((p, j) => planos.push({ ...p, fala: tm, ini: j ? instante(p.em, tm, tm.ini) - .06 : tm.ini })); });
 planos.forEach((p, i) => { p.fim = planos[i + 1]?.ini ?? tempos.at(-1).fim; if (p.fim <= p.ini) throw Error('plano fora de ordem na fala ' + p.fala.id); });
 
-const EIXOS = ['x', 'y', 'z', 'vira', 'esc', 'deita'];
+const EIXOS = ['x', 'y', 'z', 'vira', 'esc', 'deita', 'tomba'];
 function movido(o, t) { const v = Object.fromEntries(EIXOS.map(k => [k, o[k] ?? (k === 'esc' ? 1 : 0)])); for (const m of o.movs) { const q = clamp((t - m.t) / (m.dur ?? .4)); if (q <= 0) continue; const k = m.jeito === 'pula' ? pop(q) : m.jeito === 'reto' ? q : ease(q); for (const e of EIXOS) if (m[e] !== undefined) v[e] = lerp(v[e], m[e], k); if (m.arco) v.y += S(Math.PI * q) * m.arco; } return v; }
 function monta(p) {
   const L = lugares[p.lugar]; if (!L) throw Error('lugar desconhecido: ' + p.lugar); const l = L.luz, c = new T.Scene(); c.fog = new T.Fog(l.nevoa, L.perto ?? 8, L.longe ?? 30); c.background = new T.Color(l.ceu); c.nevoa = l.nevoa;
@@ -28,14 +28,14 @@ function monta(p) {
   return m;
 }
 const LENTE = { geral: [4.9, 1.2], medio: [3.5, 1.35], perto: [2.25, 1.62], rosto: [1.65, 1.68], amplo: [7.2, 1.5] };
-const LARG = { taca: .24, vitrine: .56, cofre: .68, barraca: 1.15, porta_banco: .75, tv: .6, pedestal: .3, mesa: .8, bola: .14 };
+const LARG = { taca: .24, vitrine: .56, cofre: .68, barraca: 1.15, porta_banco: .75, tv: .6, pedestal: .3, mesa: .8, bola: .14, cama: 1.2, cachorro: .42, arbusto: 1.1, pacote: .2, grade: 1.1, barra: .3, papel: .45, caldeirao: .45 };
 // enquadramento automático: afasta a câmera até caber quem importa ("fora": true deixa de fora da conta)
 function enquadra(p, m, d) { const k = p.camera ?? {}; if (!['geral', 'medio'].includes(k.plano) || k.livre) return null; let a = 9, b = -9, z = -9; const poe = (v, l) => { a = Math.min(a, v.x - l * v.esc); b = Math.max(b, v.x + l * v.esc); z = Math.max(z, v.z); }; for (const { o } of Object.values(m.gente)) if (!o.fora) poe(movido(o, d), .36); for (const { o } of m.coisa) if (!o.fora && !o.com) { const v = movido(o, d); if (v.esc > .1) { const l = LARG[o.tipo] ?? .3; poe(v, l); if (o.tipo === 'cofre') a = Math.min(a, v.x - 1.0 * v.esc); } } return a > b ? null : { x: (a + b) / 2, D: ((b - a) / 2 + .1) / (Math.tan((k.fov ?? 36) * Math.PI / 360) * W / H) + z * .8 }; }
 const cam = new T.PerspectiveCamera(36, W / H, .05, 90), V = new T.Vector3();
 function mexe(p, m, t, d) {
   m.anima?.(t);
   for (const { a, o, fases } of Object.values(m.gente)) { const v = movido(o, t), fz = fases.filter(q => q.t <= t), fa = fz.findLast(q => q.faz), ca = fz.findLast(q => q.cara);
-    zera(a); a.position.set(v.x, v.y, v.z); a.rotation.set(v.deita, v.vira, 0); a.scale.setScalar(a.esc * v.esc); a.quadril.position.y = .93 + S(t * 5 + v.x * 3) * .006; a.updateMatrixWorld(true);
+    zera(a); a.position.set(v.x, v.y, v.z); a.rotation.set(v.deita, v.vira, v.tomba); a.scale.setScalar(a.esc * v.esc); a.quadril.position.y = .93 + S(t * 5 + v.x * 3) * .006; a.updateMatrixWorld(true);
     const w = q => { a.updateMatrixWorld(true); return a.localToWorld(V.clone().set(...q)).toArray(); }; const tt = fa ? t - Math.max(0, fa.t) : t; const A = acoes[fa?.faz ?? 'parado']; if (!A) throw Error('ação desconhecida: ' + fa.faz); A(a, tt, w, { ...o, ...fa }); if (fa?.faz !== 'nega') a.cabeca.rotation.y += (fa?.olha ?? o.olha ?? 0) + S(t * 2.3) * .04;
     const e = { ...(caras[ca?.cara ?? 'normal'] ?? caras.normal) }; const fala = (p.textos ?? []).some(q => q.tipo === 'balao' && q.de === (o.id ?? o.quem) && t > q.t && t < q.t + .9); if (fala || fa?.faz === 'fala') e.boca = .25 + Math.abs(S(t * 15)) * .6; if (S(t * 1.7 + v.x * 5 + 1) > .985 && !(e.abre > 1)) e.abre = 0; a.cara(e); a.updateMatrixWorld(true); }
   for (const { b, e, o } of m.coisa) { const v = movido(o, t); const dono = o.com && m.gente[o.com]; if (dono ) { const f = dono.fases.filter(q => q.t <= t).findLast(q => q.faz)?.faz; const alto = f === 'ergue' ? [0, 2.02, .12] : f === 'martela' || f === 'arranca' ? null : [0, 1.0, .36]; if (alto) { e.position.copy(dono.a.localToWorld(V.set(alto[0] + v.x, alto[1] + v.y, alto[2] + v.z))); e.rotation.set(0, dono.a.rotation.y + v.vira, S(t * 6) * .05); } else { dono.a.maoD.getWorldPosition(e.position); dono.a.maoD.getWorldQuaternion(e.quaternion); e.rotateX(-1.57); e.translateY(.03); } e.scale.setScalar(v.esc); }

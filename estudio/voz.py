@@ -3,6 +3,7 @@ Uso: python estudio/voz.py episodios/NOME   (cria voz.wav e tempos.json)
 Vozes: faber, cadu, jeff (Piper, treinadas com brasileiros, dados CC0) ou pm_alex (Kokoro)."""
 import difflib
 import json
+import os
 import re
 import sys
 import unicodedata
@@ -39,7 +40,7 @@ else:
 TONS = {"normal": (1.04, .75, .85, 0), "animado": (.98, .9, .95, 4), "ironico": (1.1, .85, .95, 1), "suspense": (1.18, .6, .8, -4), "serio": (1.12, .6, .8, -2), "surpresa": (1.02, .95, .95, 5)}
 OUVIDO = Path("modelos/sherpa-onnx-whisper-small")
 ouvinte = None
-if not voz.startswith("pm_") and OUVIDO.exists():  # um programa que transcreve escolhe a gravação mais clara
+if not voz.startswith("pm_") and OUVIDO.exists() and not os.environ.get("RAPIDO"):  # um programa que transcreve escolhe a gravação mais clara
     import sherpa_onnx as so
     ouvinte = so.OfflineRecognizer.from_whisper(encoder=f"{OUVIDO}/small-encoder.int8.onnx", decoder=f"{OUVIDO}/small-decoder.int8.onnx", tokens=f"{OUVIDO}/small-tokens.txt", language="pt", num_threads=2)
 notas = []

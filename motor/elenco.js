@@ -15,6 +15,10 @@ const FIG = {
   vigia: { pele: '#8a5a3c', camisa: '#6f9ac4', calca: '#2c3a5c', cabelo: '#17120f', bigode: '#17120f', botoes: 1, bolso: '#5f8ab4', nariz: 1.1, ex: ['quepe'] },
   policial: { pele: '#e3a67c', camisa: '#8d9a78', calca: '#4b5a44', cabelo: '#33261f', botoes: 1, bolso: '#7d8a68', ex: ['quepe'] },
   secretaria: { pele: '#c98a5e', camisa: '#e0607e', calca: '#5b3f6e', cabelo: '#33201a', oculos: 1, nariz: .85, ex: ['coque'] },
+  italiano: { pele: '#eab08a', camisa: '#7a6a4f', calca: '#4f4538', cabelo: '#33261f', bigode: '#33261f', chapeu: '#5b4a3c', nariz: 1.4, ex: ['gravata'] },
+  ingles: { pele: '#f3c3a0', camisa: '#4a5568', calca: '#33394a', cabelo: '#a8572a', bigode: '#a8572a', chapeu: '#2b2f38', nariz: 1.15, ex: ['gravata'] },
+  ourives: { pele: '#e3a67c', camisa: '#e9e2cf', calca: '#5b4a3c', cabelo: '#33261f', careca: 1, oculos: 1, bigode: '#33261f', gordo: 1, nariz: 1.3 },
+  juiz: { pele: '#8a5a3c', camisa: '#22242c', calca: '#22242c', manga: '#22242c', cabelo: '#d8d2c6', oculos: 1, nariz: 1.1, ex: ['gravata'] },
   idoso: { pele: '#efc3a2', camisa: '#7d6a4f', calca: '#4f4538', cabelo: '#d8d2c6', bigode: '#d8d2c6', oculos: 1, nariz: 1.35, ex: ['gravata'] },
 };
 export function ator(nome) {

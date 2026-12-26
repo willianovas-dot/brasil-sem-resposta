@@ -1,0 +1,7355 @@
+{
+ "titulo": "Como roubar a taça da Copa em 6 etapas (história real)",
+ "voz": "faber",
+ "velocidade": 0.89,
+ "pronuncia": {
+  "1983": "mil novecentos e oitenta e três",
+  "1984": "mil novecentos e oitenta e quatro",
+  "1970": "mil novecentos e setenta",
+  "1938": "mil novecentos e trinta e oito",
+  "1966": "mil novecentos e sessenta e seis",
+  "1954": "mil novecentos e cinquenta e quatro",
+  "1974": "mil novecentos e setenta e quatro",
+  "1988": "mil novecentos e oitenta e oito",
+  "1994": "mil novecentos e noventa e quatro",
+  "2002": "dois mil e dois",
+  "2015": "dois mil e quinze",
+  "CBF": "cê bê éfe",
+  "FIFA": "Fifa",
+  "Pickles": "Píkous",
+  "Ottorino": "Otorino",
+  "Barassi": "Baráci",
+  "Aurimet": "Aurimé",
+  "Rimet": "Rimé",
+  "20": "vinte"
+ },
+ "falas": [
+  {
+   "id": "f001",
+   "texto": "Em 1983, alguém entrou na sede da CBF e levou embora a taça da Copa do Mundo.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "mira": [
+       0,
+       1.75,
+       -1.3
+      ],
+      "dist": 3,
+      "zoom": 0.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0,
+       "y": 1.2,
+       "z": -1.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1983",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "foco": [
+      0,
+      1.7,
+      -1.4
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.4,
+       "z": 0.2,
+       "vira": 0.5,
+       "faz": "segura",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.6,
+       "y": 1.2,
+       "z": -1.42,
+       "vazia": true
+      },
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "ladrao",
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PEGUEI!",
+       "de": "ladrao",
+       "em": "Copa"
+      }
+     ],
+     "em": "levou",
+     "foco": [
+      0,
+      1.4,
+      -0.4
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f002",
+   "texto": "A verdadeira. A cópia estava segura. Trancada. Dentro do cofre.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pedestal",
+       "x": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A VERDADEIRA",
+       "cor": "amarelo"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": -0.72,
+       "z": 0.4,
+       "vira": 0.4,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0.35,
+       "z": -0.4,
+       "falsa": true,
+       "rotulo": "CÓPIA",
+       "fecha": "Trancada"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "100% SEGURA",
+       "cor": "verde",
+       "em": "segura"
+      }
+     ],
+     "em": "cópia",
+     "sons": [
+      {
+       "em": "Trancada",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "surpresa",
+    "ironico",
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f003",
+   "texto": "É sério. Guardaram a falsa no cofre e deixaram a original pendurada na parede.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.6,
+       "z": -0.4,
+       "vira": 0.2,
+       "faz": "aponta",
+       "para": [
+        0.5,
+        1.9,
+        -1.2
+       ],
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.42,
+       "y": 1.2,
+       "z": -1.42,
+       "rotulo": "ORIGINAL"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ORIGINAL NA PAREDE",
+       "cor": "amarelo",
+       "em": "original"
+      }
+     ],
+     "em": "Guardaram"
+    }
+   ],
+   "tom": [
+    "serio",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f004",
+   "texto": "Essa taça sobreviveu a uma guerra mundial, foi roubada na Inglaterra e foi salva por um cachorro.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       0.85,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "esc": 2,
+       "y": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SOBREVIVEU À GUERRA",
+       "cor": "amarelo",
+       "em": "guerra"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ROUBADA NA INGLATERRA",
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "em": "foi"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.6,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cachorro",
+       "x": -0.25,
+       "esc": 1.8
+      },
+      {
+       "tipo": "taca",
+       "x": 0.75,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SALVA POR UM CACHORRO",
+       "cor": "verde"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "em": "salva"
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f005",
+   "texto": "Aí ela veio morar no Brasil.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "predio",
+     "camera": {
+      "mira": [
+       0,
+       3,
+       -1.6
+      ],
+      "dist": 15,
+      "sobe": 5,
+      "altura": 0.5,
+      "zoom": 0.08,
+      "giro": 0.05
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASIL",
+       "cor": "amarelo",
+       "em": "Brasil",
+       "tam": 130
+      }
+     ]
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f006",
+   "texto": "Hoje você vai aprender como fazer a taça mais famosa do mundo desaparecer, em seis etapas.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0.55,
+       "esc": 1.6,
+       "y": 0.6,
+       "mov": [
+        {
+         "em": "desaparecer",
+         "dur": 0.4,
+         "esc": 0.01,
+         "vira": 9
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMO ROUBAR A TAÇA DA COPA",
+       "cor": "amarelo",
+       "tam": 90
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "EM 6 ETAPAS",
+       "cor": "branco",
+       "em": "seis"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f007",
+   "texto": "Todas aconteceram de verdade. Por favor, não repita nenhuma.",
+   "pausa": 0.7,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É SÉRIO!",
+       "de": "narrador",
+       "em": "nenhuma"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": [
+    "serio",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f008",
+   "texto": "Etapa um: guarde a taça da Copa do Mundo debaixo da cama.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cama",
+       "x": 0,
+       "z": -0.5
+      },
+      {
+       "tipo": "caixa_sapato",
+       "x": 0.1,
+       "z": 0.12,
+       "y": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "DEBAIXO DA CAMA",
+       "cor": "amarelo",
+       "em": "debaixo"
+      }
+     ]
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f009",
+   "texto": "Parece ideia de criança de seis anos. Mas quem fez isso foi um dos homens mais importantes do futebol italiano.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": 0,
+       "faz": "bate_palma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHEFÃO DO FUTEBOL ITALIANO",
+       "cor": "amarelo",
+       "em": "importantes",
+       "tam": 74
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "em": "Mas"
+    }
+   ],
+   "tom": [
+    "ironico",
+    "surpresa"
+   ]
+  },
+  {
+   "id": "f010",
+   "texto": "A Itália era a campeã de 1938, então a taça estava em Roma, no cofre de um banco.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": -0.75,
+       "z": 0.4,
+       "vira": 0.3,
+       "faz": "aponta",
+       "para": [
+        0.6,
+        0.9,
+        0
+       ],
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0.4,
+       "z": -0.4,
+       "aberto": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ROMA, 1938",
+       "cor": "amarelo",
+       "em": "Roma"
+      }
+     ]
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f011",
+   "texto": "Até que veio a Segunda Guerra. E o dirigente Ottorino Barassi ficou com medo de que os nazistas levassem o troféu.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEGUNDA GUERRA",
+       "cor": "vermelho",
+       "em": "Segunda"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     },
+     "sons": [
+      {
+       "em": "Guerra",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": 0,
+       "faz": "abraca",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "italiano",
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ELA NÃO!",
+       "de": "italiano",
+       "em": "levassem"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     },
+     "em": "dirigente"
+    }
+   ],
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f012",
+   "texto": "Ele podia ter chamado o exército. Podia ter cavado um buraco secreto. Podia ter mandado para outro país.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXÉRCITO?",
+       "cor": "branco",
+       "em": "exército"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "BURACO SECRETO?",
+       "cor": "branco",
+       "em": "buraco"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "OUTRO PAÍS?",
+       "cor": "branco",
+       "em": "país"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f013",
+   "texto": "Ele tirou a taça do banco, levou para casa, colocou numa caixa de sapato e empurrou para debaixo da cama.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": -0.9,
+       "z": 0.7,
+       "vira": 0.9,
+       "faz": "corre",
+       "cara": "assustado",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "x": 0.3,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "italiano",
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": -1.5,
+       "z": 0.5,
+       "vira": 1.0,
+       "faz": "aponta",
+       "para": [
+        0.2,
+        0.3,
+        0.3
+       ],
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cama",
+       "x": 0,
+       "z": -0.5
+      },
+      {
+       "tipo": "caixa_sapato",
+       "x": -0.7,
+       "z": 0.75,
+       "mov": [
+        {
+         "em": "empurrou",
+         "dur": 0.8,
+         "x": 0.2,
+         "z": -0.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAIXA DE SAPATO",
+       "cor": "amarelo",
+       "em": "caixa"
+      }
+     ],
+     "em": "colocou"
+    }
+   ],
+   "tom": [
+    "ironico"
+   ]
+  },
+  {
+   "id": "f014",
+   "texto": "Imagine a cena. O mundo em guerra. O troféu mais desejado do planeta. E ele dormindo em cima, do lado de um chinelo.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": 0.95,
+       "y": 0.88,
+       "z": -0.45,
+       "tomba": 1.57,
+       "faz": "parado",
+       "cara": "dormindo",
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cama",
+       "x": 0,
+       "z": -0.5
+      },
+      {
+       "tipo": "caixa_sapato",
+       "x": 0.1,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ZZZ...",
+       "cor": "branco",
+       "em": "dormindo",
+       "tam": 120
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "normal",
+    "suspense",
+    "surpresa",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f015",
+   "texto": "Agora, a parte irritante. Funcionou.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "FUNCIONOU!",
+       "y": 0.17,
+       "em": "Funcionou",
+       "cor": "verde"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": [
+    "serio",
+    "surpresa"
+   ],
+   "respira": 0.55,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f016",
+   "texto": "Ninguém procurou ali. A guerra acabou, a taça saiu inteira, e o futebol voltou.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "estadio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": 0,
+       "z": 0.3,
+       "faz": "ergue",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "italiano",
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SAIU INTEIRA!",
+       "cor": "verde",
+       "em": "inteira"
+      }
+     ],
+     "fundo": {
+      "faixa": "FUTEBOL  ★  FUTEBOL  ★  FUTEBOL"
+     },
+     "sons": [
+      {
+       "em": "guerra",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f017",
+   "texto": "Então anote a primeira lição. Uma caixa de sapato protegeu a taça de uma guerra mundial.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.6,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caixa_sapato",
+       "x": 0.5,
+       "y": 0.7,
+       "esc": 1.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIÇÃO 1",
+       "cor": "amarelo",
+       "em": "lição"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "CAIXA DE SAPATO: 1 X 0 GUERRA",
+       "cor": "branco",
+       "em": "protegeu",
+       "tam": 68
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": [
+    "serio",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f018",
+   "texto": "Guarde essa informação, porque daqui a pouco você vai conhecer um vidro à prova de balas que não protegeu nem de uma segunda-feira.",
+   "pausa": 0.7,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "mira": [
+       0,
+       1.75,
+       -1.3
+      ],
+      "dist": 3.2,
+      "zoom": 0.15
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0,
+       "y": 1.2,
+       "z": -1.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIDRO À PROVA DE BALAS",
+       "cor": "amarelo",
+       "em": "prova",
+       "tam": 76
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "PERDEU PRA SEGUNDA-FEIRA",
+       "cor": "vermelho",
+       "em": "nem",
+       "tam": 66
+      }
+     ],
+     "em": "vidro"
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f019",
+   "texto": "Etapa dois: perca a taça uma vez, só para treinar.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ PRA TREINAR",
+       "cor": "amarelo",
+       "em": "treinar"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f020",
+   "texto": "Março de 1966. Faltam quatro meses para a Copa na Inglaterra. E os ingleses têm uma ideia: vamos mostrar a taça numa exposição de selos.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INGLATERRA, 1966",
+       "cor": "amarelo",
+       "em": 0.2
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": -0.75,
+       "z": -0.2,
+       "vira": 0.3,
+       "faz": "aponta",
+       "para": [
+        0.5,
+        1.8,
+        -1.2
+       ],
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.42,
+       "y": 1.2,
+       "z": -1.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXPOSIÇÃO DE SELOS",
+       "cor": "amarelo",
+       "em": "exposição"
+      }
+     ],
+     "em": "ideia"
+    }
+   ],
+   "tom": [
+    "serio",
+    "normal",
+    "animado"
+   ]
+  },
+  {
+   "id": "f021",
+   "texto": "Isso mesmo. Selos de carta.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.5,
+       "y": 0.9,
+       "texto": "SELO",
+       "w": 0.6,
+       "h": 0.7,
+       "fundo": "#6fc3e8"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f022",
+   "texto": "A condição era simples. Vigiar o troféu o tempo todo.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": -0.7,
+       "z": -0.2,
+       "vira": 0.2,
+       "faz": "parado",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": "tempo",
+         "cara": "dormindo"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.42,
+       "y": 1.2,
+       "z": -1.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIGIAR O TEMPO TODO",
+       "cor": "verde",
+       "em": "Vigiar",
+       "tam": 74
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "normal",
+    "serio"
+   ]
+  },
+  {
+   "id": "f023",
+   "texto": "No domingo, dia 20 de março, foram olhar a vitrine. Cadê a taça?",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": -0.75,
+       "z": -0.2,
+       "vira": 0.3,
+       "faz": "anda",
+       "cara": "feliz",
+       "muda": [
+        {
+         "em": "Cadê",
+         "faz": "desespero",
+         "cara": "grito"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.42,
+       "y": 1.2,
+       "z": -1.42,
+       "vazia": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 DE MARÇO DE 1966",
+       "cor": "amarelo",
+       "ate": "Cadê",
+       "tam": 70
+      },
+      {
+       "tipo": "estouro",
+       "texto": "CADÊ?!",
+       "y": 0.2,
+       "em": "Cadê"
+      }
+     ],
+     "sons": [
+      {
+       "em": "Cadê",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "respira": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "f024",
+   "texto": "Sumiu. No meio de Londres. A polícia inteira foi atrás.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.8,
+       "faz": "corre",
+       "cara": "bravo",
+       "vira": 0.6
+      },
+      {
+       "quem": "vigia",
+       "x": 0,
+       "faz": "corre",
+       "cara": "bravo",
+       "vira": 0.6,
+       "z": -0.3
+      },
+      {
+       "quem": "policial",
+       "x": 0.8,
+       "id": "p2",
+       "faz": "corre",
+       "cara": "bravo",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SUMIU!",
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "sons": [
+      {
+       "em": "polícia",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "surpresa",
+    "animado"
+   ]
+  },
+  {
+   "id": "f025",
+   "texto": "Apareceu até pedido de resgate, e um homem acabou preso por tentar cobrar. Mas nada da taça.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": 0,
+       "z": -0.4,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "grade",
+       "x": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRESO",
+       "cor": "vermelho",
+       "em": "preso"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA DA TAÇA",
+       "cor": "branco"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     },
+     "em": "Mas"
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f026",
+   "texto": "Uma semana depois, um cachorro chamado Pickles saiu para passear com o dono.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "camping",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": -0.7,
+       "z": 0.2,
+       "vira": 0.9,
+       "faz": "anda",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cachorro",
+       "x": 0.45,
+       "z": 0.5,
+       "esc": 1.3,
+       "anda": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PICKLES",
+       "cor": "amarelo",
+       "em": "Pickles",
+       "tam": 110
+      }
+     ]
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f027",
+   "texto": "Ele parou numa cerca viva, no sul da cidade, e começou a cheirar um pacote embrulhado em jornal.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "camping",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.7,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "arbusto",
+       "x": 0.5,
+       "z": -0.4
+      },
+      {
+       "tipo": "cachorro",
+       "x": -0.5,
+       "z": 0.5,
+       "esc": 1.5,
+       "cheira": true
+      },
+      {
+       "tipo": "pacote",
+       "x": 0.35,
+       "z": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SNIF, SNIF...",
+       "cor": "branco",
+       "em": "cheirar"
+      }
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f028",
+   "texto": "Era a Copa do Mundo.",
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "camping",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "arbusto",
+       "x": 0.4,
+       "z": -0.5
+      },
+      {
+       "tipo": "cachorro",
+       "x": -0.55,
+       "z": 0.5,
+       "esc": 1.5
+      },
+      {
+       "tipo": "taca",
+       "x": 0.5,
+       "z": 0.5,
+       "esc": 1.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "A TAÇA!",
+       "y": 0.2,
+       "cor": "verde"
+      }
+     ],
+     "sons": [
+      {
+       "em": "Copa",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "tom": "surpresa",
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f029",
+   "texto": "A polícia de Londres procurou por sete dias. Quem resolveu foi um vira-lata fazendo xixi.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.5,
+       "faz": "pensa",
+       "cara": "triste"
+      },
+      {
+       "quem": "vigia",
+       "x": 0.5,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POLÍCIA: 7 DIAS",
+       "cor": "amarelo",
+       "em": "sete"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.7,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cachorro",
+       "x": 0,
+       "esc": 2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PICKLES: 1 PASSEIO",
+       "cor": "verde"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "em": "Quem"
+    }
+   ],
+   "tom": [
+    "serio",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f030",
+   "texto": "Bom, a parte do xixi eu inventei. O resto é verdade. Pickles ganhou até medalha.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "calma",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DESCULPA!",
+       "de": "narrador",
+       "em": "inventei"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": -0.75,
+       "vira": 0.4,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cachorro",
+       "x": 0.35,
+       "esc": 1.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MEDALHA PRO PICKLES!",
+       "cor": "verde",
+       "em": "medalha",
+       "tam": 78
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "em": "Pickles"
+    }
+   ],
+   "tom": [
+    "ironico",
+    "normal",
+    "animado"
+   ]
+  },
+  {
+   "id": "f031",
+   "texto": "E como o Brasil reagiu? Segundo um livro sobre as Copas, um assessor da nossa confederação disse que aquilo era um sacrilégio, e que jamais aconteceria no Brasil.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "JAMAIS|NO BRASIL!",
+       "de": "chefe",
+       "em": "jamais"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "em": "Segundo"
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f032",
+   "texto": "Jamais. Guarde essa palavra também.",
+   "pausa": 0.7,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        0.6,
+        1.4,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.72,
+       "y": 1,
+       "texto": "JAMAIS",
+       "w": 0.9,
+       "h": 0.5
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": [
+    "suspense",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f033",
+   "texto": "Etapa três: tranque a cópia no cofre e pendure a original na parede.",
+   "pausa": 0.25,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.62,
+       "z": 0.35,
+       "vira": 0.35,
+       "faz": "calma",
+       "cara": "orgulhoso",
+       "muda": [
+        {
+         "em": "cofre",
+         "faz": "aponta",
+         "para": [
+          0.6,
+          1,
+          0
+         ],
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0.42,
+       "z": -0.5,
+       "falsa": true,
+       "rotulo": "CÓPIA",
+       "fecha": "cofre"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "ETAPA 3",
+       "em": 0.1,
+       "ate": "cópia",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "cofre",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0.1,
+       1.45,
+       -0.6
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.62,
+       "z": -0.85,
+       "vira": 2.5,
+       "faz": "martela",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.35,
+       "y": 1.2,
+       "z": -1.42,
+       "rotulo": "ORIGINAL",
+       "treme": 0.5
+      },
+      {
+       "tipo": "martelo",
+       "x": 0,
+       "com": "chefe"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      }
+     ],
+     "em": "pendure",
+     "sons": [
+      {
+       "em": "original",
+       "som": "toc"
+      },
+      {
+       "em": "na",
+       "som": "toc"
+      },
+      {
+       "em": "parede",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f034",
+   "texto": "Em 1970, o Brasil ganha a Copa pela terceira vez.",
+   "pausa": 0.12,
+   "planos": [
+    {
+     "lugar": "estadio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.2,
+      "altura": -0.3
+     },
+     "gente": [
+      {
+       "quem": "jogador",
+       "x": 0,
+       "z": 0.3,
+       "faz": "ergue",
+       "cara": "festa"
+      },
+      {
+       "quem": "jogador2",
+       "x": -0.82,
+       "faz": "comemora",
+       "cara": "festa",
+       "fase": 1
+      },
+      {
+       "quem": "jogador3",
+       "x": 0.82,
+       "faz": "comemora",
+       "cara": "festa",
+       "fase": 2
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "jogador",
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1970",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "estadio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.95,
+       0.3
+      ],
+      "dist": 2.9,
+      "altura": -0.35,
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "jogador",
+       "x": 0,
+       "z": 0.3,
+       "faz": "ergue",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "jogador",
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "TRI!",
+       "em": "terceira",
+       "cor": "verde",
+       "y": 0.6
+      }
+     ],
+     "em": "terceira"
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f035",
+   "texto": "A regra dizia que quem ganhasse três ficava com a taça para sempre.",
+   "pausa": 0.15,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.75,
+       "vira": 0.3,
+       "faz": "aponta",
+       "para": [
+        0.5,
+        1.2,
+        0
+       ],
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0.12,
+       "y": 0.02,
+       "esc": 1.5,
+       "z": 0.2
+      },
+      {
+       "tipo": "taca",
+       "x": 0.52,
+       "y": 0.02,
+       "esc": 1.5,
+       "id": "t2",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.01,
+         "esc": 0
+        },
+        {
+         "em": "quem",
+         "dur": 0.35,
+         "esc": 1.5,
+         "jeito": "pula"
+        }
+       ]
+      },
+      {
+       "tipo": "taca",
+       "x": 0.92,
+       "y": 0.02,
+       "esc": 1.5,
+       "z": 0.2,
+       "id": "t3",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.01,
+         "esc": 0
+        },
+        {
+         "em": "três",
+         "dur": 0.35,
+         "esc": 1.5,
+         "jeito": "pula"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A REGRA",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.42,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": 0,
+       "faz": "abraca",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "chefe",
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É MINHA!|PRA SEMPRE!",
+       "de": "chefe",
+       "em": "taça"
+      }
+     ],
+     "em": "ficava"
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f036",
+   "texto": "Para sempre durou treze anos.",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.42,
+       0
+      ],
+      "zoom": 0.16
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": 0,
+       "faz": "abraca",
+       "cara": "orgulhoso",
+       "muda": [
+        {
+         "em": "treze",
+         "faz": "ombros",
+         "cara": "assustado"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "chefe",
+       "esc": 1.25,
+       "mov": [
+        {
+         "em": "durou",
+         "dur": 0.45,
+         "esc": 0.01,
+         "vira": 9
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "PUF!",
+       "em": "durou",
+       "ate": "treze",
+       "cor": "azul"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "13 ANOS",
+       "em": "treze",
+       "tam": 130,
+       "cor": "vermelho"
+      }
+     ]
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f037",
+   "texto": "A taça foi morar na sede da confederação, no centro do Rio de Janeiro, no nono andar.",
+   "pausa": 0.15,
+   "planos": [
+    {
+     "lugar": "predio",
+     "camera": {
+      "mira": [
+       0,
+       3.0,
+       -1.6
+      ],
+      "dist": 15,
+      "sobe": 6.6,
+      "altura": 0.5,
+      "zoom": 0.08,
+      "giro": 0.05
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO DE JANEIRO",
+       "em": "Rio"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "9º ANDAR",
+       "em": "nono",
+       "tam": 120,
+       "cor": "branco"
+      }
+     ]
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f038",
+   "texto": "E lá fizeram uma vitrine de respeito.",
+   "pausa": 0.05,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0.05,
+       1.45,
+       -0.6
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.68,
+       "z": -0.4,
+       "vira": 0.3,
+       "faz": "aponta",
+       "para": [
+        0.5,
+        1.9,
+        -1.2
+       ],
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.4,
+       "y": 1.2,
+       "z": -1.42
+      }
+     ],
+     "textos": []
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f039",
+   "texto": "Vidro à prova de balas!",
+   "pausa": 0.18,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "mira": [
+       0.4,
+       1.78,
+       -1.4
+      ],
+      "dist": 2.7,
+      "zoom": 0.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.4,
+       "y": 1.2,
+       "z": -1.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "À PROVA|DE BALAS!",
+       "em": "prova",
+       "cor": "azul"
+      }
+     ]
+    }
+   ],
+   "tom": "surpresa"
+  },
+  {
+   "id": "f040",
+   "texto": "Se alguém chegasse atirando na taça, ela estaria protegida.",
+   "pausa": 0.12,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       -0.02,
+       1.4,
+       -0.7
+      ],
+      "dist": 4.7
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.75,
+       "z": 0.1,
+       "vira": 2.2,
+       "faz": "aponta",
+       "para": [
+        0.6,
+        1.7,
+        -1.3
+       ],
+       "cara": "maroto",
+       "muda": [
+        {
+         "em": "protegida",
+         "faz": "desespero",
+         "cara": "assustado"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.42,
+       "y": 1.2,
+       "z": -1.42
+      },
+      {
+       "tipo": "bola",
+       "x": -0.55,
+       "fora": true,
+       "y": 1.3,
+       "z": 0.2,
+       "mov": [
+        {
+         "em": "atirando",
+         "dur": 0.32,
+         "x": 0.42,
+         "y": 1.75,
+         "z": -1.15,
+         "jeito": "reto"
+        },
+        {
+         "em": "taça",
+         "dur": 0.4,
+         "x": -0.6,
+         "y": 2.2,
+         "z": 0.5,
+         "arco": 0.2,
+         "jeito": "reto"
+        },
+        {
+         "em": "estaria",
+         "dur": 0.4,
+         "x": -1.6,
+         "y": 0.12,
+         "z": 0.9,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "BOING!",
+       "em": "taça",
+       "ate": "protegida"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "PROTEGIDA",
+       "em": "protegida",
+       "cor": "verde"
+      }
+     ],
+     "sons": [
+      {
+       "em": "taça",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f041",
+   "texto": "O problema é que ladrão não costuma atirar na taça.",
+   "pausa": 0.12,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU, HEIN?",
+       "de": "ladrao",
+       "em": "costuma"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f042",
+   "texto": "Ladrão costuma levar a taça.",
+   "pausa": 0.2,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0.1,
+       1.2,
+       0.2
+      ],
+      "dist": 4.8,
+      "giro": 0
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -1.5,
+       "z": 0.5,
+       "vira": 1.25,
+       "faz": "corre",
+       "cara": "maroto",
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "x": 1.75,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.0,
+       "y": 1.2,
+       "z": -1.42,
+       "vazia": true
+      },
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "ladrao",
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TCHAU!",
+       "de": "ladrao",
+       "em": "levar"
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f043",
+   "texto": "E o vidro blindado estava preso numa moldura de madeira.",
+   "pausa": 0.12,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "mira": [
+       0.0,
+       1.8,
+       -1.4
+      ],
+      "dist": 2.6,
+      "giro": 0.35
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0,
+       "y": 1.2,
+       "z": -1.42,
+       "id": "v"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIDRO BLINDADO",
+       "em": "vidro",
+       "cor": "azul",
+       "tam": 76
+      }
+     ]
+    },
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "mira": [
+       -0.4,
+       1.6,
+       -1.3
+      ],
+      "dist": 1.5,
+      "giro": 0.3,
+      "zoom": 0.15
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0,
+       "y": 1.2,
+       "z": -1.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "MADEIRA?!",
+       "em": "madeira"
+      }
+     ],
+     "em": "moldura",
+     "sons": [
+      {
+       "em": "madeira",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f044",
+   "texto": "Pregada na parede.",
+   "pausa": 0.25,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0.05,
+       1.5,
+       -0.7
+      ],
+      "dist": 3.7
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.6,
+       "z": -0.6,
+       "vira": 0.2,
+       "faz": "fala",
+       "cara": "orgulhoso",
+       "muda": [
+        {
+         "em": "parede",
+         "faz": "parado",
+         "cara": "assustado",
+         "olha": 0.7
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.42,
+       "y": 1.2,
+       "z": -1.42,
+       "mov": [
+        {
+         "em": "parede",
+         "dur": 0.25,
+         "deita": -0.16,
+         "jeito": "pula"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TÁ FIRME!",
+       "de": "chefe",
+       "ate": "parede"
+      }
+     ],
+     "sons": [
+      {
+       "em": "parede",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f045",
+   "texto": "É como colocar uma porta de banco numa barraca de camping.",
+   "pausa": 0.12,
+   "planos": [
+    {
+     "lugar": "camping",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0.0,
+       1.0,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": -1.0,
+       "z": 1.2,
+       "vira": 0.35,
+       "faz": "aponta",
+       "para": [
+        0.3,
+        0.9,
+        0.6
+       ],
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barraca",
+       "x": 0.25,
+       "z": -0.6
+      },
+      {
+       "tipo": "porta_banco",
+       "x": 0.25,
+       "z": 0.42,
+       "esc": 0.68,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.01,
+         "y": 4
+        },
+        {
+         "em": "porta",
+         "dur": 0.35,
+         "y": 0,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "BLAM!",
+       "em": "banco",
+       "ate": "barraca"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "SEGURANÇA MÁXIMA",
+       "em": "barraca"
+      }
+     ],
+     "sons": [
+      {
+       "em": "banco",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f046",
+   "texto": "A porta é ótima. O resto é pano.",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "camping",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0.0,
+       1.15,
+       0.6
+      ],
+      "dist": 3.9
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": -0.75,
+       "z": 1.2,
+       "vira": 0.35,
+       "faz": "bate_palma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barraca",
+       "x": 0.35,
+       "z": -0.6
+      },
+      {
+       "tipo": "porta_banco",
+       "x": 0.35,
+       "z": 0.42,
+       "esc": 0.68
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "camping",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0.1,
+       0.95,
+       0
+      ],
+      "dist": 5.2,
+      "giro": 0.9
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": 1.9,
+       "z": -0.1,
+       "vira": -1.57,
+       "faz": "espreita",
+       "cara": "maroto",
+       "mov": [
+        {
+         "em": "resto",
+         "dur": 1.2,
+         "x": 1.0,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barraca",
+       "x": 0,
+       "z": -0.6
+      },
+      {
+       "tipo": "porta_banco",
+       "x": 0,
+       "z": 0.42,
+       "esc": 0.68
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "COM LICENÇA...",
+       "de": "ladrao",
+       "em": "pano"
+      }
+     ],
+     "em": "resto"
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f047",
+   "texto": "Mas calma, porque existia um plano de segurança.",
+   "pausa": 0.15,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": 0,
+       "faz": "calma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PLANO DE SEGURANÇA",
+       "em": "plano",
+       "tam": 72,
+       "cor": "verde"
+      }
+     ]
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f048",
+   "texto": "Eles tinham uma réplica, igualzinha.",
+   "pausa": 0.15,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pedestal",
+       "x": -0.48,
+       "id": "a"
+      },
+      {
+       "tipo": "pedestal",
+       "x": 0.48,
+       "id": "b",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.01,
+         "esc": 0
+        },
+        {
+         "em": "réplica",
+         "dur": 0.4,
+         "esc": 1,
+         "jeito": "pula"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ORIGINAL",
+       "no": "a",
+       "acima": 0.75,
+       "tam": 78
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "CÓPIA",
+       "no": "b",
+       "acima": 0.75,
+       "em": "igualzinha",
+       "cor": "vermelho",
+       "tam": 78
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f049",
+   "texto": "A ideia de ter uma réplica é expor a falsa e guardar a verdadeira.",
+   "pausa": 0.2,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.7
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.3,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedestal",
+       "x": -0.82,
+       "falsa": true,
+       "nome": "CÓPIA",
+       "id": "a"
+      },
+      {
+       "tipo": "cofre",
+       "x": 0.86,
+       "z": -0.2,
+       "esc": 0.78,
+       "vira": -0.25,
+       "rotulo": "REAL",
+       "fecha": "verdadeira"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O CERTO:",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "verdadeira",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f050",
+   "texto": "Só que alguém inverteu.",
+   "pausa": 0.35,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.3,
+      "zoom": 0.12
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": 0,
+       "z": -0.35,
+       "faz": "fala",
+       "cara": "feliz",
+       "muda": [
+        {
+         "em": "inverteu",
+         "faz": "ombros",
+         "cara": "confuso"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": -0.62,
+       "y": 0.75,
+       "esc": 1.4,
+       "z": 0.2,
+       "rotulo": "REAL",
+       "mov": [
+        {
+         "em": "alguém",
+         "dur": 0.7,
+         "x": 0.62,
+         "arco": 0.55
+        }
+       ]
+      },
+      {
+       "tipo": "taca",
+       "x": 0.62,
+       "y": 0.75,
+       "esc": 1.4,
+       "z": 0.2,
+       "falsa": true,
+       "rotulo": "CÓPIA",
+       "id": "f",
+       "mov": [
+        {
+         "em": "alguém",
+         "dur": 0.7,
+         "x": -0.62,
+         "arco": -0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "OPA...",
+       "em": "inverteu",
+       "y": 0.17
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     },
+     "sons": [
+      {
+       "em": "alguém",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "tom": "suspense"
+  },
+  {
+   "id": "f051",
+   "texto": "No cofre, trancada, protegida, a cópia.",
+   "pausa": 0.2,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0.15,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": -0.72,
+       "z": 0.4,
+       "vira": 0.4,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0.35,
+       "z": -0.4,
+       "falsa": true,
+       "rotulo": "CÓPIA",
+       "fecha": "trancada"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "100% SEGURA",
+       "em": "protegida",
+       "cor": "verde"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A CÓPIA",
+       "em": "cópia",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "trancada",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f052",
+   "texto": "Na parede, atrás da madeirinha, a taça que sobreviveu à guerra.",
+   "pausa": 0.25,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0.05,
+       1.5,
+       -0.8
+      ],
+      "dist": 4.3,
+      "zoom": 0.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.05,
+       "y": 1.2,
+       "z": -1.42,
+       "rotulo": "ORIGINAL"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A VERDADEIRA",
+       "em": "taça",
+       "cor": "amarelo"
+      }
+     ],
+     "foco": [
+      0.05,
+      1.7,
+      -1.4
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0.0,
+       1.4,
+       -0.4
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -1.5,
+       "z": 0.1,
+       "vira": 1.7,
+       "faz": "espreita",
+       "cara": "maroto",
+       "mov": [
+        {
+         "em": "sobreviveu",
+         "dur": 1.5,
+         "x": -0.5,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.42,
+       "y": 1.2,
+       "z": -1.42,
+       "rotulo": "ORIGINAL"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OBA!",
+       "de": "ladrao",
+       "em": "guerra"
+      }
+     ],
+     "em": "sobreviveu",
+     "foco": [
+      0.42,
+      1.7,
+      -1.4
+     ]
+    }
+   ],
+   "tom": "suspense"
+  },
+  {
+   "id": "f053",
+   "texto": "Se você está gritando com a tela agora, saiba que o país inteiro também gritou.",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0.05,
+       1.1,
+       0
+      ],
+      "dist": 4.4,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.5,
+       "z": 0.1,
+       "vira": 0.75,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.72,
+       "z": 0.35,
+       "vira": -0.75,
+       "tela": "COFRE?"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NO COFRE,|CRIATURA!",
+       "de": "torcedor",
+       "em": "gritando"
+      }
+     ]
+    },
+    {
+     "lugar": "povo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       -1
+      ],
+      "dist": 5.0,
+      "treme": 0.5
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NÃÃÃO!",
+       "em": "inteiro"
+      }
+     ],
+     "em": "saiba",
+     "sons": [
+      {
+       "em": "inteiro",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "tom": "surpresa"
+  },
+  {
+   "id": "f054",
+   "texto": "Só que depois.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": "ironico",
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f055",
+   "texto": "Etapa quatro: convide o ladrão errado.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O LADRÃO ERRADO",
+       "cor": "amarelo",
+       "em": "ladrão"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f056",
+   "texto": "Segundo a investigação, o plano nasceu com um homem que frequentava o prédio da confederação e sabia exatamente onde ficava a taça.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "predio",
+     "camera": {
+      "mira": [
+       0,
+       3,
+       -1.6
+      ],
+      "dist": 14,
+      "zoom": 0.1,
+      "giro": 0.05,
+      "altura": 0.3
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEGUNDO A INVESTIGAÇÃO",
+       "cor": "branco",
+       "tam": 70
+      }
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao2",
+       "x": -0.6,
+       "z": -0.2,
+       "vira": 0.4,
+       "faz": "pensa",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.42,
+       "y": 1.2,
+       "z": -1.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SABIA ONDE FICAVA",
+       "cor": "amarelo",
+       "em": "onde",
+       "tam": 76
+      }
+     ],
+     "em": "sabia",
+     "foco": [
+      0,
+      1.5,
+      -0.8
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f057",
+   "texto": "Só faltava a equipe. Ele procurou um especialista em abrir cofres, conhecido no Rio como Broa.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "arrombador",
+       "x": -0.75,
+       "z": 0.4,
+       "vira": 0.3,
+       "faz": "bate_palma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0.4,
+       "z": -0.4,
+       "abre": "abrir"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BROA",
+       "cor": "amarelo",
+       "em": "Broa",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": "abrir",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "ironico",
+    "normal"
+   ]
+  },
+  {
+   "id": "f058",
+   "texto": "Currículo perfeito. Experiência na área. E o Broa disse não.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao2",
+       "x": -0.55,
+       "vira": 0.5,
+       "faz": "fala",
+       "cara": "maroto"
+      },
+      {
+       "quem": "arrombador",
+       "x": 0.55,
+       "vira": -0.4,
+       "faz": "pensa",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": "disse",
+         "faz": "nega",
+         "cara": "bravo"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXPERIÊNCIA: COFRES",
+       "cor": "branco",
+       "em": "Experiência",
+       "ate": "disse",
+       "tam": 70
+      },
+      {
+       "tipo": "estouro",
+       "texto": "NÃO!",
+       "y": 0.17,
+       "em": "não"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "sons": [
+      {
+       "em": "não",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "ironico",
+    "ironico",
+    "surpresa"
+   ],
+   "respira": 0.4
+  },
+  {
+   "id": "f059",
+   "texto": "Não por medo. Por patriotismo. Ele contou que tinha perdido o irmão, do coração, por causa da emoção do tricampeonato. Aquela taça, para ele, era sagrada.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "arrombador",
+       "x": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PATRIOTA",
+       "cor": "verde",
+       "em": "patriotismo"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "arrombador",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "em": "Ele"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "arrombador",
+       "x": -0.5,
+       "vira": 0.4,
+       "faz": "bate_palma",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedestal",
+       "x": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SAGRADA",
+       "cor": "amarelo",
+       "em": "sagrada"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "em": "Aquela"
+    }
+   ],
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio"
+   ]
+  },
+  {
+   "id": "f060",
+   "texto": "Pense no tamanho dessa vergonha. Você faz uma proposta tão feia que até o arrombador de cofre fica ofendido.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao2",
+       "x": -0.55,
+       "vira": 0.5,
+       "faz": "ombros",
+       "cara": "triste"
+      },
+      {
+       "quem": "arrombador",
+       "x": 0.55,
+       "vira": -0.5,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUE FALTA|DE RESPEITO!",
+       "de": "arrombador",
+       "em": "ofendido"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "tom": [
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f061",
+   "texto": "Aí o plano seguiu com outros dois homens: um ex-policial e um decorador.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.55,
+       "faz": "espreita",
+       "cara": "maroto"
+      },
+      {
+       "quem": "ladrao2",
+       "x": 0.55,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EX-POLICIAL",
+       "cor": "branco",
+       "em": "expolicial"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "DECORADOR",
+       "cor": "branco",
+       "em": "decorador"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": "normal"
+  },
+  {
+   "id": "f062",
+   "texto": "Um deles ainda tentou visitar o prédio antes, dizendo que era jornalista. A secretária não caiu nessa e barrou a entrada.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.6,
+       "vira": 0.5,
+       "faz": "fala",
+       "cara": "maroto"
+      },
+      {
+       "quem": "secretaria",
+       "x": 0.6,
+       "vira": -0.4,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SOU DA|IMPRENSA!",
+       "de": "ladrao",
+       "em": "jornalista"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "BARRADO!",
+       "y": 0.17,
+       "em": "barrou"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "em": "secretária"
+    }
+   ],
+   "tom": [
+    "ironico",
+    "animado"
+   ]
+  },
+  {
+   "id": "f063",
+   "texto": "Repare bem no placar. A secretária fez a parte dela. O ladrão de cofre fez a parte dele.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": -0.5,
+       "faz": "bate_palma",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "arrombador",
+       "x": 0.5,
+       "faz": "bate_palma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SECRETÁRIA: OK",
+       "cor": "verde",
+       "em": "secretária",
+       "tam": 74
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "ARROMBADOR: OK",
+       "cor": "verde",
+       "em": "ladrão",
+       "tam": 74
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f064",
+   "texto": "Segundo relatos, o Broa chegou a avisar a polícia. E ninguém levou a sério.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "arrombador",
+       "x": -0.55,
+       "vira": 0.5,
+       "faz": "fala",
+       "cara": "assustado"
+      },
+      {
+       "quem": "policial",
+       "x": 0.6,
+       "vira": -0.2,
+       "faz": "parado",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": "ninguém",
+         "faz": "ombros",
+         "cara": "dormindo"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VÃO ROUBAR|A TAÇA!",
+       "de": "arrombador",
+       "em": "avisar",
+       "ate": "ninguém"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM LIGOU",
+       "cor": "vermelho",
+       "em": "ninguém"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "respira": 0.5
+  },
+  {
+   "id": "f065",
+   "texto": "Quando a pessoa mais responsável da história é o arrombador, está na hora de trocar a fechadura.",
+   "pausa": 0.7,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TROQUE A FECHADURA",
+       "cor": "branco",
+       "em": "trocar",
+       "tam": 76
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f066",
+   "texto": "Etapa cinco: escolha uma segunda-feira, perto do Natal.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.45,
+       "faz": "pensa",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.55,
+       "y": 0.9,
+       "texto": "SEGUNDA",
+       "w": 0.9,
+       "h": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "PERTO DO NATAL",
+       "cor": "amarelo",
+       "em": "Natal"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f067",
+   "texto": "Dezenove de dezembro de 1983. Nove da noite. O centro do Rio está vazio. No prédio inteiro, um único vigia.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "predio_noite",
+     "camera": {
+      "mira": [
+       0,
+       3,
+       -1.6
+      ],
+      "dist": 15,
+      "sobe": 5,
+      "altura": 0.5,
+      "zoom": 0.08,
+      "giro": 0.05
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "19 DE DEZEMBRO DE 1983",
+       "cor": "amarelo",
+       "tam": 72
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "21 HORAS",
+       "cor": "branco",
+       "em": "Nove"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1 VIGIA",
+       "cor": "branco",
+       "em": "único"
+      }
+     ],
+     "em": "No",
+     "foco": [
+      0,
+      1.4,
+      -0.4
+     ]
+    }
+   ],
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f068",
+   "texto": "Dois homens mascarados entram, rendem o vigia e tapam os olhos dele com esparadrapo. Pegam as chaves e sobem até o nono andar.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -1.9,
+       "z": 0.1,
+       "vira": 1.4,
+       "faz": "espreita",
+       "cara": "maroto",
+       "mov": [
+        {
+         "em": "Dois",
+         "dur": 1.6,
+         "x": -0.55,
+         "jeito": "reto"
+        }
+       ]
+      },
+      {
+       "quem": "ladrao2",
+       "x": -2.6,
+       "z": 0.4,
+       "vira": 1.4,
+       "faz": "espreita",
+       "cara": "maroto",
+       "mov": [
+        {
+         "em": "Dois",
+         "dur": 1.8,
+         "x": -1.1,
+         "jeito": "reto"
+        }
+       ]
+      },
+      {
+       "quem": "vigia",
+       "x": 0.6,
+       "vira": -0.3,
+       "faz": "parado",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": "rendem",
+         "faz": "ergue",
+         "cara": "assustado"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EITA!",
+       "de": "vigia",
+       "em": "rendem"
+      }
+     ],
+     "foco": [
+      0,
+      1.4,
+      -0.4
+     ]
+    },
+    {
+     "lugar": "predio_noite",
+     "camera": {
+      "mira": [
+       0,
+       5,
+       -1.6
+      ],
+      "dist": 11,
+      "sobe": 5.5,
+      "altura": 0.2,
+      "zoom": 0.05,
+      "giro": 0.05
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "9º ANDAR",
+       "cor": "amarelo",
+       "em": "nono",
+       "tam": 120
+      }
+     ],
+     "em": "Pegam",
+     "sons": [
+      {
+       "em": "sobem",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f069",
+   "texto": "Agora é a hora da verdade. Eles estão diante do vidro à prova de balas. Laser? Alarme? Tubarões?",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.35,
+       "z": -0.2,
+       "vira": 2.6,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "ladrao2",
+       "x": -1.05,
+       "z": 0,
+       "vira": 2.6,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.55,
+       "y": 1.2,
+       "z": -1.42
+      }
+     ],
+     "textos": [],
+     "foco": [
+      0.3,
+      1.6,
+      -1
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LASER?",
+       "cor": "azul"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "ALARME?",
+       "cor": "vermelho",
+       "em": "Alarme"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "TUBARÕES?",
+       "cor": "verde",
+       "em": "Tubarões"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "em": "Laser"
+    }
+   ],
+   "tom": [
+    "suspense",
+    "suspense",
+    "animado",
+    "animado",
+    "surpresa"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f070",
+   "texto": "Um pé de cabra.",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": 0,
+       "faz": "martela",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pe_de_cabra",
+       "x": 0,
+       "com": "ladrao",
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "TCHARAM!",
+       "y": 0.17,
+       "cor": "verde"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": "ironico",
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f071",
+   "texto": "Eles não quebraram o vidro. Nem tentaram. Soltaram a moldura de madeira, e o vidro mais resistente do prédio saiu inteirinho, sem um arranhão.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.32,
+       "z": -0.85,
+       "vira": 2.2,
+       "faz": "arranca",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0.42,
+       "y": 1.2,
+       "z": -1.42,
+       "rotulo": "ORIGINAL",
+       "treme": 1,
+       "mov": [
+        {
+         "em": "Soltaram",
+         "dur": 0.35,
+         "deita": -0.3,
+         "y": 1.05,
+         "jeito": "pula"
+        }
+       ]
+      },
+      {
+       "tipo": "pe_de_cabra",
+       "x": 0,
+       "com": "ladrao",
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "CREC!",
+       "y": 0.2,
+       "em": "Soltaram",
+       "ate": "mais"
+      }
+     ],
+     "foco": [
+      0.2,
+      1.6,
+      -1.2
+     ],
+     "sons": [
+      {
+       "em": "Soltaram",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "mira": [
+       0,
+       1.75,
+       -1.3
+      ],
+      "dist": 3,
+      "zoom": 0.12
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0,
+       "y": 1.2,
+       "z": -1.42,
+       "vazia": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIDRO: INTEIRO",
+       "cor": "verde",
+       "em": "inteirinho"
+      }
+     ],
+     "em": "resistente",
+     "foco": [
+      0,
+      1.7,
+      -1.4
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "ironico",
+    "suspense"
+   ]
+  },
+  {
+   "id": "f072",
+   "texto": "Ele cumpriu o dever dele até o fim.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "bate_palma",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HERÓI",
+       "cor": "branco",
+       "em": "dever"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f073",
+   "texto": "Levaram a taça da Copa. E, já que estavam ali, levaram mais três troféus. Porque quem vai ao mercado buscar pão sempre volta com alguma coisa a mais.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.5,
+       "faz": "segura",
+       "cara": "festa"
+      },
+      {
+       "quem": "ladrao2",
+       "x": 0.5,
+       "faz": "segura",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "ladrao",
+       "esc": 1.2
+      },
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "ladrao2",
+       "id": "t2",
+       "esc": 0.9
+      },
+      {
+       "tipo": "taca",
+       "x": 1.2,
+       "id": "t3",
+       "esc": 1,
+       "z": 0.2
+      },
+      {
+       "tipo": "taca",
+       "x": 1.6,
+       "id": "t4",
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LEVE 4, PAGUE 0",
+       "cor": "verde",
+       "em": "três"
+      }
+     ],
+     "foco": [
+      0,
+      1.4,
+      -0.4
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao2",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "saco",
+       "x": 0.8,
+       "z": 0.2,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TAVA NA|PROMOÇÃO!",
+       "de": "ladrao2",
+       "em": "volta"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "em": "Porque"
+    }
+   ],
+   "tom": [
+    "serio",
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f074",
+   "texto": "O vigia conseguiu pedir ajuda depois que eles fugiram. E começou a pergunta que ninguém queria fazer: qual das duas foi roubada? A verdadeira ou a cópia?",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SOCORRO!",
+       "de": "vigia",
+       "em": "ajuda"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": 0,
+       "z": -0.3,
+       "faz": "ombros",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": -0.75,
+       "y": 0.7,
+       "esc": 1.4,
+       "rotulo": "REAL"
+      },
+      {
+       "tipo": "taca",
+       "x": 0.75,
+       "y": 0.7,
+       "esc": 1.4,
+       "id": "f",
+       "falsa": true,
+       "rotulo": "CÓPIA"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUAL DELAS?",
+       "cor": "amarelo",
+       "em": "qual",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     },
+     "em": "começou"
+    }
+   ],
+   "tom": [
+    "animado",
+    "suspense",
+    "suspense"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f075",
+   "texto": "Alguém foi até o cofre, abriu e olhou lá dentro.",
+   "pausa": 0.7,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.75,
+       "z": 0.4,
+       "vira": 0.4,
+       "faz": "tranca",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0.35,
+       "z": -0.4,
+       "falsa": true,
+       "rotulo": "CÓPIA",
+       "abre": "abriu"
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "abriu",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f076",
+   "texto": "A cópia estava ótima.",
+   "pausa": 0.9,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.75,
+       "z": 0.4,
+       "vira": 0.4,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0.35,
+       "z": -0.4,
+       "falsa": true,
+       "rotulo": "CÓPIA"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "ÓTIMA!",
+       "y": 0.2,
+       "em": "ótima",
+       "cor": "verde"
+      }
+     ]
+    }
+   ],
+   "tom": "ironico",
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f077",
+   "texto": "A notícia correu o país. No dia seguinte, o Pelé fez um apelo para que devolvessem a taça.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.55,
+       "z": 0.1,
+       "vira": 0.7,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.72,
+       "z": 0.35,
+       "vira": -0.75,
+       "tela": "ROUBO!"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 DE DEZEMBRO DE 1983",
+       "cor": "amarelo",
+       "em": "seguinte",
+       "tam": 70
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "surpresa",
+    "serio"
+   ]
+  },
+  {
+   "id": "f078",
+   "texto": "Nem o Rei conseguiu.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": "serio"
+  },
+  {
+   "id": "f079",
+   "texto": "Etapa seis: derreta uma taça que não é só de ouro.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ourives",
+       "x": -0.6,
+       "vira": 0.4,
+       "faz": "aponta",
+       "para": [
+        0.5,
+        1,
+        0
+       ],
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caldeirao",
+       "x": 0.55
+      },
+      {
+       "tipo": "taca",
+       "x": 0.55,
+       "y": 1.5,
+       "mov": [
+        {
+         "em": "ouro",
+         "dur": 0.6,
+         "y": 0.45,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "DERRETA",
+       "cor": "amarelo",
+       "em": "derreta"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f080",
+   "texto": "Os suspeitos foram presos semanas depois. E a polícia apresentou uma explicação triste: a taça teria sido cortada em pedaços e derretida por um comerciante de ouro.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.45,
+       "z": -0.4,
+       "faz": "ombros",
+       "cara": "triste"
+      },
+      {
+       "quem": "ladrao2",
+       "x": 0.45,
+       "z": -0.4,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "grade",
+       "x": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRESOS",
+       "cor": "amarelo",
+       "em": "presos"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.6,
+       "vira": 0.4,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caldeirao",
+       "x": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VERSÃO DA POLÍCIA: DERRETIDA",
+       "cor": "branco",
+       "em": "derretida",
+       "tam": 66
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "em": "polícia"
+    }
+   ],
+   "tom": [
+    "serio",
+    "serio"
+   ]
+  },
+  {
+   "id": "f081",
+   "texto": "Quase todo mundo acredita nisso até hoje. Só que essa história tem buracos.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "nega",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 BURACOS",
+       "cor": "vermelho",
+       "em": "buracos",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f082",
+   "texto": "Primeiro buraco: muitas fontes dizem que a taça era de prata, com um banho de ouro por cima. Se for isso, derreter não dava em barra de ouro. Dava em prejuízo.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.65,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0.5,
+       "y": 0.4,
+       "esc": 1.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BURACO 1",
+       "cor": "vermelho"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "PRATA POR DENTRO",
+       "cor": "branco",
+       "em": "prata",
+       "tam": 74
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.4,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barra",
+       "x": 0.6,
+       "y": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "PREJUÍZO!",
+       "y": 0.2,
+       "em": "prejuízo"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     },
+     "em": "Se"
+    }
+   ],
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f083",
+   "texto": "Segundo buraco: o comerciante negou que tenha derretido. E o ouro encontrado com ele, segundo os relatos, não batia com o da taça.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ourives",
+       "x": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO FUI EU!",
+       "de": "ourives",
+       "em": "negou"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.55,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barra",
+       "x": 0.5,
+       "y": 0.7,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO BATIA",
+       "cor": "branco",
+       "em": "batia"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "em": "ouro"
+    }
+   ],
+   "tom": [
+    "normal",
+    "suspense"
+   ]
+  },
+  {
+   "id": "f084",
+   "texto": "Terceiro buraco, e esse é o meu preferido. Logo depois do roubo, ele abriu uma empresa.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BURACO 3",
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ourives",
+       "x": -0.6,
+       "vira": 0.4,
+       "faz": "aponta",
+       "para": [
+        0.5,
+        1.3,
+        0
+       ],
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.85,
+       "y": 1,
+       "texto": "INAUGURAÇÃO",
+       "w": 1.1,
+       "h": 0.45,
+       "fundo": "#8fd06b"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "em": "Logo"
+    }
+   ],
+   "tom": [
+    "animado",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f085",
+   "texto": "O nome da empresa era Aurimet. Auri, de ouro. Rimet, de... você entendeu.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.75,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        0.5,
+        1.3,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.72,
+       "y": 0.9,
+       "texto": "AURIMET",
+       "w": 1.3,
+       "h": 0.6,
+       "fundo": "#ffd23d",
+       "fora": false
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AURI = OURO",
+       "cor": "branco",
+       "em": "Auri"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "RIMET = ???",
+       "cor": "vermelho",
+       "em": "Rimet"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": "ironico",
+   "respira": 0.5,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f086",
+   "texto": "Pode ser coincidência. Mas é uma coincidência de muito mau gosto.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": [
+    "serio",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f087",
+   "texto": "Em 1988, a Justiça condenou os quatro. Nove anos para três deles, e três anos para o comerciante.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "faz": "martela",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "martelo",
+       "x": 0,
+       "com": "juiz",
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1988: CONDENADOS",
+       "cor": "amarelo",
+       "em": "condenou"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "sons": [
+      {
+       "em": "condenou",
+       "som": "toc"
+      },
+      {
+       "em": "quatro",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "tom": "serio"
+  },
+  {
+   "id": "f088",
+   "texto": "Alguns disseram que confessaram sob tortura e voltaram atrás. E, no meio disso tudo, sumiu até um cheque que podia ser a prova do pagamento.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOLTARAM ATRÁS",
+       "cor": "branco",
+       "em": "voltaram"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.6,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.55,
+       "y": 1,
+       "texto": "CHEQUE",
+       "w": 0.9,
+       "h": 0.4,
+       "mov": [
+        {
+         "em": "sumiu",
+         "dur": 0.6,
+         "esc": 0.01,
+         "vira": 7
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SUMIU TAMBÉM",
+       "cor": "vermelho",
+       "em": "cheque"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     },
+     "em": "meio"
+    }
+   ],
+   "tom": [
+    "serio",
+    "surpresa"
+   ]
+  },
+  {
+   "id": "f089",
+   "texto": "Ou seja: conseguiram perder a taça e também a pista.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.5,
+       "faz": "ombros",
+       "cara": "triste"
+      },
+      {
+       "quem": "policial",
+       "x": 0.5,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TAÇA: PERDIDA",
+       "cor": "branco",
+       "em": "taça",
+       "tam": 74
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "PISTA: PERDIDA",
+       "cor": "branco",
+       "em": "pista",
+       "tam": 74
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f090",
+   "texto": "Então, cadê a taça? Existem três respostas.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ A TAÇA?",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": [
+    "suspense",
+    "normal"
+   ]
+  },
+  {
+   "id": "f091",
+   "texto": "A primeira: ela foi derretida naquela mesma semana, e acabou. É a versão da polícia.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.6,
+       "vira": 0.3,
+       "faz": "aponta",
+       "para": [
+        0.5,
+        0.8,
+        0
+       ],
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caldeirao",
+       "x": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1. DERRETERAM",
+       "cor": "amarelo",
+       "em": "derretida"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "tom": "serio"
+  },
+  {
+   "id": "f092",
+   "texto": "A segunda: ela foi vendida inteira e está na sala de algum colecionador, que nunca vai poder mostrar para ninguém. É o troféu mais inútil do mundo.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0.3,
+       "faz": "abraca",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "idoso",
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2. ESTÁ ESCONDIDA",
+       "cor": "amarelo",
+       "em": "sala",
+       "ate": "mostrar"
+      },
+      {
+       "tipo": "balao",
+       "texto": "SHHH!",
+       "de": "idoso",
+       "em": "ninguém"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "suspense",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f093",
+   "texto": "A terceira é a mais honesta: ninguém sabe. Nenhum pedaço da taça roubada foi encontrado até hoje.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3. NINGUÉM SABE",
+       "cor": "amarelo",
+       "em": "ninguém"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f094",
+   "texto": "Mas existe um pedaço original que escapou. A base antiga da taça tinha sido trocada em 1954. E, em 2015, ela foi achada no porão da FIFA, na Suíça.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.6,
+       "faz": "aponta",
+       "cara": "surpresa",
+       "para": [
+        0.5,
+        1,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "base",
+       "x": 0.5,
+       "y": 0.7,
+       "esc": 2.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A BASE ANTIGA",
+       "cor": "amarelo",
+       "em": "base"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": -0.6,
+       "z": 0.3,
+       "vira": 0.5,
+       "faz": "desespero",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caixa_sapato",
+       "x": 0.5,
+       "z": 0.2,
+       "esc": 1.4
+      },
+      {
+       "tipo": "base",
+       "x": 0.5,
+       "z": 0.2,
+       "y": 0.35,
+       "esc": 1.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACHADA EM 2015",
+       "cor": "verde",
+       "em": "achada"
+      }
+     ],
+     "em": "2015"
+    }
+   ],
+   "tom": [
+    "surpresa",
+    "normal",
+    "animado"
+   ]
+  },
+  {
+   "id": "f095",
+   "texto": "Estava lá o tempo todo, guardada e esquecida. O único pedaço que sobrou da taça foi o que ninguém achou importante.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       0.9,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "base",
+       "x": 0,
+       "y": 0.5,
+       "esc": 3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O ÚNICO PEDAÇO",
+       "cor": "amarelo",
+       "em": "único"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": [
+    "ironico",
+    "serio"
+   ]
+  },
+  {
+   "id": "f096",
+   "texto": "E sabe o que aconteceu depois? Em 1984, o Brasil recebeu uma réplica nova. Perdemos a verdadeira, e ganhamos mais uma cópia.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.5,
+       "z": 0.1,
+       "vira": 0.2,
+       "faz": "bate_palma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedestal",
+       "x": 0.6,
+       "falsa": true,
+       "nome": "CÓPIA"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1984: MAIS UMA CÓPIA",
+       "cor": "amarelo",
+       "em": "réplica",
+       "tam": 80
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f097",
+   "texto": "Você deve estar pensando: pelo menos agora o Brasil aprendeu a guardar taça, certo?",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "APRENDEU?",
+       "cor": "amarelo",
+       "em": "aprendeu",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f098",
+   "texto": "Bom, ninguém mais precisou descobrir. Desde 1974 a taça da Copa é outra, e a regra também mudou.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOVA REGRA",
+       "cor": "amarelo",
+       "em": "regra"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": [
+    "ironico",
+    "normal"
+   ]
+  },
+  {
+   "id": "f099",
+   "texto": "Pode ganhar três vezes, cinco vezes, dez vezes. Ninguém leva a original para casa para sempre.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "jogador",
+       "x": 0,
+       "faz": "abraca",
+       "cara": "orgulhoso",
+       "muda": [
+        {
+         "em": "Ninguém",
+         "faz": "ombros",
+         "cara": "triste"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "jogador",
+       "esc": 1.25,
+       "mov": [
+        {
+         "em": "Ninguém",
+         "dur": 0.4,
+         "esc": 0.01
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEVOLVE!",
+       "cor": "vermelho",
+       "em": "original"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": [
+    "animado",
+    "serio"
+   ]
+  },
+  {
+   "id": "f100",
+   "texto": "Ela pertence à FIFA. O campeão levanta, beija, chora, tira foto, e depois devolve. O que vai para casa é uma réplica.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "estadio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "jogador2",
+       "x": 0,
+       "z": 0.3,
+       "faz": "ergue",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "jogador2",
+       "esc": 1.25
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "levanta",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "jogador2",
+       "x": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "jogador2",
+       "esc": 1.2,
+       "falsa": true,
+       "rotulo": "RÉPLICA"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "em": "vai"
+    }
+   ],
+   "tom": [
+    "normal",
+    "animado",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f101",
+   "texto": "Ou seja, hoje a verdadeira fica trancada e a cópia fica exposta. Exatamente como deveria ter sido em 1983.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "z": -0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedestal",
+       "x": -0.82,
+       "falsa": true,
+       "nome": "CÓPIA",
+       "id": "a"
+      },
+      {
+       "tipo": "cofre",
+       "x": 0.86,
+       "z": -0.2,
+       "esc": 0.78,
+       "vira": -0.25,
+       "rotulo": "REAL",
+       "fecha": "trancada"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AGORA SIM",
+       "cor": "verde",
+       "em": "hoje"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "sons": [
+      {
+       "em": "trancada",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f102",
+   "texto": "Quando o Brasil ganhou em 1994 e em 2002, foi essa réplica que veio na mala. E, se alguém roubar a cópia, tudo bem. Já sabemos muito bem como cuidar de cópia. É a nossa especialidade.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "estadio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "jogador3",
+       "x": -0.45,
+       "z": 0.3,
+       "faz": "ergue",
+       "cara": "festa"
+      },
+      {
+       "quem": "jogador",
+       "x": 0.5,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "x": 0,
+       "com": "jogador3",
+       "esc": 1.2,
+       "falsa": true,
+       "rotulo": "CÓPIA"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1994 E 2002",
+       "cor": "amarelo",
+       "em": "1994"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.72,
+       "z": 0.4,
+       "vira": 0.3,
+       "faz": "bate_palma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0.4,
+       "z": -0.4,
+       "falsa": true,
+       "rotulo": "CÓPIA"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOSSA ESPECIALIDADE",
+       "cor": "verde",
+       "em": "especialidade",
+       "tam": 76
+      }
+     ],
+     "em": "sabemos"
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico",
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f103",
+   "texto": "Mas a Jules Rimet original, aquela que o Pelé levantou, essa não tem segunda chance. Ela passou por três continentes, por uma guerra e por um cachorro.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pedestal",
+       "x": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM SEGUNDA CHANCE",
+       "cor": "branco",
+       "em": "segunda",
+       "tam": 80
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.65,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cachorro",
+       "x": -0.5,
+       "esc": 1.7
+      },
+      {
+       "tipo": "taca",
+       "x": 0.6,
+       "esc": 1.6
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "em": "Ela"
+    }
+   ],
+   "tom": [
+    "serio",
+    "normal"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f104",
+   "texto": "E desapareceu a um elevador de distância de um cofre que funcionava.",
+   "pausa": 0.9,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0,
+       "z": -0.2,
+       "falsa": true,
+       "rotulo": "CÓPIA",
+       "fecha": "funcionava"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FUNCIONAVA!",
+       "cor": "verde",
+       "em": "funcionava"
+      }
+     ],
+     "sons": [
+      {
+       "em": "funcionava",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f105",
+   "texto": "Vamos revisar. A caixa de sapato funcionou. O cachorro funcionou. A secretária funcionou. O arrombador, quem diria, funcionou.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": 0.55,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      },
+      {
+       "quem": "arrombador",
+       "x": 1.25,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caixa_sapato",
+       "x": -1.25,
+       "esc": 1.3
+      },
+      {
+       "tipo": "cachorro",
+       "x": -0.45,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PLACAR FINAL",
+       "cor": "amarelo"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f106",
+   "texto": "Só não funcionou o vidro à prova de balas, porque ninguém pensou na madeira.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "mira": [
+       0,
+       1.75,
+       -1.3
+      ],
+      "dist": 3.1,
+      "zoom": 0.15
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0,
+       "y": 1.2,
+       "z": -1.42,
+       "vazia": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIDRO: 0",
+       "cor": "vermelho",
+       "em": "vidro"
+      }
+     ]
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f107",
+   "texto": "E a cópia? A cópia nunca correu perigo nenhum.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": -0.72,
+       "z": 0.4,
+       "vira": 0.4,
+       "faz": "bate_palma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0.4,
+       "z": -0.4,
+       "falsa": true,
+       "rotulo": "CÓPIA",
+       "abre": "cópia"
+      }
+     ],
+     "textos": []
+    }
+   ],
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "respira": 0.6,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f108",
+   "texto": "Agora eu quero saber de você. Derreteram a taça, ou ela está escondida na casa de alguém? Escreve aí nos comentários.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E VOCÊ, O QUE ACHA?",
+       "cor": "amarelo",
+       "tam": 84
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "cor": "verde",
+       "em": "comentários"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f109",
+   "texto": "E, se for na sua casa, olha debaixo da cama.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cama",
+       "x": 0,
+       "z": -0.5
+      },
+      {
+       "tipo": "taca",
+       "x": 0.2,
+       "z": 0.35,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OLHA LÁ!",
+       "cor": "amarelo",
+       "em": "debaixo"
+      }
+     ]
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f110",
+   "texto": "Este é o Brasil Sem Resposta. Até o próximo desastre.",
+   "pausa": 2.5,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASIL SEM RESPOSTA",
+       "cor": "amarelo",
+       "tam": 96
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "INSCREVA-SE",
+       "cor": "vermelho",
+       "em": "Até"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": [
+    "animado",
+    "ironico"
+   ]
+  }
+ ]
+}
