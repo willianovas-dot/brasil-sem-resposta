@@ -67,7 +67,13 @@ if visivel in ("agendado", "teste"):
     marcados = yt.videos().list(part="status", id=",".join(ids)).execute()["items"] if ids else []
     ocupadas = {datetime.fromisoformat(v["status"]["publishAt"].replace("Z", "+00:00")) for v in marcados if v["status"].get("publishAt")}
     agenda = json.loads(Path("agenda.json").read_text(encoding="utf-8"))
-    quando = proxima_vaga(agenda, d.get("tipo", "curto"), ocupadas, datetime.now(ZoneInfo("UTC")))
+    escolhido = os.environ.get("QUANDO", "").strip()
+    if escolhido and escolhido != "livre":
+        quando = datetime.fromisoformat(escolhido).replace(tzinfo=ZoneInfo(agenda["fuso"]))
+        if quando < datetime.now(ZoneInfo("UTC")) + timedelta(minutes=5) or quando in ocupadas:
+            raise SystemExit("Esse horário já passou ou já tem outro vídeo. Nada foi enviado. Escolha outro no app.")
+    else:
+        quando = proxima_vaga(agenda, d.get("tipo", "curto"), ocupadas, datetime.now(ZoneInfo("UTC")))
     print(f"Vaga: {quando:%d/%m/%Y às %H:%M} (já marcados: {len(ocupadas)})")
     if visivel == "teste":
         raise SystemExit(0)
@@ -94,7 +100,7 @@ if capa.exists():
         print("Capa colocada")
     except HttpError as e:
         print(f"O vídeo entrou, mas a capa não ({e.reason}). Confirme o telefone em youtube.com/verify.")
-print(f"Enviado para {nome} ({f'vai ao ar em {quando:%d/%m às %H:%M}' if quando else r['status']['privacyStatus']}): https://youtube.com/shorts/{r['id']}")
+print(f"Enviado para {nome} ({f'vai ao ar em {quando:%d/%m às %H:%M}' if quando else r['status']['privacyStatus']}): https://youtu.be/{r['id']}")
 if visivel in ("agendado", "public"):
     arq = Path("docs/videos.json")
     lista = json.loads(arq.read_text(encoding="utf-8"))

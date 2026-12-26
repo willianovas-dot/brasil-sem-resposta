@@ -1,38 +1,86 @@
 <!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
-<title>Painel | Brasil sem resposta</title>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex"><meta name="theme-color" content="#0e1b19">
+<title>Brasil sem resposta</title><link rel="manifest" href="app.webmanifest"><link rel="icon" href="icone-192.png"><link rel="apple-touch-icon" href="icone-192.png">
 <style>
-:root{--f:#0e1b19;--c:#172825;--l:#2b423d;--t:#f1ecdf;--s:#a9b8b1;--o:#eaa53a;--v:#8fd06b}
-*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:16px/1.45 system-ui,sans-serif}main{max-width:680px;margin:0 auto;padding:22px 16px 60px}
-h1{font-size:1.5rem;margin:0}h2{font-size:1.05rem;margin:32px 0 10px;color:var(--o)}p{margin:4px 0;color:var(--s)}a{color:inherit}
-.b{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:13px 14px;margin:8px 0;display:block;text-decoration:none}
-.b strong{display:block;overflow-wrap:anywhere}.b span{color:var(--s);font-size:.9rem}.ok{color:var(--v)!important}.at{color:var(--o)!important}
-.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.g .b{margin:0}a.b:focus-visible,button:focus-visible{outline:3px solid var(--o);outline-offset:2px}
-button{background:var(--o);color:#17120f;border:0;border-radius:10px;font:600 1rem system-ui;padding:12px 16px;margin-top:14px}
-</style></head><body><main>
-<h1>Brasil sem resposta</h1><p id="agora">Carregando...</p>
-<h2>Próximos vídeos</h2><div id="prox"></div>
-<h2>Gravações na nuvem</h2><div id="grav"></div>
-<h2>Fila de temas</h2><div id="fila"></div>
-<h2>Horários de todo dia</h2><div id="hora"></div>
-<h2>Já publicados</h2><div id="feitos"></div>
-<h2>Atalhos</h2><div class="g">
-<a class="b" href="https://claude.ai"><strong>Aprovar vídeos</strong><span>Conversa no Claude</span></a>
-<a class="b" href="https://studio.youtube.com"><strong>YouTube Studio</strong><span>Números e capas</span></a>
-<a class="b" href="https://github.com/willianovas-dot/brasil-sem-resposta/actions"><strong>Gravações</strong><span>Baixar vídeos</span></a>
-<a class="b" href="https://github.com/willianovas-dot/brasil-sem-resposta/blob/main/APRENDIZADO.md"><strong>Regras do canal</strong><span>O que já aprendemos</span></a></div>
-<button onclick="carrega()">Atualizar</button>
+@font-face{font-family:Anton;src:url(anton.ttf);font-display:swap}
+:root{color-scheme:dark;--f:#0e1b19;--c:#172825;--l:#2b423d;--t:#f1ecdf;--s:#a9b8b1;--o:#eaa53a;--v:#8fd06b;--r:#f08a6c}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--f);color:var(--t);font:16px/1.45 system-ui,sans-serif}
+header{padding:calc(16px + env(safe-area-inset-top)) 16px 6px;max-width:680px;margin:auto;display:flex;gap:12px;align-items:center;justify-content:space-between}
+h1{font:400 1.45rem/1.1 Anton,sans-serif;letter-spacing:.01em;margin:0}main{max-width:680px;margin:0 auto;padding:4px 16px 110px}
+h2{font-size:1.15rem;margin:28px 0 8px}h3{font-size:1rem;margin:0;overflow-wrap:anywhere}p{margin:4px 0;color:var(--s)}a{color:var(--o)}
+.b{background:var(--c);border-radius:14px;padding:14px;margin:10px 0}.li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--l);align-items:flex-start}.li:first-child{border-top:0}.li>div{flex:1;min-width:0}
+.li time{font-variant-numeric:tabular-nums;color:var(--s);width:46px;flex:none}.m{color:var(--s);font-size:.9rem;overflow-wrap:anywhere}.ok{color:var(--v)}.at{color:var(--o)}.mal{color:var(--r)}
+video{width:100%;max-height:62vh;border-radius:10px;background:#000;display:block;margin:12px 0}
+button,.bt{font:600 1rem system-ui;border:0;border-radius:10px;padding:12px 16px;min-height:46px;background:var(--o);color:#17120f;text-decoration:none;display:inline-block;cursor:pointer}
+.w{width:100%;text-align:center;margin-top:10px}.x{background:none;color:var(--t);border:1px solid var(--l)}.p{padding:8px 12px;min-height:40px;font-size:.9rem;flex:none}
+label{display:block;margin:10px 0 4px;color:var(--s);font-size:.9rem}select,input,textarea{width:100%;font:16px system-ui;background:var(--f);color:var(--t);border:1px solid var(--l);border-radius:10px;padding:11px;min-height:46px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#0b1614;border-top:1px solid var(--l);padding-bottom:env(safe-area-inset-bottom)}nav div{max-width:680px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr)}
+nav button{background:none;color:var(--s);border-radius:0;font-size:.85rem;padding:9px 2px;display:grid;justify-items:center;gap:3px;min-height:58px}nav button[aria-current]{color:var(--o)}nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nota{font:400 1.5rem/1 Anton,sans-serif;width:46px;flex:none;font-variant-numeric:tabular-nums;padding-top:2px}details summary{cursor:pointer;color:var(--s);padding:8px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.9rem;color:var(--s);margin:0}
+#aviso{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));max-width:648px;margin:auto;background:var(--t);color:#17120f;border-radius:12px;padding:13px 14px}
+:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+</style></head><body>
+<header><h1>Brasil sem resposta</h1><button class="x p" id="at">Atualizar</button></header>
+<main>
+<section id="t-inicio"><h2>Esperando você aprovar</h2><div id="aprovar"></div><h2>Próximo a ir ao ar</h2><div id="prox"></div><h2>Seus pedidos</h2><div id="pedidos"></div><h2>Trabalhando agora</h2><div id="grav"></div>
+<button class="w" id="inst" hidden>Instalar no celular</button></section>
+<section id="t-agenda" hidden><h2>Próximos 7 dias</h2><div id="dias"></div><h2>Horários do canal</h2><div class="b"><label for="hc">Shorts</label><input id="hc" inputmode="text" autocomplete="off"><label for="hl">Vídeos longos</label><input id="hl" autocomplete="off"><p class="m">Separe com espaço, por exemplo: 07:00 12:00 18:00. Vídeo que já foi agendado não muda.</p><button class="w" id="hs">Salvar horários</button></div><h2>Já no ar</h2><div id="feitos"></div></section>
+<section id="t-temas" hidden><h2>Fila de produção</h2><p id="fq"></p><div id="fila"></div><h2>Mais procurados</h2><p id="rq"></p><div id="radar"></div><h2>Pedir outro tema</h2><div class="b"><label for="nt">Nome do tema</label><input id="nt" maxlength="60" autocomplete="off"><button class="w" id="nts">Pôr na frente da fila</button></div><h2>Assuntos em alta no Brasil hoje</h2><div id="alta"></div></section>
+<section id="t-seo" hidden><h2>Nota de SEO dos vídeos</h2><p>Mede se o vídeo está fácil de achar na busca do YouTube.</p><div id="seo"></div><h2>O que as pessoas digitam no YouTube</h2><div id="buscas"></div></section>
+</main><div id="aviso" role="status" hidden></div>
+<nav><div>
+<button data-t="inicio"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg>Aprovar</button>
+<button data-t="agenda"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 11h16M8 3v4M16 3v4"/></svg>Agenda</button>
+<button data-t="temas"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 4 6-8M15 7h5v5"/></svg>Temas</button>
+<button data-t="seo"><svg viewBox="0 0 24 24"><path d="M10.5 4a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM15.5 15.5L20 20"/></svg>SEO</button></div></nav>
 <script>
-const R='willianovas-dot/brasil-sem-resposta',$=i=>document.getElementById(i);
-const pega=async u=>{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw Error(r.status);return r.json()},cru=a=>pega(`https://raw.githubusercontent.com/${R}/main/${a}?${Date.now()}`);
-const dt=d=>new Date(d).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}),tipo=t=>t==='longo'?'Vídeo longo':'Short';
-function item(p,t,s,c,h){const e=document.createElement(h?'a':'div');e.className='b';if(h&&/^https:\/\//.test(h))e.href=h;const a=document.createElement('strong'),b=document.createElement('span');a.textContent=t;b.textContent=s;if(c)b.className=c;e.append(a,b);p.append(e)}
-async function parte(id,f){const p=$(id);try{const x=await f();p.replaceChildren();x(p);if(!p.children.length)item(p,'Nada por aqui','')}catch(e){p.replaceChildren();item(p,'Não consegui carregar agora','Tente de novo em alguns minutos','at')}}
-async function carrega(){$('agora').textContent='Atualizado em '+dt(Date.now());const v=cru('docs/videos.json');
-parte('prox',async()=>{const l=(await v).filter(x=>new Date(x.quando)>Date.now()).sort((a,b)=>new Date(a.quando)-new Date(b.quando));return p=>l.forEach(x=>item(p,x.titulo,tipo(x.tipo)+' · '+dt(x.quando),'ok'))});
-parte('feitos',async()=>{const l=(await v).filter(x=>new Date(x.quando)<=Date.now()).sort((a,b)=>new Date(b.quando)-new Date(a.quando)).slice(0,20);return p=>l.forEach(x=>item(p,x.titulo,tipo(x.tipo)+' · '+dt(x.quando),'',x.link))});
-parte('fila',async()=>{const l=await cru('docs/temas.json');return p=>l.forEach(x=>item(p,x.nome,`Short: ${x.curto} · Longo: ${x.longo}`,/aprova/.test(x.curto+x.longo)?'at':''))});
-parte('hora',async()=>{const a=await cru('agenda.json'),l=[...a.curto.map(h=>[h,'Short']),...a.longo.map(h=>[h,'Vídeo longo'])].sort();return p=>{p.className='g';l.forEach(([h,t])=>item(p,h,t))}});
-parte('grav',async()=>{const l=(await pega(`https://api.github.com/repos/${R}/actions/runs?per_page=5`)).workflow_runs;return p=>l.filter(x=>!/pages/i.test(x.name)).forEach(x=>{const m=Math.round((new Date(x.updated_at)-new Date(x.run_started_at))/6e4),f=x.status==='completed';item(p,x.name,(f?(x.conclusion==='success'?'Pronto':'Deu erro')+` · ${m} min`:'Trabalhando agora')+' · '+dt(x.run_started_at),f?(x.conclusion==='success'?'ok':'at'):'at',x.html_url)})})}
-carrega();
-</script></main></body></html>
+const R='willianovas-dot/brasil-sem-resposta',DONO='willianovas-dot',$=i=>document.getElementById(i),SP='America/Sao_Paulo';
+const pega=async u=>{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw Error(r.status);return r.json()},cru=a=>pega(`https://raw.githubusercontent.com/${R}/main/${a}?${Date.now()}`),api=a=>pega(`https://api.github.com/repos/${R}/${a}`);
+const quando=d=>new Date(d).toLocaleString('pt-BR',{timeZone:SP,weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}),dia=d=>new Date(d).toLocaleDateString('sv',{timeZone:SP}),hora=d=>new Date(d).toLocaleTimeString('pt-BR',{timeZone:SP,hour:'2-digit',minute:'2-digit'});
+const tipo=t=>t==='longo'?'Vídeo longo':'Short',seguro=h=>/^https:\/\/(youtu\.be|youtube\.com|github\.com)\//.test(h||'');
+function el(t,c,x,...f){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;e.append(...f);return e}
+const vazio=(p,x)=>p.replaceChildren(el('div','b',null,el('p','',x)));
+let T;function avisa(x){$('aviso').textContent=x;$('aviso').hidden=false;clearTimeout(T);T=setTimeout(()=>$('aviso').hidden=true,7000)}
+function pede(titulo,corpo){avisa('Abri o pedido no GitHub. Toque no botão verde no fim da página para enviar.');window.open(`https://github.com/${R}/issues/new?title=${encodeURIComponent(titulo)}&body=${encodeURIComponent(corpo||'Pedido feito pelo app.')}`,'_blank','noopener')}
+function bt(x,c,f){const b=el('button',c,x);b.onclick=f;return b}
+function copia(x){navigator.clipboard.writeText(x).then(()=>avisa('Copiado.'),()=>avisa('Não consegui copiar.'))}
+function linha(a,titulo,sub,cls,link,...f){const h=el('h3');if(seguro(link)){const l=el('a','',titulo);l.href=link;l.target='_blank';l.rel='noopener';h.append(l)}else h.textContent=titulo;const d=el('div','li',null);if(a)d.append(a);d.append(el('div','',null,h,el('div','m '+(cls||''),sub)),...f);return d}
+const cor=n=>n>=80?'ok':n>=60?'at':'mal';let D={};
+function vagas(t){const o=[],cheio=new Set((D.videos||[]).map(v=>+new Date(v.quando)));for(let n=0;n<5;n++){const d=dia(Date.now()+n*864e5);for(const h of (D.agenda||{})[t]||[]){const q=new Date(`${d}T${h}:00-03:00`);if(q>Date.now()+15*6e4&&!cheio.has(+q))o.push([`${d}T${h}`,quando(q)])}}return o}
+function telaAprovar(){const p=$('aprovar');if(!D.prontos.length)return vazio(p,'Nada para aprovar agora. Quando um vídeo ficar pronto, ele aparece aqui.');
+p.replaceChildren(...D.prontos.map(v=>{const c=el('div','b',null,el('h3','',v.titulo),el('div','m',`${tipo(v.tipo)}, ${Math.floor(v.segundos/60)} min ${v.segundos%60} s`));
+if(seguro(v.previa)){const m=el('video');m.controls=true;m.preload='metadata';m.playsInline=true;m.src=v.previa;m.onerror=()=>{const l=el('a','bt x w','Baixar para assistir');l.href=v.previa;m.replaceWith(l)};c.append(m)}
+const s=D.seo[v.ep];if(s)c.append(el('div','m '+cor(s.nota),`SEO: ${s.nota} de 100`+(s.falta.length?`. Falta: ${s.falta.join('; ')}`:'')));
+const id='h-'+v.ep,l=el('label','','Quando vai ao ar'),e=el('select'),o=el('input');l.htmlFor=id;e.id=id;o.type='datetime-local';o.hidden=true;o.setAttribute('aria-label','Dia e hora');
+vagas(v.tipo).forEach(([k,x])=>e.append(new Option(x,k)));e.append(new Option('Escolher outro dia e hora','outro'));e.onchange=()=>o.hidden=e.value!=='outro';e.onchange();
+c.append(l,e,o,bt('Aprovar e agendar','w',()=>{const q=e.value==='outro'?o.value.slice(0,16):e.value;if(!q||new Date(q+':00-03:00')<Date.now()+6e5)return avisa('Escolha um horário daqui a pelo menos 10 minutos.');pede(`aprovar ${v.ep} ${v.gravacao} ${q}`,`Aprovo o vídeo "${v.titulo}" para ${quando(q+':00-03:00')}.`)}));
+const t=el('textarea'),lt=el('label','','O que mudar');t.rows=3;t.id='m-'+v.ep;lt.htmlFor=t.id;c.append(el('details','',null,el('summary','','Pedir mudança'),lt,t,el('p','m','O pedido fica público no GitHub. Não escreva nada pessoal.'),bt('Enviar pedido','x w',()=>t.value.trim()?pede('mudar '+v.ep,t.value.trim()):avisa('Escreva o que mudar.'))),el('details','',null,el('summary','','Ver a descrição'),el('pre','',v.descricao)));return c}))}
+function telaAgenda(){const vs=[...D.videos].sort((a,b)=>new Date(a.quando)-new Date(b.quando)),f=vs.filter(v=>new Date(v.quando)>Date.now()),n=f[0];
+if(n)$('prox').replaceChildren(el('div','b',null,linha(null,n.titulo,`${tipo(n.tipo)}, ${quando(n.quando)}`,'ok',n.link)));else vazio($('prox'),'Nenhum vídeo agendado.');
+const out=[];for(let i=0;i<7;i++){const d=dia(Date.now()+i*864e5),c=el('div','b'),nome=new Date(d+'T12:00:00-03:00').toLocaleDateString('pt-BR',{timeZone:SP,weekday:'long',day:'numeric',month:'long'});c.append(el('h3','',(i===0?'Hoje, ':i===1?'Amanhã, ':'')+nome));
+const do_dia=vs.filter(v=>dia(v.quando)===d),its=do_dia.map(v=>[hora(v.quando),v]);for(const t of ['curto','longo'])for(const h of D.agenda[t])if(!its.some(x=>x[0]===h)&&new Date(`${d}T${h}:00-03:00`)>Date.now())its.push([h,{vago:t}]);
+its.sort((a,b)=>a[0]<b[0]?-1:1).forEach(([h,v])=>c.append(v.vago?linha(el('time','',h),'Livre',tipo(v.vago)):linha(el('time','',h),v.titulo,tipo(v.tipo)+(new Date(v.quando)>Date.now()?', agendado':', no ar'),'ok',v.link)));out.push(c)}$('dias').replaceChildren(...out);
+$('feitos').replaceChildren(el('div','b',null,...vs.filter(v=>new Date(v.quando)<=Date.now()).reverse().slice(0,20).map(v=>linha(null,v.titulo,`${tipo(v.tipo)}, ${quando(v.quando)}`,'',v.link))));
+if(document.activeElement!==$('hc'))$('hc').value=D.agenda.curto.join(' ');if(document.activeElement!==$('hl'))$('hl').value=D.agenda.longo.join(' ')}
+function telaTemas(){const l=D.temas,esp=l.filter(t=>t.curto==='na fila'&&t.longo==='na fila'),and=l.filter(t=>!esp.includes(t));$('fq').textContent='O sistema faz de cima para baixo e arruma a ordem todo dia de manhã.';
+const quer=n=>bt('Quero esse','x p',()=>pede('tema '+n,'Quero esse tema na frente da fila.'));
+$('fila').replaceChildren(el('div','b',null,...and.map(t=>linha(null,t.nome,`Short: ${t.curto}. Longo: ${t.longo}.`,/aprova|produ/.test(t.curto+t.longo)?'at':'ok')),...esp.map((t,i)=>linha(el('time','',i+1+'º'),t.nome,t.resumo||'Pedido seu',t.escolhido?'at':'',null,...(i?[quer(t.nome)]:[])))));
+const r=D.radar;if(!r.temas)return ['radar','alta','buscas'].forEach(i=>vazio($(i),'O radar ainda não rodou.'));
+$('rq').textContent=`Medido em ${quando(r.quando)}: leituras na Wikipédia, buscas do YouTube e datas de aniversário.`;const tem=new Set(l.map(t=>t.nome));
+$('radar').replaceChildren(el('div','b',null,...r.temas.slice(0,15).map(t=>linha(el('div','nota '+cor(t.nota),t.nota),t.nome,(t.motivos.join(', ')||'Sem medida')+(tem.has(t.nome)?'. Já está na fila.':''),'',null,...(tem.has(t.nome)?[]:[quer(t.nome)])))));
+r.alta.length?$('alta').replaceChildren(el('div','b',null,...r.alta.map(x=>linha(null,x,'')))):vazio($('alta'),'Sem dados hoje.');
+$('buscas').replaceChildren(el('div','b',null,...r.temas.filter(t=>t.buscas.length).slice(0,10).map(t=>linha(null,t.nome,t.buscas.join(', ')))))}
+function telaSeo(){$('seo').replaceChildren(...Object.values(D.seo).sort((a,b)=>a.nota-b.nota).map(s=>{const c=el('div','b',null,linha(el('div','nota '+cor(s.nota),s.nota),s.titulo.replace(' #shorts',''),s.falta.length?'Falta: '+s.falta.join('; '):'Tudo certo',''));
+if(s.titulo_melhor&&s.titulo_melhor!==s.titulo){const a=el('a','bt x w','Abrir o YouTube Studio');a.href='https://studio.youtube.com';a.target='_blank';a.rel='noopener';c.append(el('p','','Título melhor: '+s.titulo_melhor),bt('Copiar título','w',()=>copia(s.titulo_melhor)),a)}return c}))}
+async function carrega(){try{const [videos,temas,agenda,prontos,seo,radar]=await Promise.all(['docs/videos.json','docs/temas.json','agenda.json','docs/prontos.json','docs/seo.json','docs/radar.json'].map((a,i)=>cru(a).catch(e=>{if(i<4)throw e;return {}})));D={videos,temas,agenda,prontos,seo,radar};try{localStorage.d=JSON.stringify(D)}catch(e){}desenha()}catch(e){try{D=JSON.parse(localStorage.d);desenha();avisa('Sem conexão. Mostrando o que eu tinha guardado.')}catch(_){avisa('Não consegui carregar. Tente de novo em alguns minutos.')}}
+api('issues?state=all&per_page=30').then(l=>{l=l.filter(x=>x.user.login===DONO&&!x.pull_request).slice(0,4);l.length?$('pedidos').replaceChildren(el('div','b',null,...l.map(x=>linha(null,x.title,(x.state==='open'?'Em andamento':'Respondido')+', '+quando(x.created_at),x.state==='open'?'at':'ok',x.html_url)))):vazio($('pedidos'),'Nenhum pedido ainda.')}).catch(()=>vazio($('pedidos'),'Não consegui carregar agora.'));
+api('actions/runs?per_page=20').then(({workflow_runs:l})=>{l=l.filter(x=>/^(Gravar|Publicar|Radar|Pedido)/.test(x.name)).slice(0,4);$('grav').replaceChildren(el('div','b',null,...l.map(x=>{const f=x.status==='completed',k=x.conclusion==='success';return linha(null,x.display_title||x.name,(f?k?'Pronto':x.conclusion==='skipped'?'Ignorado':'Deu erro':'Trabalhando')+', '+quando(x.run_started_at),f&&k?'ok':'at',x.html_url)})))}).catch(()=>vazio($('grav'),'Não consegui carregar agora.'))}
+function desenha(){telaAprovar();telaAgenda();telaTemas();telaSeo()}
+function abre(t){document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!=='t-'+t);document.querySelectorAll('nav button').forEach(b=>b.dataset.t===t?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));scrollTo(0,0)}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{abre(b.dataset.t);history.replaceState(0,'','#'+b.dataset.t)});abre(['agenda','temas','seo'].find(t=>location.hash==='#'+t)||'inicio');
+$('at').onclick=()=>{avisa('Atualizando...');carrega()};
+$('hs').onclick=()=>{const v=['hc','hl'].map(i=>$(i).value.trim().split(/[\s,]+/));v.every(l=>l.length<7&&l.every(h=>/^([01]\d|2[0-3]):[0-5]\d$/.test(h)))?pede('horarios',`curto: ${v[0].join(' ')}\nlongo: ${v[1].join(' ')}`):avisa('Escreva os horários assim: 07:00 12:00 18:00')};
+$('nts').onclick=()=>$('nt').value.trim().length>2?pede('tema '+$('nt').value.trim(),'Quero esse tema na frente da fila.'):avisa('Escreva o nome do tema.');
+let inst;addEventListener('beforeinstallprompt',e=>{e.preventDefault();inst=e;$('inst').hidden=false});$('inst').onclick=()=>{inst.prompt();$('inst').hidden=true};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});carrega();
+</script></body></html>

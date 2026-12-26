@@ -1,0 +1,52 @@
+{
+ "et-de-varginha": {
+  "nota": 85,
+  "chave": "et de varginha",
+  "falta": [
+   "“et de varginha” nas primeiras linhas da descrição"
+  ],
+  "titulo": "O ET de Varginha: 3 testemunhas e 600 páginas #shorts",
+  "tipo": "curto",
+  "titulo_melhor": "ET de Varginha: o que as três jovens viram? #shorts"
+ },
+ "et-de-varginha-longo": {
+  "nota": 85,
+  "chave": "et de varginha",
+  "falta": [
+   "“et de varginha” nas primeiras linhas da descrição"
+  ],
+  "titulo": "O caso do ET de Varginha: 7 pistas e nenhuma prova",
+  "tipo": "longo",
+  "titulo_melhor": "ET de Varginha: 7 pistas e nenhuma prova"
+ },
+ "operacao-prato": {
+  "nota": 100,
+  "chave": "operação prato",
+  "falta": [],
+  "titulo": "Operação Prato: a missão militar que caçou luzes no céu do Pará #shorts",
+  "tipo": "curto"
+ },
+ "roubo-da-taca": {
+  "nota": 50,
+  "chave": "jules rimet",
+  "falta": [
+   "Pôr “jules rimet” no título",
+   "“jules rimet” logo no começo do título",
+   "“jules rimet” nas primeiras linhas da descrição"
+  ],
+  "titulo": "Roubaram a taça da Copa e nem quebraram o vidro #shorts",
+  "tipo": "curto",
+  "titulo_melhor": "Roubo da taça Jules Rimet: nem quebraram o vidro! #shorts"
+ },
+ "taca-da-copa": {
+  "nota": 65,
+  "chave": "jules rimet",
+  "falta": [
+   "Pôr “jules rimet” no título",
+   "“jules rimet” logo no começo do título"
+  ],
+  "titulo": "Como roubar a taça da Copa em 6 etapas (história real)",
+  "tipo": "longo",
+  "titulo_melhor": "O roubo da taça Jules Rimet em 6 etapas (história real)"
+ }
+}

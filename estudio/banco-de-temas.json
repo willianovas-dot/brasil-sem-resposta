@@ -1,0 +1,186 @@
+[
+ {
+  "nome": "ET de Varginha",
+  "artigo": "Incidente de Varginha",
+  "busca": "et de varginha",
+  "resumo": "Três jovens e uma criatura em Minas, em 1996",
+  "data": "01-20"
+ },
+ {
+  "nome": "Operação Prato",
+  "artigo": "Operação Prato",
+  "busca": "operação prato",
+  "resumo": "Militares investigam luzes no céu do Pará, em 1977"
+ },
+ {
+  "nome": "Loira do Banheiro",
+  "artigo": "Loira do banheiro",
+  "busca": "loira do banheiro",
+  "resumo": "A lenda que assustou todas as escolas do Brasil",
+  "cuidado": "É lenda: deixar isso bem claro"
+ },
+ {
+  "nome": "Serra Pelada",
+  "artigo": "Serra Pelada",
+  "busca": "serra pelada",
+  "resumo": "O formigueiro humano atrás de ouro, no Pará",
+  "cuidado": "Houve mortes de garimpeiros: sem piada com elas"
+ },
+ {
+  "nome": "Césio 137",
+  "artigo": "Acidente radiológico de Goiânia",
+  "busca": "césio 137",
+  "resumo": "O pó azul que brilhava em Goiânia, em 1987",
+  "data": "09-13",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+ },
+ {
+  "nome": "O padre dos balões",
+  "artigo": "Adelir Antônio de Carli",
+  "busca": "padre dos balões",
+  "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
+  "data": "04-20",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+ },
+ {
+  "nome": "Chupacabra",
+  "artigo": "Chupa-cabra",
+  "busca": "chupacabra",
+  "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
+  "cuidado": "É lenda: deixar isso bem claro"
+ },
+ {
+  "nome": "Edifício Joelma",
+  "artigo": "Incêndio no Edifício Joelma",
+  "busca": "edifício joelma",
+  "resumo": "O incêndio de 1974 e as histórias que ficaram",
+  "data": "02-01",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+ },
+ {
+  "nome": "Fordlândia",
+  "artigo": "Fordlândia",
+  "busca": "fordlândia",
+  "resumo": "A cidade que o dono da Ford criou na Amazônia"
+ },
+ {
+  "nome": "Máscaras de Chumbo",
+  "artigo": "Caso das máscaras de chumbo",
+  "busca": "máscaras de chumbo",
+  "resumo": "Dois homens achados num morro em Niterói, em 1966",
+  "data": "08-20",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+ },
+ {
+  "nome": "Noite dos Discos Voadores",
+  "artigo": "Noite Oficial dos OVNIs no Brasil",
+  "busca": "noite dos discos voadores",
+  "resumo": "Caças atrás de luzes no céu, em 1986",
+  "data": "05-19"
+ },
+ {
+  "nome": "Coronel Fawcett",
+  "artigo": "Percy Fawcett",
+  "busca": "percy fawcett",
+  "resumo": "O explorador que sumiu procurando uma cidade perdida"
+ },
+ {
+  "nome": "O avião da Varig que sumiu",
+  "artigo": "Voo Varig 967",
+  "busca": "voo varig 967",
+  "resumo": "Um cargueiro cheio de quadros sumiu no Pacífico, em 1979",
+  "data": "01-30",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+ },
+ {
+  "nome": "Voo Varig 254",
+  "artigo": "Voo Varig 254",
+  "busca": "voo varig 254",
+  "resumo": "O avião que voou para o lado errado, em 1989",
+  "data": "09-03",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+ },
+ {
+  "nome": "Bateau Mouche",
+  "artigo": "Bateau Mouche IV",
+  "busca": "bateau mouche",
+  "resumo": "O barco que afundou na noite de Ano-Novo, em 1988",
+  "data": "12-31",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva"
+ },
+ {
+  "nome": "Ilha das Cobras",
+  "artigo": "Ilha da Queimada Grande",
+  "busca": "ilha da queimada grande",
+  "resumo": "A ilha de São Paulo onde ninguém pode morar"
+ },
+ {
+  "nome": "O disco voador da Ilha da Trindade",
+  "artigo": "Caso Ilha da Trindade",
+  "busca": "ovni ilha da trindade",
+  "resumo": "A foto tirada de um navio da Marinha, em 1958",
+  "data": "01-16"
+ },
+ {
+  "nome": "Caso Villas Boas",
+  "artigo": "Caso Villas Boas",
+  "busca": "caso villas boas",
+  "resumo": "O agricultor que disse ter entrado numa nave, em 1957",
+  "data": "10-16",
+  "cuidado": "Só a parte da nave, sem detalhe sexual"
+ },
+ {
+  "nome": "O Titanic brasileiro",
+  "artigo": "Príncipe de Astúrias (navio)",
+  "busca": "navio príncipe de astúrias",
+  "resumo": "O navio de luxo que afundou em Ilhabela, em 1916",
+  "data": "03-05",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+ },
+ {
+  "nome": "Mapinguari",
+  "artigo": "Mapinguari",
+  "busca": "mapinguari",
+  "resumo": "O monstro da Amazônia que cientista foi procurar",
+  "cuidado": "É lenda: deixar isso bem claro"
+ },
+ {
+  "nome": "Manuscrito 512",
+  "artigo": "Manuscrito 512",
+  "busca": "manuscrito 512",
+  "resumo": "O papel que fala de uma cidade perdida na Bahia"
+ },
+ {
+  "nome": "Pedra da Gávea",
+  "artigo": "Pedra da Gávea",
+  "busca": "pedra da gávea mistério",
+  "resumo": "O rosto e as letras na pedra do Rio de Janeiro"
+ },
+ {
+  "nome": "Pedra do Ingá",
+  "artigo": "Pedra do Ingá",
+  "busca": "pedra do ingá",
+  "resumo": "Os desenhos que ninguém consegue ler, na Paraíba"
+ },
+ {
+  "nome": "Ratanabá",
+  "artigo": "Ratanabá",
+  "busca": "ratanabá",
+  "resumo": "A cidade secreta da Amazônia que a internet inventou",
+  "cuidado": "É boato: explicar por que é falso"
+ },
+ {
+  "nome": "O roubo do Banco Central",
+  "artigo": "Assalto ao Banco Central do Brasil em Fortaleza",
+  "busca": "roubo banco central fortaleza",
+  "resumo": "O túnel de 80 metros e os milhões que sumiram, em 2005",
+  "data": "08-06",
+  "cuidado": "Não citar nem acusar pessoa viva"
+ },
+ {
+  "nome": "A preguiça gigante",
+  "artigo": "Eremotherium",
+  "busca": "preguiça gigante brasil",
+  "resumo": "O bicho de 6 metros que andava pelo Brasil"
+ }
+]

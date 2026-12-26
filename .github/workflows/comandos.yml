@@ -1,0 +1,56 @@
+name: Pedido do app
+# O app abre um pedido (issue) já preenchido. Só vale se quem enviou for o dono do canal.
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency: { group: comandos, cancel-in-progress: false }
+jobs:
+  pedido:
+    if: github.event.issue.user.id == github.repository_owner_id && github.event.sender.id == github.repository_owner_id
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      N: ${{ github.event.issue.number }}
+      R: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: c
+        env:
+          TITULO: ${{ github.event.issue.title }}
+          TEXTO: ${{ github.event.issue.body }}
+        run: python3 estudio/app.py comando
+      - name: Salvar fila ou horários
+        if: steps.c.outputs.acao == 'salvar'
+        run: |
+          git add docs agenda.json; git config user.name "App"; git config user.email "actions@github.com"
+          git diff --cached --quiet || { git commit -qm "Pedido do app"; git pull -q --rebase origin main; git push -q origin HEAD:main; }
+      - name: Publicar o vídeo aprovado
+        id: p
+        if: steps.c.outputs.acao == 'aprovar'
+        env:
+          EP: ${{ steps.c.outputs.ep }}
+          RUN: ${{ steps.c.outputs.gravacao }}
+          QUANDO: ${{ steps.c.outputs.quando }}
+        run: |
+          marca="pedido-$N"
+          gh workflow run publicar.yml -R "$R" -f episodio="$EP" -f gravacao="$RUN" -f visibilidade=agendado -f quando="$QUANDO" -f pedido="$marca"
+          for n in $(seq 60); do sleep 10
+            l=$(gh run list -R "$R" -w publicar.yml -L 10 --json databaseId,displayTitle,status,conclusion -q ".[]|select(.displayTitle|endswith(\"$marca\"))|[.databaseId,.status,.conclusion]|@tsv")
+            [[ "$l" == *completed* ]] && break; done
+          id=$(cut -f1 <<< "$l")
+          msg=$(gh run view "$id" -R "$R" --log | cut -f3 | cut -d' ' -f2- | grep -E '^(Enviado para|O vídeo entrou|Já existe|O acesso|Canal errado|Esse horário|O YouTube recusou|A conexão caiu|Não achei)' | head -3 | tr '\n' ' ' || true)
+          echo "resposta=${msg:-Não consegui confirmar. Veja no YouTube Studio antes de tentar de novo.}" >> "$GITHUB_OUTPUT"
+          [[ "$l" == *success* ]] || echo "falhou=1" >> "$GITHUB_OUTPUT"
+      - name: Responder
+        if: always()
+        env:
+          MSG: ${{ steps.p.outputs.resposta || steps.c.outputs.resposta || 'Deu erro. Tente de novo.' }}
+          ACAO: ${{ steps.c.outputs.acao }}
+        run: |
+          gh issue comment "$N" -R "$R" --body "$MSG"
+          [ "$ACAO" = guardar ] || gh issue close "$N" -R "$R"

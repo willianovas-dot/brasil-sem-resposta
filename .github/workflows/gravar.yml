@@ -1,4 +1,5 @@
 name: Gravar vídeo
+run-name: Gravar ${{ inputs.episodio }}
 on:
   workflow_dispatch:
     inputs:
@@ -149,7 +150,10 @@ jobs:
     if: always() && needs.desenho.result == 'success'
     timeout-minutes: 15
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: { pattern: "parte-*", path: partes, merge-multiple: true }
       - uses: actions/download-artifact@v4
@@ -161,3 +165,22 @@ jobs:
           ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration -of csv video.mp4
       - uses: actions/upload-artifact@v4
         with: { name: "video-${{ inputs.episodio }}", path: video.mp4, retention-days: 30 }
+      - name: Mandar para a tela de aprovação do app
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.run_id }}
+        run: |
+          [ -f "episodios/$EP/publicar.json" ] && [ "$GITHUB_REF_NAME" = main ] || exit 0
+          lado=$([ "$FORMATO" = longo ] && echo "854:480" || echo "540:960")
+          ffmpeg -y -loglevel error -i video.mp4 -vf "scale=$lado" -c:v libx264 -preset veryfast -crf 27 -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart "$EP-$RUN.mp4"
+          gh release view previas > /dev/null 2>&1 || gh release create previas --title "Prévias para aprovar" --notes "Cópias pequenas para assistir no app antes de publicar."
+          gh release upload previas "$EP-$RUN.mp4" --clobber
+          seg=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video.mp4)
+          git config user.name "Gravador"; git config user.email "actions@github.com"
+          for n in 1 2 3; do
+            git fetch -q origin main; git reset -q --hard origin/main
+            python3 estudio/app.py pronto "$EP" "$RUN" "$FORMATO" "$seg" "https://github.com/$GITHUB_REPOSITORY/releases/download/previas/$EP-$RUN.mp4"
+            python3 estudio/seo.py "episodios/$EP"
+            git add docs; git diff --cached --quiet && exit 0
+            git commit -qm "App: $EP esperando aprovação"; git push -q origin HEAD:main && exit 0; sleep 3; done; exit 1
