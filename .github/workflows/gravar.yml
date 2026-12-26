@@ -75,9 +75,13 @@ jobs:
         with: { python-version: "3.12" }
       - name: Preparar
         run: |
-          pip install -q playwright==1.63.0
-          playwright install --with-deps --only-shell chromium > /dev/null
-          command -v ffmpeg || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }
+          prepara() {
+            pip install -q playwright==1.63.0 &&
+            playwright install --with-deps --only-shell chromium > /dev/null &&
+            { command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; }; }
+          }
+          export -f prepara
+          for n in 1 2 3; do timeout -k 10 200 bash -c prepara && exit 0; echo "tentativa $n travou ou falhou"; sudo pkill apt-get || true; sudo dpkg --configure -a || true; done; exit 1
       - name: Gravar (se travar, tenta de novo sozinho)
         run: |
           for n in 1 2 3; do timeout -k 10 420 python estudio/filma.py "episodios/$EP" ${{ matrix.parte }} ${{ strategy.job-total }} && exit 0; echo "tentativa $n travou ou falhou"; done; exit 1
