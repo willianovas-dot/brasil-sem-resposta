@@ -30,4 +30,12 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Fato com fonte. O que não é certo aparece como dúvida ("a polícia disse que").
 
 ## Números do YouTube
-(Preencher depois de publicar: em que segundo as pessoas saem, quantas assistem até o fim, comentários.)
+- 26/12/2026, Short da taça, 3h40 no ar: 730 visualizações, 40,8% continuaram e 59,2% passaram para o próximo. 94,8% vieram do feed dos Shorts e só 1,5% da pesquisa. Ficou parado 1 hora e só depois começou a subir.
+- Conclusão (um vídeo só, confirmar com os próximos): quem fica assiste bastante; a perda está nos 2 primeiros segundos.
+
+## Os 2 primeiros segundos do Short
+- O primeiro quadro já tem ação: alguém correndo, gritando, caindo ou fugindo. Nunca um objeto parado.
+- A primeira frase tem até 8 palavras e traz o absurdo ("Roubaram a taça da Copa do Mundo!"). A data vem depois.
+- Etiqueta grande com o absurdo desde o quadro zero, sem esperar a voz.
+- Voz da primeira frase em tom de surpresa ou animado, não em suspense lento. Som forte logo no início.
+- Meta: passar de 40,8% para mais de 55% que continuam assistindo.
