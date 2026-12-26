@@ -11,8 +11,8 @@ on:
       visibilidade:
         description: Quem pode ver
         type: choice
-        options: [private, unlisted, public]
-        default: private
+        options: [agendado, teste, private, unlisted, public]
+        default: agendado
 permissions:
   contents: read
   actions: read

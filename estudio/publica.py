@@ -1,6 +1,10 @@
 """Envia um vídeo pronto ao YouTube. A chave vem do segredo YT_TOKEN e nunca é mostrada.
-Uso: python estudio/publica.py episodios/NOME video.mp4 public|unlisted|private"""
+Uso: python estudio/publica.py episodios/NOME video.mp4 public|unlisted|private|agendado|teste
+agendado: entra na próxima vaga livre de agenda.json e o próprio YouTube publica na hora.
+teste: só mostra a vaga, sem enviar."""
 import json, os, random, sys, time, unicodedata
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 from pathlib import Path
 from google.auth.exceptions import RefreshError
 from google.auth.transport.requests import Request
@@ -38,10 +42,39 @@ except HttpError as e:
     if e.resp.status != 404:  # 404: canal ainda sem vídeos
         raise
     enviados = []
-if any(v["snippet"]["title"] == d["titulo"] for v in enviados):
+if visivel != "teste" and any(v["snippet"]["title"] == d["titulo"] for v in enviados):
     raise SystemExit("Já existe um vídeo com esse título no canal. Nada foi enviado.")
+
+
+def proxima_vaga(agenda, tipo, ocupadas, agora):
+    """Primeiro horário da agenda com 30 minutos de folga e sem outro vídeo marcado."""
+    fuso = ZoneInfo(agenda["fuso"])
+    dias = agenda.get("dias_" + tipo, range(7))  # 0 = segunda, 6 = domingo
+    for n in range(120):
+        dia = agora.astimezone(fuso).date() + timedelta(days=n)
+        if dia.weekday() not in dias:
+            continue
+        for hora in sorted(agenda[tipo]):
+            v = datetime.fromisoformat(f"{dia}T{hora}:00").replace(tzinfo=fuso)
+            if v >= agora + timedelta(minutes=30) and v not in ocupadas:
+                return v
+    raise SystemExit("Não achei vaga na agenda.")
+
+
+quando = None
+if visivel in ("agendado", "teste"):
+    ids = [v["snippet"]["resourceId"]["videoId"] for v in enviados]
+    marcados = yt.videos().list(part="status", id=",".join(ids)).execute()["items"] if ids else []
+    ocupadas = {datetime.fromisoformat(v["status"]["publishAt"].replace("Z", "+00:00")) for v in marcados if v["status"].get("publishAt")}
+    agenda = json.loads(Path("agenda.json").read_text(encoding="utf-8"))
+    quando = proxima_vaga(agenda, d.get("tipo", "curto"), ocupadas, datetime.now(ZoneInfo("UTC")))
+    print(f"Vaga: {quando:%d/%m/%Y às %H:%M} (já marcados: {len(ocupadas)})")
+    if visivel == "teste":
+        raise SystemExit(0)
 corpo = {"snippet": {"title": d["titulo"], "description": d["descricao"], "tags": d["tags"], "categoryId": "27", "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
          "status": {"privacyStatus": visivel, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}}
+if quando:
+    corpo["status"] |= {"privacyStatus": "private", "publishAt": quando.isoformat()}
 pedido = yt.videos().insert(part="snippet,status", body=corpo, media_body=MediaFileUpload(video, mimetype="video/mp4", chunksize=8 << 20, resumable=True))
 r, falhas = None, 0
 while r is None:
@@ -54,4 +87,4 @@ while r is None:
         if falhas > 6:
             raise SystemExit("A conexão caiu. Veja no YouTube Studio se o vídeo entrou antes de tentar de novo.")
         time.sleep(2 ** falhas + random.random())
-print(f"Enviado para {nome} ({r['status']['privacyStatus']}): https://youtube.com/shorts/{r['id']}")
+print(f"Enviado para {nome} ({f'vai ao ar em {quando:%d/%m às %H:%M}' if quando else r['status']['privacyStatus']}): https://youtube.com/shorts/{r['id']}")

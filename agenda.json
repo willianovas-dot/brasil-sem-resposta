@@ -1,0 +1,12 @@
+{
+ "fuso": "America/Sao_Paulo",
+ "curto": [
+  "18:00"
+ ],
+ "longo": [
+  "19:00"
+ ],
+ "dias_longo": [
+  6
+ ]
+}
