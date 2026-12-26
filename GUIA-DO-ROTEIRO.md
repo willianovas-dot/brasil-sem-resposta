@@ -25,3 +25,4 @@ Regras: personagens inventados, sem rosto de pessoa real; taça com desenho pró
 - `"entra": "cortina"` no plano: transição para abrir um capítulo.
 - Lugares novos (`motor/extra.js`): rua, rua_noite, praca, noite_campo, redacao, quartel, laboratorio, hospital. Objetos: disco, microfone, camera_tv, livro, pilha, anta, cartaz, carimbo.
 - Movimentos novos: danca, susto, le, telefone, binoculo, aponta_cima, desconfia, marcha, continencia, escreve, entrevista, cochicha.
+- Do Pará (`motor/cenario.js`): lugares vila, vila_noite, rio_noite, ceu_noite. Objetos: luz (`raio`, `cor`), objeto_rio, fogueira, fogos, camera_foto, prato, pernilongo, barco, satelite, meteoro, mural_fotos, arquivo, plinto. Gente: militar, militar2, comandante_velho, pescador, moradora.
