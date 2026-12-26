@@ -16,6 +16,9 @@ from scipy.signal import lfilter, resample_poly
 ep = Path(sys.argv[1])
 arq = ep / "roteiro.json"
 dados = json.loads((arq if arq.exists() else ep / "falas.json").read_text(encoding="utf-8"))
+tem = any(f["id"] == "vinheta" for f in dados["falas"])
+if ep.name != "vinheta" and not ep.name.startswith("capa-") and tem != (os.environ.get("FORMATO", "longo" if tem else "curto") == "longo"):
+    raise SystemExit("Vídeo longo precisa da vinheta (estudio/poe_vinheta.py) e Short não pode ter.")
 certa, marca = ep / "voz-aprovada.flac", ep / "tempos-aprovados.json"
 if certa.exists() and marca.exists():  # voz que o dono do canal já ouviu e aprovou: não grava outra
     t = json.loads(marca.read_text(encoding="utf-8"))

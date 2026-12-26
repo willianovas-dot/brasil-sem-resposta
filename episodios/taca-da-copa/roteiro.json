@@ -286,6 +286,72 @@
    ]
   },
   {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "f004",
    "texto": "Essa taça sobreviveu a uma guerra mundial, foi roubada na Inglaterra e foi salva por um cachorro.",
    "pausa": 0.28,

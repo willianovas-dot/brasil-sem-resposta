@@ -18,6 +18,10 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Desenho animado, nunca fotos.
 - Corte a cada 2 ou 3 segundos. Balões curtos. Legenda em blocos de 3 ou 4 palavras.
 
+## Vinheta e capa
+- Todo vídeo longo tem a vinheta do canal, uns 15 segundos depois do começo, logo após o gancho (`estudio/poe_vinheta.py`). Short nunca tem vinheta. O sistema recusa a gravação se essa regra não for seguida.
+- Todo vídeo longo tem `capa.jpg` (1280x720): um personagem grande, a cena do absurdo e no máximo 4 palavras.
+
 ## Duração
 - Short: mais de 1 minuto. Longo: pelo menos 10 minutos.
 

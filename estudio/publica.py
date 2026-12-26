@@ -87,4 +87,11 @@ while r is None:
         if falhas > 6:
             raise SystemExit("A conexão caiu. Veja no YouTube Studio se o vídeo entrou antes de tentar de novo.")
         time.sleep(2 ** falhas + random.random())
+capa = ep / "capa.jpg"
+if capa.exists():
+    try:
+        yt.thumbnails().set(videoId=r["id"], media_body=MediaFileUpload(str(capa), mimetype="image/jpeg")).execute()
+        print("Capa colocada")
+    except HttpError as e:
+        print(f"O vídeo entrou, mas a capa não ({e.reason}). Confirme o telefone em youtube.com/verify.")
 print(f"Enviado para {nome} ({f'vai ao ar em {quando:%d/%m às %H:%M}' if quando else r['status']['privacyStatus']}): https://youtube.com/shorts/{r['id']}")

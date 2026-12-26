@@ -1,0 +1,63 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.55,
+       1.42,
+       0
+      ],
+      "dist": 3.0,
+      "giro": 0.05,
+      "zoom": 0
+     },
+     "foco": [
+      -0.1,
+      1.5,
+      0
+     ],
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.35,
+       "z": 0.3,
+       "vira": 0.35,
+       "faz": "abraca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "taca",
+       "com": "ladrao",
+       "esc": 1.35
+      },
+      {
+       "tipo": "vitrine",
+       "x": 1.35,
+       "y": 1.0,
+       "z": -1.42,
+       "vazia": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "capa",
+       "texto": "",
+       "em": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
