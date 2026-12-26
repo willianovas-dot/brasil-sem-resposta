@@ -16,7 +16,7 @@ button,.bt{font:600 1rem system-ui;border:0;border-radius:10px;padding:12px 16px
 label{display:block;margin:10px 0 4px;color:var(--s);font-size:.9rem}select,input,textarea{width:100%;font:16px system-ui;background:var(--f);color:var(--t);border:1px solid var(--l);border-radius:10px;padding:11px;min-height:46px}
 nav{position:fixed;bottom:0;left:0;right:0;background:#0b1614;border-top:1px solid var(--l);padding-bottom:env(safe-area-inset-bottom)}nav div{max-width:680px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr)}
 nav button{background:none;color:var(--s);border-radius:0;font-size:.85rem;padding:9px 2px;display:grid;justify-items:center;gap:3px;min-height:58px}nav button[aria-current]{color:var(--o)}nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.nota{font:400 1.5rem/1 Anton,sans-serif;width:46px;flex:none;font-variant-numeric:tabular-nums;padding-top:2px}details summary{cursor:pointer;color:var(--s);padding:8px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.9rem;color:var(--s);margin:0}
+.li>.nota{font:400 1.5rem/1 Anton,sans-serif;width:46px;flex:none;font-variant-numeric:tabular-nums;padding-top:2px}details summary{cursor:pointer;color:var(--s);padding:8px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;font-size:.9rem;color:var(--s);margin:0}
 #aviso{position:fixed;left:16px;right:16px;bottom:calc(76px + env(safe-area-inset-bottom));max-width:648px;margin:auto;background:var(--t);color:#17120f;border-radius:12px;padding:13px 14px}
 :focus-visible{outline:3px solid var(--o);outline-offset:2px}
 </style></head><body>
@@ -77,7 +77,7 @@ api('issues?state=all&per_page=30').then(l=>{l=l.filter(x=>x.user.login===DONO&&
 api('actions/runs?per_page=20').then(({workflow_runs:l})=>{l=l.filter(x=>/^(Gravar|Publicar|Radar|Pedido)/.test(x.name)).slice(0,4);$('grav').replaceChildren(el('div','b',null,...l.map(x=>{const f=x.status==='completed',k=x.conclusion==='success';return linha(null,x.display_title||x.name,(f?k?'Pronto':x.conclusion==='skipped'?'Ignorado':'Deu erro':'Trabalhando')+', '+quando(x.run_started_at),f&&k?'ok':'at',x.html_url)})))}).catch(()=>vazio($('grav'),'Não consegui carregar agora.'))}
 function desenha(){telaAprovar();telaAgenda();telaTemas();telaSeo()}
 function abre(t){document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!=='t-'+t);document.querySelectorAll('nav button').forEach(b=>b.dataset.t===t?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));scrollTo(0,0)}
-document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{abre(b.dataset.t);history.replaceState(0,'','#'+b.dataset.t)});abre(['agenda','temas','seo'].find(t=>location.hash==='#'+t)||'inicio');
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{abre(b.dataset.t);history.replaceState(0,'','#!'+b.dataset.t)});abre(['agenda','temas','seo'].find(t=>location.hash==='#!'+t)||'inicio');
 $('at').onclick=()=>{avisa('Atualizando...');carrega()};
 $('hs').onclick=()=>{const v=['hc','hl'].map(i=>$(i).value.trim().split(/[\s,]+/));v.every(l=>l.length<7&&l.every(h=>/^([01]\d|2[0-3]):[0-5]\d$/.test(h)))?pede('horarios',`curto: ${v[0].join(' ')}\nlongo: ${v[1].join(' ')}`):avisa('Escreva os horários assim: 07:00 12:00 18:00')};
 $('nts').onclick=()=>$('nt').value.trim().length>2?pede('tema '+$('nt').value.trim(),'Quero esse tema na frente da fila.'):avisa('Escreva o nome do tema.');
