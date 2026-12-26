@@ -29,7 +29,7 @@ function monta(p) {
   return m;
 }
 const LENTE = { geral: [4.9, 1.2], medio: [3.5, 1.35], perto: [2.25, 1.62], rosto: [1.65, 1.68], amplo: [7.2, 1.5] };
-const LARG = { taca: .24, vitrine: .56, cofre: .68, barraca: 1.15, porta_banco: .75, tv: .6, pedestal: .3, mesa: .8, bola: .14, cama: 1.2, cachorro: .42, arbusto: 1.1, pacote: .2, grade: 1.1, barra: .3, papel: .45, caldeirao: .45, nave: 1.45, caminhao: 1.45 };
+const LARG = { taca: .24, vitrine: .56, cofre: .68, barraca: 1.15, porta_banco: .75, tv: .6, pedestal: .3, mesa: .8, bola: .14, cama: 1.2, cachorro: .42, arbusto: 1.1, pacote: .2, grade: 1.1, barra: .3, papel: .45, caldeirao: .45, nave: 1.45, caminhao: 1.45, luz: .5, fogueira: .5, camera_foto: .32, prato: .85, pernilongo: .5, barco: 1.5, satelite: .95, meteoro: .8, mural_fotos: 1.15, arquivo: .5, plinto: .55 };
 Object.assign(LARG, LARG2);
 const E2 = (R.estilo ?? 1) >= 2; // estilo 2: cortes extras, fundos variados, câmera viva e cortina entre capítulos
 if (E2) { let n = 0; planos.forEach(p => { if (p.lugar === 'liso') p.fundo = { padrao: ['raios', 'bolas', 'faixas', 'aneis'][n++ % 4], ...(p.fundo ?? {}) }; }); }

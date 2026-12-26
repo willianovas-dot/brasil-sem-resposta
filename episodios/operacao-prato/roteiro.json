@@ -1,0 +1,1887 @@
+{
+ "titulo": "Operação Prato",
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1977": "mil novecentos e setenta e sete"
+ },
+ "falas": [
+  {
+   "id": "f01",
+   "texto": "Em 1977, militares brasileiros foram investigar discos voadores. No Pará. E voltaram cheios de fotos.",
+   "pausa": 0.35,
+   "tom": [
+    "suspense",
+    "surpresa",
+    "ironico"
+   ],
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "vira": 0.2,
+       "para": [
+        0.7,
+        3.2,
+        -0.5
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0.9,
+       "y": 3.1,
+       "z": -1.2,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "suave",
+         "x": 0.35,
+         "y": 2.9
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1977",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": 0.1,
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito",
+       "vira": 0.3
+      },
+      {
+       "quem": "militar2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "vira": -0.3,
+       "para": [
+        0,
+        3.4,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 2.75,
+       "z": -0.8,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DISCO VOADOR?",
+       "em": "voadores",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ],
+     "em": "investigar"
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NO PARÁ!",
+       "em": "Pará",
+       "y": 0.13,
+       "cor": "verde"
+      }
+     ],
+     "em": "No",
+     "sons": [
+      {
+       "em": "Pará",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar2",
+       "x": -0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "camera_foto",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.25,
+       "vira": -0.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "XIS!",
+       "de": "militar2",
+       "em": "cheios"
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "cheios",
+       "som": "toc"
+      },
+      {
+       "em": "fotos",
+       "som": "toc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "texto": "O nome da missão? Operação Prato. O primo do disco voador.",
+   "pausa": 0.35,
+   "respira": 0.35,
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "prato",
+       "x": -2.4,
+       "y": 1.0,
+       "z": 0,
+       "esc": 0.72,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.8,
+         "jeito": "suave",
+         "x": 0
+        },
+        {
+         "em": "primo",
+         "dur": 0.5,
+         "jeito": "suave",
+         "esc": 0.85,
+         "y": 1.25
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OPERAÇÃO PRATO",
+       "em": "Operação",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "Operação",
+     "sons": [
+      {
+       "em": "Operação",
+       "som": "disco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "texto": "Tudo começou na ilha de Colares. Os moradores diziam que uma luz descia do céu e queimava a pele.",
+   "pausa": 0.35,
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COLARES, PARÁ",
+       "em": "Colares",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0.1,
+       "faz": "parado",
+       "cara": "confuso",
+       "muda": [
+        {
+         "em": "descia",
+         "faz": "desespero",
+         "cara": "assustado"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 4.6,
+       "z": -0.3,
+       "raio": 2.9,
+       "fora": true,
+       "mov": [
+        {
+         "em": "luz",
+         "dur": 1.1,
+         "jeito": "suave",
+         "y": 2.95
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "Os",
+     "sons": [
+      {
+       "em": "luz",
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 1.0,
+       "z": 0.3,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": -1.2,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.9,
+         "jeito": "reto",
+         "x": -0.45
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 1.9,
+       "y": 2.55,
+       "z": -0.4,
+       "raio": 2.3,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.9,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AI, AI, AI!",
+       "de": "pescador",
+       "em": "queimava"
+      }
+     ],
+     "em": "queimava",
+     "sons": [
+      {
+       "em": "queimava",
+       "som": "passos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "texto": "A luz ganhou até apelido: chupa-chupa. Porque, segundo eles, ela chupava o sangue das pessoas.",
+   "pausa": 0.35,
+   "tom": [
+    "ironico",
+    "suspense"
+   ],
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "idoso",
+       "x": 0.45,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "CHUPA-CHUPA!",
+       "em": "chupa-chupa",
+       "y": 0.13,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "chupa-chupa",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.35,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0.75,
+       "y": 2.5,
+       "z": 0.2,
+       "cor": "#ff9a8a",
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "suave",
+         "x": 0.0,
+         "y": 2.75,
+         "esc": 1.1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "Porque"
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 1.2,
+       "z": 0,
+       "cor": "#ff8a7a",
+       "raio": 2.4,
+       "esc": 1.1,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FOI O QUE CONTARAM",
+       "em": 0.05,
+       "cor": "branco",
+       "tam": 76
+      }
+     ],
+     "em": "chupava",
+     "sons": [
+      {
+       "em": "sangue",
+       "som": "disco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "texto": "Dormir, nem pensar. O povo passava a noite de vigia, com fogueira e fogos, para espantar a luz.",
+   "pausa": 0.35,
+   "tom": [
+    "ironico",
+    "animado"
+   ],
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0.3,
+       "faz": "nega",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU, HEIN!",
+       "de": "idoso",
+       "em": "Nem"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -0.75,
+       "z": -0.2,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": 0.4,
+       "para": [
+        -0.3,
+        3,
+        0
+       ]
+      },
+      {
+       "quem": "moradora",
+       "x": 0.75,
+       "z": -0.2,
+       "faz": "calma",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0,
+       "y": 0,
+       "z": 0.35,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE VIGIA",
+       "em": "vigia",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "O"
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.85,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "bravo"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "bravo",
+       "fase": 1
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogos",
+       "x": 0,
+       "y": 3.15,
+       "z": -1,
+       "esc": 1.1,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "XÔ!",
+       "de": "pescador",
+       "em": "espantar"
+      }
+     ],
+     "em": "fogos",
+     "sons": [
+      {
+       "em": "fogos",
+       "som": "batida"
+      },
+      {
+       "em": "espantar",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "texto": "É tipo espantar pernilongo com rojão. Será que ele liga?",
+   "pausa": 0.35,
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "bravo",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pernilongo",
+       "x": 1.6,
+       "y": 1.98,
+       "z": 0.3,
+       "esc": 0.5,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.7,
+         "jeito": "suave",
+         "x": 0.03
+        }
+       ]
+      },
+      {
+       "tipo": "fogos",
+       "x": 0.1,
+       "y": 2.2,
+       "z": -0.6,
+       "esc": 0.01,
+       "fora": true,
+       "mov": [
+        {
+         "em": "rojão",
+         "dur": 0.1,
+         "jeito": "suave",
+         "esc": 0.8
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "BUM!",
+       "em": "rojão",
+       "y": 0.16,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "rojão",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pernilongo",
+       "x": 0,
+       "y": 1.15,
+       "z": 0,
+       "esc": 1.5,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NEM AÍ",
+       "em": "liga",
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "em": "Será",
+     "sons": [
+      {
+       "em": "liga",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "texto": "O prefeito pediu ajuda. E a Força Aérea mandou uma equipe, com câmera e tudo.",
+   "pausa": 0.35,
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SOCORRO!",
+       "de": "chefe",
+       "em": "pediu"
+      }
+     ]
+    },
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -1.2,
+       "z": -0.05,
+       "faz": "acena",
+       "cara": "feliz",
+       "y": 0.12,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "suave",
+         "x": -0.6
+        }
+       ]
+      },
+      {
+       "quem": "militar2",
+       "x": -0.4,
+       "z": -0.05,
+       "faz": "parado",
+       "cara": "serio",
+       "y": 0.12,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "suave",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": -0.6,
+       "y": 0,
+       "z": 0,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "suave",
+         "x": 0
+        }
+       ]
+      },
+      {
+       "tipo": "camera_foto",
+       "x": 0.2,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.75,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "suave",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A MISSÃO CHEGOU",
+       "em": "equipe",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ],
+     "em": "E"
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "texto": "Eles passaram meses de olho no céu. O comandante falou em mais de quinhentas fotos.",
+   "pausa": 0.35,
+   "tom": [
+    "ironico",
+    "surpresa"
+   ],
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.5,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso",
+       "olha": 0.2
+      },
+      {
+       "quem": "militar2",
+       "x": 0.45,
+       "z": -0.2,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.6,
+        3.2,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": -0.9,
+       "y": 3.0,
+       "z": -3,
+       "fora": true,
+       "esc": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "suave",
+         "x": 1.1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MESES DE VIGIA",
+       "em": "meses",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.72,
+       "z": 0.45,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        0.6,
+        1.7,
+        -0.6
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mural_fotos",
+       "x": 0.22,
+       "y": 0.25,
+       "z": -0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS DE 500 FOTOS",
+       "em": "quinhentas",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ],
+     "em": "O",
+     "sons": [
+      {
+       "em": "quinhentas",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "texto": "E a conclusão? Nenhum sinal de extraterrestre. Para os militares, era satélite, meteoro e ilusão de ótica.",
+   "pausa": 0.4,
+   "respira": 0.4,
+   "tom": [
+    "suspense",
+    "surpresa",
+    "serio"
+   ],
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar2",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": "Nenhum",
+         "faz": "nega",
+         "cara": "serio"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NADA DE ET!",
+       "em": "Nenhum",
+       "y": 0.125,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "Nenhum",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "satelite",
+       "x": -1.8,
+       "y": 1.65,
+       "z": 0,
+       "esc": 0.8,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.1,
+         "jeito": "suave",
+         "x": -0.1
+        }
+       ]
+      },
+      {
+       "tipo": "meteoro",
+       "x": 2.3,
+       "y": 1.9,
+       "z": 0,
+       "esc": 0.85,
+       "fora": true,
+       "mov": [
+        {
+         "em": "meteoro",
+         "dur": 0.3,
+         "jeito": "reto",
+         "x": -0.35,
+         "y": 0.65
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SATÉLITE?",
+       "em": "satélite",
+       "cor": "azul",
+       "tam": 88
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "METEORO?",
+       "em": "meteoro",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "Para",
+     "sons": [
+      {
+       "em": "meteoro",
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ILUSÃO?!",
+       "de": "pescador",
+       "em": "ótica"
+      }
+     ],
+     "em": "ilusão",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "texto": "Só que, vinte anos depois, o próprio comandante contou outra história. Ele disse que viu um objeto enorme, em cima de um rio.",
+   "pausa": 0.45,
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.42,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "comandante_velho",
+       "x": 0,
+       "z": 0.3,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 ANOS DEPOIS",
+       "em": "vinte",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.7
+     },
+     "gente": [
+      {
+       "quem": "comandante_velho",
+       "x": 0,
+       "z": 0.3,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU VI.",
+       "de": "comandante_velho",
+       "em": "outra"
+      }
+     ],
+     "em": "contou"
+    },
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.95,
+       0
+      ],
+      "dist": 8.2
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.2,
+       "z": 0.6,
+       "faz": "desespero",
+       "cara": "grito",
+       "y": 0.12,
+       "vira": 2.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "objeto_rio",
+       "x": 3.6,
+       "y": 3.35,
+       "z": -3.2,
+       "fora": true,
+       "esc": 0.58,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.1,
+         "jeito": "suave",
+         "x": -0.25
+        }
+       ]
+      },
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.6,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "Ele",
+     "sons": [
+      {
+       "em": "objeto",
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito",
+       "y": 0.12
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EITA!",
+       "de": "militar",
+       "em": "cima"
+      }
+     ],
+     "em": "em"
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "texto": "Os relatórios estão no Arquivo Nacional. Mas quem estuda o caso diz que ainda faltam fotos e filmes.",
+   "pausa": 0.35,
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1.2,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PODE CONSULTAR",
+       "em": "relatórios",
+       "cor": "verde",
+       "tam": 84
+      }
+     ],
+     "sons": [
+      {
+       "em": "relatórios",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.3,
+       "vazio": true
+      }
+     ],
+     "textos": [],
+     "em": "Mas",
+     "sons": [
+      {
+       "em": "Mas",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ AS FOTOS?",
+       "em": 0.05,
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "faltam",
+     "sons": [
+      {
+       "em": "faltam",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f12",
+   "texto": "E Colares? Virou a cidade do ET. Antes, espantavam a luz. Hoje, recebem turista.",
+   "pausa": 0.4,
+   "respira": 0.3,
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico",
+    "animado"
+   ],
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.42,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "y": 0.53
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "plinto",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "nome": "COLARES"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEM ATÉ ESTÁTUA!",
+       "em": "cidade",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "Virou",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.85,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "bravo"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "bravo",
+       "fase": 1
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogos",
+       "x": 0,
+       "y": 3.15,
+       "z": -1,
+       "esc": 1.1,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANTES",
+       "em": 0.08,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Antes",
+     "sons": [
+      {
+       "em": "espantavam",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "z": -0.5,
+       "faz": "comemora",
+       "cara": "festa",
+       "y": 0.53
+      },
+      {
+       "quem": "torcedor",
+       "x": -0.72,
+       "z": 0.2,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.72,
+       "z": 0.2,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "plinto",
+       "x": 0,
+       "y": 0,
+       "z": -0.5,
+       "nome": "COLARES"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OLHA O XIS!",
+       "de": "torcedor",
+       "em": 0.1
+      }
+     ],
+     "em": "Hoje",
+     "sons": [
+      {
+       "em": "Hoje",
+       "som": "torcida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f13",
+   "texto": "E você: acha que era satélite, medo, ou visita?",
+   "pausa": 1.0,
+   "tom": "animado",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E VOCÊ?",
+       "em": 0.08,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "prato",
+       "x": 0.14,
+       "y": 2.0,
+       "z": 0.1,
+       "esc": 0.36,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": 0.08,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "medo",
+     "sons": [
+      {
+       "em": "visita",
+       "som": "disco"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

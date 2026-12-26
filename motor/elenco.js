@@ -23,6 +23,11 @@ const FIG = {
   moca1: { pele: '#c98a5e', camisa: '#e0607e', calca: '#4a6a8f', cabelo: '#33201a', nariz: .85, mangaCurta: 1, ex: ['coque'] },
   moca2: { pele: '#8a5a3c', camisa: '#5fb3a5', calca: '#5b4a7a', cabelo: '#17120f', nariz: .85, mangaCurta: 1, ex: ['rabo'], escala: .95 },
   moca3: { pele: '#efc3a2', camisa: '#f0a43c', calca: '#3f5a78', cabelo: '#6b3f24', nariz: .85, mangaCurta: 1, ex: ['rabo'], escala: 1.02 },
+  militar: { pele: '#c98a5e', camisa: '#6f8fb8', calca: '#2c3a5c', cabelo: '#241a17', botoes: 1, bolso: '#5f7fa8', nariz: 1.1, sapato: '#17120f', ex: ['quepe'] },
+  militar2: { pele: '#8a5a3c', camisa: '#6f8fb8', calca: '#2c3a5c', cabelo: '#17120f', bigode: '#17120f', botoes: 1, bolso: '#5f7fa8', nariz: 1.2, gordo: 1, sapato: '#17120f', ex: ['quepe'] },
+  comandante_velho: { pele: '#c98a5e', camisa: '#e9e2cf', calca: '#4f4538', cabelo: '#d8d2c6', sobrancelha: '#a8a094', nariz: 1.15, botoes: 1, bolso: '#d9d0b8' },
+  pescador: { pele: '#8a5a3c', camisa: '#4fa08c', calca: '#d9c49a', cabelo: '#17120f', chapeu: '#d9b96a', mangaCurta: 1, nariz: 1.15 },
+  moradora: { pele: '#a86d47', camisa: '#ef7a5b', calca: '#5b4a7a', cabelo: '#17120f', mangaCurta: 1, nariz: .9, ex: ['coque'] },
   idoso: { pele: '#efc3a2', camisa: '#7d6a4f', calca: '#4f4538', cabelo: '#d8d2c6', bigode: '#d8d2c6', oculos: 1, nariz: 1.35, ex: ['gravata'] },
 };
 export function ator(nome) {

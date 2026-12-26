@@ -14,8 +14,9 @@
  {
   "nome": "Operação Prato",
   "resumo": "Militares investigam luzes no céu do Pará, em 1977",
-  "curto": "em produção",
-  "longo": "na fila"
+  "curto": "esperando aprovação",
+  "longo": "na fila",
+  "pasta": "operacao-prato"
  },
  {
   "nome": "Fordlândia",
