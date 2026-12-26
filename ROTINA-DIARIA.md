@@ -2,18 +2,20 @@
 
 Meta: 1 Short novo por dia, pronto para o William aprovar. **Nunca publicar sem o "sim" dele na conversa.**
 
-1. Leia `APRENDIZADO.md`, `GUIA-DO-ROTEIRO.md` e `episodios/roubo-da-taca/roteiro.json` (modelo aprovado). Veja em `TEMAS.md` o que já foi feito.
-2. Escolha um caso real do Brasil: mistério, desastre ou trapalhada histórica. Não repita tema. Evite: acusar pessoa viva, crime recente, criança como vítima, política atual.
+1. Leia `APRENDIZADO.md`, `GUIA-DO-ROTEIRO.md` e `episodios/roubo-da-taca/roteiro.json` (modelo aprovado). Veja a fila em `docs/temas.json`, como explica `TEMAS.md`.
+2. Pegue o primeiro Short "na fila" e respeite o campo `cuidado`. Caso real do Brasil, sem repetir tema. Evite: acusar pessoa viva, crime recente, criança como vítima, política atual.
 3. Pesquise e confirme cada fato em pelo menos 2 fontes. O que não for certo entra como dúvida ou fica de fora.
 4. Escreva `episodios/NOME/roteiro.json`, `index.html` (copie) e `publicar.json` (título até 100 letras com #shorts, descrição com fontes e hashtags, tags, `"tipo": "curto"`). Voz `faber`, 65 a 90 segundos, um corte a cada 2 ou 3 segundos, história completa.
 5. Falta cenário, objeto ou personagem? Crie em `motor/` com desenho próprio. Nada de rosto real, marca ou personagem conhecido.
 6. Prepare o ambiente: `pip install -r requirements.txt --break-system-packages`, baixe a voz e o programa que transcreve como em `.github/workflows/gravar.yml`.
 7. Rode `python estudio/voz.py`, `python estudio/som.py` e `python estudio/filma.py episodios/NOME 0 1` e junte o vídeo com o ffmpeg. Olhe fotos de todos os planos e conserte: texto cobrindo rosto, gente cortada, cena que não combina com a fala, menos de 60 segundos.
-8. Guarde a voz aprovável: copie `voz.wav` para `voz-aprovada.flac` e `tempos.json` para `tempos-aprovados.json`. Anote o tema em `TEMAS.md`. Envie tudo ao repositório.
+8. Guarde a voz aprovável: copie `voz.wav` para `voz-aprovada.flac` e `tempos.json` para `tempos-aprovados.json`. Atualize `docs/temas.json`. Envie tudo ao repositório.
 9. Mande o vídeo ao William com título, descrição, fontes e o próximo horário livre. Pergunte se pode publicar. Fale simples, em português.
 
+10. Não deixe a voz `RAPIDO=1` no vídeo final. Cenas variadas: no máximo 2 planos seguidos em fundo liso (`liso`).
+
 ## Quando ele aprovar
-1. Rode "Gravar vídeo" (`gravar.yml`, 8 máquinas, `curto`) e espere terminar.
+1. Rode "Gravar vídeo" (`gravar.yml`, 8 máquinas, `curto`) e espere terminar. Se `voz-aprovada.flac` existir, a nuvem usa a mesma voz que ele ouviu.
 2. Rode "Publicar no YouTube" (`publicar.yml`) com o número dessa gravação e `visibilidade=agendado`. O vídeo entra na próxima vaga de `agenda.json`, e o próprio YouTube publica na hora.
 3. Confirme para ele o dia, a hora e o link.
 4. Se ele pedir mudança, mude, mostre de novo e anote a lição em `APRENDIZADO.md`.

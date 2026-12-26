@@ -14,7 +14,7 @@ on:
         options: [agendado, teste, private, unlisted, public]
         default: agendado
 permissions:
-  contents: read
+  contents: write
   actions: read
 concurrency: publicar
 jobs:
@@ -34,3 +34,9 @@ jobs:
       - run: python estudio/publica.py "episodios/$EP" pronto/video.mp4 "$VER"
         env:
           YT_TOKEN: ${{ secrets.YT_TOKEN }}
+      - name: Atualizar o painel
+        run: |
+          git diff --quiet docs/videos.json && exit 0
+          git config user.name "Publicador"; git config user.email "actions@github.com"
+          git add docs/videos.json; git commit -qm "Painel: vídeo enviado"
+          for n in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 3; done; echo "o painel não atualizou, mas o vídeo foi enviado"

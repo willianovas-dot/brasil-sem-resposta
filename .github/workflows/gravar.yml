@@ -19,7 +19,52 @@ env:
   EP: ${{ inputs.episodio }}
   FORMATO: ${{ inputs.formato }}
 jobs:
+  plano:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      vozes: ${{ steps.p.outputs.vozes }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          [[ "$EP" =~ ^[a-z0-9-]+$ ]] || { echo "episódio inválido"; exit 1; }
+          if [ -f "episodios/$EP/voz-aprovada.flac" ] || [ ! -f "episodios/$EP/roteiro.json" ]; then v='[]'; elif [ "$FORMATO" = longo ]; then v='[0,1,2,3,4,5,6,7,8,9]'; else v='[0,1,2,3]'; fi
+          echo "vozes=$v" >> "$GITHUB_OUTPUT"
+  falas:
+    needs: plano
+    if: needs.plano.outputs.vozes != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      matrix:
+        parte: ${{ fromJSON(needs.plano.outputs.vozes) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - id: qual
+        run: echo "voz=$(python -c "import json,os;d='episodios/'+os.environ['EP'];f=d+'/roteiro.json';print(json.load(open(f if os.path.exists(f) else d+'/falas.json'))['voz'])" | grep -xE 'cadu|faber|jeff|pm_alex')" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        with: { path: modelos, key: "voz2-${{ steps.qual.outputs.voz }}" }
+      - name: Baixar a voz
+        env:
+          VOZ: ${{ steps.qual.outputs.voz }}
+        run: |
+          mkdir -p modelos && cd modelos
+          if [ "$VOZ" = pm_alex ]; then
+            for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s $f ] || curl -fsSL -o $f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+          else
+            n=vits-piper-pt_BR-$VOZ-medium; [ -d $n ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$n.tar.bz2 | tar xj
+            w=sherpa-onnx-whisper-small; [ -d $w ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$w.tar.bz2 | tar xj --exclude='*coder.onnx'
+          fi
+      - run: python estudio/voz.py "episodios/$EP" ${{ matrix.parte }} ${{ strategy.job-total }}
+      - uses: actions/upload-artifact@v4
+        with: { name: "voz-${{ matrix.parte }}", path: voz-partes, retention-days: 1 }
   voz:
+    needs: [plano, falas]
+    if: always() && needs.plano.result == 'success' && (needs.falas.result == 'success' || needs.falas.result == 'skipped')
     timeout-minutes: 60
     runs-on: ubuntu-latest
     outputs:
@@ -50,6 +95,9 @@ jobs:
             n=vits-piper-pt_BR-$VOZ-medium; [ -d $n ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$n.tar.bz2 | tar xj
             w=sherpa-onnx-whisper-small; [ -d $w ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$w.tar.bz2 | tar xj --exclude='*coder.onnx'
           fi
+      - uses: actions/download-artifact@v4
+        if: needs.falas.result == 'success'
+        with: { pattern: "voz-*", path: voz-partes, merge-multiple: true }
       - run: python estudio/voz.py "episodios/$EP"
       - run: |
           if [ -f "episodios/$EP/roteiro.json" ]; then python estudio/som.py "episodios/$EP"; else cd "episodios/$EP" && python som.py; fi
@@ -62,6 +110,7 @@ jobs:
           retention-days: 3
   desenho:
     needs: voz
+    if: always() && needs.voz.result == 'success'
     timeout-minutes: 30
     runs-on: ubuntu-latest
     strategy:
@@ -89,6 +138,7 @@ jobs:
         with: { name: "parte-${{ matrix.parte }}", path: partes, retention-days: 3 }
   juntar:
     needs: desenho
+    if: always() && needs.desenho.result == 'success'
     timeout-minutes: 15
     runs-on: ubuntu-latest
     steps:

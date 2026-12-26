@@ -1,0 +1,52 @@
+[
+ {
+  "nome": "Roubo da taça da Copa",
+  "curto": "publicado",
+  "longo": "agendado",
+  "pasta": "roubo-da-taca, taca-da-copa"
+ },
+ {
+  "nome": "ET de Varginha",
+  "curto": "agendado",
+  "longo": "na fila",
+  "pasta": "et-de-varginha"
+ },
+ {
+  "nome": "Operação Prato",
+  "resumo": "Militares investigam luzes no céu do Pará, em 1977",
+  "curto": "na fila",
+  "longo": "na fila"
+ },
+ {
+  "nome": "Fordlândia",
+  "resumo": "A cidade que o dono da Ford criou na Amazônia",
+  "curto": "na fila",
+  "longo": "na fila"
+ },
+ {
+  "nome": "Noite dos Discos Voadores",
+  "resumo": "Caças atrás de luzes no céu, em 1986",
+  "curto": "na fila",
+  "longo": "na fila"
+ },
+ {
+  "nome": "Coronel Fawcett",
+  "resumo": "O explorador que sumiu procurando uma cidade perdida",
+  "curto": "na fila",
+  "longo": "na fila"
+ },
+ {
+  "nome": "Máscaras de Chumbo",
+  "resumo": "Dois homens achados num morro em Niterói, em 1966",
+  "cuidado": "Morte real: tom sério, sem piada com as vítimas",
+  "curto": "na fila",
+  "longo": "na fila"
+ },
+ {
+  "nome": "O padre dos balões",
+  "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com a vítima",
+  "curto": "na fila",
+  "longo": "na fila"
+ }
+]

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Painel | Brasil sem resposta</title>
+<style>
+:root{--f:#0e1b19;--c:#172825;--l:#2b423d;--t:#f1ecdf;--s:#a9b8b1;--o:#eaa53a;--v:#8fd06b}
+*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:16px/1.45 system-ui,sans-serif}main{max-width:680px;margin:0 auto;padding:22px 16px 60px}
+h1{font-size:1.5rem;margin:0}h2{font-size:1.05rem;margin:32px 0 10px;color:var(--o)}p{margin:4px 0;color:var(--s)}a{color:inherit}
+.b{background:var(--c);border:1px solid var(--l);border-radius:12px;padding:13px 14px;margin:8px 0;display:block;text-decoration:none}
+.b strong{display:block;overflow-wrap:anywhere}.b span{color:var(--s);font-size:.9rem}.ok{color:var(--v)!important}.at{color:var(--o)!important}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.g .b{margin:0}a.b:focus-visible,button:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+button{background:var(--o);color:#17120f;border:0;border-radius:10px;font:600 1rem system-ui;padding:12px 16px;margin-top:14px}
+</style></head><body><main>
+<h1>Brasil sem resposta</h1><p id="agora">Carregando...</p>
+<h2>Próximos vídeos</h2><div id="prox"></div>
+<h2>Gravações na nuvem</h2><div id="grav"></div>
+<h2>Fila de temas</h2><div id="fila"></div>
+<h2>Horários de todo dia</h2><div id="hora"></div>
+<h2>Já publicados</h2><div id="feitos"></div>
+<h2>Atalhos</h2><div class="g">
+<a class="b" href="https://claude.ai"><strong>Aprovar vídeos</strong><span>Conversa no Claude</span></a>
+<a class="b" href="https://studio.youtube.com"><strong>YouTube Studio</strong><span>Números e capas</span></a>
+<a class="b" href="https://github.com/willianovas-dot/brasil-sem-resposta/actions"><strong>Gravações</strong><span>Baixar vídeos</span></a>
+<a class="b" href="https://github.com/willianovas-dot/brasil-sem-resposta/blob/main/APRENDIZADO.md"><strong>Regras do canal</strong><span>O que já aprendemos</span></a></div>
+<button onclick="carrega()">Atualizar</button>
+<script>
+const R='willianovas-dot/brasil-sem-resposta',$=i=>document.getElementById(i);
+const pega=async u=>{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw Error(r.status);return r.json()},cru=a=>pega(`https://raw.githubusercontent.com/${R}/main/${a}?${Date.now()}`);
+const dt=d=>new Date(d).toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo',weekday:'short',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}),tipo=t=>t==='longo'?'Vídeo longo':'Short';
+function item(p,t,s,c,h){const e=document.createElement(h?'a':'div');e.className='b';if(h&&/^https:\/\//.test(h))e.href=h;const a=document.createElement('strong'),b=document.createElement('span');a.textContent=t;b.textContent=s;if(c)b.className=c;e.append(a,b);p.append(e)}
+async function parte(id,f){const p=$(id);try{const x=await f();p.replaceChildren();x(p);if(!p.children.length)item(p,'Nada por aqui','')}catch(e){p.replaceChildren();item(p,'Não consegui carregar agora','Tente de novo em alguns minutos','at')}}
+async function carrega(){$('agora').textContent='Atualizado em '+dt(Date.now());const v=cru('docs/videos.json');
+parte('prox',async()=>{const l=(await v).filter(x=>new Date(x.quando)>Date.now()).sort((a,b)=>new Date(a.quando)-new Date(b.quando));return p=>l.forEach(x=>item(p,x.titulo,tipo(x.tipo)+' · '+dt(x.quando),'ok'))});
+parte('feitos',async()=>{const l=(await v).filter(x=>new Date(x.quando)<=Date.now()).sort((a,b)=>new Date(b.quando)-new Date(a.quando)).slice(0,20);return p=>l.forEach(x=>item(p,x.titulo,tipo(x.tipo)+' · '+dt(x.quando),'',x.link))});
+parte('fila',async()=>{const l=await cru('docs/temas.json');return p=>l.forEach(x=>item(p,x.nome,`Short: ${x.curto} · Longo: ${x.longo}`,/aprova/.test(x.curto+x.longo)?'at':''))});
+parte('hora',async()=>{const a=await cru('agenda.json'),l=[...a.curto.map(h=>[h,'Short']),...a.longo.map(h=>[h,'Vídeo longo'])].sort();return p=>{p.className='g';l.forEach(([h,t])=>item(p,h,t))}});
+parte('grav',async()=>{const l=(await pega(`https://api.github.com/repos/${R}/actions/runs?per_page=5`)).workflow_runs;return p=>l.filter(x=>!/pages/i.test(x.name)).forEach(x=>{const m=Math.round((new Date(x.updated_at)-new Date(x.run_started_at))/6e4),f=x.status==='completed';item(p,x.name,(f?(x.conclusion==='success'?'Pronto':'Deu erro')+` · ${m} min`:'Trabalhando agora')+' · '+dt(x.run_started_at),f?(x.conclusion==='success'?'ok':'at'):'at',x.html_url)})})}
+carrega();
+</script></main></body></html>

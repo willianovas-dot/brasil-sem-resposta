@@ -1,5 +1,6 @@
 modelos
 partes/
+voz-partes/
 *.wav
 *.mp4
 tempos.json

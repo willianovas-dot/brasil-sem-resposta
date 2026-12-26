@@ -88,14 +88,9 @@ def grava(frase, tom):
     return som[max(0, cheio[0] - SR // 50):cheio[-1] + SR // 20]
 
 
-partes, tempos, t = [], [], 0.0
-for f in dados["falas"]:
-    ini, lista = t, []
-    if "silencio" in f:  # vinheta: só música
-        partes.append(np.zeros(int(f["silencio"] * SR), "float32"))
-        t += len(partes[-1]) / SR
-        tempos.append({"id": f["id"], "ini": round(ini, 3), "fim": round(t, 3), "pal": []})
-        continue
+def grava_fala(f):
+    """Devolve o som da fala e o tempo de cada palavra, contado do começo da fala."""
+    partes, lista, t = [], [], 0.0
     frases = re.split(r"(?<=[.!?])\s+", f["texto"])  # frase por frase: a legenda não se perde da voz
     tons = f.get("tom", "normal")
     tons = [tons] * len(frases) if isinstance(tons, str) else tons
@@ -109,11 +104,35 @@ for f in dados["falas"]:
         a, dur = t, len(som) / SR
         for p, w in zip(palavras, pesos):
             b = a + dur * w / sum(pesos)
-            lista.append([round(a, 3), round(b, 3), p])
+            lista.append([a, b, p])
             a = b
         partes += [som, pausa]
         t += dur + len(pausa) / SR
-    tempos.append({"id": f["id"], "ini": round(ini, 3), "fim": round(t, 3), "pal": lista})
+    return np.concatenate(partes), lista
+
+
+falas, pasta = dados["falas"], Path("voz-partes")
+if len(sys.argv) > 3:  # python estudio/voz.py EP PARTE TOTAL: grava só uma parte das falas
+    pasta.mkdir(exist_ok=True)
+    for f in [f for f in falas if "silencio" not in f][int(sys.argv[2])::int(sys.argv[3])]:
+        som, lista = grava_fala(f)
+        np.savez(pasta / f"{f['id']}.npz", som=som, lista=json.dumps(lista), texto=f["texto"])
+    for n, frase in sorted(notas)[:5]:
+        print(f"  clareza {n:.2f}  {frase}")
+    raise SystemExit(0)
+partes, tempos, t = [], [], 0.0
+for f in falas:
+    guardada = pasta / f"{f['id']}.npz"
+    if "silencio" in f:  # vinheta: só música
+        som, lista = np.zeros(int(f["silencio"] * SR), "float32"), []
+    elif guardada.exists() and str((g := np.load(guardada))["texto"]) == f["texto"]:
+        som, lista = g["som"], json.loads(str(g["lista"]))
+    else:
+        som, lista = grava_fala(f)
+    dur = len(som) / SR
+    tempos.append({"id": f["id"], "ini": round(t, 3), "fim": round(t + dur, 3), "pal": [[round(t + a, 3), round(t + b, 3), p] for a, b, p in lista]})
+    partes.append(som)
+    t += dur
 sf.write(ep / "voz.wav", np.concatenate(partes), SR)
 (ep / "tempos.json").write_text(json.dumps(tempos, ensure_ascii=False), encoding="utf-8")
 print(f"Narração ({voz}): {t:.1f} s")
