@@ -18,6 +18,9 @@ try:
     info = json.loads(os.environ.get("YT_TOKEN", ""))
 except ValueError:
     raise SystemExit("O segredo YT_TOKEN está vazio ou foi colado pela metade.")
+if not isinstance(info, dict) or not {"client_id", "client_secret", "refresh_token"} <= info.keys():
+    qual = "client_secret" if isinstance(info, dict) and {"installed", "web"} & info.keys() else "canal.json" if isinstance(info, dict) and "nome" in info else "outro arquivo"
+    raise SystemExit(f"O segredo YT_TOKEN tem o conteúdo errado ({qual}). Precisa ser o do token.json.")
 cred = Credentials.from_authorized_user_info(info)
 try:
     cred.refresh(Request())
