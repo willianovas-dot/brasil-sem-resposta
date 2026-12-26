@@ -47,7 +47,7 @@ if visivel != "teste" and any(v["snippet"]["title"] == d["titulo"] for v in envi
 
 
 def proxima_vaga(agenda, tipo, ocupadas, agora):
-    """Primeiro horário da agenda com 30 minutos de folga e sem outro vídeo marcado."""
+    """Primeiro horário da agenda com 5 minutos de folga e sem outro vídeo marcado."""
     fuso = ZoneInfo(agenda["fuso"])
     dias = agenda.get("dias_" + tipo, range(7))  # 0 = segunda, 6 = domingo
     for n in range(120):
@@ -56,7 +56,7 @@ def proxima_vaga(agenda, tipo, ocupadas, agora):
             continue
         for hora in sorted(agenda[tipo]):
             v = datetime.fromisoformat(f"{dia}T{hora}:00").replace(tzinfo=fuso)
-            if v >= agora + timedelta(minutes=30) and v not in ocupadas:
+            if v >= agora + timedelta(minutes=5) and v not in ocupadas:
                 return v
     raise SystemExit("Não achei vaga na agenda.")
 
