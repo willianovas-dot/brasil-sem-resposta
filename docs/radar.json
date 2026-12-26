@@ -2,8 +2,44 @@
  "quando": "2026-12-26T19:45-03:00",
  "temas": [
   {
+   "nome": "ET de Varginha",
+   "nota": 75,
+   "motivos": [
+    "1.499 leituras no mês",
+    "muito buscado no YouTube",
+    "aniversário em 25 dias"
+   ],
+   "buscas": [
+    "et de varginha",
+    "et de varginha video",
+    "et de varginha musica",
+    "et de varginha video original",
+    "et de varginha the noite",
+    "et de varginha podcast"
+   ],
+   "resumo": "Três jovens e uma criatura em Minas, em 1996"
+  },
+  {
+   "nome": "Césio 137",
+   "nota": 70,
+   "motivos": [
+    "6.024 leituras no mês",
+    "muito buscado no YouTube"
+   ],
+   "buscas": [
+    "césio 137",
+    "césio 137 filme completo",
+    "césio 137 goiânia",
+    "césio 137 filme",
+    "césio 137 história",
+    "césio 137 na argentina"
+   ],
+   "resumo": "O pó azul que brilhava em Goiânia, em 1987",
+   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
    "nome": "Bateau Mouche",
-   "nota": 60,
+   "nota": 67,
    "motivos": [
     "1.642 leituras no mês",
     "subiu 39% nesta semana",
@@ -21,42 +57,26 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva"
   },
   {
-   "nome": "ET de Varginha",
-   "nota": 49,
+   "nome": "Máscaras de Chumbo",
+   "nota": 65,
    "motivos": [
-    "1.499 leituras no mês",
-    "aniversário em 25 dias"
+    "2.955 leituras no mês",
+    "subiu 153% nesta semana"
    ],
    "buscas": [
-    "et de varginha",
-    "et de varginha video",
-    "et de varginha musica",
-    "et de varginha video original",
-    "et de varginha the noite",
-    "et de varginha podcast"
+    "máscaras de chumbo",
+    "máscaras de chumbo linha direta",
+    "mascaras de chumbo fatos desconhecidos",
+    "caso mascaras de chumbo",
+    "misterio mascaras de chumbo",
+    "documentario mascaras de chumbo"
    ],
-   "resumo": "Três jovens e uma criatura em Minas, em 1996"
-  },
-  {
-   "nome": "Césio 137",
-   "nota": 48,
-   "motivos": [
-    "6.024 leituras no mês"
-   ],
-   "buscas": [
-    "césio 137",
-    "césio 137 filme completo",
-    "césio 137 goiânia",
-    "césio 137 filme",
-    "césio 137 história",
-    "césio 137 na argentina"
-   ],
-   "resumo": "O pó azul que brilhava em Goiânia, em 1987",
+   "resumo": "Dois homens achados num morro em Niterói, em 1966",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
    "nome": "Edifício Joelma",
-   "nota": 45,
+   "nota": 62,
    "motivos": [
     "4.854 leituras no mês"
    ],
@@ -72,24 +92,68 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
-   "nome": "Ilha das Cobras",
-   "nota": 39,
+   "nome": "Operação Prato",
+   "nota": 58,
    "motivos": [
-    "2.371 leituras no mês"
+    "1.855 leituras no mês",
+    "muito buscado no YouTube"
    ],
    "buscas": [
-    "ilha da queimada grande",
-    "ilha da queimada grande richard",
-    "ilha da queimada grande (brasil)",
-    "ilha da queimada grande ilha das cobras",
-    "ilha da queimada grande documentario",
-    "ilha da queimada grande são paulo"
+    "operação prato",
+    "operação prato linha direta",
+    "operação prato documentário",
+    "operação prato ei nerd",
+    "operação prato podcast",
+    "operação prato colares"
    ],
-   "resumo": "A ilha de São Paulo onde ninguém pode morar"
+   "resumo": "Militares investigam luzes no céu do Pará, em 1977"
+  },
+  {
+   "nome": "O padre dos balões",
+   "nota": 57,
+   "motivos": [
+    "5.540 leituras no mês",
+    "muito buscado no YouTube"
+   ],
+   "buscas": [
+    "padre dos balões",
+    "padre dos balões foi encontrado",
+    "padre dos baloes morreu",
+    "história do padre dos balões"
+   ],
+   "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
+   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
+   "nome": "Loira do Banheiro",
+   "nota": 56,
+   "motivos": [
+    "783 leituras no mês",
+    "muito buscado no YouTube"
+   ],
+   "buscas": [],
+   "resumo": "A lenda que assustou todas as escolas do Brasil",
+   "cuidado": "É lenda: deixar isso bem claro"
+  },
+  {
+   "nome": "Fordlândia",
+   "nota": 48,
+   "motivos": [
+    "1.443 leituras no mês"
+   ],
+   "buscas": [
+    "fordlândia",
+    "fordlândia no pará",
+    "fordlândia hoje",
+    "fordlândia a cidade esquecida de henry ford",
+    "fordlândia cidade fantasma",
+    "fordlândia documentário"
+   ],
+   "resumo": "A cidade que o dono da Ford criou na Amazônia"
   },
   {
    "nome": "Mapinguari",
-   "nota": 39,
+   "nota": 47,
    "motivos": [
     "1.690 leituras no mês"
    ],
@@ -105,23 +169,35 @@
    "cuidado": "É lenda: deixar isso bem claro"
   },
   {
-   "nome": "O padre dos balões",
-   "nota": 37,
+   "nome": "Serra Pelada",
+   "nota": 46,
    "motivos": [
-    "5.540 leituras no mês"
+    "963 leituras no mês",
+    "muito buscado no YouTube"
+   ],
+   "buscas": [],
+   "resumo": "O formigueiro humano atrás de ouro, no Pará",
+   "cuidado": "Houve mortes de garimpeiros: sem piada com elas"
+  },
+  {
+   "nome": "Ilha das Cobras",
+   "nota": 46,
+   "motivos": [
+    "2.371 leituras no mês"
    ],
    "buscas": [
-    "padre dos balões",
-    "padre dos balões foi encontrado",
-    "padre dos baloes morreu",
-    "história do padre dos balões"
+    "ilha da queimada grande",
+    "ilha da queimada grande richard",
+    "ilha da queimada grande (brasil)",
+    "ilha da queimada grande ilha das cobras",
+    "ilha da queimada grande documentario",
+    "ilha da queimada grande são paulo"
    ],
-   "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
-   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+   "resumo": "A ilha de São Paulo onde ninguém pode morar"
   },
   {
    "nome": "Voo Varig 254",
-   "nota": 37,
+   "nota": 45,
    "motivos": [
     "1.142 leituras no mês"
    ],
@@ -137,40 +213,8 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
-   "nome": "Operação Prato",
-   "nota": 35,
-   "motivos": [
-    "1.855 leituras no mês"
-   ],
-   "buscas": [
-    "operação prato",
-    "operação prato linha direta",
-    "operação prato documentário",
-    "operação prato ei nerd",
-    "operação prato podcast",
-    "operação prato colares"
-   ],
-   "resumo": "Militares investigam luzes no céu do Pará, em 1977"
-  },
-  {
-   "nome": "Fordlândia",
-   "nota": 35,
-   "motivos": [
-    "1.443 leituras no mês"
-   ],
-   "buscas": [
-    "fordlândia",
-    "fordlândia no pará",
-    "fordlândia hoje",
-    "fordlândia a cidade esquecida de henry ford",
-    "fordlândia cidade fantasma",
-    "fordlândia documentário"
-   ],
-   "resumo": "A cidade que o dono da Ford criou na Amazônia"
-  },
-  {
    "nome": "O roubo do Banco Central",
-   "nota": 35,
+   "nota": 42,
    "motivos": [
     "3.872 leituras no mês"
    ],
@@ -186,7 +230,7 @@
   },
   {
    "nome": "Ratanabá",
-   "nota": 33,
+   "nota": 41,
    "motivos": [
     "1.009 leituras no mês"
    ],
@@ -203,7 +247,7 @@
   },
   {
    "nome": "Caso Villas Boas",
-   "nota": 31,
+   "nota": 39,
    "motivos": [
     "488 leituras no mês",
     "subiu 57% nesta semana"
@@ -218,8 +262,19 @@
    "cuidado": "Só a parte da nave, sem detalhe sexual"
   },
   {
+   "nome": "Chupacabra",
+   "nota": 37,
+   "motivos": [
+    "962 leituras no mês",
+    "muito buscado no YouTube"
+   ],
+   "buscas": [],
+   "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
+   "cuidado": "É lenda: deixar isso bem claro"
+  },
+  {
    "nome": "O disco voador da Ilha da Trindade",
-   "nota": 28,
+   "nota": 33,
    "motivos": [
     "aniversário em 21 dias"
    ],
@@ -231,34 +286,8 @@
    "resumo": "A foto tirada de um navio da Marinha, em 1958"
   },
   {
-   "nome": "Coronel Fawcett",
-   "nota": 26,
-   "motivos": [
-    "864 leituras no mês"
-   ],
-   "buscas": [
-    "percy fawcett documentario",
-    "percy fawcett anaconda",
-    "percy fawcett joe rogan",
-    "percy fawcett documentary",
-    "percy fawcett",
-    "percy fawcett disappearance"
-   ],
-   "resumo": "O explorador que sumiu procurando uma cidade perdida"
-  },
-  {
-   "nome": "Loira do Banheiro",
-   "nota": 23,
-   "motivos": [
-    "783 leituras no mês"
-   ],
-   "buscas": [],
-   "resumo": "A lenda que assustou todas as escolas do Brasil",
-   "cuidado": "É lenda: deixar isso bem claro"
-  },
-  {
    "nome": "Pedra do Ingá",
-   "nota": 22,
+   "nota": 29,
    "motivos": [
     "940 leituras no mês"
    ],
@@ -271,7 +300,7 @@
   },
   {
    "nome": "Manuscrito 512",
-   "nota": 20,
+   "nota": 28,
    "motivos": [
     "659 leituras no mês"
    ],
@@ -286,43 +315,24 @@
    "resumo": "O papel que fala de uma cidade perdida na Bahia"
   },
   {
-   "nome": "Serra Pelada",
-   "nota": 18,
+   "nome": "Coronel Fawcett",
+   "nota": 25,
    "motivos": [
-    "963 leituras no mês"
+    "864 leituras no mês"
    ],
-   "buscas": [],
-   "resumo": "O formigueiro humano atrás de ouro, no Pará",
-   "cuidado": "Houve mortes de garimpeiros: sem piada com elas"
-  },
-  {
-   "nome": "Máscaras de Chumbo",
-   "nota": 18,
-   "motivos": [],
    "buscas": [
-    "máscaras de chumbo",
-    "máscaras de chumbo linha direta",
-    "mascaras de chumbo fatos desconhecidos",
-    "caso mascaras de chumbo",
-    "misterio mascaras de chumbo",
-    "documentario mascaras de chumbo"
+    "percy fawcett documentario",
+    "percy fawcett anaconda",
+    "percy fawcett joe rogan",
+    "percy fawcett documentary",
+    "percy fawcett",
+    "percy fawcett disappearance"
    ],
-   "resumo": "Dois homens achados num morro em Niterói, em 1966",
-   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
-  },
-  {
-   "nome": "Chupacabra",
-   "nota": 17,
-   "motivos": [
-    "962 leituras no mês"
-   ],
-   "buscas": [],
-   "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
-   "cuidado": "É lenda: deixar isso bem claro"
+   "resumo": "O explorador que sumiu procurando uma cidade perdida"
   },
   {
    "nome": "Pedra da Gávea",
-   "nota": 15,
+   "nota": 24,
    "motivos": [
     "617 leituras no mês"
    ],
@@ -335,7 +345,7 @@
   },
   {
    "nome": "O avião da Varig que sumiu",
-   "nota": 14,
+   "nota": 23,
    "motivos": [
     "606 leituras no mês"
    ],
@@ -347,7 +357,7 @@
   },
   {
    "nome": "O Titanic brasileiro",
-   "nota": 14,
+   "nota": 23,
    "motivos": [
     "342 leituras no mês"
    ],
@@ -360,8 +370,10 @@
   },
   {
    "nome": "Noite dos Discos Voadores",
-   "nota": 11,
-   "motivos": [],
+   "nota": 19,
+   "motivos": [
+    "351 leituras no mês"
+   ],
    "buscas": [
     "noite dos discos voadores"
    ],
@@ -369,7 +381,7 @@
   },
   {
    "nome": "A preguiça gigante",
-   "nota": 2,
+   "nota": 11,
    "motivos": [
     "161 leituras no mês"
    ],
