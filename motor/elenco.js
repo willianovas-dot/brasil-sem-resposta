@@ -49,6 +49,7 @@ export const acoes = {
   abraca(p, t, w) { p.alcance('E', w([.05, 1.18, .33]), [-1, -.7, .2]); p.alcance('D', w([-.05, 1.3, .35]), [1, -.7, .2]); p.punho('E', .5); p.punho('D', .5); p.cabeca.rotation.z = -.2; p.tronco.rotation.y = S(t * 5) * .13; },
   tranca(p, t, w) { const q = t * 5; p.alcance('E', w([-.15 + C(q) * .1, 1.18 + S(q) * .1, .43]), [-1, -.6, 0]); p.alcance('D', w([.15 - C(q) * .1, 1.18 - S(q) * .1, .43]), [1, -.6, 0]); p.punho('E', .7); p.punho('D', .7); p.tronco.rotation.x = .12; },
   martela(p, t, w) { const k = Math.max(0, S(t * 11)); p.alcance('D', w([.24, lerp(1.42, 1.78, k), lerp(.4, .22, k)]), [1, -.4, 0]); p.punho('D', .85); p.alcance('E', w([-.14, 1.42, .4]), [-1, -.7, 0]); },
+  arranca(p, t, w) { const k = S(t * 9) * .07; p.alcance('D', w([.12, 1.32 + k, .42]), [1, -.6, 0]); p.alcance('E', w([-.08, 1.16 + k, .38]), [-1, -.6, 0]); p.punho('D', .8); p.punho('E', .8); p.tronco.rotation.x = .1 + k; p.tronco.rotation.z = k; },
   calma(p, t, w) { const a = S(t * 6) * .04; for (const [n, s] of [['E', -1], ['D', 1]]) { p.alcance(n, w([.25 * s, 1.27 + a, .42]), [s, -.8, 0]); p['mao' + n].rotation.x = -1.5; } },
   pensa(p, t, w) { p.alcance('D', w([.05, 1.42, .23]), [1, -1, 0]); p.punho('D', .7); p.alcance('E', w([.1, 1.12, .22]), [-1, -.6, .1]); p.cabeca.rotation.z = .14 + S(t * 2) * .03; },
   desespero(p, t, w) { for (const [n, s] of [['E', -1], ['D', 1]]) p.alcance(n, w([.21 * s, 1.68 + S(t * 26) * .008, .02]), [s, .25, 0]); p.tronco.rotation.y = S(t * 13) * .08; },

@@ -50,5 +50,5 @@ for f, x in zip(R['falas'], T):
         for o in p.get('sons', []): g, v = SONS[o['som']]; poe(e, quando(o['em'], x, ini), g(), v)
 v, s = sf.read(ep/'voz.wav'); v = np.interp(np.arange(N)/SR, np.arange(len(v))/s, v); v *= .82/np.abs(v).max()
 env = np.convolve(np.abs(v), np.ones(4800)/4800, 'same') if N < 5e6 else np.interp(np.arange(N), np.arange(0, N, 480), np.convolve(np.abs(v)[::480], np.ones(10)/10, 'same'))
-x = v+m/np.abs(m).max()*.24*(1-.45*np.clip(env/.08, 0, 1))+e*.75; x *= min(1, .95/np.abs(x).max())
+x = v+m/np.abs(m).max()*.17*(1-.45*np.clip(env/.08, 0, 1))+e*.75; x *= min(1, .95/np.abs(x).max())
 sf.write(ep/'mix.wav', np.stack([x, x], 1), SR); print(f'Som pronto: {D:.1f} s')
