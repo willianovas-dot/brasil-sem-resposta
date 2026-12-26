@@ -1,0 +1,52 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.62,
+       1.12,
+       0
+      ],
+      "dist": 2.75,
+      "giro": 0.05,
+      "zoom": 0
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": -0.28,
+       "z": 0.3,
+       "vira": 0.25,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": -0.35,
+       "y": 2.55,
+       "z": -1.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "capa",
+       "texto": "ELAS|VIRAM|O QUÊ?!",
+       "em": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

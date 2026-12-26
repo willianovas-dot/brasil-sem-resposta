@@ -46,7 +46,7 @@ b = 60/126; ac = [(45, [57, 60, 64]), (50, [57, 62, 65]), (52, [56, 59, 64]), (4
 mel = [[69, None, 72, 71, 69, None, 64, None, 65, None, 69, 68, 64, None, None, None], [72, None, 74, 72, 71, None, 69, None, 68, None, 71, None, 69, None, None, None], [None]*16, [69, 71, 72, None, 69, None, 65, None, 64, None, 68, 71, 69, None, None, None]]
 clima = lambda t: next((f.get('musica', 'normal') for f, x in zip(R['falas'], T) if t < x['fim']), 'normal')
 def grave(): t = t_(1.0); return (np.sin(2*pi*55*t)+.5*np.sin(2*pi*58.3*t))*np.sin(pi*t)**2
-fim = T[-1]['pal'][0][0] if T[-1]['pal'] else 0; k = 0
+fim = T[-1]['pal'][0][0] if T[-1]['pal'] else (0 if T[-1]['id'] in ('vinheta', 'capa') else D-1.4); k = 0
 while k*b/2 < fim-.05:
     t = k*b/2; c = ac[(k//8) % 8]; calmo = (k//64) % 4 == 2; cl = clima(t+.05)
     if cl != 'normal':

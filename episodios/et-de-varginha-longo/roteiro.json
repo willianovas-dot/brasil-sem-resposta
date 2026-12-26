@@ -4766,6 +4766,58 @@
     "ironico",
     "animado"
    ]
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "praca",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "vira": 0.35,
+       "faz": "danca",
+       "cara": "festa"
+      },
+      {
+       "quem": "et",
+       "x": 2.6,
+       "z": 1.0,
+       "vira": -0.35,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "cor": "amarelo",
+       "em": 0.4,
+       "tam": 96
+      }
+     ]
+    }
+   ]
   }
  ]
 }
