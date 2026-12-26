@@ -9,45 +9,91 @@
   "nome": "ET de Varginha",
   "curto": "publicado",
   "longo": "agendado",
-  "pasta": "et-de-varginha"
+  "pasta": "et-de-varginha",
+  "nota": 49
  },
  {
   "nome": "Operação Prato",
   "resumo": "Militares investigam luzes no céu do Pará, em 1977",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "operacao-prato"
+  "pasta": "operacao-prato",
+  "nota": 35
  },
  {
-  "nome": "Fordlândia",
-  "resumo": "A cidade que o dono da Ford criou na Amazônia",
+  "nome": "Bateau Mouche",
+  "resumo": "O barco que afundou na noite de Ano-Novo, em 1988",
   "curto": "na fila",
-  "longo": "na fila"
+  "longo": "na fila",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
+  "nota": 60
  },
  {
-  "nome": "Noite dos Discos Voadores",
-  "resumo": "Caças atrás de luzes no céu, em 1986",
+  "nome": "Césio 137",
+  "resumo": "O pó azul que brilhava em Goiânia, em 1987",
   "curto": "na fila",
-  "longo": "na fila"
+  "longo": "na fila",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
+  "nota": 48
  },
  {
-  "nome": "Coronel Fawcett",
-  "resumo": "O explorador que sumiu procurando uma cidade perdida",
+  "nome": "Edifício Joelma",
+  "resumo": "O incêndio de 1974 e as histórias que ficaram",
   "curto": "na fila",
-  "longo": "na fila"
+  "longo": "na fila",
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
+  "nota": 45
  },
  {
-  "nome": "Máscaras de Chumbo",
-  "resumo": "Dois homens achados num morro em Niterói, em 1966",
-  "cuidado": "Morte real: tom sério, sem piada com as vítimas",
+  "nome": "Ilha das Cobras",
+  "resumo": "A ilha de São Paulo onde ninguém pode morar",
   "curto": "na fila",
-  "longo": "na fila"
+  "longo": "na fila",
+  "nota": 39
+ },
+ {
+  "nome": "Mapinguari",
+  "resumo": "O monstro da Amazônia que cientista foi procurar",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "É lenda: deixar isso bem claro",
+  "nota": 39
  },
  {
   "nome": "O padre dos balões",
   "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com a vítima",
   "curto": "na fila",
-  "longo": "na fila"
+  "longo": "na fila",
+  "nota": 37
+ },
+ {
+  "nome": "Fordlândia",
+  "resumo": "A cidade que o dono da Ford criou na Amazônia",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 35
+ },
+ {
+  "nome": "Coronel Fawcett",
+  "resumo": "O explorador que sumiu procurando uma cidade perdida",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 26
+ },
+ {
+  "nome": "Máscaras de Chumbo",
+  "resumo": "Dois homens achados num morro em Niterói, em 1966",
+  "cuidado": "Morte real: tom sério, sem piada com as vítimas",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 18
+ },
+ {
+  "nome": "Noite dos Discos Voadores",
+  "resumo": "Caças atrás de luzes no céu, em 1986",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 11
  }
 ]
