@@ -19,3 +19,9 @@ Regras: personagens inventados, sem rosto de pessoa real; taça com desenho pró
 - `respira`: pausa entre as frases da fala. `pausa`: silêncio no fim da fala.
 - `musica` na fala: normal, suspense ou nenhuma.
 - Cada frase é gravada até 8 vezes e fica a mais clara. As 5 piores notas aparecem no fim da gravação.
+
+## Estilo 2 (usar em todo vídeo novo)
+- Ponha `"estilo": 2` no começo do roteiro: cortes extras em plano longo, fundos lisos variados e câmera viva. `camera.fixo: true` desliga o corte extra naquele plano.
+- `"entra": "cortina"` no plano: transição para abrir um capítulo.
+- Lugares novos (`motor/extra.js`): rua, rua_noite, praca, noite_campo, redacao, quartel, laboratorio, hospital. Objetos: disco, microfone, camera_tv, livro, pilha, anta, cartaz, carimbo.
+- Movimentos novos: danca, susto, le, telefone, binoculo, aponta_cima, desconfia, marcha, continencia, escreve, entrevista, cochicha.

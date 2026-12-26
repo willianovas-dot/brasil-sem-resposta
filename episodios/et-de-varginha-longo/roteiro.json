@@ -1,0 +1,4771 @@
+{
+ "titulo": "O caso do ET de Varginha",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 0.84,
+ "pronuncia": {
+  "2026": "dois mil e vinte e seis",
+  "1996": "mil novecentos e noventa e seis",
+  "1997": "mil novecentos e noventa e sete",
+  "2022": "dois mil e vinte e dois",
+  "2023": "dois mil e vinte e três",
+  "20": "vinte",
+  "15": "quinze",
+  "23": "vinte e três",
+  "600": "seiscentas",
+  "ET": "ê tê",
+  "d’água": "dágua"
+ },
+ "falas": [
+  {
+   "id": "f001",
+   "texto": "Em 1996, três jovens saíram correndo de um terreno baldio, jurando que tinham visto um extraterrestre.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca1",
+       "x": -0.55,
+       "faz": "susto",
+       "cara": "grito",
+       "z": 0
+      },
+      {
+       "quem": "moca2",
+       "x": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "z": 0.12
+      },
+      {
+       "quem": "moca3",
+       "x": 0.55,
+       "faz": "susto",
+       "cara": "grito",
+       "z": 0
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1996",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca1",
+       "x": -1.9,
+       "z": 0.3,
+       "vira": 1.3,
+       "faz": "corre",
+       "cara": "grito",
+       "fora": true,
+       "mov": [
+        {
+         "em": "terreno",
+         "dur": 2.6,
+         "x": 1.6,
+         "jeito": "reto"
+        }
+       ]
+      },
+      {
+       "quem": "moca2",
+       "x": -2.6,
+       "z": 0.7,
+       "vira": 1.3,
+       "faz": "corre",
+       "cara": "grito",
+       "fora": true,
+       "mov": [
+        {
+         "em": "terreno",
+         "dur": 2.6,
+         "x": 0.9,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM ET?!",
+       "cor": "amarelo",
+       "em": "extraterrestre",
+       "tam": 120
+      }
+     ],
+     "em": "terreno",
+     "sons": [
+      {
+       "em": "terreno",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f002",
+   "texto": "Teve gente que falou em captura, em caminhão do Exército, em hospital isolado.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "caminhao",
+       "x": -1.4,
+       "z": 0.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "x": 0.3,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAPTURA?",
+       "cor": "vermelho",
+       "em": "captura"
+      }
+     ]
+    },
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HOSPITAL ISOLADO?",
+       "cor": "branco",
+       "em": "hospital",
+       "tam": 80
+      }
+     ],
+     "em": "hospital"
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f003",
+   "texto": "O Exército investigou, escreveu 600 páginas, e disse que não aconteceu nada. E mesmo assim, ninguém parou de falar nisso.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.6,
+       "vira": 0.3,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pilha",
+       "x": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "600 PÁGINAS",
+       "cor": "amarelo",
+       "em": "600"
+      }
+     ]
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.9,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": 0.5
+      },
+      {
+       "quem": "campista",
+       "x": 0,
+       "faz": "cochicha",
+       "cara": "confuso",
+       "vira": -0.4
+      },
+      {
+       "quem": "idoso",
+       "x": 0.9,
+       "faz": "desespero",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "mesmo"
+    }
+   ],
+   "tom": [
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "f004",
+   "texto": "Hoje vamos seguir as sete pistas do caso do ET de Varginha. No final, você decide.",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.7,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        0.5,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cartaz",
+       "x": 0.6,
+       "y": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "7 PISTAS",
+       "cor": "amarelo",
+       "em": "sete",
+       "tam": 130
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": [
+    "animado",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f005",
+   "texto": "Pista um: o terreno baldio.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "faz": "agachado",
+       "cara": "serio",
+       "z": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O TERRENO",
+       "cor": "amarelo",
+       "em": "terreno",
+       "tam": 110
+      }
+     ],
+     "entra": "cortina"
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f006",
+   "texto": "Varginha fica no sul de Minas Gerais. É terra de café. Até aquele dia, ninguém de fora tinha muito motivo para falar dela.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": 0,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VARGINHA, MINAS GERAIS",
+       "cor": "amarelo",
+       "em": "Varginha",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.5,
+       "z": 0.2,
+       "faz": "parado",
+       "cara": "dormindo"
+      },
+      {
+       "quem": "chefe",
+       "x": 0.6,
+       "faz": "desconfia",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA ACONTECIA",
+       "cor": "branco",
+       "em": "ninguém"
+      }
+     ],
+     "em": "Até"
+    }
+   ],
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f007",
+   "texto": "Dia 20 de janeiro de 1996, por volta das três e meia da tarde. Duas irmãs e uma amiga cortam caminho por um terreno.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca1",
+       "x": -0.55,
+       "faz": "anda",
+       "cara": "feliz",
+       "z": 0
+      },
+      {
+       "quem": "moca2",
+       "x": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "z": 0.12
+      },
+      {
+       "quem": "moca3",
+       "x": 0.55,
+       "faz": "anda",
+       "cara": "feliz",
+       "z": 0
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 DE JANEIRO DE 1996",
+       "cor": "amarelo",
+       "tam": 76
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "15H30",
+       "cor": "branco",
+       "em": "três"
+      }
+     ]
+    },
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca1",
+       "x": -0.55,
+       "faz": "anda",
+       "cara": "feliz",
+       "z": 0
+      },
+      {
+       "quem": "moca2",
+       "x": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "z": 0.12
+      },
+      {
+       "quem": "moca3",
+       "x": 0.55,
+       "faz": "anda",
+       "cara": "feliz",
+       "z": 0
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "cortam"
+    }
+   ],
+   "tom": [
+    "normal",
+    "normal"
+   ]
+  },
+  {
+   "id": "f008",
+   "texto": "E dão de cara com alguma coisa agachada, perto de um muro.",
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca1",
+       "x": -1.05,
+       "z": 0.3,
+       "vira": 0.9,
+       "faz": "parado",
+       "cara": "feliz",
+       "muda": [
+        {
+         "em": "coisa",
+         "faz": "susto",
+         "cara": "grito"
+        }
+       ]
+      },
+      {
+       "quem": "et",
+       "x": 0.7,
+       "faz": "agachado",
+       "cara": "serio",
+       "z": -0.6,
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "EITA!",
+       "y": 0.2,
+       "em": "coisa"
+      }
+     ],
+     "sons": [
+      {
+       "em": "coisa",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f009",
+   "texto": "Pelo relato delas, era baixo. A cabeça era grande demais para o corpo. A pele brilhava. Os olhos eram enormes e vermelhos.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.4,
+      "zoom": 0.25
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "faz": "agachado",
+       "cara": "serio",
+       "z": 0
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CABEÇA ENORME",
+       "cor": "branco",
+       "em": "cabeça",
+       "tam": 72
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "PELE BRILHOSA",
+       "cor": "verde",
+       "em": "pele",
+       "tam": 72
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "OLHOS VERMELHOS",
+       "cor": "vermelho",
+       "em": "olhos",
+       "tam": 72
+      }
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f010",
+   "texto": "E tinha três calombos na cabeça, como se fossem chifres pequenos. Mais tarde, também falaram de um cheiro forte, parecido com amoníaco.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "mira": [
+       0,
+       1.12,
+       0
+      ],
+      "dist": 2.3,
+      "zoom": 0.15
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "faz": "agachado",
+       "cara": "confuso",
+       "z": 0
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 CALOMBOS",
+       "cor": "amarelo",
+       "em": "três"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHEIRO DE AMONÍACO",
+       "cor": "verde",
+       "em": "amoníaco",
+       "tam": 76
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "em": "Mais"
+    }
+   ],
+   "tom": [
+    "suspense",
+    "normal"
+   ]
+  },
+  {
+   "id": "f011",
+   "texto": "Ele não atacou. Não falou nada. Segundo elas, parecia até meio fraco.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "faz": "acena",
+       "cara": "triste",
+       "z": 0
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OI...",
+       "de": "et",
+       "em": "nada"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f012",
+   "texto": "As três não ficaram para conversar. Correram para casa e contaram para a mãe que tinham visto o diabo.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca2",
+       "x": -1.8,
+       "z": 0.4,
+       "vira": 1.3,
+       "faz": "corre",
+       "cara": "grito",
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "x": 1.7,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca3",
+       "x": -0.6,
+       "z": 0.2,
+       "vira": 0.5,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "secretaria",
+       "x": 0.6,
+       "z": 0.1,
+       "vira": -0.4,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "MÃE, É|O DIABO!",
+       "de": "moca3",
+       "em": "diabo"
+      }
+     ],
+     "em": "contaram"
+    }
+   ],
+   "tom": [
+    "ironico",
+    "animado"
+   ]
+  },
+  {
+   "id": "f013",
+   "texto": "Repare nisso. Ninguém falou em extraterrestre ainda. O ET chegou depois.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "nega",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O ET CHEGOU DEPOIS",
+       "cor": "amarelo",
+       "em": "chegou",
+       "tam": 84
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": [
+    "serio",
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f014",
+   "texto": "Guarde o placar da primeira pista. Três testemunhas, um terreno, um susto de verdade. E nenhuma prova.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.7,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1.3,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0.6,
+       "y": 0.7,
+       "esc": 1.7,
+       "texto": "1"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 TESTEMUNHAS",
+       "cor": "verde",
+       "em": "Três",
+       "tam": 74
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "0 PROVA",
+       "cor": "vermelho",
+       "em": "nenhuma",
+       "tam": 74
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f015",
+   "texto": "Pista dois: a cidade inteira começa a lembrar de coisas.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": -0.9,
+       "faz": "telefone",
+       "cara": "assustado"
+      },
+      {
+       "quem": "torcedor",
+       "x": 0,
+       "faz": "fala",
+       "cara": "assustado"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.9,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "TODO MUNDO VIU ALGO",
+       "cor": "amarelo",
+       "em": "cidade",
+       "tam": 80
+      }
+     ],
+     "entra": "cortina"
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f016",
+   "texto": "A história se espalhou. E, quando uma história dessas se espalha, todo mundo descobre que também tinha uma.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": -0.6,
+       "vira": 0.5,
+       "faz": "cochicha",
+       "cara": "assustado"
+      },
+      {
+       "quem": "vigia",
+       "x": 0.5,
+       "vira": -0.5,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.55,
+       "vira": 0.5,
+       "faz": "cochicha",
+       "cara": "maroto"
+      },
+      {
+       "quem": "chefe",
+       "x": 0.55,
+       "vira": -0.4,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EU TAMBÉM VI!",
+       "cor": "branco",
+       "em": "também"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "em": "todo"
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f017",
+   "texto": "Moradores disseram que viram luzes estranhas no céu, dias antes.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.7,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": -0.7,
+       "vira": 0.3,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": 0.7,
+       "y": 2.9,
+       "z": -0.8,
+       "feixe": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUZES NO CÉU",
+       "cor": "amarelo",
+       "em": "luzes"
+      }
+     ],
+     "sons": [
+      {
+       "em": "luzes",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f018",
+   "texto": "Outros falaram de um movimento diferente de bombeiros, de polícia e de carros do Exército.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": 1.5,
+       "z": 1.0,
+       "faz": "marcha",
+       "cara": "serio",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caminhao",
+       "x": -0.4,
+       "z": 0.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "x": 0.5,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MOVIMENTO ESTRANHO",
+       "cor": "branco",
+       "em": "movimento",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f019",
+   "texto": "E surgiu a parte mais forte do boato: a criatura teria sido capturada viva.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "faz": "desespero",
+       "cara": "grito",
+       "z": -0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "grade",
+       "x": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAPTURADO?",
+       "cor": "vermelho",
+       "em": "capturada"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f020",
+   "texto": "Depois ela teria passado por hospitais da cidade, e ido parar em Campinas, em São Paulo, para ser estudada.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ourives",
+       "x": -0.6,
+       "vira": 0.4,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "et",
+       "x": 0.6,
+       "faz": "acena",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HOSPITAL?",
+       "cor": "branco",
+       "em": "hospitais"
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": -0.5,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "ourives",
+       "x": 0.5,
+       "vira": -0.4,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LABORATÓRIO?",
+       "cor": "verde",
+       "em": "Campinas"
+      }
+     ],
+     "em": "Campinas"
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f021",
+   "texto": "Até o zoológico entrou na história. Morreram uma anta, uma jaguatirica e dois veados. E os pesquisadores de disco voador ligaram uma coisa com a outra.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "camping",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": -0.85,
+       "z": 0.2,
+       "vira": 0.4,
+       "faz": "pensa",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "anta",
+       "x": 0.5,
+       "z": 0.2,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O ZOOLÓGICO",
+       "cor": "amarelo",
+       "em": "zoológico"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "em": "pesquisadores"
+    }
+   ],
+   "tom": [
+    "normal",
+    "serio",
+    "normal"
+   ]
+  },
+  {
+   "id": "f022",
+   "texto": "Prova? Foto? Vídeo? Nada. Em 1996, ninguém andava com câmera no bolso.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROVA?",
+       "cor": "branco"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "FOTO?",
+       "cor": "branco",
+       "em": "Foto"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA",
+       "cor": "vermelho",
+       "em": "Nada",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": [
+    "animado",
+    "animado",
+    "animado",
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f023",
+   "texto": "Você já brincou de telefone sem fio? Alguém cochicha uma frase no ouvido do outro. No fim da fila, a frase é outra.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca2",
+       "x": -1.2,
+       "vira": 0.6,
+       "faz": "cochicha",
+       "cara": "feliz"
+      },
+      {
+       "quem": "torcedor",
+       "x": -0.4,
+       "vira": 0.6,
+       "faz": "cochicha",
+       "cara": "confuso"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.4,
+       "vira": 0.6,
+       "faz": "cochicha",
+       "cara": "confuso"
+      },
+      {
+       "quem": "chefe",
+       "x": 1.2,
+       "vira": -0.3,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TELEFONE SEM FIO",
+       "cor": "amarelo",
+       "em": "telefone",
+       "tam": 84
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "animado",
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f024",
+   "texto": "Agora faça isso com uma cidade inteira. Começa com \"vi uma coisa estranha\", e termina com \"tem um ET no hospital\".",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": -0.6,
+       "vira": 0.5,
+       "faz": "fala",
+       "cara": "serio"
+      },
+      {
+       "quem": "secretaria",
+       "x": 0.6,
+       "vira": -0.5,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VI UMA COISA...",
+       "de": "campista",
+       "em": "vi",
+       "ate": "termina"
+      },
+      {
+       "tipo": "balao",
+       "texto": "TEM UM ET|NO HOSPITAL!",
+       "de": "secretaria",
+       "em": "tem"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "tom": [
+    "normal",
+    "animado"
+   ]
+  },
+  {
+   "id": "f025",
+   "texto": "Isso não prova que era mentira. Só mostra como fica difícil separar o que foi visto do que foi repetido.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": [
+    "serio",
+    "normal"
+   ]
+  },
+  {
+   "id": "f026",
+   "texto": "Pista três: a televisão.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": 0,
+       "faz": "entrevista",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0,
+       "com": "secretaria"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A TELEVISÃO",
+       "cor": "amarelo",
+       "em": "televisão",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina"
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f027",
+   "texto": "Em fevereiro de 1996, os jornais já estavam em cima do caso. E um cinegrafista fez o primeiro retrato falado da criatura.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": -0.7,
+       "vira": 0.4,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "camera_tv",
+       "x": 1.5,
+       "z": 0.4
+      },
+      {
+       "tipo": "cartaz",
+       "x": 0.5,
+       "y": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O PRIMEIRO RETRATO",
+       "cor": "amarelo",
+       "em": "retrato",
+       "tam": 84
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "normal",
+    "normal"
+   ]
+  },
+  {
+   "id": "f028",
+   "texto": "Pronto. Agora o ET tinha rosto.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "FAMOSO!",
+       "y": 0.2,
+       "em": "rosto",
+       "cor": "verde"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": [
+    "ironico",
+    "surpresa"
+   ]
+  },
+  {
+   "id": "f029",
+   "texto": "Em março, a criatura já fazia propaganda de loja. Em maio, virou piada em programa de humor na televisão.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": -0.6,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.6,
+       "y": 0.6,
+       "texto": "PROMOÇÃO!",
+       "w": 1.2,
+       "h": 0.7,
+       "fundo": "#ffd23d"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GAROTO-PROPAGANDA",
+       "cor": "verde",
+       "em": "propaganda",
+       "tam": 80
+      }
+     ],
+     "sons": [
+      {
+       "em": "propaganda",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.55,
+       "z": 0.1,
+       "vira": 0.6,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.72,
+       "z": 0.35,
+       "vira": -0.7,
+       "tela": "HA HA HA"
+      }
+     ],
+     "textos": [],
+     "em": "maio"
+    }
+   ],
+   "tom": [
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f030",
+   "texto": "Pense na velocidade disso. Quatro meses. Do susto no terreno até a promoção de geladeira.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.7,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        0.6,
+        1.3,
+        0
+       ]
+      },
+      {
+       "quem": "et",
+       "x": 0.6,
+       "faz": "ombros",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 MESES",
+       "cor": "amarelo",
+       "em": "Quatro",
+       "tam": 120
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f031",
+   "texto": "E tem um detalhe importante. Quando o retrato aparece na televisão, todo mundo passa a lembrar daquele rosto.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.6,
+       "z": 0.1,
+       "vira": 0.6,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.72,
+       "z": 0.35,
+       "vira": -0.7,
+       "tela": "O ET"
+      }
+     ],
+     "textos": []
+    }
+   ],
+   "tom": [
+    "suspense",
+    "normal"
+   ]
+  },
+  {
+   "id": "f032",
+   "texto": "Quem viu uma sombra lembra de um ET. Quem viu um cachorro lembra de um ET. Até quem não viu nada lembra de um ET.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca3",
+       "x": -0.7,
+       "vira": 0.5,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cachorro",
+       "x": 0.7,
+       "z": 0.2,
+       "esc": 1.3
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ERA ELE!",
+       "de": "chefe",
+       "em": "nada"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "em": "Até"
+    }
+   ],
+   "tom": [
+    "ironico",
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f033",
+   "texto": "Pista quatro: um policial que morreu.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": 0,
+       "faz": "continencia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "UMA MORTE REAL",
+       "cor": "branco",
+       "em": "morreu",
+       "tam": 90
+      }
+     ],
+     "entra": "cortina"
+    }
+   ],
+   "tom": "serio",
+   "musica": "suspense"
+  },
+  {
+   "id": "f034",
+   "texto": "Aqui a gente para com a brincadeira, porque é uma pessoa de verdade.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "tom": "serio",
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f035",
+   "texto": "Em 15 de fevereiro de 1996, morreu em Varginha um soldado da Polícia Militar. Ele tinha 23 anos.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "15 DE FEVEREIRO DE 1996",
+       "cor": "branco",
+       "em": "15",
+       "tam": 74
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f036",
+   "texto": "Quem defende o caso diz que ele participou da captura, e que ficou doente depois de tocar na criatura.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O QUE DIZEM OS UFÓLOGOS",
+       "cor": "amarelo",
+       "tam": 70
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f037",
+   "texto": "A investigação oficial diz outra coisa: ele morreu de uma infecção grave, depois de uma cirurgia simples. E que isso não teve nenhuma ligação com ET.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ourives",
+       "x": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A VERSÃO OFICIAL",
+       "cor": "amarelo",
+       "em": "oficial",
+       "tam": 80
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "INFECÇÃO",
+       "cor": "branco",
+       "em": "infecção",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f038",
+   "texto": "Cerca de dois anos depois, o corpo foi examinado de novo. A causa da morte não mudou.",
+   "pausa": 0.9,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ourives",
+       "x": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A CAUSA NÃO MUDOU",
+       "cor": "branco",
+       "em": "causa",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f039",
+   "texto": "Pista cinco: os caminhões.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "caminhao",
+       "x": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "OS CAMINHÕES",
+       "cor": "amarelo",
+       "em": "caminhões",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina"
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f040",
+   "texto": "Perto dali, em Três Corações, fica uma escola do Exército. E muita gente viu caminhões militares rodando em Varginha naqueles dias.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.7,
+       "faz": "marcha",
+       "cara": "serio"
+      },
+      {
+       "quem": "policial",
+       "x": 0.1,
+       "id": "p2",
+       "faz": "marcha",
+       "cara": "serio",
+       "fase": 0.4
+      },
+      {
+       "quem": "policial",
+       "x": 0.9,
+       "id": "p3",
+       "faz": "marcha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TRÊS CORAÇÕES",
+       "cor": "amarelo",
+       "em": "Três"
+      }
+     ]
+    },
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 1.6,
+       "z": 1.0,
+       "vira": -0.6,
+       "faz": "aponta",
+       "para": [
+        0,
+        1,
+        0.2
+       ],
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caminhao",
+       "x": -0.5,
+       "z": 0.1,
+       "mov": [
+        {
+         "em": "muita",
+         "dur": 3,
+         "x": 0.2,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "muita"
+    }
+   ],
+   "tom": [
+    "normal",
+    "suspense"
+   ]
+  },
+  {
+   "id": "f041",
+   "texto": "Para uns, era a operação secreta levando o ET embora.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": -0.45,
+       "faz": "acena",
+       "cara": "confuso",
+       "y": 1.42,
+       "z": 0.35,
+       "esc": 0.72,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caminhao",
+       "x": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OPERAÇÃO SECRETA?",
+       "cor": "vermelho",
+       "em": "operação",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f042",
+   "texto": "Para o Exército, os caminhões estavam indo para a revisão. Numa concessionária. Que fica em Varginha.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": -1.6,
+       "z": 0.9,
+       "vira": 0.4,
+       "faz": "martela",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caminhao",
+       "x": 0.2,
+       "z": 0.2
+      },
+      {
+       "tipo": "martelo",
+       "x": 0,
+       "com": "vigia"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TROCA DE ÓLEO",
+       "cor": "branco",
+       "em": "revisão",
+       "tam": 90
+      }
+     ],
+     "sons": [
+      {
+       "em": "revisão",
+       "som": "toc"
+      },
+      {
+       "em": "concessionária",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f043",
+   "texto": "É a explicação mais sem graça possível. O que não quer dizer que esteja errada.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": [
+    "ironico",
+    "serio"
+   ]
+  },
+  {
+   "id": "f044",
+   "texto": "A investigação comparou horários, escalas e saídas de cada veículo. E concluiu que as contas dos boatos não fechavam.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.6,
+       "vira": 0.3,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pilha",
+       "x": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AS CONTAS NÃO FECHAVAM",
+       "cor": "branco",
+       "em": "contas",
+       "tam": 70
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "normal",
+    "serio"
+   ]
+  },
+  {
+   "id": "f045",
+   "texto": "Os pesquisadores foram ainda mais longe. Disseram que restos da criatura, e até destroços de uma nave, foram parar nos Estados Unidos.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": -0.8,
+       "vira": 0.4,
+       "faz": "cochicha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": 0.9,
+       "y": 1.0,
+       "z": 0.0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESTADOS UNIDOS?",
+       "cor": "branco",
+       "em": "Estados",
+       "tam": 84
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f046",
+   "texto": "O Exército respondeu que não existe nenhum registro disso. Nem de americano, nem de agência espacial, nem de nave.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NENHUM REGISTRO",
+       "cor": "vermelho",
+       "em": "registro",
+       "tam": 90
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "serio"
+   ]
+  },
+  {
+   "id": "f047",
+   "texto": "E aí mora o problema de toda teoria de segredo. Se aparece documento, é prova. Se não aparece, é prova de que esconderam.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "fala",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEM PAPEL: PROVA!",
+       "cor": "verde",
+       "em": "documento",
+       "tam": 70
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO TEM PAPEL: PROVA!",
+       "cor": "vermelho",
+       "em": "esconderam",
+       "tam": 70
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f048",
+   "texto": "Pista seis: seiscentas páginas.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.6,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pilha",
+       "x": 0.5,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "600 PÁGINAS",
+       "cor": "amarelo",
+       "em": "seiscentas",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "entra": "cortina"
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f049",
+   "texto": "Em 1996, saiu um livro contando a versão da captura, com nomes de militares. No ano seguinte, o Exército abriu um inquérito.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": -0.6,
+       "vira": 0.3,
+       "faz": "bate_palma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0.5,
+       "y": 0.75,
+       "esc": 1.7,
+       "texto": "ET"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O LIVRO",
+       "cor": "amarelo",
+       "em": "livro"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": 0,
+       "faz": "le",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O INQUÉRITO",
+       "cor": "amarelo",
+       "em": "inquérito"
+      }
+     ],
+     "em": "No"
+    }
+   ],
+   "tom": [
+    "normal",
+    "serio"
+   ]
+  },
+  {
+   "id": "f050",
+   "texto": "Reparou? O inquérito não era para achar o ET. Era para saber se algum militar tinha participado daquilo.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO ERA CAÇA AO ET",
+       "cor": "branco",
+       "em": "achar",
+       "tam": 80
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": [
+    "animado",
+    "normal",
+    "serio"
+   ]
+  },
+  {
+   "id": "f051",
+   "texto": "Ouviram dezenas de pessoas. Militares, bombeiros, motoristas, policiais e até os autores do livro.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -1.0,
+       "vira": 0.5,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "vigia",
+       "x": 0.1,
+       "vira": -0.4,
+       "faz": "fala",
+       "cara": "assustado"
+      },
+      {
+       "quem": "campista",
+       "x": 0.9,
+       "vira": -0.4,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEZENAS DE TESTEMUNHAS",
+       "cor": "amarelo",
+       "em": "dezenas",
+       "tam": 74
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "normal",
+    "normal"
+   ]
+  },
+  {
+   "id": "f052",
+   "texto": "Ninguém confirmou captura. Ninguém confirmou transporte.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": -0.55,
+       "faz": "nega",
+       "cara": "serio"
+      },
+      {
+       "quem": "policial",
+       "x": 0.55,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAPTURA: NINGUÉM",
+       "cor": "branco",
+       "em": "captura",
+       "tam": 80
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "TRANSPORTE: NINGUÉM",
+       "cor": "branco",
+       "em": "transporte",
+       "tam": 80
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "tom": [
+    "serio",
+    "serio"
+   ]
+  },
+  {
+   "id": "f053",
+   "texto": "E o que as jovens viram? Para o inquérito, foi um engano.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "terreno_chuva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM ENGANO?",
+       "cor": "azul",
+       "em": "engano",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "chuva"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f054",
+   "texto": "Choveu muito naquele dia, teve até granizo. Elas teriam visto um morador conhecido da cidade, molhado, agachado junto do muro.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "terreno_chuva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHUVA E GRANIZO",
+       "cor": "azul",
+       "em": "granizo",
+       "tam": 84
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "chuva"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f055",
+   "texto": "Esse homem existia, era uma pessoa vulnerável, e não teve culpa nenhuma nessa história. Por isso, aqui, ele não vira piada.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "tom": "serio",
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f056",
+   "texto": "Em julho de 1997, a Justiça Militar mandou arquivar tudo. Caso encerrado.",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "faz": "martela",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "martelo",
+       "x": 0,
+       "com": "juiz",
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ARQUIVADO",
+       "cor": "vermelho",
+       "em": "arquivar",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": "arquivar",
+       "som": "toc"
+      },
+      {
+       "em": "encerrado",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f057",
+   "texto": "O promotor do caso até criticou a atitude dos autores do livro. Mas disse que ali não tinha crime nenhum.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": -0.5,
+       "vira": 0.3,
+       "faz": "desconfia",
+       "cara": "bravo"
+      },
+      {
+       "quem": "campista",
+       "x": 0.6,
+       "vira": -0.3,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM CRIME",
+       "cor": "branco",
+       "em": "crime",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "normal"
+   ]
+  },
+  {
+   "id": "f058",
+   "texto": "Encerrado no papel, né? Porque na rua ele nunca fechou.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.6,
+       "vira": 0.5,
+       "faz": "fala",
+       "cara": "festa"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "vira": -0.4,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    }
+   ],
+   "tom": [
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f059",
+   "texto": "Muitos anos depois, um advogado foi à Justiça pedir documentos do Exército. Ele queria a ata de uma reunião de generais, de março de 1996.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": -0.6,
+       "vira": 0.3,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.6,
+       "y": 0.8,
+       "texto": "REUNIÃO SECRETA?",
+       "w": 1.2,
+       "h": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O PROCESSO",
+       "cor": "amarelo",
+       "em": "Justiça"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f060",
+   "texto": "Só que ele acabou desistindo das ações. E a tal ata virou mais um fio solto.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DESISTIU",
+       "cor": "branco",
+       "em": "desistindo"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f061",
+   "texto": "Em janeiro de 2026, quando o caso fez trinta anos, o Superior Tribunal Militar colocou o inquérito inteiro na internet. Dois volumes, para qualquer um ler.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": -0.6,
+       "vira": 0.2,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pilha",
+       "x": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JANEIRO DE 2026",
+       "cor": "amarelo",
+       "em": "janeiro",
+       "tam": 84
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "TUDO NA INTERNET",
+       "cor": "verde",
+       "em": "internet",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "animado",
+    "normal"
+   ]
+  },
+  {
+   "id": "f062",
+   "texto": "E o que aconteceu? Quem não acreditava continuou não acreditando. E quem acreditava disse: estão vendo? Seiscentas páginas para nada!",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ourives",
+       "x": -0.6,
+       "faz": "desconfia",
+       "cara": "serio"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.6,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU SABIA!",
+       "de": "idoso",
+       "em": "vendo"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f063",
+   "texto": "Pista sete: quem mudou de ideia, e quem não mudou.",
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": -0.55,
+       "faz": "ombros",
+       "cara": "confuso"
+      },
+      {
+       "quem": "moca1",
+       "x": 0.55,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "7",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM MUDOU DE IDEIA?",
+       "cor": "amarelo",
+       "em": "mudou",
+       "tam": 80
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "entra": "cortina"
+    }
+   ],
+   "tom": "animado"
+  },
+  {
+   "id": "f064",
+   "texto": "Um dos primeiros pesquisadores do caso passou anos investigando. Hoje ele diz que não teve criatura nenhuma.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": 0,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO TEVE CRIATURA",
+       "cor": "branco",
+       "em": "criatura",
+       "tam": 84
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "em": "Hoje"
+    }
+   ],
+   "tom": [
+    "normal",
+    "surpresa"
+   ]
+  },
+  {
+   "id": "f065",
+   "texto": "E admitiu um erro sério: acha que acabou influenciando as testemunhas.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM ERRO SÉRIO",
+       "cor": "vermelho",
+       "em": "erro"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": "serio"
+  },
+  {
+   "id": "f066",
+   "texto": "Já outros pesquisadores dizem o contrário. Para eles, ele foi pressionado a mudar de lado.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": -0.5,
+       "vira": 0.4,
+       "faz": "cochicha",
+       "cara": "serio"
+      },
+      {
+       "quem": "ingles",
+       "x": 0.5,
+       "vira": -0.4,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRESSIONADO?",
+       "cor": "branco",
+       "em": "pressionado"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f067",
+   "texto": "E as três? As três cresceram, viraram adultas, e contam a mesma história até hoje. Trinta anos depois.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca1",
+       "x": -0.55,
+       "faz": "desconfia",
+       "cara": "serio",
+       "z": 0
+      },
+      {
+       "quem": "moca2",
+       "x": 0,
+       "faz": "desconfia",
+       "cara": "serio",
+       "z": 0.12
+      },
+      {
+       "quem": "moca3",
+       "x": 0.55,
+       "faz": "desconfia",
+       "cara": "serio",
+       "z": 0
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A MESMA HISTÓRIA",
+       "cor": "amarelo",
+       "em": "mesma",
+       "tam": 90
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "30 ANOS DEPOIS",
+       "cor": "branco",
+       "em": "Trinta",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "normal",
+    "serio",
+    "surpresa"
+   ]
+  },
+  {
+   "id": "f068",
+   "texto": "Elas podem ter se enganado. Mas é difícil dizer que inventaram, e sustentaram isso por três décadas, por diversão.",
+   "pausa": 0.9,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": [
+    "serio",
+    "serio"
+   ]
+  },
+  {
+   "id": "f069",
+   "texto": "Agora, a melhor parte. O que Varginha fez com tudo isso?",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E A CIDADE?",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "entra": "cortina"
+    }
+   ],
+   "tom": [
+    "animado",
+    "suspense"
+   ]
+  },
+  {
+   "id": "f070",
+   "texto": "Uma cidade normal teria vergonha. Varginha construiu uma caixa d’água de vinte metros, em forma de disco voador.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.75,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -1.6,
+       "z": 0.9,
+       "vira": 0.3,
+       "faz": "aponta_cima",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "nave",
+       "x": 0.5,
+       "z": -0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 METROS",
+       "cor": "verde",
+       "em": "vinte",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "disco",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "surpresa"
+   ]
+  },
+  {
+   "id": "f071",
+   "texto": "Depois vieram os pontos de ônibus de nave espacial. E estátuas de ET. E boneco de ET com camisa de time.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": -0.7,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "torcedor",
+       "x": 0.5,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PONTO DE ÔNIBUS: NAVE",
+       "cor": "branco",
+       "em": "pontos",
+       "tam": 70
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "ESTÁTUA: ET",
+       "cor": "branco",
+       "em": "estátuas",
+       "tam": 70
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "BONECO: ET",
+       "cor": "branco",
+       "em": "boneco",
+       "tam": 70
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "animado",
+    "animado",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f072",
+   "texto": "Teve videogame, teve gibi, teve documentário. Em 2022, a cidade abriu um memorial com planetário.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": -0.6,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0.5,
+       "y": 0.7,
+       "esc": 1.6,
+       "texto": "GIBI",
+       "cor": "#2f62a8"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIDEOGAME",
+       "cor": "branco",
+       "em": "videogame",
+       "ate": "memorial",
+       "tam": 70
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "MEMORIAL E PLANETÁRIO",
+       "cor": "verde",
+       "em": "memorial",
+       "tam": 74
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "tom": [
+    "animado",
+    "normal"
+   ]
+  },
+  {
+   "id": "f073",
+   "texto": "E a prefeitura comprou o terreno baldio. Aquele mesmo. O lote que ninguém queria virou o endereço mais famoso da cidade.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.6,
+       "faz": "bate_palma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.6,
+       "y": 0.5,
+       "texto": "VENDIDO",
+       "w": 1.1,
+       "h": 0.6,
+       "fundo": "#8fd06b"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O TERRENO TAMBÉM!",
+       "cor": "amarelo",
+       "em": "terreno",
+       "tam": 84
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "surpresa",
+    "ironico",
+    "normal"
+   ]
+  },
+  {
+   "id": "f074",
+   "texto": "Em 2023, o caso virou patrimônio oficial do município. Repare: não foi provado, mas foi registrado.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.6,
+       "faz": "aponta",
+       "para": [
+        0.5,
+        0.9,
+        0
+       ],
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "carimbo",
+       "x": 0.6,
+       "y": 0.6,
+       "esc": 1.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PATRIMÔNIO",
+       "cor": "amarelo",
+       "em": "patrimônio",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "sons": [
+      {
+       "em": "registrado",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f075",
+   "texto": "Ou seja: se o ET voltar, tem onde estacionar, tem ônibus na porta, e ainda ganha meia entrada no museu dele.",
+   "pausa": 0.9,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.7,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": -1.5,
+       "faz": "danca",
+       "cara": "festa",
+       "z": 0.9
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "nave",
+       "x": 0.5,
+       "z": -0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ADOREI|AQUI!",
+       "de": "et",
+       "em": "museu"
+      }
+     ],
+     "sons": [
+      {
+       "em": "estacionar",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f076",
+   "texto": "Então, o que aconteceu em Varginha? Sobram três respostas.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O QUE ACONTECEU?",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "entra": "cortina"
+    }
+   ],
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f077",
+   "texto": "A primeira: foi um engano, num dia de tempestade, que cresceu até virar lenda. É a versão oficial.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "terreno_chuva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1. UM ENGANO",
+       "cor": "azul",
+       "em": "engano"
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "chuva"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "normal"
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "f078",
+   "texto": "A segunda: elas viram alguma coisa, mas não era o que parecia. Um bicho, uma sombra, alguém passando mal. E o medo fez o resto.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca3",
+       "x": -0.8,
+       "z": 0.2,
+       "vira": 0.6,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arbusto",
+       "x": 0.7,
+       "z": -0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2. OUTRA COISA",
+       "cor": "amarelo",
+       "em": "alguma"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "normal",
+    "suspense"
+   ]
+  },
+  {
+   "id": "f079",
+   "texto": "A terceira é a que lota o memorial: era mesmo um ET, e alguém escondeu.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "faz": "acena",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3. ERA UM ET",
+       "cor": "verde",
+       "em": "ET"
+      }
+     ]
+    }
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
+  },
+  {
+   "id": "f080",
+   "texto": "Cada resposta tem um buraco. Se foi engano, por que as três nunca voltaram atrás? Se foi outra coisa, que coisa era?",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1: POR QUE NÃO MUDARAM?",
+       "cor": "branco",
+       "em": "engano",
+       "tam": 64
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "2: QUE COISA ERA?",
+       "cor": "branco",
+       "em": "outra",
+       "tam": 64
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "f081",
+   "texto": "E, se foi um ET, como é que uma cidade inteira, com telefone, jornal e vizinho curioso, deixou ele sair sem ninguém tirar uma foto?",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "faz": "anda",
+       "cara": "maroto",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3: E A FOTO?",
+       "cor": "branco",
+       "em": "foto",
+       "tam": 90
+      }
+     ]
+    }
+   ],
+   "tom": "ironico"
+  },
+  {
+   "id": "f082",
+   "texto": "Só que, em trinta anos, ninguém mostrou uma foto, um vídeo ou um pedaço de prova que convencesse a ciência.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ourives",
+       "x": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "30 ANOS, ZERO PROVA",
+       "cor": "vermelho",
+       "em": "prova",
+       "tam": 84
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "tom": "serio"
+  },
+  {
+   "id": "f083",
+   "texto": "E o Exército precisou de seiscentas páginas para explicar uma tarde de sábado. O que também não ajuda, né?",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.5,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pilha",
+       "x": 0.6
+      }
+     ],
+     "textos": []
+    }
+   ],
+   "tom": [
+    "ironico",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f084",
+   "texto": "Uma coisa é certa. Alguma coisa pousou em Varginha naquele dia. Podia não ser uma nave. Mas a cidade nunca mais saiu do ar.",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.65,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.6,
+       "faz": "aponta_cima",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": 0.8,
+       "y": 2.8,
+       "z": -0.8
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "pousou",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "tom": [
+    "serio",
+    "suspense",
+    "normal",
+    "ironico"
+   ]
+  },
+  {
+   "id": "f085",
+   "texto": "E você, em qual das três acredita? Escreve um, dois ou três aí nos comentários.",
+   "pausa": 0.28,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1, 2 OU 3?",
+       "cor": "amarelo",
+       "tam": 130
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "cor": "verde",
+       "em": "comentários"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": [
+    "animado",
+    "animado"
+   ]
+  },
+  {
+   "id": "f086",
+   "texto": "Este é o Brasil Sem Resposta. Se aparecer alguém baixinho pedindo informação, seja educado. Até o próximo mistério.",
+   "pausa": 2.5,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "faz": "danca",
+       "cara": "festa"
+      },
+      {
+       "quem": "et",
+       "x": 0.5,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASIL SEM RESPOSTA",
+       "cor": "amarelo",
+       "tam": 96
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "INSCREVA-SE",
+       "cor": "vermelho",
+       "em": "Até"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "tom": [
+    "animado",
+    "ironico",
+    "animado"
+   ]
+  }
+ ]
+}

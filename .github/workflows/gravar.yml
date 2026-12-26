@@ -63,6 +63,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: "voz-${{ matrix.parte }}", path: voz-partes, retention-days: 1 }
   voz:
+    permissions:
+      contents: write
     needs: [plano, falas]
     if: always() && needs.plano.result == 'success' && (needs.falas.result == 'success' || needs.falas.result == 'skipped')
     timeout-minutes: 60
@@ -99,6 +101,12 @@ jobs:
         if: needs.falas.result == 'success'
         with: { pattern: "voz-*", path: voz-partes, merge-multiple: true }
       - run: python estudio/voz.py "episodios/$EP"
+      - name: Guardar a voz nova num ramo, para ouvir antes de aprovar
+        if: needs.falas.result == 'success'
+        run: |
+          python -c "import soundfile as sf,sys;d='episodios/'+sys.argv[1];a,r=sf.read(d+'/voz.wav');sf.write(d+'/voz-aprovada.flac',a,r)" "$EP"; cp "episodios/$EP/tempos.json" "episodios/$EP/tempos-aprovados.json"
+          git config user.name "Gravador"; git config user.email "actions@github.com"; git checkout -q -B "voz-$EP"
+          git add "episodios/$EP/voz-aprovada.flac" "episodios/$EP/tempos-aprovados.json"; git commit -qm "Voz de $EP"; git push -q -f origin "voz-$EP" || echo "não guardou a voz no ramo"
       - run: |
           if [ -f "episodios/$EP/roteiro.json" ]; then python estudio/som.py "episodios/$EP"; else cd "episodios/$EP" && python som.py; fi
       - uses: actions/upload-artifact@v4
