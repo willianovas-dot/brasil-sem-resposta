@@ -35,9 +35,13 @@ def jingle():  # assinatura do canal: sobe e termina numa nota sem resolver, com
     b(2.45, marimba(74), .5); b(2.68, marimba(75), .65)
     t = t_(1.3); b(2.45, sum(np.sin(2*pi*nota(n)*t) for n in (45, 57, 60, 66))*np.exp(-t*2.2)*(1-np.exp(-t*30)), .16)
     return s
+def chuva():
+    t = t_(4.0); x = np.convolve(r.normal(size=len(t)), np.ones(5)/5, 'same'); return x/np.abs(x).max()*np.minimum(1, t*4)*np.minimum(1, (4-t)*2)
+def disco():
+    t = t_(1.5); return np.sin(2*pi*(620*t+13*np.sin(2*pi*6*t)))*np.sin(pi*t/1.5)*.6
 def torcida():
     t = t_(1.9); x = r.normal(size=len(t)); F = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1/SR); F *= np.exp(-((f-650)/380)**2)+.5*np.exp(-((f-1500)/400)**2); x = np.fft.irfft(F, len(x)); return x/np.abs(x).max()*np.minimum(1, t*6)*np.exp(-np.maximum(0, t-.7)*2.4)*(1+.2*np.sin(2*pi*7*t))
-SONS = {'jingle': (jingle, .55), 'porta': (porta, .55), 'toc': (toc, .4), 'boing': (boing, .42), 'passos': (passos, .2), 'torcida': (torcida, .42), 'batida': (batida, .4)}
+SONS = {'chuva': (chuva, .16), 'disco': (disco, .22), 'jingle': (jingle, .55), 'porta': (porta, .55), 'toc': (toc, .4), 'boing': (boing, .42), 'passos': (passos, .2), 'torcida': (torcida, .42), 'batida': (batida, .4)}
 b = 60/126; ac = [(45, [57, 60, 64]), (50, [57, 62, 65]), (52, [56, 59, 64]), (45, [57, 60, 64]), (41, [57, 60, 65]), (50, [57, 62, 65]), (52, [56, 59, 62]), (45, [57, 60, 64])]
 mel = [[69, None, 72, 71, 69, None, 64, None, 65, None, 69, 68, 64, None, None, None], [72, None, 74, 72, 71, None, 69, None, 68, None, 71, None, 69, None, None, None], [None]*16, [69, 71, 72, None, 69, None, 65, None, 64, None, 68, 71, 69, None, None, None]]
 clima = lambda t: next((f.get('musica', 'normal') for f, x in zip(R['falas'], T) if t < x['fim']), 'normal')

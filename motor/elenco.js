@@ -19,6 +19,10 @@ const FIG = {
   ingles: { pele: '#f3c3a0', camisa: '#4a5568', calca: '#33394a', cabelo: '#a8572a', bigode: '#a8572a', chapeu: '#2b2f38', nariz: 1.15, ex: ['gravata'] },
   ourives: { pele: '#e3a67c', camisa: '#e9e2cf', calca: '#5b4a3c', cabelo: '#33261f', careca: 1, oculos: 1, bigode: '#33261f', gordo: 1, nariz: 1.3 },
   juiz: { pele: '#8a5a3c', camisa: '#22242c', calca: '#22242c', manga: '#22242c', cabelo: '#d8d2c6', oculos: 1, nariz: 1.1, ex: ['gravata'] },
+  et: { pele: '#8b9a4a', camisa: '#8b9a4a', calca: '#75843c', manga: '#8b9a4a', sapato: '#75843c', cinto: '#75843c', cabelo: '#8b9a4a', sobrancelha: '#5d6a2e', careca: 1, nariz: .35, cabecao: 2.0, escala: .74, ex: ['et'] },
+  moca1: { pele: '#c98a5e', camisa: '#e0607e', calca: '#4a6a8f', cabelo: '#33201a', nariz: .85, mangaCurta: 1, ex: ['coque'] },
+  moca2: { pele: '#8a5a3c', camisa: '#5fb3a5', calca: '#5b4a7a', cabelo: '#17120f', nariz: .85, mangaCurta: 1, ex: ['rabo'], escala: .95 },
+  moca3: { pele: '#efc3a2', camisa: '#f0a43c', calca: '#3f5a78', cabelo: '#6b3f24', nariz: .85, mangaCurta: 1, ex: ['rabo'], escala: 1.02 },
   idoso: { pele: '#efc3a2', camisa: '#7d6a4f', calca: '#4f4538', cabelo: '#d8d2c6', bigode: '#d8d2c6', oculos: 1, nariz: 1.35, ex: ['gravata'] },
 };
 export function ator(nome) {
@@ -31,6 +35,8 @@ export function ator(nome) {
     if (e === 'mascara') { const m = new T.Shape(); m.absellipse(0, 0, .098, .044, 0, PI * 2); for (const s of [-1, 1]) { const h = new T.Path(); h.absellipse(.0465 * s, 0, .031, .028, 0, PI * 2); m.holes.push(h); } const gm = new T.ShapeGeometry(m, 24), P = gm.attributes.position; for (let i = 0; i < P.count; i++) P.setZ(i, -1.15 * Math.pow(Math.abs(P.getX(i)), 1.6)); const q = new T.Mesh(gm, plano('#17120f')); q.position.set(0, .16, .1385); p.cabeca.add(q); }
     if (e === 'quepe') { const q = malha(new T.CylinderGeometry(.18, .145, .085, 20), o.camisa === '#8d9a78' ? '#4b5a44' : '#2c3a5c'); q.position.set(0, .275, 0); const a = malha(caixa(.2, .014, .11), '#17120f'); a.position.set(0, .236, .15); a.rotation.x = .22; const d = malha(bola(.022, 1, 1, .5, 8), '#ffd23d'); d.position.set(0, .275, .163); p.cabeca.add(q, a, d); }
     if (e === 'boina') { const q = malha(bola(.175, 1, .38, 1.02, 18), '#5b6b4a'); q.position.set(.012, .265, .01); q.rotation.z = -.12; p.cabeca.add(q); }
+    if (e === 'et') { for (const q of p.olhos) { q.br.material = plano('#e8352b'); q.e.scale.setScalar(1.45); } p.traverse(m => { if (m.isMesh && m.material.color?.getHexString() === 'd9b34a') m.visible = false; }); for (const [x, z] of [[-.075, 0], [0, .03], [.075, 0]]) { const c = malha(bola(.042, .8, 1.5, .8, 10), '#75843c'); c.position.set(x, .3 - Math.abs(x) * .25, z); p.cabeca.add(c); } }
+    if (e === 'rabo') { const q = malha(caps(.06, .03, .26, 8), o.cabelo); q.position.set(0, .2, -.15); q.rotation.x = .25; p.cabeca.add(q); for (const s of [-1, 1]) { const b = malha(bola(.016), '#ffd23d'); b.position.set(.135 * s, .075, .005); p.cabeca.add(b); } }
     if (e === 'coque') { const q = malha(bola(.075), o.cabelo); q.position.set(0, .34, -.05); p.cabeca.add(q); for (const s of [-1, 1]) { const b = malha(bola(.017), '#ffd23d'); b.position.set(.135 * s, .075, .005); p.cabeca.add(b); } }
   }
   p.cabeca.traverse(m => { if (m.isMesh) m.castShadow = m.geometry.type === 'SphereGeometry'; });
@@ -60,6 +66,8 @@ export const acoes = {
   nega(p, t, w) { p.alcance('D', w([.24 + S(t * 13) * .09, 1.58, .36]), [1, -.8, 0]); p.maoD.rotation.x = PI * .02; p.maoD.dedos.forEach((f, i) => f.rotation.x = i === 1 ? 0 : -2.2); p.alcance('E', w([-.2, 1.0, .12]), [-1, .1, -.3]); p.cabeca.rotation.y = S(t * 11) * .22; },
   ombros(p, t, w) { const k = ease(t * 4); for (const [n, s] of [['E', -1], ['D', 1]]) { p.alcance(n, w([.42 * s, lerp(1.0, 1.24, k), .22]), [s * .4, -1, 0]); p['mao' + n].rotation.x = -.8; p['mao' + n].rotation.z = .9 * s; } p.cabeca.rotation.z = .16 * k; },
   espreita(p, t, w) { for (const [n, s] of [['E', -1], ['D', 1]]) { p.alcance(n, w([.16 * s, 1.2 + S(t * 10 + s) * .04, .32]), [s, -.8, 0]); p.punho(n, .3); } p.andar2 = 1; p.tronco.rotation.x = .2; p.coxaE.rotation.x = -.45 + S(t * 5) * .3; p.coxaD.rotation.x = -.45 - S(t * 5) * .3; p.joelhoE.rotation.x = .85; p.joelhoD.rotation.x = .85; p.quadril.position.y = .84; p.cabeca.rotation.y = S(t * 3.2) * .3; },
+  agachado(p, t, w) { p.quadril.position.y = .42 + S(t * 3) * .012; for (const n of ['E', 'D']) { p['coxa' + n].rotation.set(-2.0, 0, n === 'E' ? -.3 : .3); p['joelho' + n].rotation.x = 2.25; } p.tronco.rotation.x = .35; p.cabeca.rotation.x = -.35; p.alcance('E', w([-.3, .5, .42]), [-1, .2, 0]); p.alcance('D', w([.3, .5, .42]), [1, .2, 0]); },
+  acena(p, t, w) { p.alcance('D', w([.42 + S(t * 11) * .1, 1.75, .12]), [1, -.5, 0]); p.maoD.rotation.x = PI; p.alcance('E', w([-.24, 1.0, .1]), [-1, -.2, -.3]); },
   bate_palma(p, t, w) { const k = Math.abs(S(t * 10)) * .13; for (const [n, s] of [['E', -1], ['D', 1]]) p.alcance(n, w([(.035 + k) * s, 1.32, .35]), [s, -.7, 0]); },
 };
 export function zera(p) { p.andar(0, 0); p.quadril.position.set(0, .93, 0); p.tronco.rotation.set(0, 0, 0); p.cabeca.rotation.set(0, 0, 0); for (const n of ['E', 'D']) { p['mao' + n].rotation.set(0, 0, 0); p['coxa' + n].rotation.set(0, 0, 0); p['joelho' + n].rotation.set(.04, 0, 0); p.punho(n, .17); } }

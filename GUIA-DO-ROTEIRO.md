@@ -8,7 +8,7 @@ Cada episódio é uma pasta em `episodios/` com `index.html` (copie o de `taca-e
 - `gente`: `quem`, `x`, `z`, `vira`, `faz`, `cara`, `muda` (troca ação ou cara) e `mov` (anda até outro ponto).
 - `objetos`: `tipo`, `x`, `y`, `z`, `esc`, `vira`, `com` (na mão de alguém) e `mov`.
 - `textos`: `etiqueta`, `balao` (`de` = quem fala), `estouro`, `numero`. Use `|` para quebrar linha.
-- Sons: porta, toc, boing, passos, torcida, batida.
+- Sons: porta, toc, boing, passos, torcida, batida, chuva, disco.
 
 Nomes disponíveis: lugares e objetos em `motor/cenario.js`; personagens, ações e caras em `motor/elenco.js`. Nome errado para a gravação com aviso.
 

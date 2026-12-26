@@ -28,7 +28,7 @@ function monta(p) {
   return m;
 }
 const LENTE = { geral: [4.9, 1.2], medio: [3.5, 1.35], perto: [2.25, 1.62], rosto: [1.65, 1.68], amplo: [7.2, 1.5] };
-const LARG = { taca: .24, vitrine: .56, cofre: .68, barraca: 1.15, porta_banco: .75, tv: .6, pedestal: .3, mesa: .8, bola: .14, cama: 1.2, cachorro: .42, arbusto: 1.1, pacote: .2, grade: 1.1, barra: .3, papel: .45, caldeirao: .45 };
+const LARG = { taca: .24, vitrine: .56, cofre: .68, barraca: 1.15, porta_banco: .75, tv: .6, pedestal: .3, mesa: .8, bola: .14, cama: 1.2, cachorro: .42, arbusto: 1.1, pacote: .2, grade: 1.1, barra: .3, papel: .45, caldeirao: .45, nave: 1.45, caminhao: 1.45 };
 // enquadramento automático: afasta a câmera até caber quem importa ("fora": true deixa de fora da conta)
 function enquadra(p, m, d) { const k = p.camera ?? {}; if (!['geral', 'medio'].includes(k.plano) || k.livre) return null; let a = 9, b = -9, z = -9; const poe = (v, l) => { a = Math.min(a, v.x - l * v.esc); b = Math.max(b, v.x + l * v.esc); z = Math.max(z, v.z); }; for (const { o } of Object.values(m.gente)) if (!o.fora) poe(movido(o, d), .36); for (const { o } of m.coisa) if (!o.fora && !o.com) { const v = movido(o, d); if (v.esc > .1) { const l = LARG[o.tipo] ?? .3; poe(v, l); if (o.tipo === 'cofre') a = Math.min(a, v.x - 1.0 * v.esc); } } return a > b ? null : { x: (a + b) / 2, D: ((b - a) / 2 + .1) / (Math.tan((k.fov ?? 36) * Math.PI / 360) * W / H) + z * .8 }; }
 const cam = new T.PerspectiveCamera(36, W / H, .05, 90), V = new T.Vector3();
