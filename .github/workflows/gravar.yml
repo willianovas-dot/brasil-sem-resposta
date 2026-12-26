@@ -20,6 +20,7 @@ env:
   FORMATO: ${{ inputs.formato }}
 jobs:
   voz:
+    timeout-minutes: 60
     runs-on: ubuntu-latest
     outputs:
       partes: ${{ steps.lista.outputs.partes }}
@@ -61,6 +62,7 @@ jobs:
           retention-days: 3
   desenho:
     needs: voz
+    timeout-minutes: 30
     runs-on: ubuntu-latest
     strategy:
       matrix:
@@ -76,11 +78,14 @@ jobs:
           pip install -q playwright==1.63.0
           playwright install --with-deps --only-shell chromium > /dev/null
           command -v ffmpeg || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg > /dev/null; }
-      - run: python estudio/filma.py "episodios/$EP" ${{ matrix.parte }} ${{ strategy.job-total }}
+      - name: Gravar (se travar, tenta de novo sozinho)
+        run: |
+          for n in 1 2 3; do timeout -k 10 420 python estudio/filma.py "episodios/$EP" ${{ matrix.parte }} ${{ strategy.job-total }} && exit 0; echo "tentativa $n travou ou falhou"; done; exit 1
       - uses: actions/upload-artifact@v4
         with: { name: "parte-${{ matrix.parte }}", path: partes, retention-days: 3 }
   juntar:
     needs: desenho
+    timeout-minutes: 15
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
