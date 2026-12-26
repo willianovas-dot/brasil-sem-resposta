@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-26T19:56-03:00",
+ "quando": "2026-12-26T20:13-03:00",
  "completo": false,
  "videos": [
   {
@@ -7,7 +7,7 @@
    "titulo": "Roubaram a taça da Copa e nem quebraram o vidro",
    "tipo": "curto",
    "quando": "2026-12-26T15:50:00-03:00",
-   "visualizacoes": 580,
+   "visualizacoes": 604,
    "curtidas": 20,
    "comentarios": 1
   },
@@ -16,9 +16,18 @@
    "titulo": "O ET de Varginha: 3 testemunhas e 600 páginas",
    "tipo": "curto",
    "quando": "2026-12-26T18:00:00-03:00",
-   "visualizacoes": 30,
+   "visualizacoes": 33,
    "curtidas": 1,
    "comentarios": 1
+  },
+  {
+   "id": "2tK8jMDUPDc",
+   "titulo": "Como roubar a taça da Copa em 6 etapas (história real)",
+   "tipo": "longo",
+   "quando": "2026-12-26T20:00:00-03:00",
+   "visualizacoes": 0,
+   "curtidas": 0,
+   "comentarios": 0
   }
  ],
  "historico": [
@@ -26,14 +35,19 @@
    "dia": "2026-12-26",
    "videos": {
     "erGAFx1PAFM": [
-     580,
+     604,
      20,
      1
     ],
     "DU-ZswoHJdA": [
-     30,
+     33,
      1,
      1
+    ],
+    "2tK8jMDUPDc": [
+     0,
+     0,
+     0
     ]
    }
   }
