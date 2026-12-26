@@ -5,14 +5,16 @@
   "busca": "et de varginha",
   "resumo": "Três jovens e uma criatura em Minas, em 1996",
   "data": "01-20",
-  "youtube": 100
+  "youtube": 100,
+  "categoria": "ovni"
  },
  {
   "nome": "Operação Prato",
   "artigo": "Operação Prato",
   "busca": "operação prato",
   "resumo": "Militares investigam luzes no céu do Pará, em 1977",
-  "youtube": 70
+  "youtube": 70,
+  "categoria": "ovni"
  },
  {
   "nome": "Loira do Banheiro",
@@ -20,7 +22,8 @@
   "busca": "loira do banheiro",
   "resumo": "A lenda que assustou todas as escolas do Brasil",
   "cuidado": "É lenda: deixar isso bem claro",
-  "youtube": 300
+  "youtube": 300,
+  "categoria": "lenda"
  },
  {
   "nome": "Serra Pelada",
@@ -28,7 +31,8 @@
   "busca": "serra pelada",
   "resumo": "O formigueiro humano atrás de ouro, no Pará",
   "cuidado": "Houve mortes de garimpeiros: sem piada com elas",
-  "youtube": 120
+  "youtube": 120,
+  "categoria": "lugar misterioso"
  },
  {
   "nome": "Césio 137",
@@ -37,7 +41,8 @@
   "resumo": "O pó azul que brilhava em Goiânia, em 1987",
   "data": "09-13",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "youtube": 70
+  "youtube": 70,
+  "categoria": "tragédia"
  },
  {
   "nome": "O padre dos balões",
@@ -46,7 +51,8 @@
   "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
   "data": "04-20",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "youtube": 45
+  "youtube": 45,
+  "categoria": "tragédia"
  },
  {
   "nome": "Chupacabra",
@@ -54,7 +60,8 @@
   "busca": "chupacabra",
   "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
   "cuidado": "É lenda: deixar isso bem claro",
-  "youtube": 40
+  "youtube": 40,
+  "categoria": "lenda"
  },
  {
   "nome": "Edifício Joelma",
@@ -63,14 +70,16 @@
   "resumo": "O incêndio de 1974 e as histórias que ficaram",
   "data": "02-01",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "youtube": 30
+  "youtube": 30,
+  "categoria": "tragédia"
  },
  {
   "nome": "Fordlândia",
   "artigo": "Fordlândia",
   "busca": "fordlândia",
   "resumo": "A cidade que o dono da Ford criou na Amazônia",
-  "youtube": 13
+  "youtube": 13,
+  "categoria": "lugar misterioso"
  },
  {
   "nome": "Máscaras de Chumbo",
@@ -79,7 +88,8 @@
   "resumo": "Dois homens achados num morro em Niterói, em 1966",
   "data": "08-20",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "youtube": 8
+  "youtube": 8,
+  "categoria": "ovni"
  },
  {
   "nome": "Noite dos Discos Voadores",
@@ -87,14 +97,16 @@
   "busca": "noite dos discos voadores",
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "data": "05-19",
-  "youtube": 6
+  "youtube": 6,
+  "categoria": "ovni"
  },
  {
   "nome": "Coronel Fawcett",
   "artigo": "Percy Fawcett",
   "busca": "percy fawcett",
   "resumo": "O explorador que sumiu procurando uma cidade perdida",
-  "youtube": 1
+  "youtube": 1,
+  "categoria": "lugar misterioso"
  },
  {
   "nome": "O avião da Varig que sumiu",
@@ -102,7 +114,8 @@
   "busca": "voo varig 967",
   "resumo": "Um cargueiro cheio de quadros sumiu no Pacífico, em 1979",
   "data": "01-30",
-  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
+  "categoria": "tragédia"
  },
  {
   "nome": "Voo Varig 254",
@@ -110,7 +123,8 @@
   "busca": "voo varig 254",
   "resumo": "O avião que voou para o lado errado, em 1989",
   "data": "09-03",
-  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
+  "categoria": "tragédia"
  },
  {
   "nome": "Bateau Mouche",
@@ -118,20 +132,23 @@
   "busca": "bateau mouche",
   "resumo": "O barco que afundou na noite de Ano-Novo, em 1988",
   "data": "12-31",
-  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva"
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
+  "categoria": "tragédia"
  },
  {
   "nome": "Ilha das Cobras",
   "artigo": "Ilha da Queimada Grande",
   "busca": "ilha da queimada grande",
-  "resumo": "A ilha de São Paulo onde ninguém pode morar"
+  "resumo": "A ilha de São Paulo onde ninguém pode morar",
+  "categoria": "lugar misterioso"
  },
  {
   "nome": "O disco voador da Ilha da Trindade",
   "artigo": "Caso da Ilha da Trindade",
   "busca": "ovni ilha da trindade",
   "resumo": "A foto tirada de um navio da Marinha, em 1958",
-  "data": "01-16"
+  "data": "01-16",
+  "categoria": "ovni"
  },
  {
   "nome": "Caso Villas Boas",
@@ -139,7 +156,8 @@
   "busca": "caso villas boas",
   "resumo": "O agricultor que disse ter entrado numa nave, em 1957",
   "data": "10-16",
-  "cuidado": "Só a parte da nave, sem detalhe sexual"
+  "cuidado": "Só a parte da nave, sem detalhe sexual",
+  "categoria": "ovni"
  },
  {
   "nome": "O Titanic brasileiro",
@@ -147,39 +165,45 @@
   "busca": "navio príncipe de astúrias",
   "resumo": "O navio de luxo que afundou em Ilhabela, em 1916",
   "data": "03-05",
-  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
+  "categoria": "tragédia"
  },
  {
   "nome": "Mapinguari",
   "artigo": "Mapinguari",
   "busca": "mapinguari",
   "resumo": "O monstro da Amazônia que cientista foi procurar",
-  "cuidado": "É lenda: deixar isso bem claro"
+  "cuidado": "É lenda: deixar isso bem claro",
+  "categoria": "lenda"
  },
  {
   "nome": "Manuscrito 512",
   "artigo": "Manuscrito 512",
   "busca": "manuscrito 512",
-  "resumo": "O papel que fala de uma cidade perdida na Bahia"
+  "resumo": "O papel que fala de uma cidade perdida na Bahia",
+  "categoria": "lugar misterioso"
  },
  {
   "nome": "Pedra da Gávea",
   "artigo": "Pedra da Gávea",
   "busca": "pedra da gávea mistério",
-  "resumo": "O rosto e as letras na pedra do Rio de Janeiro"
+  "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
+  "categoria": "lugar misterioso"
  },
  {
   "nome": "Pedra do Ingá",
   "artigo": "Pedra do Ingá",
   "busca": "pedra do ingá",
-  "resumo": "Os desenhos que ninguém consegue ler, na Paraíba"
+  "resumo": "Os desenhos que ninguém consegue ler, na Paraíba",
+  "categoria": "lugar misterioso"
  },
  {
   "nome": "Ratanabá",
   "artigo": "Ratanabá",
   "busca": "ratanabá",
   "resumo": "A cidade secreta da Amazônia que a internet inventou",
-  "cuidado": "É boato: explicar por que é falso"
+  "cuidado": "É boato: explicar por que é falso",
+  "categoria": "lenda"
  },
  {
   "nome": "O roubo do Banco Central",
@@ -187,12 +211,23 @@
   "busca": "roubo banco central fortaleza",
   "resumo": "O túnel de 80 metros e os milhões que sumiram, em 2005",
   "data": "08-06",
-  "cuidado": "Não citar nem acusar pessoa viva"
+  "cuidado": "Não citar nem acusar pessoa viva",
+  "categoria": "crime"
  },
  {
   "nome": "A preguiça gigante",
   "artigo": "Eremotherium",
   "busca": "preguiça gigante brasil",
-  "resumo": "O bicho de 6 metros que andava pelo Brasil"
+  "resumo": "O bicho de 6 metros que andava pelo Brasil",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Roubo da taça da Copa",
+  "artigo": "Roubo da taça Jules Rimet em 1983",
+  "busca": "jules rimet",
+  "resumo": "A taça que sumiu do Rio, em 1983",
+  "data": "12-19",
+  "youtube": 4,
+  "categoria": "crime"
  }
 ]

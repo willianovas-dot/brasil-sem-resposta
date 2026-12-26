@@ -71,6 +71,7 @@ if __name__ == "__main__":
     fila = json.loads(Path("docs/temas.json").read_text(encoding="utf-8"))
     banco = json.loads(Path("estudio/banco-de-temas.json").read_text(encoding="utf-8"))
     alta = em_alta()
+    pesos = json.loads(Path("docs/pesos.json").read_text(encoding="utf-8")) if Path("docs/pesos.json").exists() else {}
     radar = []
     for t in banco:
         l, s = leituras(t["artigo"], t["busca"]), sugestoes(t["busca"])
@@ -79,6 +80,10 @@ if __name__ == "__main__":
         # "youtube": procura no YouTube lida no Google Trends (ET de Varginha = 100). Sem leitura, valor neutro.
         nota += min(10, len(s)) + min(35, 14 * math.log10(max(t.get("youtube", 5), 1)))
         motivos = [f"{l[0]:,} leituras no mês".replace(",", ".")] if l else []
+        p = pesos.get(t["categoria"], 0)  # o que o canal aprendeu com os próprios números
+        nota += p
+        if p >= 3:
+            motivos.append("assunto que rende no canal")
         if t.get("youtube", 0) >= 40:
             motivos.append("muito buscado no YouTube")
         if l and l[1] >= 20:
