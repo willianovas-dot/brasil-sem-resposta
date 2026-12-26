@@ -1,13 +1,16 @@
 """Grava a narração de um episódio e calcula o tempo de cada palavra.
 Uso: python estudio/voz.py episodios/NOME   (cria voz.wav e tempos.json)
 Vozes: faber, cadu, jeff (Piper, treinadas com brasileiros, dados CC0) ou pm_alex (Kokoro)."""
+import difflib
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 import numpy as np
 import soundfile as sf
+from scipy.signal import lfilter, resample_poly
 
 ep = Path(sys.argv[1])
 arq = ep / "roteiro.json"
@@ -20,14 +23,53 @@ if voz.startswith("pm_"):
 else:
     from piper_tts import PiperVoice, SynthesisConfig
     motor = PiperVoice.load(f"modelos/vits-piper-pt_BR-{voz}-medium/pt_BR-{voz}-medium.onnx")
-    SR, cfg = motor.config.sample_rate, SynthesisConfig(length_scale=1 / vel)
-    diz = lambda s: np.concatenate([c.audio_float_array for c in motor.synthesize(s, cfg)])
+    SR = motor.config.sample_rate
+
+# tom: (duração, variação da voz, variação do ritmo, altura em %)
+TONS = {"normal": (1.04, .75, .85, 0), "animado": (.98, .9, .95, 4), "ironico": (1.1, .85, .95, 1), "suspense": (1.18, .6, .8, -4), "serio": (1.12, .6, .8, -2), "surpresa": (1.02, .95, .95, 5)}
+OUVIDO = Path("modelos/sherpa-onnx-whisper-small")
+ouvinte = None
+if not voz.startswith("pm_") and OUVIDO.exists():  # um programa que transcreve escolhe a gravação mais clara
+    import sherpa_onnx as so
+    ouvinte = so.OfflineRecognizer.from_whisper(encoder=f"{OUVIDO}/small-encoder.int8.onnx", decoder=f"{OUVIDO}/small-decoder.int8.onnx", tokens=f"{OUVIDO}/small-tokens.txt", language="pt", num_threads=2)
+notas = []
 
 
-def grava(frase):
+def clareza(som, frase):
+    limpa = lambda s: re.sub(r"[^a-z0-9 ]", "", unicodedata.normalize("NFD", s.lower()))
+    st = ouvinte.create_stream()
+    st.accept_waveform(SR, np.concatenate([np.zeros(SR // 4, "float32"), som, np.zeros(SR // 2, "float32")]))
+    ouvinte.decode_stream(st)
+    return difflib.SequenceMatcher(None, limpa(frase), limpa(st.result.text), autojunk=False).ratio()
+
+
+def brilho(x, f=3000, ganho=4.5, q=.9):  # realça as consoantes
+    A, w = 10 ** (ganho / 40), 2 * np.pi * f / SR
+    al = np.sin(w) / (2 * q)
+    b, a = np.array([1 + al * A, -2 * np.cos(w), 1 - al * A]), np.array([1 + al / A, -2 * np.cos(w), 1 - al / A])
+    return lfilter(b / a[0], a / a[0], x).astype("float32")
+
+
+def grava(frase, tom):
+    fala = frase
     for nome, som in pronuncia.items():
-        frase = re.sub(rf"\b{re.escape(nome)}\b", lambda _: som, frase)
-    som = diz(frase)
+        fala = re.sub(rf"\b{re.escape(nome)}\b", lambda _: som, fala)
+    if voz.startswith("pm_"):
+        som = diz(fala)
+    else:
+        dur, ns, nw, alt = TONS[tom]
+        k, melhor = 1 + alt / 100, None
+        for _ in range(8 if ouvinte else 1):
+            som = np.concatenate([c.audio_float_array for c in motor.synthesize(fala, SynthesisConfig(length_scale=dur * k / vel, noise_scale=ns, noise_w_scale=nw))])
+            som = resample_poly(som, 100, 100 + alt).astype("float32") if alt else som
+            n = clareza(som, frase) if ouvinte else 1
+            if melhor is None or n > melhor[0]:
+                melhor = (n, som)
+            if n > .985:
+                break
+        notas.append((round(melhor[0], 2), frase))
+        som = brilho(melhor[1])
+        som = som * min(.09 / np.sqrt(np.mean(som[np.abs(som) > .01] ** 2)), .95 / np.abs(som).max())
     cheio = np.where(np.abs(som) > 0.012)[0]
     return som[max(0, cheio[0] - SR // 50):cheio[-1] + SR // 20]
 
@@ -36,9 +78,13 @@ partes, tempos, t = [], [], 0.0
 for f in dados["falas"]:
     ini, lista = t, []
     frases = re.split(r"(?<=[.!?])\s+", f["texto"])  # frase por frase: a legenda não se perde da voz
+    tons = f.get("tom", "normal")
+    tons = [tons] * len(frases) if isinstance(tons, str) else tons
+    if len(tons) != len(frases):
+        raise SystemExit(f"fala {f['id']}: {len(frases)} frases e {len(tons)} tons")
     for i, frase in enumerate(frases):
-        som = grava(frase)
-        pausa = np.zeros(int((0.28 if i < len(frases) - 1 else f.get("pausa", 0.25)) * SR), "float32")
+        som = grava(frase, tons[i])
+        pausa = np.zeros(int((f.get("respira", 0.28) if i < len(frases) - 1 else f.get("pausa", 0.25)) * SR), "float32")
         palavras = frase.split()
         pesos = [len(re.sub(r"\W", "", p)) * (2.2 if p[0].isdigit() else 1) + 1.6 + (1.8 if p[-1] in ":,.!?" else 0) for p in palavras]
         a, dur = t, len(som) / SR
@@ -52,3 +98,5 @@ for f in dados["falas"]:
 sf.write(ep / "voz.wav", np.concatenate(partes), SR)
 (ep / "tempos.json").write_text(json.dumps(tempos, ensure_ascii=False), encoding="utf-8")
 print(f"Narração ({voz}): {t:.1f} s")
+for n, frase in sorted(notas)[:5]:
+    print(f"  clareza {n:.2f}  {frase}")

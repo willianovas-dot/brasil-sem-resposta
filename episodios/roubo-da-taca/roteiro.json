@@ -1,6 +1,6 @@
 {
  "titulo": "O roubo da taça da Copa",
- "voz": "cadu",
+ "voz": "faber",
  "velocidade": 1.0,
  "pronuncia": {
   "1983": "mil novecentos e oitenta e três",
@@ -44,9 +44,43 @@
  "falas": [
   {
    "id": "f01",
-   "texto": "Em 1983, roubaram a taça da Copa do Mundo. Aqui no Brasil.",
-   "pausa": 0.3,
+   "texto": "Em 1983, roubaram a taça da Copa do Mundo. Aqui no Brasil. E o ladrão nem precisou quebrar o vidro.",
+   "pausa": 0.35,
    "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "mira": [
+       0.0,
+       1.75,
+       -1.3
+      ],
+      "dist": 3.0,
+      "zoom": 0.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vitrine",
+       "x": 0,
+       "y": 1.2,
+       "z": -1.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1983",
+       "em": 0.1,
+       "tam": 130
+      }
+     ],
+     "foco": [
+      0,
+      1.7,
+      -1.4
+     ]
+    },
     {
      "lugar": "sala_noite",
      "camera": {
@@ -56,7 +90,8 @@
        1.3,
        0
       ],
-      "dist": 4.6
+      "dist": 4.3,
+      "zoom": 0.14
      },
      "gente": [
       {
@@ -89,15 +124,9 @@
        "texto": "O ROUBO DA TAÇA",
        "em": 0.05,
        "tam": 96
-      },
-      {
-       "tipo": "etiqueta",
-       "texto": "1983",
-       "em": 0.35,
-       "tam": 96,
-       "cor": "branco"
       }
      ],
+     "em": "roubaram",
      "foco": [
       -0.1,
       1.3,
@@ -105,7 +134,7 @@
      ],
      "sons": [
       {
-       "em": 0.05,
+       "em": "roubaram",
        "som": "batida"
       }
      ]
@@ -138,12 +167,51 @@
        "som": "torcida"
       }
      ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "FOI FÁCIL!",
+       "de": "ladrao",
+       "em": "quebrar"
+      }
+     ],
+     "em": "E",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
     }
-   ]
+   ],
+   "tom": [
+    "suspense",
+    "surpresa",
+    "ironico"
+   ],
+   "respira": 0.35
   },
   {
    "id": "f02",
-   "texto": "E dava para evitar. A história é esta.",
+   "texto": "Dava para evitar. Eu te explico.",
    "pausa": 0.35,
    "planos": [
     {
@@ -164,7 +232,7 @@
        "cara": "serio",
        "muda": [
         {
-         "em": "história",
+         "em": "Eu",
          "faz": "fala",
          "cara": "feliz"
         }
@@ -175,16 +243,20 @@
      "textos": [
       {
        "tipo": "balao",
-       "texto": "EU TE EXPLICO!",
+       "texto": "SENTA AÍ!",
        "de": "narrador",
-       "em": "história"
+       "em": "explico"
       }
      ],
      "fundo": {
-      "cor": "#8a78c9",
-      "cor2": "#9c8bd6"
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
      }
     }
+   ],
+   "tom": [
+    "serio",
+    "animado"
    ]
   },
   {
@@ -322,7 +394,8 @@
      ],
      "em": "ficava"
     }
-   ]
+   ],
+   "tom": "normal"
   },
   {
    "id": "f04",
@@ -418,6 +491,10 @@
      ],
      "em": "E"
     }
+   ],
+   "tom": [
+    "animado",
+    "normal"
    ]
   },
   {
@@ -561,7 +638,8 @@
       }
      ]
     }
-   ]
+   ],
+   "tom": "normal"
   },
   {
    "id": "f06",
@@ -643,6 +721,10 @@
       }
      ]
     }
+   ],
+   "tom": [
+    "ironico",
+    "normal"
    ]
   },
   {
@@ -777,6 +859,11 @@
      ],
      "em": "O"
     }
+   ],
+   "tom": [
+    "animado",
+    "normal",
+    "ironico"
    ]
   },
   {
@@ -844,6 +931,10 @@
       "cor2": "#6cc7b8"
      }
     }
+   ],
+   "tom": [
+    "surpresa",
+    "animado"
    ]
   },
   {
@@ -904,7 +995,8 @@
       }
      ]
     }
-   ]
+   ],
+   "tom": "normal"
   },
   {
    "id": "f10",
@@ -1080,7 +1172,13 @@
      ],
      "em": "E"
     }
-   ]
+   ],
+   "tom": [
+    "surpresa",
+    "serio",
+    "ironico"
+   ],
+   "respira": 0.4
   },
   {
    "id": "f11",
@@ -1196,7 +1294,12 @@
       -1.4
      ]
     }
-   ]
+   ],
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "musica": "suspense"
   },
   {
    "id": "f12",
@@ -1343,7 +1446,9 @@
       }
      ]
     }
-   ]
+   ],
+   "tom": "suspense",
+   "musica": "suspense"
   },
   {
    "id": "f13",
@@ -1453,7 +1558,12 @@
      ],
      "em": "Mas"
     }
-   ]
+   ],
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "musica": "suspense"
   },
   {
    "id": "f14",
@@ -1514,7 +1624,13 @@
       }
      ]
     }
-   ]
+   ],
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "respira": 0.7,
+   "musica": "nenhuma"
   },
   {
    "id": "f15",
@@ -1587,7 +1703,8 @@
      ],
      "em": "ou"
     }
-   ]
+   ],
+   "tom": "animado"
   }
  ]
 }

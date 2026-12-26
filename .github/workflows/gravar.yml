@@ -37,7 +37,7 @@ jobs:
       - id: qual
         run: echo "voz=$(python -c "import json,os;d='episodios/'+os.environ['EP'];f=d+'/roteiro.json';print(json.load(open(f if os.path.exists(f) else d+'/falas.json'))['voz'])" | grep -xE 'cadu|faber|jeff|pm_alex')" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v4
-        with: { path: modelos, key: "voz-${{ steps.qual.outputs.voz }}" }
+        with: { path: modelos, key: "voz2-${{ steps.qual.outputs.voz }}" }
       - name: Baixar a voz
         env:
           VOZ: ${{ steps.qual.outputs.voz }}
@@ -47,6 +47,7 @@ jobs:
             for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s $f ] || curl -fsSL -o $f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
           else
             n=vits-piper-pt_BR-$VOZ-medium; [ -d $n ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$n.tar.bz2 | tar xj
+            w=sherpa-onnx-whisper-small; [ -d $w ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$w.tar.bz2 | tar xj --exclude='*coder.onnx'
           fi
       - run: python estudio/voz.py "episodios/$EP"
       - run: |

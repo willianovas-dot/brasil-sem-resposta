@@ -13,3 +13,9 @@ Cada episódio é uma pasta em `episodios/` com `index.html` (copie o de `taca-e
 Nomes disponíveis: lugares e objetos em `motor/cenario.js`; personagens, ações e caras em `motor/elenco.js`. Nome errado para a gravação com aviso.
 
 Regras: personagens inventados, sem rosto de pessoa real; taça com desenho próprio; nenhuma marca, logotipo, música ou imagem de terceiros; fatos com fonte.
+
+## Voz e música
+- `tom` na fala: um nome, ou uma lista com um tom por frase: normal, animado, ironico, suspense, serio, surpresa.
+- `respira`: pausa entre as frases da fala. `pausa`: silêncio no fim da fala.
+- `musica` na fala: normal, suspense ou nenhuma.
+- Cada frase é gravada até 8 vezes e fica a mais clara. As 5 piores notas aparecem no fim da gravação.
