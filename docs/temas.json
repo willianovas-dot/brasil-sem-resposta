@@ -21,6 +21,15 @@
   "nota": 58
  },
  {
+  "nome": "Mapinguari",
+  "resumo": "O monstro da Amazônia que cientista foi procurar",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "É lenda: deixar isso bem claro",
+  "nota": 47,
+  "escolhido": 2
+ },
+ {
   "nome": "Ilha das Cobras",
   "resumo": "A ilha de São Paulo onde ninguém pode morar",
   "curto": "na fila",
@@ -74,14 +83,6 @@
   "curto": "na fila",
   "longo": "na fila",
   "nota": 48
- },
- {
-  "nome": "Mapinguari",
-  "resumo": "O monstro da Amazônia que cientista foi procurar",
-  "curto": "na fila",
-  "longo": "na fila",
-  "cuidado": "É lenda: deixar isso bem claro",
-  "nota": 47
  },
  {
   "nome": "Coronel Fawcett",
