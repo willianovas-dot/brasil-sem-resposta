@@ -21,6 +21,14 @@
   "nota": 58
  },
  {
+  "nome": "Ilha das Cobras",
+  "resumo": "A ilha de São Paulo onde ninguém pode morar",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 46,
+  "escolhido": 1
+ },
+ {
   "nome": "Césio 137",
   "resumo": "O pó azul que brilhava em Goiânia, em 1987",
   "curto": "na fila",
@@ -74,13 +82,6 @@
   "longo": "na fila",
   "cuidado": "É lenda: deixar isso bem claro",
   "nota": 47
- },
- {
-  "nome": "Ilha das Cobras",
-  "resumo": "A ilha de São Paulo onde ninguém pode morar",
-  "curto": "na fila",
-  "longo": "na fila",
-  "nota": 46
  },
  {
   "nome": "Coronel Fawcett",
