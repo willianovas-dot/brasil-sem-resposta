@@ -1,0 +1,9 @@
+{"voz": "pm_alex", "velocidade": 1.08, "falas": [
+  {"id": "s1", "texto": "Como sumir na Amazônia", "pausa": 0.02},
+  {"id": "s2", "texto": "em quatro etapas.", "pausa": 0.25},
+  {"id": "s3", "texto": "Um: procure uma cidade que ninguém nunca viu.", "pausa": 0.18},
+  {"id": "s4", "texto": "Dois: leve só dois rapazes sem experiência.", "pausa": 0.18},
+  {"id": "s5", "texto": "Três: mande os ajudantes embora.", "pausa": 0.18},
+  {"id": "s6", "texto": "Quatro: avise a esposa que não tem como dar errado.", "pausa": 0.45},
+  {"id": "s7", "texto": "Ninguém nunca mais viu os três.", "pausa": 1.3}
+]}

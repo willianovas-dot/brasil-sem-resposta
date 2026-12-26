@@ -1,0 +1,11 @@
+modelos/
+partes/
+*.wav
+*.mp4
+tempos.json
+__pycache__/
+# nunca subir chaves
+credenciais/
+.env
+*client_secret*
+token.json
