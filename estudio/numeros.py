@@ -109,9 +109,11 @@ def main():
     from google.oauth2.credentials import Credentials
     from googleapiclient.discovery import build
     from googleapiclient.errors import HttpError
-    senha = os.environ.get("SENHA_DO_APP", "")
-    if senha and len(senha) < 12:
-        raise SystemExit("A SENHA_DO_APP precisa ter 12 letras ou mais.")
+    senha, curta = os.environ.get("SENHA_DO_APP", "").strip(), False
+    if 0 < len(senha) < 12:
+        if COFRE.exists():  # não abre o que já estava trancado
+            raise SystemExit("A SENHA_DO_APP precisa ter 12 letras ou mais.")
+        senha, curta = "", True
     info = json.loads(os.environ["YT_TOKEN"])
     cred = Credentials.from_authorized_user_info(info)
     cred.refresh(Request())
@@ -125,6 +127,8 @@ def main():
     yt2, hoje, videos = build("youtubeAnalytics", "v2", credentials=cred, cache_discovery=False) if pode else None, f"{agora:%Y-%m-%d}", []
     hist = [h for h in antigo.get("historico", []) if h["dia"] != hoje][-89:]
     aviso = "" if pode else "Falta a permissão nova na chave do YouTube."
+    if curta:
+        print("A SENHA_DO_APP precisa ter 12 letras ou mais. O login ainda não foi ligado.")
     for i, s in stats.items():
         v = lista[i] | {"id": i, "visualizacoes": int(s.get("viewCount", 0)), "curtidas": int(s.get("likeCount", 0)), "comentarios": int(s.get("commentCount", 0))}
         if hist and i in hist[-1]["videos"]:
