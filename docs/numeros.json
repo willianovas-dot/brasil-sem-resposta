@@ -1,0 +1,45 @@
+{
+ "quando": "2026-12-26T19:56-03:00",
+ "completo": false,
+ "videos": [
+  {
+   "id": "erGAFx1PAFM",
+   "titulo": "Roubaram a taça da Copa e nem quebraram o vidro",
+   "tipo": "curto",
+   "quando": "2026-12-26T15:50:00-03:00",
+   "visualizacoes": 580,
+   "curtidas": 20,
+   "comentarios": 1
+  },
+  {
+   "id": "DU-ZswoHJdA",
+   "titulo": "O ET de Varginha: 3 testemunhas e 600 páginas",
+   "tipo": "curto",
+   "quando": "2026-12-26T18:00:00-03:00",
+   "visualizacoes": 30,
+   "curtidas": 1,
+   "comentarios": 1
+  }
+ ],
+ "historico": [
+  {
+   "dia": "2026-12-26",
+   "videos": {
+    "erGAFx1PAFM": [
+     580,
+     20,
+     1
+    ],
+    "DU-ZswoHJdA": [
+     30,
+     1,
+     1
+    ]
+   }
+  }
+ ],
+ "licoes": [
+  "Shorts: ainda é cedo para concluir. Preciso de 4 vídeos com 2 dias no ar e tenho 0.",
+  "Vídeos longos: ainda é cedo para concluir. Preciso de 4 vídeos com 2 dias no ar e tenho 0."
+ ]
+}
