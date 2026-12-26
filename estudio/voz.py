@@ -88,6 +88,11 @@ def grava(frase, tom):
 partes, tempos, t = [], [], 0.0
 for f in dados["falas"]:
     ini, lista = t, []
+    if "silencio" in f:  # vinheta: só música
+        partes.append(np.zeros(int(f["silencio"] * SR), "float32"))
+        t += len(partes[-1]) / SR
+        tempos.append({"id": f["id"], "ini": round(ini, 3), "fim": round(t, 3), "pal": []})
+        continue
     frases = re.split(r"(?<=[.!?])\s+", f["texto"])  # frase por frase: a legenda não se perde da voz
     tons = f.get("tom", "normal")
     tons = [tons] * len(frases) if isinstance(tons, str) else tons

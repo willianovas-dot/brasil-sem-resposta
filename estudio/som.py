@@ -26,14 +26,23 @@ def passos():
     s = np.zeros(int(1.6*SR)); t = t_(.05)
     for i in range(12): a = int(i*.125*SR); s[a:a+len(t)] += np.sin(2*pi*(230+50*(i % 2))*t)*np.exp(-t*80)
     return s
+def jingle():  # assinatura do canal: sobe e termina numa nota sem resolver, como uma pergunta
+    s = np.zeros(int(3.8*SR))
+    def b(t, x, v): i = int(t*SR); x = x[:len(s)-i]; s[i:i+len(x)] += x*v
+    for i, n in enumerate((57, 60, 64, 69)): b(.08+i*.22, pizz(n, .5), .55)
+    b(.95, np.sin(2*pi*(900*t_(.3)-1100*t_(.3)**2))*np.exp(-t_(.3)*2), .16); b(1.25, boing(), .5); b(1.25, batida(), .6)
+    for i, n in enumerate((69, 67, 72)): b(1.55+i*.26, marimba(n)+marimba(n-12)*.7, .75); b(1.55+i*.26, bumbo(), .95); b(1.55+i*.26, batida(), .35)
+    b(2.45, marimba(74), .5); b(2.68, marimba(75), .65)
+    t = t_(1.3); b(2.45, sum(np.sin(2*pi*nota(n)*t) for n in (45, 57, 60, 66))*np.exp(-t*2.2)*(1-np.exp(-t*30)), .16)
+    return s
 def torcida():
     t = t_(1.9); x = r.normal(size=len(t)); F = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1/SR); F *= np.exp(-((f-650)/380)**2)+.5*np.exp(-((f-1500)/400)**2); x = np.fft.irfft(F, len(x)); return x/np.abs(x).max()*np.minimum(1, t*6)*np.exp(-np.maximum(0, t-.7)*2.4)*(1+.2*np.sin(2*pi*7*t))
-SONS = {'porta': (porta, .55), 'toc': (toc, .4), 'boing': (boing, .42), 'passos': (passos, .2), 'torcida': (torcida, .42), 'batida': (batida, .4)}
+SONS = {'jingle': (jingle, .55), 'porta': (porta, .55), 'toc': (toc, .4), 'boing': (boing, .42), 'passos': (passos, .2), 'torcida': (torcida, .42), 'batida': (batida, .4)}
 b = 60/126; ac = [(45, [57, 60, 64]), (50, [57, 62, 65]), (52, [56, 59, 64]), (45, [57, 60, 64]), (41, [57, 60, 65]), (50, [57, 62, 65]), (52, [56, 59, 62]), (45, [57, 60, 64])]
 mel = [[69, None, 72, 71, 69, None, 64, None, 65, None, 69, 68, 64, None, None, None], [72, None, 74, 72, 71, None, 69, None, 68, None, 71, None, 69, None, None, None], [None]*16, [69, 71, 72, None, 69, None, 65, None, 64, None, 68, 71, 69, None, None, None]]
 clima = lambda t: next((f.get('musica', 'normal') for f, x in zip(R['falas'], T) if t < x['fim']), 'normal')
 def grave(): t = t_(1.0); return (np.sin(2*pi*55*t)+.5*np.sin(2*pi*58.3*t))*np.sin(pi*t)**2
-fim = T[-1]['pal'][0][0]; k = 0
+fim = T[-1]['pal'][0][0] if T[-1]['pal'] else 0; k = 0
 while k*b/2 < fim-.05:
     t = k*b/2; c = ac[(k//8) % 8]; calmo = (k//64) % 4 == 2; cl = clima(t+.05)
     if cl != 'normal':
@@ -54,9 +63,9 @@ for f, x in zip(R['falas'], T):
         ini = quando(p['em'], x, 0)-.06 if j else x['ini']
         if ini > .1: poe(e, ini-.1, vento(), .4)
         for i, o in enumerate(p.get('textos', [])):
-            q = quando(o.get('em', .08), x, ini); poe(e, q, *( (batida(), .4) if o['tipo'] == 'estouro' else (plop(420+70*(i % 4)), .28)))
+            q = quando(o.get('em', .08), x, ini); poe(e, q, *( (batida(), .4) if o['tipo'] == 'estouro' else (plop(), 0) if o['tipo'] == 'vinheta' else (plop(420+70*(i % 4)), .28)))
         for o in p.get('sons', []): g, v = SONS[o['som']]; poe(e, quando(o['em'], x, ini), g(), v)
-v, s = sf.read(ep/'voz.wav'); v = np.interp(np.arange(N)/SR, np.arange(len(v))/s, v); v *= .82/np.abs(v).max()
+v, s = sf.read(ep/'voz.wav'); v = np.interp(np.arange(N)/SR, np.arange(len(v))/s, v); v *= .82/max(np.abs(v).max(), 1e-9)
 env = np.convolve(np.abs(v), np.ones(4800)/4800, 'same') if N < 5e6 else np.interp(np.arange(N), np.arange(0, N, 480), np.convolve(np.abs(v)[::480], np.ones(10)/10, 'same'))
-x = v+m/np.abs(m).max()*.17*(1-.45*np.clip(env/.08, 0, 1))+e*.75; x *= min(1, .95/np.abs(x).max())
+x = v+m/max(np.abs(m).max(), 1e-9)*.17*(1-.45*np.clip(env/.08, 0, 1))+e*.75; x *= min(1, .95/np.abs(x).max())
 sf.write(ep/'mix.wav', np.stack([x, x], 1), SR); print(f'Som pronto: {D:.1f} s')
