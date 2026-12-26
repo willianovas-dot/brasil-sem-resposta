@@ -174,6 +174,8 @@ jobs:
           [ -f "episodios/$EP/publicar.json" ] && [ "$GITHUB_REF_NAME" = main ] || exit 0
           lado=$([ "$FORMATO" = longo ] && echo "854:480" || echo "540:960")
           ffmpeg -y -loglevel error -i video.mp4 -vf "scale=$lado" -c:v libx264 -preset veryfast -crf 27 -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart "$EP-$RUN.mp4"
+          if [ -f "episodios/$EP/capa.jpg" ]; then ffmpeg -y -loglevel error -i "episodios/$EP/capa.jpg" -vf scale=640:-2 -q:v 4 /tmp/capa.jpg
+          else ffmpeg -y -loglevel error -ss 6 -i video.mp4 -frames:v 1 -vf "crop=iw:ih*0.62:0:ih*0.07,scale=480:-2" -q:v 4 /tmp/capa.jpg; fi
           gh release view previas > /dev/null 2>&1 || gh release create previas --title "Prévias para aprovar" --notes "Cópias pequenas para assistir no app antes de publicar."
           gh release upload previas "$EP-$RUN.mp4" --clobber
           seg=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video.mp4)
@@ -182,5 +184,6 @@ jobs:
             git fetch -q origin main; git reset -q --hard origin/main
             python3 estudio/app.py pronto "$EP" "$RUN" "$FORMATO" "$seg" "https://github.com/$GITHUB_REPOSITORY/releases/download/previas/$EP-$RUN.mp4"
             python3 estudio/seo.py "episodios/$EP"
+            mkdir -p docs/capas; cp /tmp/capa.jpg "docs/capas/$EP.jpg"
             git add docs; git diff --cached --quiet && exit 0
             git commit -qm "App: $EP esperando aprovação"; git push -q origin HEAD:main && exit 0; sleep 3; done; exit 1

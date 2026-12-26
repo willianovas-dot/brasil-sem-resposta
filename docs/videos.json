@@ -3,30 +3,35 @@
   "titulo": "Roubaram a taça da Copa e nem quebraram o vidro",
   "tipo": "curto",
   "quando": "2026-12-26T15:50:00-03:00",
-  "link": "https://youtube.com/shorts/erGAFx1PAFM"
+  "link": "https://youtube.com/shorts/erGAFx1PAFM",
+  "ep": "roubo-da-taca"
  },
  {
   "titulo": "O ET de Varginha: 3 testemunhas e 600 páginas",
   "tipo": "curto",
   "quando": "2026-12-26T18:00:00-03:00",
-  "link": "https://youtube.com/shorts/DU-ZswoHJdA"
+  "link": "https://youtube.com/shorts/DU-ZswoHJdA",
+  "ep": "et-de-varginha"
  },
  {
   "titulo": "Como roubar a taça da Copa em 6 etapas (história real)",
   "tipo": "longo",
   "quando": "2026-12-26T20:00:00-03:00",
-  "link": "https://youtu.be/2tK8jMDUPDc"
+  "link": "https://youtu.be/2tK8jMDUPDc",
+  "ep": "taca-da-copa"
  },
  {
   "titulo": "O caso do ET de Varginha: 7 pistas e nenhuma prova",
   "tipo": "longo",
   "quando": "2026-12-27T10:00:00-03:00",
-  "link": "https://youtu.be/ZCBRhgwxyFM"
+  "link": "https://youtu.be/ZCBRhgwxyFM",
+  "ep": "et-de-varginha-longo"
  },
  {
   "titulo": "Operação Prato: a missão militar que caçou luzes no céu do Pará",
   "tipo": "curto",
   "quando": "2026-12-27T07:00:00-03:00",
-  "link": "https://youtu.be/pUq3-KsNwQg"
+  "link": "https://youtu.be/pUq3-KsNwQg",
+  "ep": "operacao-prato"
  }
 ]

@@ -37,7 +37,7 @@ def guarda(d, senha, sal):
         COFRE.write_text(json.dumps({"sal": b64(sal), "iv": b64(iv), "voltas": VOLTAS, "dados": b64(AESGCM(chave(senha, sal)).encrypt(iv, json.dumps(d, ensure_ascii=False).encode(), None))}))
         ABERTO.unlink(missing_ok=True)
     else:  # sem senha, só o que já é público no próprio YouTube
-        publico = {"quando": d["quando"], "completo": False, "videos": [{k: v[k] for k in ("id", "titulo", "tipo", "quando", "visualizacoes", "curtidas", "comentarios", "ontem") if k in v} for v in d["videos"]],
+        publico = {"quando": d["quando"], "completo": False, "videos": [{k: v[k] for k in ("id", "ep", "titulo", "tipo", "quando", "visualizacoes", "curtidas", "comentarios", "ontem") if k in v} for v in d["videos"]],
                    "historico": [{"dia": h["dia"], "videos": {i: x[:3] for i, x in h["videos"].items()}} for h in d["historico"]], "licoes": d["licoes"]}
         ABERTO.write_text(json.dumps(publico, ensure_ascii=False, indent=1), encoding="utf-8")
 

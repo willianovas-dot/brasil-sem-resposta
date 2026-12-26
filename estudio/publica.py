@@ -104,5 +104,5 @@ print(f"Enviado para {nome} ({f'vai ao ar em {quando:%d/%m às %H:%M}' if quando
 if visivel in ("agendado", "public"):
     arq = Path("docs/videos.json")
     lista = json.loads(arq.read_text(encoding="utf-8"))
-    lista.append({"titulo": d["titulo"].replace(" #shorts", ""), "tipo": d.get("tipo", "curto"), "quando": (quando or datetime.now(ZoneInfo("America/Sao_Paulo"))).isoformat(timespec="seconds"), "link": f"https://youtu.be/{r['id']}"})
+    lista.append({"titulo": d["titulo"].replace(" #shorts", ""), "tipo": d.get("tipo", "curto"), "quando": (quando or datetime.now(ZoneInfo("America/Sao_Paulo"))).isoformat(timespec="seconds"), "link": f"https://youtu.be/{r['id']}", "ep": ep.name})
     arq.write_text(json.dumps(lista, ensure_ascii=False, indent=1), encoding="utf-8")
