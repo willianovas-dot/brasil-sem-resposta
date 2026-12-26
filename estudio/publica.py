@@ -1,0 +1,54 @@
+"""Envia um vídeo pronto ao YouTube. A chave vem do segredo YT_TOKEN e nunca é mostrada.
+Uso: python estudio/publica.py episodios/NOME video.mp4 public|unlisted|private"""
+import json, os, random, sys, time, unicodedata
+from pathlib import Path
+from google.auth.exceptions import RefreshError
+from google.auth.transport.requests import Request
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.errors import HttpError
+from googleapiclient.http import MediaFileUpload
+
+CANAL = "brasil sem resposta"
+ep, video, visivel = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
+d = json.loads((ep / "publicar.json").read_text(encoding="utf-8"))
+if len(d["titulo"]) > 100 or len(d["descricao"].encode()) > 5000 or any(c in d["titulo"] + d["descricao"] for c in "<>"):
+    raise SystemExit("Título ou descrição fora das regras do YouTube.")
+try:
+    info = json.loads(os.environ.get("YT_TOKEN", ""))
+except ValueError:
+    raise SystemExit("O segredo YT_TOKEN está vazio ou foi colado pela metade.")
+cred = Credentials.from_authorized_user_info(info)
+try:
+    cred.refresh(Request())
+except RefreshError:
+    raise SystemExit("O acesso ao YouTube venceu. Rode conectar_youtube.bat e troque o segredo YT_TOKEN.")
+yt = build("youtube", "v3", credentials=cred, cache_discovery=False)
+canal = yt.channels().list(part="snippet,contentDetails", mine=True).execute()["items"][0]
+nome = canal["snippet"]["title"]
+norma = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower()) if c.isalnum() or c == " ").strip()
+if norma(nome) != CANAL:
+    raise SystemExit(f"Canal errado: {nome}. Nada foi enviado.")
+try:
+    enviados = yt.playlistItems().list(part="snippet", playlistId=canal["contentDetails"]["relatedPlaylists"]["uploads"], maxResults=50).execute()["items"]
+except HttpError as e:
+    if e.resp.status != 404:  # 404: canal ainda sem vídeos
+        raise
+    enviados = []
+if any(v["snippet"]["title"] == d["titulo"] for v in enviados):
+    raise SystemExit("Já existe um vídeo com esse título no canal. Nada foi enviado.")
+corpo = {"snippet": {"title": d["titulo"], "description": d["descricao"], "tags": d["tags"], "categoryId": "27", "defaultLanguage": "pt-BR", "defaultAudioLanguage": "pt-BR"},
+         "status": {"privacyStatus": visivel, "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}}
+pedido = yt.videos().insert(part="snippet,status", body=corpo, media_body=MediaFileUpload(video, mimetype="video/mp4", chunksize=8 << 20, resumable=True))
+r, falhas = None, 0
+while r is None:
+    try:
+        _, r = pedido.next_chunk()
+    except (HttpError, OSError) as e:
+        if isinstance(e, HttpError) and e.resp.status < 500:
+            raise SystemExit(f"O YouTube recusou o envio: {e.reason}")
+        falhas += 1
+        if falhas > 6:
+            raise SystemExit("A conexão caiu. Veja no YouTube Studio se o vídeo entrou antes de tentar de novo.")
+        time.sleep(2 ** falhas + random.random())
+print(f"Enviado para {nome} ({r['status']['privacyStatus']}): https://youtube.com/shorts/{r['id']}")

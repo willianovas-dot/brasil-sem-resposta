@@ -15,6 +15,16 @@ from scipy.signal import lfilter, resample_poly
 ep = Path(sys.argv[1])
 arq = ep / "roteiro.json"
 dados = json.loads((arq if arq.exists() else ep / "falas.json").read_text(encoding="utf-8"))
+certa, marca = ep / "voz-aprovada.flac", ep / "tempos-aprovados.json"
+if certa.exists() and marca.exists():  # voz que o dono do canal já ouviu e aprovou: não grava outra
+    t = json.loads(marca.read_text(encoding="utf-8"))
+    if [" ".join(p[2] for p in x["pal"]) for x in t] != [" ".join(f["texto"].split()) for f in dados["falas"]]:
+        raise SystemExit("O texto mudou depois da aprovação da voz. Apague voz-aprovada.flac e tempos-aprovados.json.")
+    som, sr = sf.read(certa)
+    sf.write(ep / "voz.wav", som, sr)
+    (ep / "tempos.json").write_text(json.dumps(t, ensure_ascii=False), encoding="utf-8")
+    print("Usando a voz aprovada")
+    raise SystemExit(0)
 pronuncia, voz, vel = dados.get("pronuncia", {}), dados["voz"], dados.get("velocidade", 1)
 if voz.startswith("pm_"):
     from kokoro_onnx import Kokoro

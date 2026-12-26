@@ -1,0 +1,36 @@
+name: Publicar no YouTube
+on:
+  workflow_dispatch:
+    inputs:
+      episodio:
+        description: Pasta do episódio
+        required: true
+      gravacao:
+        description: Número da gravação aprovada
+        required: true
+      visibilidade:
+        description: Quem pode ver
+        type: choice
+        options: [private, unlisted, public]
+        default: private
+permissions:
+  contents: read
+  actions: read
+concurrency: publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    env:
+      EP: ${{ inputs.episodio }}
+      RUN: ${{ inputs.gravacao }}
+      VER: ${{ inputs.visibilidade }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: '[[ "$EP" =~ ^[a-z0-9-]+$ && "$RUN" =~ ^[0-9]+$ ]] || { echo "nome ou número inválido"; exit 1; }'
+      - run: gh run download "$RUN" -n "video-$EP" -D pronto
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: pip install -q google-api-python-client google-auth
+      - run: python estudio/publica.py "episodios/$EP" pronto/video.mp4 "$VER"
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
