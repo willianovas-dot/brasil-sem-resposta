@@ -23,12 +23,17 @@ def baixa(url):
     print("sem resposta:", url.split("?")[0][:90], erro)
 
 
-def leituras(artigo):
+def leituras(artigo, busca):
     """(leituras em 30 dias, alta em % da última semana) ou None."""
     q = baixa("https://pt.wikipedia.org/w/api.php?action=query&redirects=1&format=json&titles=" + urllib.parse.quote(artigo))
     pag = next(iter(json.loads(q)["query"]["pages"].values())) if q else {"missing": ""}
-    if "missing" in pag:
-        return None
+    if "missing" in pag:  # artigo com outro nome: procura, e só aceita se tiver todas as palavras
+        q = baixa("https://pt.wikipedia.org/w/api.php?action=query&list=search&srlimit=5&format=json&srsearch=" + urllib.parse.quote(busca))
+        achados = [i["title"] for i in json.loads(q)["query"]["search"]] if q else []
+        pag = next(({"title": a} for a in achados if all(p in a.lower() for p in busca.lower().split() if len(p) > 3)), None)
+        print("artigo de", busca, "->", pag, achados)
+        if not pag:
+            return None
     t = urllib.parse.quote(pag["title"].replace(" ", "_"), safe="")
     d = baixa(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/pt.wikipedia/all-access/user/{t}/daily/{hoje - timedelta(31):%Y%m%d}/{hoje - timedelta(1):%Y%m%d}")
     v = [i["views"] for i in json.loads(d)["items"]] if d else []
@@ -68,11 +73,14 @@ if __name__ == "__main__":
     alta = em_alta()
     radar = []
     for t in banco:
-        l, s = leituras(t["artigo"]), sugestoes(t["busca"])
+        l, s = leituras(t["artigo"], t["busca"]), sugestoes(t["busca"])
         dias = faltam(t.get("data"))
-        nota = (min(65, 22 * math.log10(max(l[0], 100) / 100)) + max(-5, min(15, l[1] / 5))) if l else 10
-        nota += min(10, len(s))
+        nota = (min(40, 20 * math.log10(max(l[0], 100) / 100)) + max(-5, min(15, l[1] / 5))) if l else 5
+        # "youtube": procura no YouTube lida no Google Trends (ET de Varginha = 100). Sem leitura, valor neutro.
+        nota += min(10, len(s)) + min(35, 14 * math.log10(max(t.get("youtube", 5), 1)))
         motivos = [f"{l[0]:,} leituras no mês".replace(",", ".")] if l else []
+        if t.get("youtube", 0) >= 40:
+            motivos.append("muito buscado no YouTube")
         if l and l[1] >= 20:
             motivos.append(f"subiu {l[1]}% nesta semana")
         if dias is not None and dias <= 30:

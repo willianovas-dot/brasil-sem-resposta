@@ -67,7 +67,7 @@ const quer=n=>bt('Quero esse','x p',()=>pede('tema '+n,'Quero esse tema na frent
 $('fila').replaceChildren(el('div','b',null,...and.map(t=>linha(null,t.nome,`Short: ${t.curto}. Longo: ${t.longo}.`,/aprova|produ/.test(t.curto+t.longo)?'at':'ok')),...esp.map((t,i)=>linha(el('time','',i+1+'º'),t.nome,t.resumo||'Pedido seu',t.escolhido?'at':'',null,...(i?[quer(t.nome)]:[])))));
 const r=D.radar;if(!r.temas)return ['radar','alta','buscas'].forEach(i=>vazio($(i),'O radar ainda não rodou.'));
 $('rq').textContent=`Medido em ${quando(r.quando)}: leituras na Wikipédia, buscas do YouTube e datas de aniversário.`;const tem=new Set(l.map(t=>t.nome));
-$('radar').replaceChildren(el('div','b',null,...r.temas.slice(0,15).map(t=>linha(el('div','nota '+cor(t.nota),t.nota),t.nome,(t.motivos.join(', ')||'Sem medida')+(tem.has(t.nome)?'. Já está na fila.':''),'',null,...(tem.has(t.nome)?[]:[quer(t.nome)])))));
+$('radar').replaceChildren(el('div','b',null,...r.temas.slice(0,15).map(t=>linha(el('div','nota '+(t.nota>=50?'ok':'at'),t.nota),t.nome,(t.motivos.join(', ')||'Sem medida')+(tem.has(t.nome)?'. Já está na fila.':''),'',null,...(tem.has(t.nome)?[]:[quer(t.nome)])))));
 r.alta.length?$('alta').replaceChildren(el('div','b',null,...r.alta.map(x=>linha(null,x,'')))):vazio($('alta'),'Sem dados hoje.');
 $('buscas').replaceChildren(el('div','b',null,...r.temas.filter(t=>t.buscas.length).slice(0,10).map(t=>linha(null,t.nome,t.buscas.join(', ')))))}
 function telaSeo(){$('seo').replaceChildren(...Object.values(D.seo).sort((a,b)=>a.nota-b.nota).map(s=>{const c=el('div','b',null,linha(el('div','nota '+cor(s.nota),s.nota),s.titulo.replace(' #shorts',''),s.falta.length?'Falta: '+s.falta.join('; '):'Tudo certo',''));

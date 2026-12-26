@@ -4,27 +4,31 @@
   "artigo": "Incidente de Varginha",
   "busca": "et de varginha",
   "resumo": "Três jovens e uma criatura em Minas, em 1996",
-  "data": "01-20"
+  "data": "01-20",
+  "youtube": 100
  },
  {
   "nome": "Operação Prato",
   "artigo": "Operação Prato",
   "busca": "operação prato",
-  "resumo": "Militares investigam luzes no céu do Pará, em 1977"
+  "resumo": "Militares investigam luzes no céu do Pará, em 1977",
+  "youtube": 70
  },
  {
   "nome": "Loira do Banheiro",
   "artigo": "Loira do banheiro",
   "busca": "loira do banheiro",
   "resumo": "A lenda que assustou todas as escolas do Brasil",
-  "cuidado": "É lenda: deixar isso bem claro"
+  "cuidado": "É lenda: deixar isso bem claro",
+  "youtube": 300
  },
  {
   "nome": "Serra Pelada",
   "artigo": "Serra Pelada",
   "busca": "serra pelada",
   "resumo": "O formigueiro humano atrás de ouro, no Pará",
-  "cuidado": "Houve mortes de garimpeiros: sem piada com elas"
+  "cuidado": "Houve mortes de garimpeiros: sem piada com elas",
+  "youtube": 120
  },
  {
   "nome": "Césio 137",
@@ -32,7 +36,8 @@
   "busca": "césio 137",
   "resumo": "O pó azul que brilhava em Goiânia, em 1987",
   "data": "09-13",
-  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
+  "youtube": 70
  },
  {
   "nome": "O padre dos balões",
@@ -40,14 +45,16 @@
   "busca": "padre dos balões",
   "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
   "data": "04-20",
-  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
+  "youtube": 45
  },
  {
   "nome": "Chupacabra",
   "artigo": "Chupa-cabra",
   "busca": "chupacabra",
   "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
-  "cuidado": "É lenda: deixar isso bem claro"
+  "cuidado": "É lenda: deixar isso bem claro",
+  "youtube": 40
  },
  {
   "nome": "Edifício Joelma",
@@ -55,13 +62,15 @@
   "busca": "edifício joelma",
   "resumo": "O incêndio de 1974 e as histórias que ficaram",
   "data": "02-01",
-  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
+  "youtube": 30
  },
  {
   "nome": "Fordlândia",
   "artigo": "Fordlândia",
   "busca": "fordlândia",
-  "resumo": "A cidade que o dono da Ford criou na Amazônia"
+  "resumo": "A cidade que o dono da Ford criou na Amazônia",
+  "youtube": 13
  },
  {
   "nome": "Máscaras de Chumbo",
@@ -69,20 +78,23 @@
   "busca": "máscaras de chumbo",
   "resumo": "Dois homens achados num morro em Niterói, em 1966",
   "data": "08-20",
-  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
+  "youtube": 8
  },
  {
   "nome": "Noite dos Discos Voadores",
   "artigo": "Noite Oficial dos OVNIs no Brasil",
   "busca": "noite dos discos voadores",
   "resumo": "Caças atrás de luzes no céu, em 1986",
-  "data": "05-19"
+  "data": "05-19",
+  "youtube": 6
  },
  {
   "nome": "Coronel Fawcett",
   "artigo": "Percy Fawcett",
   "busca": "percy fawcett",
-  "resumo": "O explorador que sumiu procurando uma cidade perdida"
+  "resumo": "O explorador que sumiu procurando uma cidade perdida",
+  "youtube": 1
  },
  {
   "nome": "O avião da Varig que sumiu",
