@@ -11,7 +11,8 @@ from kokoro_onnx import Kokoro
 
 SR = 24000
 ep = Path(sys.argv[1])
-dados = json.loads((ep / "falas.json").read_text(encoding="utf-8"))
+arq = ep / "roteiro.json"
+dados = json.loads((arq if arq.exists() else ep / "falas.json").read_text(encoding="utf-8"))
 pronuncia = dados.get("pronuncia", {})
 motor = Kokoro("modelos/kokoro-v1.0.onnx", "modelos/voices-v1.0.bin")
 partes, tempos, t = [], [], 0.0

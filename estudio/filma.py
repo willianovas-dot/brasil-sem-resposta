@@ -4,6 +4,7 @@ import base64
 import functools
 import http.server
 import json
+import os
 import subprocess
 import sys
 import threading
@@ -37,7 +38,7 @@ def grava(j):
         nav = p.chromium.launch(args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
         pag = nav.new_page()
         pag.on("pageerror", lambda e: print("ERRO", e, flush=True))
-        pag.goto(f"http://127.0.0.1:{servidor.server_port}/{ep.as_posix()}/index.html")
+        pag.goto(f"http://127.0.0.1:{servidor.server_port}/{ep.as_posix()}/index.html?formato={os.environ.get('FORMATO', 'curto')}")
         pag.wait_for_function("window.pronto", timeout=120000)
         ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(FPS), "-c:v", "mjpeg",
                                "-i", "-", "-r", str(SAIDA), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", nome],

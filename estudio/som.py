@@ -1,0 +1,54 @@
+"""Monta música, efeitos e voz de um episódio feito com roteiro.json. Tudo é sintetizado aqui: nenhum som de terceiros.
+Uso: python estudio/som.py episodios/NOME   (cria mix.wav)"""
+import json, re, sys, unicodedata
+from pathlib import Path
+import numpy as np, soundfile as sf
+from numpy import pi
+SR = 48000; ep = Path(sys.argv[1]); R = json.loads((ep/'roteiro.json').read_text('utf-8')); T = json.loads((ep/'tempos.json').read_text('utf-8'))
+D = T[-1]['fim']; N = int(D*SR); m = np.zeros(N); e = np.zeros(N); r = np.random.default_rng(4)
+norma = lambda s: re.sub(r'[^a-z0-9 ]', '', unicodedata.normalize('NFD', s.lower())).strip()
+def quando(em, f, base): return next(a for a, _, p in f['pal'] if norma(p) == norma(em)) if isinstance(em, str) else base+(em or 0)
+def poe(b, t, s, v=1.):
+    i = max(0, int(t*SR)); s = s[:max(0, N-i)]; b[i:i+len(s)] += s*v
+t_ = lambda d: np.arange(int(d*SR))/SR
+nota = lambda n: 440*2**((n-69)/12)
+def pizz(n, d=.5): t = t_(d); f = nota(n); return sum(np.sin(2*pi*f*k*t)*np.exp(-t*(7+4*k))/k for k in (1, 2, 3, 4))*(1-np.exp(-t*900))
+def marimba(n): t = t_(.45); f = nota(n); return (np.sin(2*pi*f*t)*np.exp(-t*9)+.35*np.sin(2*pi*f*3.93*t)*np.exp(-t*24))*(1-np.exp(-t*700))
+def shaker(): t = t_(.06); return np.diff(r.normal(size=len(t)), prepend=0)*np.exp(-t*60)
+def bumbo(): t = t_(.25); return np.sin(2*pi*(52*t+22*(1-np.exp(-t*30))/3))*np.exp(-t*14)
+def plop(f=520): t = t_(.11); return np.sin(2*pi*(f*t+f*3.2*t*t))*np.exp(-t*30)*(1-np.exp(-t*1500))
+def vento(d=.2): t = t_(d); return np.convolve(r.normal(size=len(t)), np.ones(14)/14, 'same')*np.sin(pi*t/d)**2
+def batida(): t = t_(.25); return .5*r.normal(size=len(t))*np.exp(-t*40)+np.sin(2*pi*150*t)*np.exp(-t*22)
+def toc(): t = t_(.09); return np.sin(2*pi*760*t)*np.exp(-t*70)+.4*np.sin(2*pi*1480*t)*np.exp(-t*110)
+def porta(): t = t_(.8); return np.sin(2*pi*68*t)*np.exp(-t*9)+.35*sum(np.sin(2*pi*f*t)*np.exp(-t*7) for f in (311, 487, 733))/3+.4*r.normal(size=len(t))*np.exp(-t*60)
+def boing(): t = t_(.55); return np.sin(2*pi*(210*t+16*np.sin(2*pi*11*t)*np.exp(-t*4)))*np.exp(-t*5.5)
+def passos():
+    s = np.zeros(int(1.6*SR)); t = t_(.05)
+    for i in range(12): a = int(i*.125*SR); s[a:a+len(t)] += np.sin(2*pi*(230+50*(i % 2))*t)*np.exp(-t*80)
+    return s
+def torcida():
+    t = t_(1.9); x = r.normal(size=len(t)); F = np.fft.rfft(x); f = np.fft.rfftfreq(len(x), 1/SR); F *= np.exp(-((f-650)/380)**2)+.5*np.exp(-((f-1500)/400)**2); x = np.fft.irfft(F, len(x)); return x/np.abs(x).max()*np.minimum(1, t*6)*np.exp(-np.maximum(0, t-.7)*2.4)*(1+.2*np.sin(2*pi*7*t))
+SONS = {'porta': (porta, .55), 'toc': (toc, .4), 'boing': (boing, .42), 'passos': (passos, .2), 'torcida': (torcida, .42), 'batida': (batida, .4)}
+b = 60/126; ac = [(45, [57, 60, 64]), (50, [57, 62, 65]), (52, [56, 59, 64]), (45, [57, 60, 64]), (41, [57, 60, 65]), (50, [57, 62, 65]), (52, [56, 59, 62]), (45, [57, 60, 64])]
+mel = [[69, None, 72, 71, 69, None, 64, None, 65, None, 69, 68, 64, None, None, None], [72, None, 74, 72, 71, None, 69, None, 68, None, 71, None, 69, None, None, None], [None]*16, [69, 71, 72, None, 69, None, 65, None, 64, None, 68, 71, 69, None, None, None]]
+fim = T[-1]['pal'][0][0]; k = 0
+while k*b/2 < fim-.05:
+    t = k*b/2; c = ac[(k//8) % 8]; calmo = (k//64) % 4 == 2
+    if k % 4 == 0: poe(m, t, pizz(c[0], .6), .5); (calmo or poe(m, t, bumbo(), .45))
+    if k % 4 == 2: poe(m, t, pizz(c[0]+7), .35); [poe(m, t, pizz(n, .3), .13) for n in c[1]]
+    n = mel[(k//16) % 4][k % 16]
+    if n and not calmo: poe(m, t, marimba(n), .28)
+    if not calmo: poe(m, t, shaker(), .05 if k % 2 else .025)
+    k += 1
+t = t_(D-fim); poe(m, fim, sum(np.sin(2*pi*nota(n)*t) for n in (45, 52, 57, 60))*np.exp(-t*1.1)*(1-np.exp(-t*5)), .14)
+for f, x in zip(R['falas'], T):
+    for j, p in enumerate(f['planos']):
+        ini = quando(p['em'], x, 0)-.06 if j else x['ini']
+        if ini > .1: poe(e, ini-.1, vento(), .4)
+        for i, o in enumerate(p.get('textos', [])):
+            q = quando(o.get('em', .08), x, ini); poe(e, q, *( (batida(), .4) if o['tipo'] == 'estouro' else (plop(420+70*(i % 4)), .28)))
+        for o in p.get('sons', []): g, v = SONS[o['som']]; poe(e, quando(o['em'], x, ini), g(), v)
+v, s = sf.read(ep/'voz.wav'); v = np.interp(np.arange(N)/SR, np.arange(len(v))/s, v); v *= .82/np.abs(v).max()
+env = np.convolve(np.abs(v), np.ones(4800)/4800, 'same') if N < 5e6 else np.interp(np.arange(N), np.arange(0, N, 480), np.convolve(np.abs(v)[::480], np.ones(10)/10, 'same'))
+x = v+m/np.abs(m).max()*.24*(1-.45*np.clip(env/.08, 0, 1))+e*.75; x *= min(1, .95/np.abs(x).max())
+sf.write(ep/'mix.wav', np.stack([x, x], 1), SR); print(f'Som pronto: {D:.1f} s')

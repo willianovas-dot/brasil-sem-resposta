@@ -8,10 +8,16 @@ on:
       maquinas:
         description: Quantas máquinas gravam ao mesmo tempo (1 a 18)
         default: "4"
+      formato:
+        description: Formato do vídeo
+        type: choice
+        options: [curto, longo]
+        default: curto
 permissions:
   contents: read
 env:
   EP: ${{ inputs.episodio }}
+  FORMATO: ${{ inputs.formato }}
 jobs:
   voz:
     runs-on: ubuntu-latest
@@ -35,7 +41,8 @@ jobs:
           mkdir -p modelos && cd modelos
           for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s $f ] || curl -fsSL -o $f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
       - run: python estudio/voz.py "episodios/$EP"
-      - run: cd "episodios/$EP" && python som.py
+      - run: |
+          if [ -f "episodios/$EP/roteiro.json" ]; then python estudio/som.py "episodios/$EP"; else cd "episodios/$EP" && python som.py; fi
       - uses: actions/upload-artifact@v4
         with:
           name: audio
