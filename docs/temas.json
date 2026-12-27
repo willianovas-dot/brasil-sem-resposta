@@ -425,5 +425,11 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "chico-rei"
+ },
+ {
+  "nome": "Soldados da borracha",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "soldados-da-borracha"
  }
 ]
