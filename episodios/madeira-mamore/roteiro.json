@@ -571,7 +571,7 @@
    "id": "f06"
   },
   {
-   "texto": "Em 1910, o médico Oswaldo Cruz foi até lá. Ele escreveu que a malária atingia oito ou nove em cada dez pessoas.",
+   "texto": "Em 1910, um médico famoso foi até lá. Ele escreveu que a malária atingia oito ou nove em cada dez pessoas.",
    "tom": [
     "normal",
     "serio"
@@ -603,7 +603,7 @@
       {
        "tipo": "etiqueta",
        "texto": "OSWALDO CRUZ",
-       "em": "Oswaldo",
+       "em": "médico",
        "cor": "branco",
        "tam": 96
       }
