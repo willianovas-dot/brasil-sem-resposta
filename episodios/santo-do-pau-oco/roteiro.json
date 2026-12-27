@@ -1,0 +1,1161 @@
+{
+ "titulo": "Santo do pau oco",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1964": "mil novecentos e sessenta e quatro",
+  "USP": "Uspi"
+ },
+ "falas": [
+  {
+   "texto": "Esse santo de madeira estava cheio de ouro! Pelo menos, é o que todo mundo conta.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_oficina_santo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.0,
+      "livre": true,
+      "treme": 0.5
+     },
+     "gente": [
+      {
+       "quem": "c_guarda_rei",
+       "x": 0.4,
+       "z": -0.2,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": -0.36,
+       "y": 0,
+       "z": 0.3,
+       "aberto": 1,
+       "esc": 1.4,
+       "brilho": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OURO NO SANTO!",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_beata",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DIZ QUE É...",
+       "de": "c_beata",
+       "em": 0.2
+      }
+     ],
+     "em": "Pelo"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Minas Gerais, tempo do Brasil colônia. Saía tanto ouro da terra que o rei de Portugal cresceu o olho.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "c_minerador",
+       "x": -0.35,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_monte_ouro",
+       "x": 0.45,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORRIDA DO OURO",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "c_rei_portugal",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OPA! OURO?",
+       "em": "rei",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "rei",
+     "sons": [
+      {
+       "em": "olho",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Ele cobrava um imposto chamado quinto. De cada cinco partes de ouro, uma era dele. E ele nem segurou a pá!",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_quinto",
+       "x": 0,
+       "y": 0.75,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O QUINTO",
+       "em": "quinto",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "casarao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_rei_portugal",
+       "x": -0.38,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "c_minerador",
+       "x": 0.45,
+       "z": 0,
+       "faz": "cava",
+       "cara": "bravo",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "buraco",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.35,
+       "esc": 0.5,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CAVA AÍ!",
+       "de": "c_rei_portugal",
+       "em": "nem"
+      }
+     ],
+     "em": "nem"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f03"
+  },
+  {
+   "texto": "Aí teria nascido o truque. Pega uma imagem de madeira, oca por dentro. Enche de ouro em pó, e tampa.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_oficina_santo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_minerador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TIVE UMA IDEIA",
+       "em": "truque",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "c_oficina_santo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "aberto": "vazio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VAZIO...",
+       "em": "oca",
+       "cor": "branco",
+       "tam": 110
+      }
+     ],
+     "em": "Pega"
+    },
+    {
+     "lugar": "c_oficina_santo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "aberto": 1,
+       "brilho": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RECHEADO!",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "Enche",
+     "sons": [
+      {
+       "em": "tampa",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "Na estrada, os guardas procuravam ouro escondido. Mas quem ia ter coragem de revistar um santo?",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_estrada_real",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "c_guarda_rei",
+       "x": 0,
+       "z": -0.4,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cancela",
+       "x": 0,
+       "y": 0,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARADO AÍ!",
+       "em": "guardas",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "guardas",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "c_estrada_real",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "c_guarda_rei",
+       "x": 0.5,
+       "z": 0,
+       "faz": "b_reza",
+       "cara": "assustado",
+       "vira": -0.5
+      },
+      {
+       "quem": "c_minerador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "segura",
+       "cara": "maroto",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": 0,
+       "y": -0.25,
+       "z": 0.1,
+       "com": "c_minerador",
+       "esc": 0.45
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PODE PASSAR...",
+       "de": "c_guarda_rei",
+       "em": "coragem"
+      }
+     ],
+     "em": "Mas"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Só tem um problema. Ouro pesa demais. Imagina um santinho desse tamanho, e três homens para carregar!",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_minerador",
+       "x": 0,
+       "z": 0,
+       "faz": "arranca",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": 0,
+       "y": 0.75,
+       "z": 0.35,
+       "esc": 0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PESA MUITO!",
+       "em": "pesa",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "c_minerador",
+       "x": -0.65,
+       "z": 0,
+       "faz": "b_carrega",
+       "cara": "grito",
+       "vira": 0.5
+      },
+      {
+       "quem": "c_tropeiro",
+       "x": 0,
+       "z": -0.35,
+       "faz": "b_carrega",
+       "cara": "grito"
+      },
+      {
+       "quem": "b_garimpeiro2",
+       "x": 0.65,
+       "z": 0,
+       "faz": "b_carrega",
+       "cara": "grito",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": 0,
+       "y": 0.95,
+       "z": 0.4,
+       "esc": 0.4,
+       "treme": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE FÉ PESADA",
+       "em": "três",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Imagina",
+     "sons": [
+      {
+       "em": "carregar",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Foi daí, dizem, que saiu o apelido. Quem finge ser bonzinho é santo do pau oco.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "empresario",
+       "x": -0.1,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "muda": [
+        {
+         "em": "finge",
+         "faz": "espreita",
+         "cara": "maroto"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SANTO DO PAU OCO",
+       "em": "santo",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Mas será que aconteceu mesmo? Aqui a história balança. Sobra gente contando, e falta documento provando.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "arqueologa",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ A PROVA?",
+       "em": "aconteceu",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FALTA PAPEL",
+       "em": "falta",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Sobra"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f08"
+  },
+  {
+   "texto": "E tem uma explicação bem menos criminosa. Madeira maciça pode rachar com o tempo. Por isso, os escultores já tiravam o miolo.",
+   "tom": [
+    "ironico",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_oficina_santo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_santeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU EXPLICO!",
+       "de": "c_santeiro",
+       "em": 0.3
+      }
+     ]
+    },
+    {
+     "lugar": "c_oficina_santo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "racha": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CRAC!",
+       "em": "rachar",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "em": "Madeira",
+     "sons": [
+      {
+       "em": "rachar",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "c_oficina_santo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_santeiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": 0.35,
+       "y": 0,
+       "z": 0.1,
+       "aberto": "vazio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ PARA NÃO RACHAR",
+       "em": "miolo",
+       "cor": "verde",
+       "tam": 76
+      }
+     ],
+     "em": "Por",
+     "sons": [
+      {
+       "em": "escultores",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Ou seja: muito santo era oco, e inocente!",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_museu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": -0.45,
+       "y": 0,
+       "z": 0,
+       "manto": "#a85a6a"
+      },
+      {
+       "tipo": "c_santo",
+       "x": 0.45,
+       "y": 0,
+       "z": 0,
+       "manto": "#5f9a7a",
+       "id": "s2"
+      },
+      {
+       "tipo": "c_santo",
+       "x": 0,
+       "y": 0,
+       "z": 0.35,
+       "id": "s3"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INOCENTES!",
+       "em": "inocente",
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "inocente",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Só que, em 1964, um pesquisador escreveu na revista da USP. Ele contou ter achado papéis antigos sobre o truque, e visto uma peça oca.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1964",
+       "em": "1964",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0,
+       "y": -0.1,
+       "z": 0,
+       "com": "b_naturalista",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ACHEI!",
+       "de": "b_naturalista",
+       "em": "achado"
+      }
+     ],
+     "em": "Ele"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Então ficou assim. Contrabando de ouro existiu, e muito. Já o santo recheado pode ter sido raro, ou só uma boa história.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_estrada_real",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "c_tropeiro",
+       "x": -0.3,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTRABANDO: SIM",
+       "em": "contrabando",
+       "cor": "verde",
+       "tam": 80
+      }
+     ],
+     "sons": [
+      {
+       "em": "contrabando",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "brilho": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SANTO: TALVEZ",
+       "em": "recheado",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Já",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E você, conhece algum santo do pau oco?",
+   "tom": "ironico",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_santo",
+       "x": 0.42,
+       "y": 0,
+       "z": 0,
+       "aberto": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM DAR NOME!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
