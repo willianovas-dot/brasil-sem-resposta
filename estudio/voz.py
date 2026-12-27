@@ -1,7 +1,8 @@
 """Grava a narração de um episódio e calcula o tempo de cada palavra.
 Uso: python estudio/voz.py episodios/NOME   (cria voz.wav e tempos.json)
 Vozes: faber, cadu, jeff (Piper, treinadas com brasileiros, dados CC0), pm_alex (Kokoro) ou orion (voz oficial do Grok, paga por letra; precisa do segredo XAI_API_KEY).
-No ensaio (RAPIDO=1) a orion é trocada pela faber, para não gastar."""
+misterio: voz grave e gratuita, criada por descrição com o Qwen3-TTS (Apache 2.0); o jeito dela está em estudio/voz-misterio.flac. Não é a voz de ninguém.
+No ensaio (RAPIDO=1) a orion e a misterio são trocadas pela faber."""
 import difflib
 import io
 import json
@@ -36,12 +37,14 @@ if certa.exists() and marca.exists():  # voz que o dono do canal já ouviu e apr
     print("Usando a voz aprovada")
     raise SystemExit(0)
 pronuncia, voz, vel = dados.get("pronuncia", {}), dados["voz"], dados.get("velocidade", 1)
-if voz in GROK and os.environ.get("RAPIDO"):
+if voz in (*GROK, "misterio") and os.environ.get("RAPIDO"):
     voz = "faber"
 if voz in GROK:
     chave_grok, SR = os.environ.get("XAI_API_KEY", "").strip(), 24000
     if not chave_grok:
         raise SystemExit("Falta o segredo XAI_API_KEY no GitHub para usar a voz " + voz + ".")
+elif voz == "misterio":
+    SR, motor = 24000, None  # só carrega se precisar gravar: juntar as partes não usa o modelo
 elif voz.startswith("pm_"):
     from kokoro_onnx import Kokoro
     SR, motor = 24000, Kokoro("modelos/kokoro-v1.0.onnx", "modelos/voices-v1.0.bin")
@@ -93,6 +96,33 @@ def grok(fala, tom):
         time.sleep(2 ** n)
 
 
+REF = "Em mil novecentos e oitenta e três, a taça da Copa do Mundo sumiu, no Rio de Janeiro. O vidro era à prova de balas... mas ninguém precisou quebrar o vidro. E a cópia? Estava bem guardada. Dentro do cofre. Até hoje, ninguém sabe onde a taça foi parar."
+
+
+def misterio(fala, frase, tom):
+    """Grava até 4 vezes e fica com a mais clara: às vezes o modelo inventa uma palavra no começo."""
+    global motor
+    import subprocess, zlib, torch
+    if motor is None:
+        from qwen_tts import Qwen3TTSModel
+        m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-0.6B-Base", device_map="cpu", dtype=torch.float32)
+        motor = (m, m.create_voice_clone_prompt(ref_audio="estudio/voz-misterio.flac", ref_text=REF))
+    melhor, teto = None, 3 + len(fala) * .16  # mais comprido que isso é porque travou
+    for n in range(4):
+        torch.manual_seed(zlib.crc32(frase.encode()) % 99991 + n)
+        w, sr = motor[0].generate_voice_clone(text=fala, language="Portuguese", voice_clone_prompt=motor[1], max_new_tokens=int(teto * 12.5) + 12)
+        som = np.asarray(w[0], "float32").squeeze()
+        nota = (clareza(som, frase) if ouvinte else 1) - (.3 if len(som) / sr > teto else 0)
+        if melhor is None or nota > melhor[0]:
+            melhor = (nota, som)
+        if nota > .93:
+            break
+    notas.append((round(melhor[0], 2), frase))
+    ritmo = 1.12 * vel * {"suspense": .95, "serio": .97, "animado": 1.06, "surpresa": 1.05}.get(tom, 1)
+    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", f"atempo={ritmo:.3f}", "-f", "f32le", "-ar", str(SR), "-"], input=melhor[1].tobytes(), capture_output=True, check=True)
+    return np.frombuffer(r.stdout, "float32").copy()
+
+
 def brilho(x, f=3000, ganho=4.5, q=.9):  # realça as consoantes
     A, w = 10 ** (ganho / 40), 2 * np.pi * f / SR
     al = np.sin(w) / (2 * q)
@@ -104,8 +134,8 @@ def grava(frase, tom):
     fala = frase
     for nome, som in pronuncia.items():
         fala = re.sub(rf"\b{re.escape(nome)}\b", lambda _: som, fala)
-    if voz in GROK:
-        som = grok(fala, tom)
+    if voz in GROK or voz == "misterio":
+        som = grok(fala, tom) if voz in GROK else misterio(fala, frase, tom)
         som = som * min(.09 / np.sqrt(np.mean(som[np.abs(som) > .01] ** 2)), .95 / np.abs(som).max())
     elif voz.startswith("pm_"):
         som = diz(fala)

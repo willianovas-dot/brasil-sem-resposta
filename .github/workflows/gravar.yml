@@ -36,7 +36,7 @@ jobs:
     needs: plano
     if: needs.plano.outputs.vozes != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 60
     strategy:
       matrix:
         parte: ${{ fromJSON(needs.plano.outputs.vozes) }}
@@ -46,7 +46,7 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -q -r requirements.txt
       - id: qual
-        run: echo "voz=$(python -c "import json,os;d='episodios/'+os.environ['EP'];f=d+'/roteiro.json';print(json.load(open(f if os.path.exists(f) else d+'/falas.json'))['voz'])" | grep -xE 'cadu|faber|jeff|pm_alex|orion')" >> "$GITHUB_OUTPUT"
+        run: echo "voz=$(python -c "import json,os;d='episodios/'+os.environ['EP'];f=d+'/roteiro.json';print(json.load(open(f if os.path.exists(f) else d+'/falas.json'))['voz'])" | grep -xE 'cadu|faber|jeff|pm_alex|orion|misterio')" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v4
         with: { path: modelos, key: "voz2-${{ steps.qual.outputs.voz }}" }
       - name: Baixar a voz
@@ -55,6 +55,9 @@ jobs:
         run: |
           mkdir -p modelos && cd modelos
           if [ "$VOZ" = orion ]; then echo "voz do Grok: nada para baixar"
+          elif [ "$VOZ" = misterio ]; then
+            w=sherpa-onnx-whisper-small; [ -d $w ] || curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$w.tar.bz2 | tar xj --exclude='*coder.onnx'
+            pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q qwen-tts && command -v ffmpeg > /dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg sox > /dev/null; }
           elif [ "$VOZ" = pm_alex ]; then
             for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s $f ] || curl -fsSL -o $f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
           else
@@ -86,7 +89,7 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: pip install -q -r requirements.txt
       - id: qual
-        run: echo "voz=$(python -c "import json,os;d='episodios/'+os.environ['EP'];f=d+'/roteiro.json';print(json.load(open(f if os.path.exists(f) else d+'/falas.json'))['voz'])" | grep -xE 'cadu|faber|jeff|pm_alex|orion')" >> "$GITHUB_OUTPUT"
+        run: echo "voz=$(python -c "import json,os;d='episodios/'+os.environ['EP'];f=d+'/roteiro.json';print(json.load(open(f if os.path.exists(f) else d+'/falas.json'))['voz'])" | grep -xE 'cadu|faber|jeff|pm_alex|orion|misterio')" >> "$GITHUB_OUTPUT"
       - uses: actions/cache@v4
         with: { path: modelos, key: "voz2-${{ steps.qual.outputs.voz }}" }
       - name: Baixar a voz
@@ -94,7 +97,7 @@ jobs:
           VOZ: ${{ steps.qual.outputs.voz }}
         run: |
           mkdir -p modelos && cd modelos
-          if [ "$VOZ" = orion ]; then echo "voz do Grok: nada para baixar"
+          if [ "$VOZ" = orion ] || [ "$VOZ" = misterio ]; then echo "só junta as partes: nada para baixar"
           elif [ "$VOZ" = pm_alex ]; then
             for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s $f ] || curl -fsSL -o $f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
           else
