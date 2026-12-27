@@ -4,6 +4,7 @@
  "voz": "faber",
  "velocidade": 1.0,
  "pronuncia": {
+  "funk": "fanque",
   "GTA": "gê tê á",
   "2010": "dois mil e dez",
   "4": "quatro",
@@ -301,9 +302,10 @@
    "id": "f03"
   },
   {
-   "texto": "A música foi parar na trilha do jogo. E o pai dizia: ninguém me pediu!",
+   "texto": "A música foi parar na trilha do jogo. E o pai reclamou. Ninguém me pediu!",
    "tom": [
     "normal",
+    "surpresa",
     "surpresa"
    ],
    "pausa": 0.32,

@@ -13,6 +13,7 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Voz oficial: faber. A pm_alex foi trocada por causa do sotaque.
 - Marcar o tom de cada frase: suspense, surpresa, irônico, sério, animado. Pausa antes da virada.
 - Sigla ET: em `pronuncia` use "etê". Com "ê tê" a voz lê "esse circunflexo tê" (aconteceu nos vídeos de Varginha). Letra solta com acento nunca vai em `pronuncia`. Confira ouvindo.
+- "funk" em `pronuncia` vira "fanque"; sem isso a voz diz "fã". "GTA" vira "gê tê á".
 - Música baixa. Suspense no momento do crime. Silêncio antes da piada principal.
 
 ## Imagem

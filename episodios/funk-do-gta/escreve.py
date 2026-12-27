@@ -10,7 +10,7 @@ fa("Foi em 2010. Um tribunal de Barueri, em São Paulo, mandou recolher uma expa
 fa("O motivo? O funk Bota o Dedinho pro Alto. Obra de um compositor de Duque de Caxias, cantada pelo filho dele, ainda criança.", ["suspense", "animado", "normal"],
   pl("d_estudio", cam(y=1.2), [ge("d_compositor", -.35, "danca", "festa")], [ob("d_caixa_som", .6, 0, 0, esc=.85)], [et("O FUNK!", "funk", tam=120)], sons=[so("funk", "toc")]),
   pl("d_estudio", cam(y=1.3), [ge("d_compositor", 0, "aponta_cima", "orgulhoso")], [], [et("DUQUE DE CAXIAS", "Duque", "verde", 84)], em="Obra")),
-fa("A música foi parar na trilha do jogo. E o pai dizia: ninguém me pediu!", ["normal", "surpresa"],
+fa("A música foi parar na trilha do jogo. E o pai reclamou. Ninguém me pediu!", ["normal", "surpresa"],
   pl("sala_casa", cam(y=1.2), [ge("d_vendedor", -.35, "danca", "festa")], [ob("tv", .55, 0, -.2, tela="♪ ♫ ♪")], [et("TOCOU NO JOGO", "trilha", "azul", 88)]),
   pl("d_estudio", med(), [ge("d_compositor", 0, "desespero", "grito")], [], [ba("NINGUÉM ME PEDIU!", "d_compositor", "ninguém")], em="E", sons=[so("ninguém", "batida")])),
 fa("A empresa mostrou uma autorização assinada. Mas o advogado da família disse que a assinatura era falsa.", ["normal", "suspense"],
@@ -40,7 +40,7 @@ salva("funk-do-gta", "O funk que parou o GTA", F, dict(titulo="GTA proibido no m
  pergunta="E você, ficava do lado do pai ou do jogo?",
  fontes=[("Exame, 2010", "https://exame.com/tecnologia/justica-de-barueri-proibe-expansao-de-gta-iv-em-todo-o-mundo/"), ("Kotaku, 2010 (inglês)", "https://kotaku.com/brazilian-court-forbids-the-sale-of-episodes-from-liber-5666949"), ("MCV, 2010 (inglês)", "https://mcvuk.com/business-news/brazil-looks-for-global-gta-recall/"), ("GameVicio", "https://www.gamevicio.com/noticias/2010/10/decisao-judicial-impede-venda-e-determina-recolhimento-do-jogo-gta-episodes-from-liberty-city/"), ("TechTudo", "https://www.techtudo.com.br/listas/2022/11/gta-completa-25-anos-relembre-6-polemicas-famosas-dos-games-da-franquia.ghtml"), ("Canaltech", "https://canaltech.com.br/games/jogos-banidos-proibidos-no-brasil/"), ("Drops de Jogos, GTA 6", "https://dropsdejogos.uai.com.br/noticias/industria/cinco-vezes-em-que-o-brasil-aparece-no-gta-6/")],
  hashtags="#gta #gta6 #funk #games #curiosidades", tags=["gta", "gta 6", "gta 4", "gta proibido", "funk", "bota o dedinho pro alto", "barueri", "duque de caxias", "jogos proibidos", "games"]),
- pronuncia={"GTA": "gê tê á", "2010": "dois mil e dez", "4": "quatro", "6": "seis"})
+ pronuncia={"funk": "fanque", "GTA": "gê tê á", "2010": "dois mil e dez", "4": "quatro", "6": "seis"})
 p = Path("episodios/funk-do-gta/publicar.json"); d = json.loads(p.read_text(encoding="utf-8"))
 d["descricao"] = d["descricao"].replace("Animação com personagens inventados.", "Vídeo independente, sem ligação com a Rockstar Games. Nenhuma imagem ou música do jogo foi usada. Animação com personagens inventados.")
 p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
