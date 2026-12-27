@@ -300,16 +300,6 @@
   "quando": "2026-12-26T22:45:35-03:00"
  },
  {
-  "ep": "boto",
-  "gravacao": 52052735492,
-  "titulo": "Boto cor-de-rosa: o galã que não tira o chapéu",
-  "descricao": "Boto cor-de-rosa: a lenda amazônica do rapaz de branco que chega na festa junina, dança a noite toda e some no rio antes do amanhecer. E a história do bicho de verdade, o maior golfinho de rio do mundo.\n\nVocê ia pedir para ele tirar o chapéu? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nNational Geographic Brasil, a lenda: https://www.nationalgeographicbrasil.com/animais/2023/07/boto-cor-de-rosa-a-lenda-do-animal-que-se-transforma-em-humano-e-outras-curiosidades-0\nNational Geographic Brasil, a espécie: https://www.nationalgeographicbrasil.com/animais/2024/09/que-animal-e-o-boto-cor-de-rosa-veja-4-fatos-sobre-essa-especie-tipica-da-amazonia\nInfoEscola: https://www.infoescola.com/folclore/a-lenda-do-boto/\nToda Matéria: https://www.todamateria.com.br/lenda-do-boto/\nCorreio Braziliense: https://www.correiobraziliense.com.br/cbradar/boto-cor-rosa-golfinho-amazonas-fica-rosado-idade/\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#boto #botocorderosa #folclore #amazonia #festajunina",
-  "tipo": "curto",
-  "segundos": 75,
-  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/boto-52052735492.mp4",
-  "quando": "2026-12-27T00:53:42-03:00"
- },
- {
   "ep": "cobra-grande",
   "gravacao": 52052719729,
   "titulo": "Cobra Grande: o monstro que dorme debaixo de Belém",
@@ -458,5 +448,15 @@
   "segundos": 72,
   "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/imperio-do-acre-52055221996.mp4",
   "quando": "2026-12-27T01:18:30-03:00"
+ },
+ {
+  "ep": "boto",
+  "gravacao": 52055219133,
+  "titulo": "Boto cor-de-rosa: o galã que não tira o chapéu",
+  "descricao": "Boto cor-de-rosa: a lenda amazônica do rapaz de branco que chega na festa junina, dança a noite toda e some no rio antes do amanhecer. E a história do bicho de verdade, o maior golfinho de rio do mundo.\n\nVocê ia pedir para ele tirar o chapéu? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nNational Geographic Brasil, a lenda: https://www.nationalgeographicbrasil.com/animais/2023/07/boto-cor-de-rosa-a-lenda-do-animal-que-se-transforma-em-humano-e-outras-curiosidades-0\nNational Geographic Brasil, a espécie: https://www.nationalgeographicbrasil.com/animais/2024/09/que-animal-e-o-boto-cor-de-rosa-veja-4-fatos-sobre-essa-especie-tipica-da-amazonia\nInfoEscola: https://www.infoescola.com/folclore/a-lenda-do-boto/\nToda Matéria: https://www.todamateria.com.br/lenda-do-boto/\nCorreio Braziliense: https://www.correiobraziliense.com.br/cbradar/boto-cor-rosa-golfinho-amazonas-fica-rosado-idade/\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#boto #botocorderosa #folclore #amazonia #festajunina",
+  "tipo": "curto",
+  "segundos": 76,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/boto-52055219133.mp4",
+  "quando": "2026-12-27T01:18:33-03:00"
  }
 ]
