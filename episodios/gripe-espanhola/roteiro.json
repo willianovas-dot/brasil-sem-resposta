@@ -1,0 +1,1049 @@
+{
+ "titulo": "Gripe espanhola no Brasil",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1918": "mil novecentos e dezoito",
+  "1919": "mil novecentos e dezenove"
+ },
+ "falas": [
+  {
+   "texto": "Uma gripe fez o Brasil parar! Rua vazia, porta fechada, e muito medo.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_rua_gripe",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_moca18",
+       "x": -0.3,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": 0.0
+        }
+       ]
+      },
+      {
+       "quem": "a_senhor18",
+       "x": 0.62,
+       "z": -0.4,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TUDO PAROU!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "gripe",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_rua_gripe",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FECHADO",
+       "em": "fechada",
+       "cor": "branco",
+       "tam": 112
+      }
+     ],
+     "em": "Rua"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "O ano era 1918. O nome, gripe espanhola. Só que ela não nasceu na Espanha.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.5,
+        1.2,
+        0.1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_jornal18",
+       "x": 0.4,
+       "y": 0.35,
+       "z": 0,
+       "esc": 0.72
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1918",
+       "em": "1918",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "professora",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO ERA DE LÁ",
+       "em": "não",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "Só"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "O mundo estava em guerra, e muitos países escondiam a doença. A Espanha, fora da guerra, deu a notícia. E levou a fama!",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_oficial",
+       "x": -0.5,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "serio",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_jornal18",
+       "x": 0.4,
+       "y": 0.35,
+       "z": 0,
+       "esc": 0.72,
+       "segredo": 1,
+       "nome": "NOTÍCIAS"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM CONTA",
+       "em": "escondiam",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "a_colina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "reporter",
+       "x": -0.45,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "grito"
+      },
+      {
+       "quem": "a_casaca",
+       "x": 0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_jornal18",
+       "x": 0,
+       "y": -0.1,
+       "z": 0,
+       "com": "reporter",
+       "esc": 0.45,
+       "nome": "ESPANHA"
+      }
+     ],
+     "textos": [],
+     "em": "Espanha",
+     "sons": [
+      {
+       "em": "notícia",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Em setembro, o navio Demerara chegou da Europa com gente doente. Passou pelo Recife, por Salvador, e pelo Rio de Janeiro.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_vapor42",
+       "x": -0.2,
+       "y": 0.1,
+       "z": -1.6,
+       "esc": 0.75,
+       "agua": "#3f9fbf",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O DEMERARA",
+       "em": "Demerara",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_estivador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "assustado"
+      },
+      {
+       "quem": "a_medico18",
+       "x": 0.45,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RECIFE",
+       "em": "Recife",
+       "cor": "branco",
+       "tam": 84
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "SALVADOR",
+       "em": "Salvador",
+       "cor": "branco",
+       "tam": 84
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO",
+       "em": "Rio",
+       "cor": "vermelho",
+       "tam": 84
+      }
+     ],
+     "em": "Passou"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Muitos dizem que foi assim que ela entrou. Em poucas semanas, cerca de metade do Rio estava de cama.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_moca18",
+       "x": 0.0,
+       "z": -0.7,
+       "faz": "calma",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_leito",
+       "x": 0,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.76
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "METADE DA CIDADE",
+       "em": "metade",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "Em"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f05"
+  },
+  {
+   "texto": "Não existia vacina, nem remédio certo. O povo tentava limão, cebola, e muita canja de galinha.",
+   "tom": [
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM REMÉDIO",
+       "em": "vacina",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.5,
+       "z": -0.3,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mesa",
+       "x": 0.2,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.85
+      },
+      {
+       "tipo": "a_limao",
+       "x": 0.25,
+       "y": 0.66,
+       "z": 0.25,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIMÃO E CEBOLA",
+       "em": "limão",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "em": "O"
+    },
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "sinha",
+       "x": -0.55,
+       "z": -0.3,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.3,
+        1.1,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_canja",
+       "x": 0.3,
+       "y": 0.45,
+       "z": 0.1,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CANJA!",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "muita"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Faltou leito. Escolas e clubes viraram hospital.",
+   "tom": "serio",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_escola_leitos",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_enfermeira",
+       "x": -0.35,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      },
+      {
+       "quem": "a_medico18",
+       "x": 0.42,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESCOLA-HOSPITAL",
+       "em": "Escolas",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Só no Rio, foram cerca de quinze mil mortes. No Brasil, a conta passa de trinta mil.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "a_rua_gripe",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_senhor18",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "a_moca18",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "15 MIL NO RIO",
+       "em": "quinze",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -0.5,
+       "y": 0.3,
+       "z": 0
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0,
+       "y": 0.3,
+       "z": 0.2,
+       "id": "v2"
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.5,
+       "y": 0.3,
+       "z": 0,
+       "id": "v3"
+      }
+     ],
+     "textos": [],
+     "em": "conta"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f08"
+  },
+  {
+   "texto": "O presidente eleito, Rodrigues Alves, também adoeceu. Morreu antes de tomar posse.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_eleito",
+       "x": 0,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O PRESIDENTE ELEITO",
+       "em": "presidente",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM POSSE",
+       "em": "posse",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "Morreu"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Com tudo fechado, muito aluno passou de ano sem fazer prova.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "aluno",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "aluna",
+       "x": 0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM PROVA?!",
+       "em": "prova",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "prova",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "No começo de 1919, a gripe foi embora. E aí veio o Carnaval. Os jornais disseram que nunca se viu festa igual!",
+   "tom": [
+    "normal",
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "antiga2",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "feliz"
+      },
+      {
+       "quem": "a_casaca",
+       "x": 0.42,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACABOU!",
+       "em": "embora",
+       "cor": "verde",
+       "tam": 112
+      }
+     ]
+    },
+    {
+     "lugar": "b_carnaval",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "b_pierro",
+       "x": -0.7,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      },
+      {
+       "quem": "b_colombina",
+       "x": 0,
+       "z": 0.2,
+       "faz": "danca",
+       "cara": "festa"
+      },
+      {
+       "quem": "b_arlequim",
+       "x": 0.7,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CARNAVAL DE 1919",
+       "em": "Carnaval",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ],
+     "em": "aí",
+     "sons": [
+      {
+       "em": "Carnaval",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "musica": "nada",
+   "id": "f11"
+  },
+  {
+   "texto": "Era gente comemorando uma coisa simples: estar viva.",
+   "tom": "normal",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_carnaval",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_moca18s",
+       "x": -0.35,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "feliz"
+      },
+      {
+       "quem": "a_estivador",
+       "x": 0.4,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Na sua família, alguém contava histórias dessa época?",
+   "tom": "normal",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_avo",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      },
+      {
+       "quem": "narrador",
+       "x": 0.45,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI",
+       "em": 0,
+       "cor": "azul",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
