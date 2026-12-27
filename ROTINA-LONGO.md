@@ -1,0 +1,29 @@
+# Rotina do vídeo longo (para o Claude que roda na tarefa agendada)
+
+Meta: 1 vídeo longo novo por dia na tela Início do app, esperando o William aprovar. **Nunca publicar nem agendar. Só ele aprova, pelo app.**
+
+Valem todas as regras de `ROTINA-DIARIA.md`, `APRENDIZADO.md`, `LICOES.md` e `GUIA-DO-ROTEIRO.md`. Leia os quatro. Modelos aprovados: `episodios/taca-da-copa` e `episodios/et-de-varginha-longo`.
+
+## Antes de começar
+- Se já houver 3 vídeos longos em `docs/prontos.json`, pare: a reserva está cheia. Diga isso em uma frase.
+- Veja os pedidos abertos `mudar NOME-longo` do autor `willianovas-dot` (só dele). Se houver, atenda esse pedido no lugar de um vídeo novo.
+- Escolha o tema em `docs/temas.json`: o primeiro com `longo` "na fila" cujo Short já foi feito (publicado, agendado ou esperando aprovação), porque a pesquisa já existe. Se não houver, pegue o primeiro da fila. Respeite `cuidado`.
+- Mude `longo` para "em produção", ponha a pasta `NOME-longo` em `pasta` (sem tirar a do Short) e envie ao repositório antes de seguir, para duas rotinas não fazerem o mesmo.
+
+## Roteiro
+- Pasta `episodios/NOME-longo`, `"estilo": 2`, voz `faber`, `velocidade` 0.84 a 0.89.
+- **Mínimo 10 minutos e 15 segundos de vídeo pronto.** São uns 1.500 a 1.650 palavras. Não estique: se faltar história, traga contexto, personagens e versões com fonte. Se ainda assim não der, escolha outro tema.
+- A história começa do zero, em 5 a 7 partes com cartela de abertura (`"entra": "cortina"`). O gancho tem uns 15 segundos e já conta o absurdo. Depois do gancho entra a vinheta: `python estudio/poe_vinheta.py episodios/NOME-longo ID_DA_FALA`.
+- Humor nas situações e nos erros, nunca nas vítimas. Morte real: tom sério.
+- Cada fato em pelo menos 2 fontes. O que não é certo entra como dúvida. Não reaproveite frases das fontes.
+- Pelo menos 130 planos variados, no máximo 2 seguidos em fundo `liso`. Falta desenho? Crie em `motor/`, sem rosto real nem marca.
+- Feche com uma pergunta para os comentários e a tela final de 12 segundos, igual à fala `tela-final` do ET longo.
+
+## Conferir, gravar e entregar
+1. Ensaio: grave a voz com `RAPIDO=1` só para medir o tempo e olhar os planos. Olhe fotos de todos os planos e conserte texto em cima de rosto, gente cortada e cena que não combina com a fala. Não envie a voz do ensaio ao repositório.
+2. Capa: faça `episodios/capa-NOME` (modelo `capa-et`) e salve a foto como `episodios/NOME-longo/capa.jpg`, 1280x720, com no máximo 4 palavras.
+3. `publicar.json`: `"tipo": "longo"`, `"chave"`, título com a chave no começo, descrição com fontes e hashtags, tags. `python estudio/seo.py episodios/NOME-longo` precisa dar 85 ou mais.
+4. Envie tudo ao repositório e rode "Gravar vídeo" (`gravar.yml`, 18 máquinas, formato `longo`). Espere terminar.
+5. A nuvem guarda a voz no ramo `voz-NOME-longo`. Traga `voz-aprovada.flac` e `tempos-aprovados.json` desse ramo para a `main`. Com os tempos de verdade, escreva os capítulos na descrição (o primeiro é `0:00`) e atualize também a `descricao` em `docs/prontos.json`.
+6. Baixe a prévia (o link está em `docs/prontos.json`), confira a duração e olhe pelo menos 12 fotos espalhadas pelo vídeo. Se algo estiver errado, conserte e grave de novo.
+7. Mude `longo` para "esperando aprovação", se ainda não mudou, e avise o William em poucas linhas simples: título, duração, próximos horários livres dos longos, e que é só aprovar no app.
