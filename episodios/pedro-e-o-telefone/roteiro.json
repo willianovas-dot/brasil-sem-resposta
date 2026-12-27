@@ -8,7 +8,6 @@
   "Graham": "Grêiam",
   "Bell": "Béu",
   "Shakespeare": "Xêiquispir",
-  "Boston": "Bóston",
   "Alexander": "Alecsânder"
  },
  "falas": [
@@ -308,7 +307,7 @@
    "id": "f04"
   },
   {
-   "texto": "Aí apareceu Dom Pedro Segundo. E ele reconheceu o professor! Os dois tinham se visto em Boston, onde Bell dava aula para alunos surdos.",
+   "texto": "Aí apareceu Dom Pedro Segundo. E ele reconheceu o professor! Os dois já tinham se visto numa aula que Bell dava para alunos surdos.",
    "tom": [
     "suspense",
     "surpresa",
@@ -449,8 +448,8 @@
      "textos": [
       {
        "tipo": "etiqueta",
-       "texto": "AULA EM BOSTON",
-       "em": "Boston",
+       "texto": "AULA DO BELL",
+       "em": "aula",
        "cor": "branco",
        "tam": 88
       }

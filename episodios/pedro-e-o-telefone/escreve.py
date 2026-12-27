@@ -13,10 +13,10 @@ fa("No fim da fila, um professor esperava a vez dele: Alexander Graham Bell.", "
   pl(X, cam(y=1.25, dist=4.8), [ge("a_inventor", -.5, "olha_relogio", "triste")], [M(.35)], [et("O ÚLTIMO DA FILA", "fila", "branco", 84), et("GRAHAM BELL", "Graham", "amarelo", 96)])),
 fa("Fazia um calorão, e os jurados já queriam ir embora.", "ironico",
   pl(X, cam(y=1.3, dist=4.8), [ge("a_jurado2", -.42, "a_revira", "triste"), ge("a_jurado1", .42, "olha_relogio", "bravo")], [], [et("QUE CALOR!", "calorão", "vermelho", 104), ba("TCHAU!", "a_jurado1", "embora")])),
-fa("Aí apareceu Dom Pedro Segundo. E ele reconheceu o professor! Os dois tinham se visto em Boston, onde Bell dava aula para alunos surdos.", ["suspense", "surpresa", "normal"],
+fa("Aí apareceu Dom Pedro Segundo. E ele reconheceu o professor! Os dois já tinham se visto numa aula que Bell dava para alunos surdos.", ["suspense", "surpresa", "normal"],
   pl(X, cam(y=1.3, dist=5), [ge("a_imperador", -.7, "anda", "feliz", vira=.9, mov=[mv(0, 1.9, "reto", x=.05)])], [], [et("OLHA QUEM VEM", .1, "amarelo", 92)], sons=[so(0, "passos")]),
   pl(X, cam(y=1.35, dist=4.4), [ge("a_imperador", -.42, "aponta", "festa", para=[.3, 1.5, .2]), ge("a_inventor", .42, "acena", "festa")], [], [ba("PROFESSOR!", "a_imperador", .2)], em="E", sons=[so("reconheceu", "boing")]),
-  pl("escola", cam(y=1.3, dist=4.8), [ge("a_inventor", -.4, "fala", "feliz"), ge("aluna", .15, "acena", "feliz", z=.1), ge("aluno", .65, "acena", "festa")], [], [et("AULA EM BOSTON", "Boston", "branco", 88)], em="Os")),
+  pl("escola", cam(y=1.3, dist=4.8), [ge("a_inventor", -.4, "fala", "feliz"), ge("aluna", .15, "acena", "feliz", z=.1), ge("aluno", .65, "acena", "festa")], [], [et("AULA DO BELL", "aula", "branco", 88)], em="Os")),
 fa("É tipo encontrar o professor na fila do pastel. Só que o aluno é um imperador!", "ironico",
   pl("praca", cam(y=1.3, dist=4.8), [ge("professora", -.42, "segura", "feliz"), ge("a_imperador", .45, "acena", "festa")], [ob("a_pastel", 0, 0, com="professora", esc=.55)], [et("NA FILA DO PASTEL", "pastel", "amarelo", 84)])),
 fa("Dom Pedro quis ver a invenção. E quando um imperador para, todo mundo para. Os jurados voltaram.", ["normal", "ironico", "animado"],
@@ -46,4 +46,4 @@ salva("pedro-e-o-telefone", "Dom Pedro II e o telefone", F, dict(titulo="Dom Ped
  pergunta="Você atende ligação ou só responde mensagem?",
  fontes=[("Instituto Franklin", "https://fi.edu/en/news/case-files-alexander-graham-bell"), ("EBSCO", "https://www.ebsco.com/research-starters/history/bell-demonstrates-telephone"), ("The Digital Antiquarian", "https://www.filfre.net/?p=4985"), ("Computer Images", "https://computerimages.com/musings/alec-bell.html"), ("Electric Scotland", "https://electricscotland.com/history/other/alexander_bell.htm"), ("Fundação Perseu Abramo", "https://fpabramo.org.br/os-150-anos-do-telefone-o-aparelho-que-mudou-a-comunicacao-do-mundo-e-o-que-o-brasil-tem-a-ver-com-isso/")],
  hashtags="#dompedroii #telefone #historia #invencoes #curiosidades", tags=["dom pedro ii", "telefone", "graham bell", "isto fala", "filadélfia 1876", "invenção do telefone", "imperador do brasil"]),
- pronuncia={"1876": "mil oitocentos e setenta e seis", "Graham": "Grêiam", "Bell": "Béu", "Shakespeare": "Xêiquispir", "Boston": "Bóston", "Alexander": "Alecsânder"})
+ pronuncia={"1876": "mil oitocentos e setenta e seis", "Graham": "Grêiam", "Bell": "Béu", "Shakespeare": "Xêiquispir", "Alexander": "Alecsânder"})
