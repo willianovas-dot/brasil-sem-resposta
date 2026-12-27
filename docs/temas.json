@@ -271,5 +271,11 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "cobra-grande"
+ },
+ {
+  "nome": "Boto cor-de-rosa",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "boto"
  }
 ]
