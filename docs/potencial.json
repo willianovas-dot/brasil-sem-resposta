@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27T18:19-03:00",
+ "quando": "2026-12-27T20:58-03:00",
  "videos": {
   "bateau-mouche": {
    "nota": 56,
@@ -86,18 +86,6 @@
    ],
    "motivos": [
     "11.738 leituras na Wikipédia no mês"
-   ]
-  },
-  "funk-do-gta": {
-   "nota": 40,
-   "partes": [
-    35,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "7.880 leituras na Wikipédia no mês"
    ]
   },
   "santos-dumont-relogio": {
@@ -554,18 +542,6 @@
     "muito buscado no YouTube"
    ]
   },
-  "jogo-do-bicho": {
-   "nota": 24,
-   "partes": [
-    19,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "1.736 leituras na Wikipédia no mês"
-   ]
-  },
   "chico-rei": {
    "nota": 24,
    "partes": [
@@ -576,6 +552,18 @@
    ],
    "motivos": [
     "570 leituras na Wikipédia no mês"
+   ]
+  },
+  "jogo-do-bicho": {
+   "nota": 23,
+   "partes": [
+    18,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "1.736 leituras na Wikipédia no mês"
    ]
   },
   "manuscrito-512": {
@@ -701,18 +689,6 @@
     "procura subiu 128% na semana"
    ]
   },
-  "luzia": {
-   "nota": 21,
-   "partes": [
-    16,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "1.241 leituras na Wikipédia no mês"
-   ]
-  },
   "padre-landell": {
    "nota": 21,
    "partes": [
@@ -725,16 +701,16 @@
     "780 leituras na Wikipédia no mês"
    ]
   },
-  "lobisomem-de-joanopolis": {
-   "nota": 21,
+  "luzia": {
+   "nota": 20,
    "partes": [
-    16,
+    15,
     0,
     5,
     0
    ],
    "motivos": [
-    "1.149 leituras na Wikipédia no mês"
+    "1.241 leituras na Wikipédia no mês"
    ]
   },
   "preguica-gigante": {
@@ -747,18 +723,6 @@
    ],
    "motivos": [
     "313 leituras na Wikipédia no mês"
-   ]
-  },
-  "proibido-morrer": {
-   "nota": 20,
-   "partes": [
-    15,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "724 leituras na Wikipédia no mês"
    ]
   },
   "villas-boas": {
@@ -1016,6 +980,16 @@
     "procura subiu 54% na semana"
    ]
   },
+  "proibido-morrer": {
+   "nota": 8,
+   "partes": [
+    3,
+    0,
+    5,
+    0
+   ],
+   "motivos": []
+  },
   "sementes-de-borracha": {
    "nota": 7,
    "partes": [
@@ -1044,6 +1018,16 @@
    "nota": 7,
    "partes": [
     2,
+    0,
+    5,
+    0
+   ],
+   "motivos": []
+  },
+  "lobisomem-de-joanopolis": {
+   "nota": 6,
+   "partes": [
+    1,
     0,
     5,
     0
