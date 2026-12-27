@@ -265,5 +265,11 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "mula-sem-cabeca"
+ },
+ {
+  "nome": "Cobra Grande",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "cobra-grande"
  }
 ]
