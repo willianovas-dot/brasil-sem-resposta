@@ -240,5 +240,11 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "ilha-da-trindade-tesouro"
+ },
+ {
+  "nome": "Cidade onde é proibido morrer",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "proibido-morrer"
  }
 ]
