@@ -4,8 +4,7 @@
  "voz": "faber",
  "velocidade": 1.0,
  "pronuncia": {
-  "2022": "dois mil e vinte e dois",
-  "USP": "Uspi"
+  "2022": "dois mil e vinte e dois"
  },
  "falas": [
   {
@@ -443,7 +442,7 @@
    "id": "f05"
   },
   {
-   "texto": "Os arqueólogos foram diretos: não há prova nenhuma. Um deles, da USP, nunca tinha ouvido esse nome.",
+   "texto": "Os arqueólogos foram diretos: não há prova nenhuma. Um deles nunca tinha nem ouvido esse nome.",
    "tom": [
     "serio",
     "ironico"

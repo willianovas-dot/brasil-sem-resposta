@@ -15,7 +15,7 @@ fa("Opa. Nessa época, não existia nem dinossauro. Gente, então, nem pensar. Q
   pl("savana", cam(y=1.3, dist=5.6), [], [ob("dinossauro", 0, 0, 0)], [et("NEM TINHA NASCIDO", "dinossauro", "branco", 80)]),
   pl("savana", cam(y=1.3), [ge("arqueologo", 0, "nega", "serio")], [], [et("GENTE? NÃO!", "Gente", "vermelho", 104)], em="Gente"),
   pl("fundo_mar", cam(y=1.1, dist=4.6), [], [ob("peixe_pedreiro", 0, .3, 0)], [et("PEIXE PEDREIRO", "peixe", tam=92)], em="Quem", sons=[so("peixe", "boing")]), musica="nenhuma"),
-fa("Os arqueólogos foram diretos: não há prova nenhuma. Um deles, da USP, nunca tinha ouvido esse nome.", ["serio", "ironico"],
+fa("Os arqueólogos foram diretos: não há prova nenhuma. Um deles nunca tinha nem ouvido esse nome.", ["serio", "ironico"],
   pl("laboratorio", cam(y=1.3), [ge("arqueologo", -.45, "nega", "serio"), ge("geologa", .5, "ombros", "serio")], [], [et("PROVAS: ZERO", "prova", "vermelho", 100)]),
   pl("laboratorio", med(), [ge("arqueologo", 0, "pensa", "confuso")], [], [ba("RATA... O QUÊ?", "arqueologo", "nunca")], em="Um")),
 fa("E a foto do túnel? Era, provavelmente, de um forte português do século dezoito, em Rondônia.", ["suspense", "normal"],
@@ -40,4 +40,4 @@ salva("ratanaba", "Ratanabá", F, dict(titulo="Ratanabá: a cidade de ouro que n
  resumo="Ratanabá é o nome de uma suposta cidade perdida na Amazônia, que virou febre em 2022. Arqueólogos explicam por que a história é falsa e contam quem construiu as cidades de verdade da floresta.",
  pergunta="Você recebeu essa mensagem no celular?",
  fontes=[("BBC News Mundo, no 24 Horas", "https://www.24horas.cl/internacional/noticias-bbc/ratanaba-por-que-la-leyenda-de-la-ciudad-perdida-en-el-amazonas"), ("Portal Amazônia", "https://portalamazonia.com/amazonia/arqueologo-cidade-perdida-ratanaba/")],
- hashtags="#ratanaba #amazonia #arqueologia #boato #curiosidades", tags=["ratanabá", "cidade perdida", "ratanabá é verdade", "amazônia", "arqueologia", "boato", "povos indígenas", "cidade de ouro"]), pronuncia={"2022": "dois mil e vinte e dois", "USP": "Uspi"})
+ hashtags="#ratanaba #amazonia #arqueologia #boato #curiosidades", tags=["ratanabá", "cidade perdida", "ratanabá é verdade", "amazônia", "arqueologia", "boato", "povos indígenas", "cidade de ouro"]), pronuncia={"2022": "dois mil e vinte e dois"})
