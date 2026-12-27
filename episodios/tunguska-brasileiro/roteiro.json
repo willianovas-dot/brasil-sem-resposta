@@ -1,0 +1,1303 @@
+{
+ "titulo": "Tunguska brasileiro",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1930": "mil novecentos e trinta",
+  "1995": "mil novecentos e noventa e cinco",
+  "1908": "mil novecentos e oito",
+  "1997": "mil novecentos e noventa e sete",
+  "Tunguska": "Tungúsca",
+  "Fedele": "Fedéle"
+ },
+ "falas": [
+  {
+   "texto": "Três bolas de fogo caíram na Amazônia! E quase ninguém ficou sabendo.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_curuca_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.6,
+      "treme": 0.5
+     },
+     "gente": [
+      {
+       "quem": "c_ribeirinho",
+       "x": -0.45,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": -0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": -0.25
+        }
+       ]
+      },
+      {
+       "quem": "c_ribeirinha",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bolafogo",
+       "x": 0.0,
+       "y": 3.5,
+       "z": -3,
+       "id": "b1",
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "x": -1.2,
+         "y": 1.8
+        }
+       ],
+       "esc": 0.7
+      },
+      {
+       "tipo": "a_bolafogo",
+       "x": 1.0499999999999998,
+       "y": 3.9,
+       "z": -3,
+       "id": "b2",
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": -0.15000000000000002,
+         "y": 2.2
+        }
+       ],
+       "esc": 0.8
+      },
+      {
+       "tipo": "a_bolafogo",
+       "x": 1.8,
+       "y": 3.3,
+       "z": -3,
+       "id": "b3",
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.8,
+         "jeito": "reto",
+         "x": 0.6000000000000001,
+         "y": 1.5999999999999999
+        }
+       ],
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAIU DO CÉU!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "Amazônia",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_curuca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM SOUBE?",
+       "em": "ninguém",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Treze de agosto de 1930, oito da manhã. Rio Curuçá, quase na fronteira com o Peru.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_curuca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "c_ribeirinha",
+       "x": -0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AMAZONAS, 1930",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "a_curuca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_canoa",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.85,
+       "boia": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO CURUÇÁ",
+       "em": "Curuçá",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Rio"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Primeiro, o céu ficou vermelho. Depois, caiu uma poeira fina, vermelha também.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_curuca_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CÉU VERMELHO",
+       "em": "vermelho",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "a_curuca_fogo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": 0,
+       "z": 0,
+       "faz": "a_revira",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHUVA DE POEIRA",
+       "em": "poeira",
+       "cor": "branco",
+       "tam": 84
+      }
+     ],
+     "em": "Depois"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f03"
+  },
+  {
+   "texto": "Aí veio um assobio, cada vez mais alto. E três explosões fizeram a terra tremer!",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_curuca_fogo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "c_ribeirinha",
+       "x": -0.38,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "seringueiro2",
+       "x": 0.42,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FIIIIIU...",
+       "em": "assobio",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "a_curuca_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.4,
+      "treme": 2
+     },
+     "gente": [
+      {
+       "quem": "c_ribeirinho",
+       "x": -0.45,
+       "z": 0,
+       "faz": "a_tropeca",
+       "cara": "grito"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.45,
+       "z": 0,
+       "faz": "b_treme",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bolafogo",
+       "x": 0.7999999999999999,
+       "y": 3.6,
+       "z": -3,
+       "id": "b1",
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.2,
+         "jeito": "reto",
+         "x": -0.4,
+         "y": 1.9000000000000001
+        }
+       ],
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "BUM! BUM!|BUM!",
+       "em": "explosões",
+       "y": 0.14,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "três",
+       "som": "batida"
+      },
+      {
+       "em": "explosões",
+       "som": "batida"
+      },
+      {
+       "em": "terra",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "Teve gente que ouviu a mais de cem quilômetros. É tipo bater uma porta em Campinas, e acordar São Paulo!",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_curuca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "+ DE 100 KM",
+       "em": "cem",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ]
+    },
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_pijama",
+       "x": -0.05,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM BATEU?!",
+       "em": "acordar",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "tipo",
+     "sons": [
+      {
+       "em": "porta",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Cinco dias depois, chegou um missionário, o padre Fedele. O povo ainda estava apavorado, achando que era o fim do mundo.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_curuca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_missionario",
+       "x": -0.45,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.25
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5 DIAS DEPOIS",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_curuca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_missionario",
+       "x": -0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "c_ribeirinha",
+       "x": 0.15,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "seringueiro2",
+       "x": 0.7,
+       "z": -0.2,
+       "faz": "b_reza",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É O FIM!",
+       "em": "fim",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "O"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Ele explicou que eram pedras do espaço. O relato saiu num jornal do Vaticano. E foi parar no fundo da gaveta.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_curuca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_missionario",
+       "x": -0.42,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "feliz"
+      },
+      {
+       "quem": "c_ribeirinho",
+       "x": 0.45,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEDRAS DO ESPAÇO",
+       "em": "pedras",
+       "cor": "branco",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_relato",
+       "x": 0,
+       "y": 0.15,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO JORNAL",
+       "em": "jornal",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "O",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": -0.4,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESQUECIDO",
+       "em": "fundo",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "fundo",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Só em 1995, um astrônomo britânico achou o texto velho. E o caso ganhou apelido: Tunguska brasileiro.",
+   "tom": [
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_astronomo_br",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_relato",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_astronomo_br",
+       "esc": 0.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1995",
+       "em": "1995",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "a_curuca_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bolafogo",
+       "x": 1.1,
+       "y": 3.8,
+       "z": -3,
+       "id": "b1",
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": -0.09999999999999998,
+         "y": 2.0999999999999996
+        }
+       ],
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TUNGUSKA",
+       "em": "Tunguska",
+       "cor": "amarelo",
+       "tam": 116
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASILEIRO",
+       "em": "brasileiro",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Em 1908, na Sibéria, uma explosão no céu derrubou uma floresta inteira.",
+   "tom": [
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_siberia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true,
+      "treme": 0.4
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SIBÉRIA, 1908",
+       "em": "Sibéria",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "explosão",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_siberia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true,
+      "giro": 0.5
+     },
+     "gente": [
+      {
+       "quem": "explorador_jovem",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TUDO NO CHÃO!",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "derrubou"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Em 1997, uma expedição entrou na mata. E achou uma marca redonda, de um quilômetro!",
+   "tom": [
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "explorador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.7
+      },
+      {
+       "quem": "cientista",
+       "x": 0.4,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A EXPEDIÇÃO",
+       "em": "expedição",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "entrou",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_anel_mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1 QUILÔMETRO",
+       "em": "quilômetro",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "redonda",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Achou a cratera! Calma. Ninguém provou que foi o meteoro. Pode ser só uma coincidência redonda.",
+   "tom": [
+    "animado",
+    "ironico",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "explorador",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACHAMOS!",
+       "em": 0,
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "explorador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SERÁ?",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "Calma",
+     "sons": [
+      {
+       "em": "Calma",
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM PROVA",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "provou"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f11"
+  },
+  {
+   "texto": "Tem cientista que fala em explosão gigante. Outros dizem que foi bem menor. A resposta ficou na floresta.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.42,
+       "z": 0,
+       "faz": "b_rende",
+       "cara": "festa"
+      },
+      {
+       "quem": "geologa",
+       "x": 0.42,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "GIGANTE!",
+       "de": "cientista",
+       "em": "gigante",
+       "ate": "Outros"
+      },
+      {
+       "tipo": "balao",
+       "texto": "PEQUENA.",
+       "de": "geologa",
+       "em": "menor"
+      }
+     ]
+    },
+    {
+     "lugar": "a_curuca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_canoa",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.85,
+       "boia": 1
+      },
+      {
+       "tipo": "coruja",
+       "x": 0.1,
+       "y": 0.4,
+       "z": 0,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM RESPOSTA",
+       "em": "ficou",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "A"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E você, se o céu ficasse vermelho, corria ou filmava?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_curuca_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado"
+      },
+      {
+       "quem": "menino_pipa",
+       "x": 0.45,
+       "z": 0,
+       "faz": "fotografa",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORRE OU FILMA?",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
