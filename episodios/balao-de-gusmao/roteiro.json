@@ -268,7 +268,7 @@
    "id": "f03"
   },
   {
-   "texto": "Primeiro teste: um balãozinho de papel, com fogo embaixo. Subiu? Nada. Virou churrasco, ainda no chão.",
+   "texto": "Primeiro teste: um balãozinho de papel, com fogo embaixo. Subiu? Nada. Queimou todo, ainda no chão.",
    "tom": [
     "suspense",
     "ironico",
@@ -346,8 +346,8 @@
      "textos": [
       {
        "tipo": "etiqueta",
-       "texto": "CHURRASCO",
-       "em": "churrasco",
+       "texto": "VIROU CHURRASCO",
+       "em": "Queimou",
        "cor": "vermelho",
        "tam": 108
       }
@@ -355,7 +355,7 @@
      "em": "Subiu",
      "sons": [
       {
-       "em": "Virou",
+       "em": "Queimou",
        "som": "boing"
       }
      ]

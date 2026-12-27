@@ -452,9 +452,10 @@
    "id": "f04"
   },
   {
-   "texto": "Eles ergueram o portão, quebraram o vidro, e pegaram dois quadros. Um Picasso, e um Portinari.",
+   "texto": "Eles levantaram a grade, quebraram o vidro, e pegaram dois quadros. Um era do Picasso. O outro, de um grande pintor brasileiro.",
    "tom": [
     "animado",
+    "serio",
     "serio"
    ],
    "pausa": 0.32,
@@ -493,14 +494,14 @@
       {
        "tipo": "etiqueta",
        "texto": "CREC, CREC!",
-       "em": "portão",
+       "em": "grade",
        "cor": "amarelo",
        "tam": 92
       }
      ],
      "sons": [
       {
-       "em": "portão",
+       "em": "grade",
        "som": "porta"
       },
       {
@@ -515,10 +516,11 @@
       "plano": "geral",
       "mira": [
        0,
-       1.35,
+       1.6,
        0
       ],
-      "dist": 4.8
+      "dist": 5.6,
+      "fixo": true
      },
      "gente": [
       {
@@ -557,7 +559,22 @@
        "id": "q2"
       }
      ],
-     "textos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PICASSO",
+       "em": "Picasso",
+       "cor": "branco",
+       "tam": 84
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "PORTINARI",
+       "em": "brasileiro",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ],
      "em": "pegaram"
     }
    ],

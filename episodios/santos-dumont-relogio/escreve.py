@@ -3,7 +3,7 @@ P, J, R = "a_ceu_paris", "a_joalheria", "rua_antiga"
 D = lambda x=0, y=.6, z=-1, **k: ob("a_dirigivel", x, y, z, **k)
 CE = ob("a_cesta", 0, 0, .05)
 F = [
-fa("Ver a hora voando era um sufoco! Que o diga Santos Dumont.", ["surpresa", "ironico"],
+fa("Olhar o relógio voando era um sufoco! Que o diga Santos Dumont.", ["surpresa", "ironico"],
   pl(P, cam(y=1.4, dist=4.4, treme=.7), [ge("a_aeronauta", 0, "a_revira", "grito")], [CE], [et("QUE HORAS SÃO?!", 0, "vermelho", 96)], sons=[so(0, "batida"), so("voando", "passos")]),
   pl(P, cam(y=1.5, dist=5, livre=True), [], [D(-.5, .8, -1, esc=.52, mov=[mv(0, 3, "reto", x=.3)])], [et("SANTOS DUMONT", "Santos", "amarelo", 92)], em="Que")),
 fa("Paris, começo do século vinte. O brasileiro passeava num dirigível, um balão comprido, com motor.", ["normal", "animado"],
