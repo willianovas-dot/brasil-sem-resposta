@@ -292,5 +292,12 @@
   "falta": [],
   "titulo": "Boto cor-de-rosa: o galã que não tira o chapéu #shorts",
   "tipo": "curto"
+ },
+ "cobra-grande": {
+  "nota": 100,
+  "chave": "Cobra Grande",
+  "falta": [],
+  "titulo": "Cobra Grande: o monstro que dorme debaixo de Belém #shorts",
+  "tipo": "curto"
  }
 }
