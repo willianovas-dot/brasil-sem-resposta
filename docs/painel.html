@@ -92,9 +92,11 @@ function linha(a,titulo,sub,cls,link,...f){const h=el('h3');if(seguro(link)){con
 const cor=n=>n>=80?'ok':n>=60?'at':'mal';let D={};
 function vagas(t){const o=[],cheio=new Set([...(D.videos||[]).map(v=>+new Date(v.quando)),...P.filter(x=>x.t.startsWith('aprovar ')).map(x=>+new Date(x.t.split(' ')[3]+':00-03:00'))]);for(let n=0;n<5;n++){const d=dia(Date.now()+n*864e5);for(const h of (D.agenda||{})[t]||[]){const q=new Date(`${d}T${h}:00-03:00`);if(q>Date.now()+15*6e4&&!cheio.has(+q))o.push([`${d}T${h}`,quando(q)])}}return o}
 let MAIS=0;
-function telaAprovar(){const p=$('aprovar'),esp=D.prontos.filter(v=>!indo('aprovar',v.ep+' ')&&!indo('mudar',v.ep));$('qt').hidden=!esp.length;$('qt').textContent=esp.length;if(!esp.length)return p.replaceChildren();
-const todos=esp.length;if(!MAIS&&todos>5)esp.length=5;
-p.replaceChildren(el('h2','',todos>1?`${todos} vídeos esperando você`:'Um vídeo esperando você'),...esp.map(v=>{const c=el('details','b vd'),sm=el('summary');sm.append(linha(capa(v.ep),v.titulo,`${tipo(v.tipo)}, ${Math.floor(v.segundos/60)} min ${v.segundos%60} s`,'',null,el('span','bt p','Assistir')));c.append(sm);c.open=todos===1;
+let BUSCA='';const semAc=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function telaAprovar(){const p=$('aprovar');let esp=D.prontos.filter(v=>!indo('aprovar',v.ep+' ')&&!indo('mudar',v.ep));$('qt').hidden=!esp.length;$('qt').textContent=esp.length;if(!esp.length)return p.replaceChildren();
+const total=esp.length;esp.sort((a,b)=>new Date(b.quando)-new Date(a.quando));if(BUSCA)esp=esp.filter(v=>semAc(v.titulo).includes(semAc(BUSCA)));const todos=esp.length;if(!MAIS&&todos>5)esp.length=5;
+const bu=el('input');bu.id='bv';bu.placeholder='Procurar pelo nome, ex.: GTA';bu.setAttribute('aria-label','Procurar vídeo pelo nome');bu.value=BUSCA;bu.oninput=()=>{BUSCA=bu.value;telaAprovar();const n=$('bv');n.focus();n.setSelectionRange(n.value.length,n.value.length)};
+p.replaceChildren(el('h2','',total>1?`${total} vídeos esperando você`:'Um vídeo esperando você'),...(total>5?[bu]:[]),...(BUSCA&&!todos?[el('p','','Nenhum vídeo com esse nome.')]:[]),...esp.map(v=>{const c=el('details','b vd'),sm=el('summary');sm.append(linha(capa(v.ep),v.titulo,`${tipo(v.tipo)}, ${Math.floor(v.segundos/60)} min ${v.segundos%60} s`,'',null,el('span','bt p','Assistir')));c.append(sm);c.open=todos===1;
 if(seguro(v.previa)){const m=el('video');m.controls=true;m.preload=D.prontos.length>1?'none':'metadata';m.playsInline=true;m.src=v.previa;m.onerror=()=>{const l=el('a','bt x w','Baixar para assistir');l.href=v.previa;m.replaceWith(l)};c.append(m)}
 const s=D.seo[v.ep];if(s)c.append(el('div','m '+cor(s.nota),`SEO: ${s.nota} de 100`+(s.falta.length?`. Falta: ${s.falta.join('; ')}`:'')));
 const id='h-'+v.ep,l=el('label','','Quando vai ao ar'),e=el('select'),o=el('input');l.htmlFor=id;e.id=id;o.type='datetime-local';o.hidden=true;o.setAttribute('aria-label','Dia e hora');
