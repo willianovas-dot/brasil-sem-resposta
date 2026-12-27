@@ -1,0 +1,1007 @@
+{
+ "titulo": "Cassinos proibidos em 1946",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1944": "mil novecentos e quarenta e quatro",
+  "1946": "mil novecentos e quarenta e seis",
+  "30": "trinta",
+  "show": "xou",
+  "Palace": "pálace"
+ },
+ "falas": [
+  {
+   "texto": "O Brasil fechou todos os cassinos numa canetada! E milhares de pessoas perderam o emprego.",
+   "tom": [
+    "surpresa",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_cassino",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_apostador",
+       "x": -0.5,
+       "z": 0.2,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "b_crupie",
+       "x": 0.5,
+       "z": 0.2,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_roleta",
+       "x": 0,
+       "y": 0.25,
+       "z": -0.7,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FECHOU TUDO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "disco"
+      },
+      {
+       "em": "canetada",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_cassino_vazio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_garcom",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      },
+      {
+       "quem": "b_cantora",
+       "x": 0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM EMPREGO",
+       "em": "emprego",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Nos anos trinta e quarenta, havia uns setenta pelo país. Tinha roleta, orquestra, e show de artista famoso.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_palco_show",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_cantora",
+       "x": 0,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      },
+      {
+       "quem": "b_musico",
+       "x": -0.62,
+       "z": -0.5,
+       "faz": "b_toca_viola",
+       "cara": "feliz"
+      },
+      {
+       "quem": "b_crupie2",
+       "x": 0.62,
+       "z": -0.5,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "70 CASSINOS",
+       "em": "setenta",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ]
+    },
+    {
+     "lugar": "b_cassino",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_roleta",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ROLETA!",
+       "em": "roleta",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "Tinha",
+     "sons": [
+      {
+       "em": "roleta",
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "b_palco_show",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "b_musico",
+       "x": 0,
+       "z": 0,
+       "faz": "b_toca_viola",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SHOW!",
+       "em": "show",
+       "cor": "azul",
+       "tam": 124
+      }
+     ],
+     "em": "show",
+     "sons": [
+      {
+       "em": "famoso",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Contam que o Cassino da Urca, no Rio, pagava até o táxi do cliente. A ida era de graça. A volta é que saía cara.",
+   "tom": [
+    "normal",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "b_apostador",
+       "x": 0.85,
+       "z": 0.2,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_taxi",
+       "x": -0.25,
+       "y": 0,
+       "z": -0.5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "suave",
+         "x": -0.05
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TÁXI GRÁTIS",
+       "em": "táxi",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_cassino",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_apostador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_fichas",
+       "x": 0.42,
+       "y": 0.1,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [],
+     "em": "ida"
+    },
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_apostador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BOLSO VAZIO",
+       "em": "volta",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "volta",
+     "sons": [
+      {
+       "em": "cara",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Em 1944, abriu o maior de todos, em Petrópolis: o Quitandinha. Um palácio com mais de quatrocentos quartos!",
+   "tom": [
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 6.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_palacio",
+       "x": 0,
+       "y": 0.05,
+       "z": -1.2,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUITANDINHA",
+       "em": "Quitandinha",
+       "cor": "verde",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "b_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "b_apostador",
+       "x": -0.45,
+       "z": 0.5,
+       "faz": "susto",
+       "cara": "festa"
+      },
+      {
+       "quem": "dama",
+       "x": 0.45,
+       "z": 0.5,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_palacio",
+       "x": 0,
+       "y": 0.3,
+       "z": -3,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "400 QUARTOS!",
+       "em": "quatrocentos",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "Um"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Aí veio o dia 30 de abril de 1946. O presidente Dutra assinou uma lei, e acabou a festa.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_cassino",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_crupie",
+       "x": 0,
+       "z": -0.6,
+       "faz": "olha_relogio",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_mesa_jogo",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "30 DE ABRIL",
+       "em": "abril",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_canetada",
+       "x": 0,
+       "y": 0.2,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROIBIDO!",
+       "em": "acabou",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "presidente",
+     "sons": [
+      {
+       "em": "acabou",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f05"
+  },
+  {
+   "texto": "O motivo oficial? O jogo fazia mal à moral e aos bons costumes.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_presidente",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BONS COSTUMES",
+       "em": "costumes",
+       "cor": "branco",
+       "tam": 90
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Mas corre outra versão: quem pediu foi a mulher dele, a dona Santinha, que era muito religiosa.",
+   "tom": [
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_dona_rosario",
+       "x": -0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": 0.4
+      },
+      {
+       "quem": "a_presidente",
+       "x": 0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NEM PENSAR!",
+       "de": "b_dona_rosario",
+       "em": "mulher"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Naquela noite, contam que o Copacabana Palace anunciou a última roleta do Brasil. Ela girou, girou... Deu preto, trinta e um.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "b_cassino",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_crupie",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ÚLTIMA|RODADA!",
+       "de": "b_crupie",
+       "em": "última"
+      }
+     ]
+    },
+    {
+     "lugar": "b_cassino",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_roleta",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "para": 1.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRETO, 31",
+       "em": "trinta",
+       "cor": "branco",
+       "tam": 116
+      }
+     ],
+     "em": "Ela",
+     "sons": [
+      {
+       "em": "Ela",
+       "som": "disco"
+      },
+      {
+       "em": "trinta",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f08"
+  },
+  {
+   "texto": "E o garçom? E o músico? E a cantora? Mais de quarenta mil pessoas ficaram sem trabalho.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_cassino_vazio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_garcom",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "b_cassino_vazio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_musico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      },
+      {
+       "quem": "b_cantora",
+       "x": 0.42,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "músico"
+    },
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_garcom",
+       "x": -0.68,
+       "z": 0,
+       "faz": "anda",
+       "cara": "triste"
+      },
+      {
+       "quem": "b_crupie",
+       "x": 0,
+       "z": 0.2,
+       "faz": "anda",
+       "cara": "triste"
+      },
+      {
+       "quem": "b_crupie2",
+       "x": 0.68,
+       "z": 0,
+       "faz": "anda",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "40 MIL!",
+       "em": "quarenta",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "Mais",
+     "sons": [
+      {
+       "em": "Mais",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "E o Quitandinha, aquele palácio enorme? Teve só dois anos de cassino.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 6.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_palacio",
+       "x": 0,
+       "y": 0.05,
+       "z": -1.2,
+       "esc": 1.15,
+       "apaga": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ 2 ANOS",
+       "em": "dois",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": "dois",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Hoje, uma parte virou centro cultural. Onde rodava ficha, agora tem exposição.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_galeria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fotografa",
+       "cara": "feliz",
+       "vira": 0.3
+      },
+      {
+       "quem": "moca2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.8,
+        -0.6
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIROU ARTE",
+       "em": "cultural",
+       "cor": "verde",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Se você entrasse num cassino daquela época, ia pelo show ou pela roleta?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_cassino",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_roleta",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.5,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SHOW OU ROLETA?",
+       "em": "show",
+       "cor": "verde",
+       "tam": 88
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
