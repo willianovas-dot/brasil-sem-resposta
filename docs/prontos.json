@@ -620,16 +620,6 @@
   "quando": "2026-12-27T06:29:43-03:00"
  },
  {
-  "ep": "roubo-do-masp",
-  "gravacao": 52087934633,
-  "titulo": "O roubo do Masp: 100 milhões em 3 minutos",
-  "descricao": "O roubo do Masp: em dezembro de 2007, três ladrões levaram um Picasso e um Portinari em três minutos, com pé de cabra e macaco de carro. Os quadros apareceram 19 dias depois.\n\nQue filme de assalto ganha dessa história? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nMigalhas: https://www.migalhas.com.br/quentes/51855/policia-localiza-telas-de-portinari-e-picasso-furtadas-do-masp\nThe Philadelphia Inquirer: https://www.inquirer.com/philly/news/nation_world/20071221_Masterpieces_stolen_from_Brazil_museum.html\n6ABC: https://6abc.com/archive/5879849/\nO Globo, no Projeto Portinari: https://artsandculture.google.com/asset/em-3-minutos-portinari-e-picasso-somem-do-masp/KQHf9rPgYBhGIQ\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#masp #saopaulo #arte #roubo #historiareal",
-  "tipo": "curto",
-  "segundos": 69,
-  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/roubo-do-masp-52087934633.mp4",
-  "quando": "2026-12-27T06:31:17-03:00"
- },
- {
   "ep": "santos-dumont-relogio",
   "gravacao": 52087802443,
   "titulo": "Santos Dumont e o relógio: a história que cresceu demais",
@@ -718,5 +708,15 @@
   "segundos": 74,
   "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/tesouro-ilhabela-52088732438.mp4",
   "quando": "2026-12-27T06:47:16-03:00"
+ },
+ {
+  "ep": "roubo-do-masp",
+  "gravacao": 52090094281,
+  "titulo": "O roubo do Masp: 100 milhões em 3 minutos",
+  "descricao": "O roubo do Masp: em dezembro de 2007, três ladrões levaram um Picasso e um Portinari em três minutos, com pé de cabra e macaco de carro. Os quadros apareceram 19 dias depois.\n\nQue filme de assalto ganha dessa história? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nMigalhas: https://www.migalhas.com.br/quentes/51855/policia-localiza-telas-de-portinari-e-picasso-furtadas-do-masp\nThe Philadelphia Inquirer: https://www.inquirer.com/philly/news/nation_world/20071221_Masterpieces_stolen_from_Brazil_museum.html\n6ABC: https://6abc.com/archive/5879849/\nO Globo, no Projeto Portinari: https://artsandculture.google.com/asset/em-3-minutos-portinari-e-picasso-somem-do-masp/KQHf9rPgYBhGIQ\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#masp #saopaulo #arte #roubo #historiareal",
+  "tipo": "curto",
+  "segundos": 70,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/roubo-do-masp-52090094281.mp4",
+  "quando": "2026-12-27T06:50:50-03:00"
  }
 ]
