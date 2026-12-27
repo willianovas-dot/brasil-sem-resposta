@@ -13,7 +13,7 @@
   "15": "quinze",
   "23": "vinte e três",
   "600": "seiscentas",
-  "ET": "ê tê",
+  "ET": "etê",
   "d’água": "dágua"
  },
  "falas": [
@@ -358,7 +358,7 @@
   {
    "id": "f004",
    "texto": "Hoje vamos seguir as sete pistas do caso do ET de Varginha. No final, você decide.",
-   "pausa": 0.6,
+   "pausa": 0.86,
    "planos": [
     {
      "lugar": "liso",
@@ -413,7 +413,7 @@
   {
    "id": "f005",
    "texto": "Pista um: o terreno baldio.",
-   "pausa": 0.4,
+   "pausa": 0.66,
    "planos": [
     {
      "lugar": "terreno",
@@ -457,7 +457,7 @@
   {
    "id": "f006",
    "texto": "Varginha fica no sul de Minas Gerais. É terra de café. Até aquele dia, ninguém de fora tinha muito motivo para falar dela.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "praca",
@@ -534,7 +534,7 @@
   {
    "id": "f007",
    "texto": "Dia 20 de janeiro de 1996, por volta das três e meia da tarde. Duas irmãs e uma amiga cortam caminho por um terreno.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "rua",
@@ -631,7 +631,7 @@
   {
    "id": "f008",
    "texto": "E dão de cara com alguma coisa agachada, perto de um muro.",
-   "pausa": 0.5,
+   "pausa": 0.76,
    "planos": [
     {
      "lugar": "terreno",
@@ -691,7 +691,7 @@
   {
    "id": "f009",
    "texto": "Pelo relato delas, era baixo. A cabeça era grande demais para o corpo. A pele brilhava. Os olhos eram enormes e vermelhos.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "terreno",
@@ -745,7 +745,7 @@
   {
    "id": "f010",
    "texto": "E tinha três calombos na cabeça, como se fossem chifres pequenos. Mais tarde, também falaram de um cheiro forte, parecido com amoníaco.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "terreno",
@@ -820,7 +820,7 @@
   {
    "id": "f011",
    "texto": "Ele não atacou. Não falou nada. Segundo elas, parecia até meio fraco.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "terreno",
@@ -861,7 +861,7 @@
   {
    "id": "f012",
    "texto": "As três não ficaram para conversar. Correram para casa e contaram para a mãe que tinham visto o diabo.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "rua",
@@ -949,7 +949,7 @@
   {
    "id": "f013",
    "texto": "Repare nisso. Ninguém falou em extraterrestre ainda. O ET chegou depois.",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "liso",
@@ -994,7 +994,7 @@
   {
    "id": "f014",
    "texto": "Guarde o placar da primeira pista. Três testemunhas, um terreno, um susto de verdade. E nenhuma prova.",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "liso",
@@ -1059,7 +1059,7 @@
   {
    "id": "f015",
    "texto": "Pista dois: a cidade inteira começa a lembrar de coisas.",
-   "pausa": 0.4,
+   "pausa": 0.66,
    "planos": [
     {
      "lugar": "praca",
@@ -1114,7 +1114,7 @@
   {
    "id": "f016",
    "texto": "A história se espalhou. E, quando uma história dessas se espalha, todo mundo descobre que também tinha uma.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "praca",
@@ -1195,7 +1195,7 @@
   {
    "id": "f017",
    "texto": "Moradores disseram que viram luzes estranhas no céu, dias antes.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "noite_campo",
@@ -1247,7 +1247,7 @@
   {
    "id": "f018",
    "texto": "Outros falaram de um movimento diferente de bombeiros, de polícia e de carros do Exército.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "rua",
@@ -1301,7 +1301,7 @@
   {
    "id": "f019",
    "texto": "E surgiu a parte mais forte do boato: a criatura teria sido capturada viva.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -1349,7 +1349,7 @@
   {
    "id": "f020",
    "texto": "Depois ela teria passado por hospitais da cidade, e ido parar em Campinas, em São Paulo, para ser estudada.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "hospital",
@@ -1429,7 +1429,7 @@
   {
    "id": "f021",
    "texto": "Até o zoológico entrou na história. Morreram uma anta, uma jaguatirica e dois veados. E os pesquisadores de disco voador ligaram uma coisa com a outra.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "camping",
@@ -1504,7 +1504,7 @@
   {
    "id": "f022",
    "texto": "Prova? Foto? Vídeo? Nada. Em 1996, ninguém andava com câmera no bolso.",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "liso",
@@ -1562,7 +1562,7 @@
   {
    "id": "f023",
    "texto": "Você já brincou de telefone sem fio? Alguém cochicha uma frase no ouvido do outro. No fim da fila, a frase é outra.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "praca",
@@ -1625,7 +1625,7 @@
   {
    "id": "f024",
    "texto": "Agora faça isso com uma cidade inteira. Começa com \"vi uma coisa estranha\", e termina com \"tem um ET no hospital\".",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -1683,7 +1683,7 @@
   {
    "id": "f025",
    "texto": "Isso não prova que era mentira. Só mostra como fica difícil separar o que foi visto do que foi repetido.",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "liso",
@@ -1719,7 +1719,7 @@
   {
    "id": "f026",
    "texto": "Pista três: a televisão.",
-   "pausa": 0.4,
+   "pausa": 0.66,
    "planos": [
     {
      "lugar": "redacao",
@@ -1768,7 +1768,7 @@
   {
    "id": "f027",
    "texto": "Em fevereiro de 1996, os jornais já estavam em cima do caso. E um cinegrafista fez o primeiro retrato falado da criatura.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "redacao",
@@ -1820,7 +1820,7 @@
   {
    "id": "f028",
    "texto": "Pronto. Agora o ET tinha rosto.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -1864,7 +1864,7 @@
   {
    "id": "f029",
    "texto": "Em março, a criatura já fazia propaganda de loja. Em maio, virou piada em programa de humor na televisão.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "rua",
@@ -1952,7 +1952,7 @@
   {
    "id": "f030",
    "texto": "Pense na velocidade disso. Quatro meses. Do susto no terreno até a promoção de geladeira.",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "liso",
@@ -2008,7 +2008,7 @@
   {
    "id": "f031",
    "texto": "E tem um detalhe importante. Quando o retrato aparece na televisão, todo mundo passa a lembrar daquele rosto.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "sala_casa",
@@ -2050,7 +2050,7 @@
   {
    "id": "f032",
    "texto": "Quem viu uma sombra lembra de um ET. Quem viu um cachorro lembra de um ET. Até quem não viu nada lembra de um ET.",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "noite_campo",
@@ -2124,7 +2124,7 @@
   {
    "id": "f033",
    "texto": "Pista quatro: um policial que morreu.",
-   "pausa": 0.4,
+   "pausa": 0.66,
    "planos": [
     {
      "lugar": "quartel",
@@ -2168,7 +2168,7 @@
   {
    "id": "f034",
    "texto": "Aqui a gente para com a brincadeira, porque é uma pessoa de verdade.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -2202,7 +2202,7 @@
   {
    "id": "f035",
    "texto": "Em 15 de fevereiro de 1996, morreu em Varginha um soldado da Polícia Militar. Ele tinha 23 anos.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "noite_campo",
@@ -2236,7 +2236,7 @@
   {
    "id": "f036",
    "texto": "Quem defende o caso diz que ele participou da captura, e que ficou doente depois de tocar na criatura.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -2277,7 +2277,7 @@
   {
    "id": "f037",
    "texto": "A investigação oficial diz outra coisa: ele morreu de uma infecção grave, depois de uma cirurgia simples. E que isso não teve nenhuma ligação com ET.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "hospital",
@@ -2325,7 +2325,7 @@
   {
    "id": "f038",
    "texto": "Cerca de dois anos depois, o corpo foi examinado de novo. A causa da morte não mudou.",
-   "pausa": 0.9,
+   "pausa": 1.16,
    "planos": [
     {
      "lugar": "laboratorio",
@@ -2366,7 +2366,7 @@
   {
    "id": "f039",
    "texto": "Pista cinco: os caminhões.",
-   "pausa": 0.4,
+   "pausa": 0.66,
    "planos": [
     {
      "lugar": "rua",
@@ -2408,7 +2408,7 @@
   {
    "id": "f040",
    "texto": "Perto dali, em Três Corações, fica uma escola do Exército. E muita gente viu caminhões militares rodando em Varginha naqueles dias.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "quartel",
@@ -2505,7 +2505,7 @@
   {
    "id": "f041",
    "texto": "Para uns, era a operação secreta levando o ET embora.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "rua_noite",
@@ -2553,7 +2553,7 @@
   {
    "id": "f042",
    "texto": "Para o Exército, os caminhões estavam indo para a revisão. Numa concessionária. Que fica em Varginha.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "rua",
@@ -2617,7 +2617,7 @@
   {
    "id": "f043",
    "texto": "É a explicação mais sem graça possível. O que não quer dizer que esteja errada.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -2653,7 +2653,7 @@
   {
    "id": "f044",
    "texto": "A investigação comparou horários, escalas e saídas de cada veículo. E concluiu que as contas dos boatos não fechavam.",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "quartel",
@@ -2699,7 +2699,7 @@
   {
    "id": "f045",
    "texto": "Os pesquisadores foram ainda mais longe. Disseram que restos da criatura, e até destroços de uma nave, foram parar nos Estados Unidos.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "noite_campo",
@@ -2749,7 +2749,7 @@
   {
    "id": "f046",
    "texto": "O Exército respondeu que não existe nenhum registro disso. Nem de americano, nem de agência espacial, nem de nave.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "quartel",
@@ -2789,7 +2789,7 @@
   {
    "id": "f047",
    "texto": "E aí mora o problema de toda teoria de segredo. Se aparece documento, é prova. Se não aparece, é prova de que esconderam.",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "liso",
@@ -2841,7 +2841,7 @@
   {
    "id": "f048",
    "texto": "Pista seis: seiscentas páginas.",
-   "pausa": 0.4,
+   "pausa": 0.66,
    "planos": [
     {
      "lugar": "liso",
@@ -2894,7 +2894,7 @@
   {
    "id": "f049",
    "texto": "Em 1996, saiu um livro contando a versão da captura, com nomes de militares. No ano seguinte, o Exército abriu um inquérito.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -2975,7 +2975,7 @@
   {
    "id": "f050",
    "texto": "Reparou? O inquérito não era para achar o ET. Era para saber se algum militar tinha participado daquilo.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -3020,7 +3020,7 @@
   {
    "id": "f051",
    "texto": "Ouviram dezenas de pessoas. Militares, bombeiros, motoristas, policiais e até os autores do livro.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "quartel",
@@ -3075,7 +3075,7 @@
   {
    "id": "f052",
    "texto": "Ninguém confirmou captura. Ninguém confirmou transporte.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -3132,7 +3132,7 @@
   {
    "id": "f053",
    "texto": "E o que as jovens viram? Para o inquérito, foi um engano.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "terreno_chuva",
@@ -3172,7 +3172,7 @@
   {
    "id": "f054",
    "texto": "Choveu muito naquele dia, teve até granizo. Elas teriam visto um morador conhecido da cidade, molhado, agachado junto do muro.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "terreno_chuva",
@@ -3212,7 +3212,7 @@
   {
    "id": "f055",
    "texto": "Esse homem existia, era uma pessoa vulnerável, e não teve culpa nenhuma nessa história. Por isso, aqui, ele não vira piada.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -3246,7 +3246,7 @@
   {
    "id": "f056",
    "texto": "Em julho de 1997, a Justiça Militar mandou arquivar tudo. Caso encerrado.",
-   "pausa": 0.6,
+   "pausa": 0.86,
    "planos": [
     {
      "lugar": "quartel",
@@ -3303,7 +3303,7 @@
   {
    "id": "f057",
    "texto": "O promotor do caso até criticou a atitude dos autores do livro. Mas disse que ali não tinha crime nenhum.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "quartel",
@@ -3351,7 +3351,7 @@
   {
    "id": "f058",
    "texto": "Encerrado no papel, né? Porque na rua ele nunca fechou.",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "praca",
@@ -3391,7 +3391,7 @@
   {
    "id": "f059",
    "texto": "Muitos anos depois, um advogado foi à Justiça pedir documentos do Exército. Ele queria a ata de uma reunião de generais, de março de 1996.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -3445,7 +3445,7 @@
   {
    "id": "f060",
    "texto": "Só que ele acabou desistindo das ações. E a tal ata virou mais um fio solto.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -3488,7 +3488,7 @@
   {
    "id": "f061",
    "texto": "Em janeiro de 2026, quando o caso fez trinta anos, o Superior Tribunal Militar colocou o inquérito inteiro na internet. Dois volumes, para qualquer um ler.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "redacao",
@@ -3541,7 +3541,7 @@
   {
    "id": "f062",
    "texto": "E o que aconteceu? Quem não acreditava continuou não acreditando. E quem acreditava disse: estão vendo? Seiscentas páginas para nada!",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "liso",
@@ -3592,7 +3592,7 @@
   {
    "id": "f063",
    "texto": "Pista sete: quem mudou de ideia, e quem não mudou.",
-   "pausa": 0.4,
+   "pausa": 0.66,
    "planos": [
     {
      "lugar": "liso",
@@ -3645,7 +3645,7 @@
   {
    "id": "f064",
    "texto": "Um dos primeiros pesquisadores do caso passou anos investigando. Hoje ele diz que não teve criatura nenhuma.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "noite_campo",
@@ -3711,7 +3711,7 @@
   {
    "id": "f065",
    "texto": "E admitiu um erro sério: acha que acabou influenciando as testemunhas.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -3751,7 +3751,7 @@
   {
    "id": "f066",
    "texto": "Já outros pesquisadores dizem o contrário. Para eles, ele foi pressionado a mudar de lado.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -3803,7 +3803,7 @@
   {
    "id": "f067",
    "texto": "E as três? As três cresceram, viraram adultas, e contam a mesma história até hoje. Trinta anos depois.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "praca",
@@ -3866,7 +3866,7 @@
   {
    "id": "f068",
    "texto": "Elas podem ter se enganado. Mas é difícil dizer que inventaram, e sustentaram isso por três décadas, por diversão.",
-   "pausa": 0.9,
+   "pausa": 1.16,
    "planos": [
     {
      "lugar": "liso",
@@ -3902,7 +3902,7 @@
   {
    "id": "f069",
    "texto": "Agora, a melhor parte. O que Varginha fez com tudo isso?",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "praca",
@@ -3942,7 +3942,7 @@
   {
    "id": "f070",
    "texto": "Uma cidade normal teria vergonha. Varginha construiu uma caixa d’água de vinte metros, em forma de disco voador.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "praca",
@@ -3996,7 +3996,7 @@
   {
    "id": "f071",
    "texto": "Depois vieram os pontos de ônibus de nave espacial. E estátuas de ET. E boneco de ET com camisa de time.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "rua",
@@ -4057,7 +4057,7 @@
   {
    "id": "f072",
    "texto": "Teve videogame, teve gibi, teve documentário. Em 2022, a cidade abriu um memorial com planetário.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -4118,7 +4118,7 @@
   {
    "id": "f073",
    "texto": "E a prefeitura comprou o terreno baldio. Aquele mesmo. O lote que ninguém queria virou o endereço mais famoso da cidade.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "terreno",
@@ -4169,7 +4169,7 @@
   {
    "id": "f074",
    "texto": "Em 2023, o caso virou patrimônio oficial do município. Repare: não foi provado, mas foi registrado.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -4231,7 +4231,7 @@
   {
    "id": "f075",
    "texto": "Ou seja: se o ET voltar, tem onde estacionar, tem ônibus na porta, e ainda ganha meia entrada no museu dele.",
-   "pausa": 0.9,
+   "pausa": 1.16,
    "planos": [
     {
      "lugar": "praca",
@@ -4280,7 +4280,7 @@
   {
    "id": "f076",
    "texto": "Então, o que aconteceu em Varginha? Sobram três respostas.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -4325,7 +4325,7 @@
   {
    "id": "f077",
    "texto": "A primeira: foi um engano, num dia de tempestade, que cresceu até virar lenda. É a versão oficial.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "terreno_chuva",
@@ -4364,7 +4364,7 @@
   {
    "id": "f078",
    "texto": "A segunda: elas viram alguma coisa, mas não era o que parecia. Um bicho, uma sombra, alguém passando mal. E o medo fez o resto.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "terreno",
@@ -4412,7 +4412,7 @@
   {
    "id": "f079",
    "texto": "A terceira é a que lota o memorial: era mesmo um ET, e alguém escondeu.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "laboratorio",
@@ -4449,7 +4449,7 @@
   {
    "id": "f080",
    "texto": "Cada resposta tem um buraco. Se foi engano, por que as três nunca voltaram atrás? Se foi outra coisa, que coisa era?",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -4502,7 +4502,7 @@
   {
    "id": "f081",
    "texto": "E, se foi um ET, como é que uma cidade inteira, com telefone, jornal e vizinho curioso, deixou ele sair sem ninguém tirar uma foto?",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "rua",
@@ -4540,7 +4540,7 @@
   {
    "id": "f082",
    "texto": "Só que, em trinta anos, ninguém mostrou uma foto, um vídeo ou um pedaço de prova que convencesse a ciência.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -4581,7 +4581,7 @@
   {
    "id": "f083",
    "texto": "E o Exército precisou de seiscentas páginas para explicar uma tarde de sábado. O que também não ajuda, né?",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "quartel",
@@ -4618,7 +4618,7 @@
   {
    "id": "f084",
    "texto": "Uma coisa é certa. Alguma coisa pousou em Varginha naquele dia. Podia não ser uma nave. Mas a cidade nunca mais saiu do ar.",
-   "pausa": 0.8,
+   "pausa": 1.06,
    "planos": [
     {
      "lugar": "noite_campo",
@@ -4665,7 +4665,7 @@
   {
    "id": "f085",
    "texto": "E você, em qual das três acredita? Escreve um, dois ou três aí nos comentários.",
-   "pausa": 0.28,
+   "pausa": 0.54,
    "planos": [
     {
      "lugar": "liso",
@@ -4714,7 +4714,7 @@
   {
    "id": "f086",
    "texto": "Este é o Brasil Sem Resposta. Se aparecer alguém baixinho pedindo informação, seja educado. Até o próximo mistério.",
-   "pausa": 2.5,
+   "pausa": 2.76,
    "planos": [
     {
      "lugar": "liso",
