@@ -244,5 +244,12 @@
   "falta": [],
   "titulo": "Disco voador da Ilha da Trindade: nave ou colher? #shorts",
   "tipo": "curto"
+ },
+ "proibido-morrer": {
+  "nota": 100,
+  "chave": "Proibido morrer",
+  "falta": [],
+  "titulo": "Proibido morrer: a cidade que tentou vetar a morte #shorts",
+  "tipo": "curto"
  }
 }
