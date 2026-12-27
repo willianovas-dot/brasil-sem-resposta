@@ -61,10 +61,11 @@
  {
   "nome": "Bateau Mouche",
   "resumo": "O barco que afundou na noite de Ano-Novo, em 1988",
-  "curto": "na fila",
+  "curto": "em produção",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 67
+  "nota": 67,
+  "pasta": "bateau-mouche"
  },
  {
   "nome": "Máscaras de Chumbo",
