@@ -1,0 +1,1289 @@
+{
+ "titulo": "Curupira",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1560": "mil quinhentos e sessenta",
+  "2025": "dois mil e vinte e cinco"
+ },
+ "falas": [
+  {
+   "texto": "Siga estas pegadas, e você se perde! O dono delas tem os pés virados para trás.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true,
+      "altura": 0.7
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0.42,
+       "z": -0.6,
+       "faz": "corre",
+       "cara": "maroto",
+       "vira": 0.5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ]
+      },
+      {
+       "quem": "a_cacador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "grito",
+       "para": [
+        0.2,
+        0.1,
+        1.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_rastro",
+       "x": 0.1,
+       "y": 0,
+       "z": 0.2,
+       "n": 5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO SIGA!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.8,
+      "livre": true,
+      "altura": 0.1
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "maroto",
+       "vira": 1.25,
+       "ritmo": 0.7
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AO CONTRÁRIO!",
+       "em": "virados",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "dono",
+     "sons": [
+      {
+       "em": "trás",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "É o Curupira. Uma lenda dos povos indígenas, que já era contada antes de os portugueses chegarem.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CURUPIRA",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 112
+      }
+     ]
+    },
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "indigena",
+       "x": -0.6,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": 0.5
+      },
+      {
+       "quem": "indigena2",
+       "x": 0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É LENDA!",
+       "em": "lenda",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Uma"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Em 1560, o padre José de Anchieta falou dele numa carta. E chamou o coitado de demônio. Começou mal!",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_cabana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_jesuita",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANO DE 1560",
+       "em": "1560",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": -0.42,
+       "z": 0,
+       "faz": "susto",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_carta",
+       "x": 0.42,
+       "y": 0.35,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DEMÔNIO?!",
+       "de": "a_curupira",
+       "em": "demônio"
+      }
+     ],
+     "em": "E",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "O nome, em tupi, quer dizer corpo de menino. É pequeno, forte, de cabelo vermelho, e o calcanhar vem na frente.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": -0.35,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "trilheiro",
+       "x": 0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORPO DE MENINO",
+       "em": "corpo",
+       "cor": "branco",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CABELO DE FOGO",
+       "em": "cabelo",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "pequeno",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.2,
+       0
+      ],
+      "dist": 2.0,
+      "livre": true,
+      "altura": 0.15
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa",
+       "vira": 1.25
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CALCANHAR",
+       "em": "calcanhar",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "calcanhar",
+     "sons": [
+      {
+       "em": "frente",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "O trabalho dele? Segurança da floresta. Sem uniforme, sem folga e sem salário.",
+   "tom": [
+    "suspense",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEGURANÇA",
+       "em": "Segurança",
+       "cor": "verde",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": -0.3,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tatuzao",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.4,
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NO MEU TURNO,|NÃO!",
+       "de": "a_curupira",
+       "em": 0.1
+      }
+     ],
+     "em": "Sem"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "O caçador malvado entra, vê o rastro, e segue. Só que a pegada aponta para um lado, e ele foi para o outro.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "maroto",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_rastro",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.3,
+       "n": 5,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 4.6,
+      "altura": 1.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_rastro",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "surge": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POR AQUI?",
+       "em": 0.2,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Só"
+    },
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": -0.55,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio",
+       "vira": -0.9
+      },
+      {
+       "quem": "a_curupira",
+       "x": 0.5,
+       "z": -0.2,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LADO ERRADO!",
+       "em": "outro",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "ele"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Aí vem um assobio, altíssimo. Depois, uma voz igual à de um amigo. Quando ele percebe, já está perdido.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0,
+       "faz": "a_assobia",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FIIIIIU!",
+       "em": "assobio",
+       "cor": "branco",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "a_curupira",
+       "x": 0.55,
+       "z": -0.7,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OI, AMIGO!",
+       "de": "a_curupira",
+       "em": 0.1
+      }
+     ],
+     "em": "Depois"
+    },
+    {
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PERDIDO!",
+       "em": "perdido",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "Quando"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f07"
+  },
+  {
+   "texto": "Quem precisava entrar na mata levava presente: fumo e cachaça. Era o pedágio da floresta!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "feliz",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_oferenda",
+       "x": 0.35,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FUMO E CACHAÇA",
+       "em": "fumo",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": -0.35,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_oferenda",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEDÁGIO PAGO",
+       "em": "pedágio",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "em": "Era",
+     "sons": [
+      {
+       "em": "pedágio",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Mas todo vigia tem um ponto fraco. O dele é ser curioso demais.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PONTO FRACO",
+       "em": "ponto",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Diz a lenda: faça uma bola de cipó, esconda bem a ponta, e jogue longe. Ele senta para procurar, e esquece de você.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_novelo",
+       "x": 0,
+       "y": -0.25,
+       "z": 0,
+       "com": "a_cacador",
+       "esc": 0.8,
+       "mexe": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BOLA DE CIPÓ",
+       "em": "cipó",
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_novelo",
+       "x": -0.8,
+       "y": 0,
+       "z": 0,
+       "rola": 6,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.3,
+         "jeito": "suave",
+         "x": 0.35
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "jogue",
+     "sons": [
+      {
+       "em": 0,
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0,
+       "faz": "a_senta_chao",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_novelo",
+       "x": 0,
+       "y": 0.02,
+       "z": 0.52,
+       "mexe": 1,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CADÊ A PONTA?",
+       "de": "a_curupira",
+       "em": "procurar"
+      }
+     ],
+     "em": "Ele"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "O caçador foge. E o Curupira fica lá, brigando com o novelo, igual gato.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "reto",
+         "x": 0.45
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_mata_funda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0,
+       "faz": "a_senta_chao",
+       "cara": "bravo",
+       "muda": [
+        {
+         "em": "gato",
+         "cara": "festa"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_novelo",
+       "x": 0,
+       "y": 0.02,
+       "z": 0.52,
+       "mexe": 1,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MIAU?",
+       "em": "gato",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "em": "fica",
+     "sons": [
+      {
+       "em": "gato",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E olha a volta por cima. O demônio da carta virou guardião oficial das florestas de São Paulo. E, em 2025, mascote da conferência do clima, em Belém.",
+   "tom": [
+    "animado",
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "festa",
+       "y": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "plinto",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUARDIÃO OFICIAL",
+       "em": "guardião",
+       "cor": "verde",
+       "tam": 84
+      }
+     ],
+     "sons": [
+      {
+       "em": "guardião",
+       "som": "torcida"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_curupira",
+       "x": 0,
+       "z": 0.2,
+       "faz": "acena",
+       "cara": "festa"
+      },
+      {
+       "quem": "aluno",
+       "x": 0.6,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MASCOTE 2025",
+       "em": "mascote",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "2025"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "É lenda, claro. Mas você entraria na mata sem levar presente?",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado"
+      },
+      {
+       "quem": "a_curupira",
+       "x": 0.5,
+       "z": -0.5,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0,
+       "cor": "azul",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
