@@ -169,7 +169,7 @@
    "id": "f01"
   },
   {
-   "texto": "Treze de agosto de 1930, oito da manhã. Rio Curuçá, quase na fronteira com o Peru.",
+   "texto": "Treze de agosto de 1930, de manhã cedo. Um rio no Amazonas, quase na fronteira com o Peru.",
    "tom": [
     "normal",
     "suspense"
@@ -240,12 +240,12 @@
       {
        "tipo": "etiqueta",
        "texto": "RIO CURUÇÁ",
-       "em": "Curuçá",
+       "em": "Amazonas",
        "cor": "amarelo",
        "tam": 100
       }
      ],
-     "em": "Rio"
+     "em": "Um"
     }
    ],
    "id": "f02"
@@ -449,7 +449,7 @@
    "id": "f04"
   },
   {
-   "texto": "Teve gente que ouviu a mais de cem quilômetros. É tipo bater uma porta em Campinas, e acordar São Paulo!",
+   "texto": "Gente ouviu a mais de cem quilômetros. É tipo bater uma porta em Campinas, e acordar São Paulo!",
    "tom": [
     "surpresa",
     "ironico"
