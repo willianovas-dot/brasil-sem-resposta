@@ -1,0 +1,1129 @@
+{
+ "titulo": "Pisadeira",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {},
+ "falas": [
+  {
+   "texto": "Uma velha está pisando no seu peito! E você não consegue nem gritar.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_quarto_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       -0.12,
+       1.42,
+       0
+      ],
+      "dist": 5.0,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "c_pisadeira",
+       "x": 0,
+       "z": 0,
+       "faz": "c_pisoteia",
+       "cara": "festa",
+       "y": 0.82,
+       "esc": 0.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_deitado",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "abre": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SAI DE CIMA!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "c_quarto_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       -0.5,
+       0.85,
+       0
+      ],
+      "dist": 2.7,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_deitado",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "abre": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SOCORRO?",
+       "em": "gritar",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "O nome dela é Pisadeira. É uma lenda, muito contada no interior de Minas e de São Paulo.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_telhado_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "c_pisadeira",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A PISADEIRA",
+       "em": "Pisadeira",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": "Pisadeira",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": 0.3
+      },
+      {
+       "quem": "menino_pipa",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É LENDA",
+       "em": "lenda",
+       "cor": "verde",
+       "tam": 112
+      }
+     ],
+     "em": "uma"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Dizem que ela é magra, descabelada, de unha comprida, e com uma risada de arrepiar.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "c_pisadeira",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DESCABELADA",
+       "em": "descabelada",
+       "cor": "branco",
+       "tam": 96
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "RISADA HORRÍVEL",
+       "em": "risada",
+       "cor": "vermelho",
+       "tam": 84
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.7
+     },
+     "gente": [
+      {
+       "quem": "c_pisadeira",
+       "x": 0,
+       "z": 0,
+       "faz": "b_ri",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "risada",
+     "sons": [
+      {
+       "em": "risada",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "À noite, fica no telhado, esperando uma coisa só. Você jantar demais!",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_telhado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_pisadeira",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE TOCAIA...",
+       "em": "telhado",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.45,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_pratada",
+       "x": 0.45,
+       "y": 0.0,
+       "z": 0.2,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TERCEIRO PRATO",
+       "em": "jantar",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "Você",
+     "sons": [
+      {
+       "em": "demais",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Dormiu de barriga cheia, virado para cima? Ela desce, e pisa.",
+   "tom": [
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_quarto_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       -0.17,
+       1.0,
+       0
+      ],
+      "dist": 4.5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_deitado",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "barriga": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BARRIGA CHEIA",
+       "em": "barriga",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "c_quarto_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       -0.12,
+       1.55,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "c_pisadeira",
+       "x": 0.02,
+       "z": 0,
+       "faz": "c_pisoteia",
+       "cara": "maroto",
+       "y": 2.6,
+       "esc": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.6,
+         "jeito": "pula",
+         "y": 1.13
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_deitado",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "barriga": 1.5,
+       "abre": "pisa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHEGUEI!",
+       "em": "desce",
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "em": "Ela",
+     "sons": [
+      {
+       "em": "pisa",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f05"
+  },
+  {
+   "texto": "É a fiscal da feijoada! Só que a multa vem no peito.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_pisadeira",
+       "x": -0.42,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "bravo"
+      },
+      {
+       "quem": "torcedor",
+       "x": 0.45,
+       "z": 0,
+       "faz": "b_rende",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "MULTADO!",
+       "de": "c_pisadeira",
+       "em": 0.2
+      }
+     ],
+     "sons": [
+      {
+       "em": "multa",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f06"
+  },
+  {
+   "texto": "Agora, a parte estranha. Outros povos contam quase a mesma história.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_quarto_lua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARTE ESTRANHA",
+       "em": "estranha",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO MUNDO TODO?",
+       "em": 0.2,
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "Outros",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "No Canadá, é uma bruxa que senta na pessoa. No Japão, um espírito que prende. No México, um morto que sobe em cima.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_bruxa",
+       "x": 0,
+       "z": 0,
+       "faz": "b_ri",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CANADÁ",
+       "em": "Canadá",
+       "cor": "azul",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "d_japao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_espirito",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JAPÃO",
+       "em": "Japão",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "Japão"
+    },
+    {
+     "lugar": "c_quarto_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       -0.17,
+       1.15,
+       0
+      ],
+      "dist": 4.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_deitado",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "abre": true
+      },
+      {
+       "tipo": "c_espirito",
+       "x": 0.05,
+       "y": 0.42,
+       "z": -0.1,
+       "cor": "#e4d0ec",
+       "solto": 1,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MÉXICO",
+       "em": "México",
+       "cor": "verde",
+       "tam": 116
+      }
+     ],
+     "em": "México"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Países tão longe, e o mesmo aperto. Por quê? A ciência chama de paralisia do sono.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_pisadeira",
+       "x": -0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.2
+      },
+      {
+       "quem": "b_bruxa",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.2
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PRIMA!",
+       "de": "c_pisadeira",
+       "em": "mesmo"
+      }
+     ],
+     "sons": [
+      {
+       "em": "mesmo",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARALISIA DO SONO",
+       "em": "paralisia",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ],
+     "em": "A"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Quando a gente sonha, o cérebro trava o corpo. Só que, às vezes, a mente acorda antes. Aí o olho abre, o corpo não mexe, e o sonho continua ali.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cerebro",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORPO TRAVADO",
+       "em": "trava",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "trava",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cerebro",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "abre": "acorda"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACORDEI!",
+       "em": "acorda",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "em": "Só",
+     "sons": [
+      {
+       "em": "acorda",
+       "som": "disco"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "c_quarto_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       -0.17,
+       1.15,
+       0
+      ],
+      "dist": 4.7,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "c_pisadeira",
+       "x": 0.4,
+       "z": -0.75,
+       "faz": "espreita",
+       "cara": "maroto",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_deitado",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "abre": "olho"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO MEXE!",
+       "em": "mexe",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "Aí"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Costuma durar segundos, ou poucos minutos. Dá medo, mas passa.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_quarto_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": 0,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "feliz",
+       "y": 0.18
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cama",
+       "x": 0,
+       "y": 0,
+       "z": -0.35,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PASSA!",
+       "em": "passa",
+       "cor": "verde",
+       "tam": 124
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E a lenda acertou um detalhe. Segundo os pesquisadores, dormir de barriga para cima ajuda a dar esse susto.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.42,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      },
+      {
+       "quem": "c_pisadeira",
+       "x": 0.45,
+       "z": 0,
+       "faz": "a_forca",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU AVISEI!",
+       "de": "c_pisadeira",
+       "em": "acertou"
+      }
+     ],
+     "sons": [
+      {
+       "em": "acertou",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "c_quarto_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       -0.17,
+       1.0,
+       0
+      ],
+      "dist": 4.5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_deitado",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "barriga": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIRA DE LADO",
+       "em": "cima",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "dormir"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E você, já acordou sem conseguir se mexer?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_telhado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": 0.2
+      },
+      {
+       "quem": "c_pisadeira",
+       "x": 0.45,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
