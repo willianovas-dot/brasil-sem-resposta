@@ -15,7 +15,7 @@
   "falta": [
    "“et de varginha” nas primeiras linhas da descrição"
   ],
-  "titulo": "O caso do ET de Varginha: 7 pistas e nenhuma prova",
+  "titulo": "ET de Varginha: 7 pistas e nenhuma prova",
   "tipo": "longo",
   "titulo_melhor": "ET de Varginha: 7 pistas e nenhuma prova"
  },
@@ -103,6 +103,27 @@
   "chave": "Coronel Fawcett",
   "falta": [],
   "titulo": "Coronel Fawcett: ele sumiu atrás da cidade perdida #shorts",
+  "tipo": "curto"
+ },
+ "bateau-mouche": {
+  "nota": 100,
+  "chave": "Bateau Mouche",
+  "falta": [],
+  "titulo": "Bateau Mouche: o barco que não chegou ao Ano-Novo #shorts",
+  "tipo": "curto"
+ },
+ "edificio-joelma": {
+  "nota": 100,
+  "chave": "Edifício Joelma",
+  "falta": [],
+  "titulo": "Edifício Joelma: o incêndio que mudou os prédios do Brasil #shorts",
+  "tipo": "curto"
+ },
+ "manuscrito-512": {
+  "nota": 100,
+  "chave": "Manuscrito 512",
+  "falta": [],
+  "titulo": "Manuscrito 512: a cidade perdida no sertão da Bahia #shorts",
   "tipo": "curto"
  }
 }
