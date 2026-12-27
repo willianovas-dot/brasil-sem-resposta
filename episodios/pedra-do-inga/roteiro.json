@@ -1,0 +1,1293 @@
+{
+ "titulo": "Pedra do Ingá",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1598": "mil quinhentos e noventa e oito",
+  "1944": "mil novecentos e quarenta e quatro",
+  "ETs": "etês"
+ },
+ "falas": [
+  {
+   "texto": "Essa pedra tem um recado que ninguém lê! E ela quase virou calçada.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "arqueologa",
+       "x": 0,
+       "z": 0.6,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0,
+       "y": 0,
+       "z": -0.6,
+       "fora": true,
+       "h": 1.75,
+       "w": 3.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM LÊ!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.8,
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "pedreiro",
+       "x": -0.35,
+       "z": 0,
+       "faz": "martela",
+       "cara": "bravo",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0.6,
+       "y": 0,
+       "z": -0.6,
+       "fora": true,
+       "h": 1.3,
+       "w": 1.7,
+       "n": 10
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUASE...",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "quase",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "É a Pedra do Ingá, na beira de um riacho, no interior da Paraíba. Só o paredão principal é mais comprido que um ônibus.",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.35,
+       "z": 0.5,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.6,
+        1.0,
+        -0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0.3,
+       "y": 0,
+       "z": -0.6,
+       "fora": true,
+       "h": 1.5,
+       "w": 3.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INGÁ, PARAÍBA",
+       "em": "Ingá",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0,
+       "y": 0,
+       "z": -0.9,
+       "fora": true,
+       "h": 1.4,
+       "w": 3.2,
+       "esc": 0.8
+      },
+      {
+       "tipo": "onibus_antigo",
+       "x": 0,
+       "y": 0,
+       "z": 0.7,
+       "fora": true,
+       "esc": 0.62,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "15 METROS",
+       "em": "comprido",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Só"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "São centenas de figuras gravadas na rocha. Linhas, bolinhas, bonecos. E nenhuma legenda!",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 2.9,
+      "giro": 0.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "fora": true,
+       "h": 1.7,
+       "w": 3.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CENTENAS!",
+       "em": "centenas",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "arqueologa",
+       "x": 0,
+       "z": 0.5,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0,
+       "y": 0,
+       "z": -0.6,
+       "fora": true,
+       "h": 1.7,
+       "w": 3.4,
+       "semente": 11
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "E A LEGENDA?",
+       "de": "arqueologa",
+       "em": "nenhuma"
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "nenhuma",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Em 1598, uma expedição portuguesa deu de cara com ela. Os indígenas contaram que era sagrada. Obra dos deuses.",
+   "tom": [
+    "animado",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "capitao_mor",
+       "x": -0.1,
+       "z": 0.5,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.6,
+       "fora": true,
+       "h": 1.4,
+       "w": 3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1598",
+       "em": "1598",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "antigo1",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "serio"
+      },
+      {
+       "quem": "capitao_mor",
+       "x": 0.45,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0,
+       "y": 0,
+       "z": -1.2,
+       "fora": true,
+       "h": 1.2,
+       "w": 3.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SAGRADA",
+       "em": "sagrada",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "indígenas"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Aí começou o festival de palpite. Foram os fenícios! Foram os egípcios! Foram os ETs!",
+   "tom": [
+    "ironico",
+    "animado",
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "grito"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco_fenicio",
+       "x": 0,
+       "y": 0.05,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FENÍCIOS?",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 108
+      }
+     ],
+     "em": "fenícios"
+    },
+    {
+     "lugar": "deserto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "para": [
+        0.7,
+        1.6,
+        -0.4
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EGÍPCIOS?",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "egípcios"
+    },
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0,
+       "y": 0,
+       "z": -0.6,
+       "fora": true,
+       "h": 1.5,
+       "w": 3.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ETs?",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 130
+      }
+     ],
+     "em": "ETs",
+     "sons": [
+      {
+       "em": "ETs",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Coitado do ET. Leva a culpa de tudo.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DE NOVO?",
+       "de": "et",
+       "em": 0.3
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f06"
+  },
+  {
+   "texto": "Só que os pesquisadores têm outra resposta. Foi gente daqui mesmo! Povos que viveram ali muito antes de Cabral.",
+   "tom": [
+    "normal",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "arqueologa",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OUTRA RESPOSTA",
+       "em": "outra",
+       "cor": "branco",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "antiga2",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.2,
+        0.9,
+        -0.4
+       ]
+      },
+      {
+       "quem": "antigo1",
+       "x": 0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0,
+       "y": 0,
+       "z": -0.9,
+       "fora": true,
+       "h": 1.3,
+       "w": 3.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GENTE DAQUI!",
+       "em": 0.2,
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "em": "gente"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "E sem ferro nenhum. Só pedra dura, água, areia, e muita paciência. Já refizeram o teste, e funciona.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "antigo1",
+       "x": -0.35,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio",
+       "vira": 0.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0.65,
+       "y": 0,
+       "z": -0.6,
+       "fora": true,
+       "h": 1.4,
+       "w": 1.7,
+       "n": 10
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM FERRO!",
+       "em": "ferro",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "ferro",
+       "som": "toc"
+      },
+      {
+       "em": "pedra",
+       "som": "toc"
+      },
+      {
+       "em": "água",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "aluna",
+       "x": -0.4,
+       "z": 0,
+       "faz": "martela",
+       "cara": "feliz",
+       "vira": 0.6
+      },
+      {
+       "quem": "arqueologa",
+       "x": 0.45,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "seixo",
+       "x": 0,
+       "y": 0,
+       "z": 0.6
+      },
+      {
+       "tipo": "pedra_inga",
+       "x": 0,
+       "y": 0,
+       "z": -0.8,
+       "fora": true,
+       "h": 1.0,
+       "w": 3.0,
+       "n": 16
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FUNCIONA!",
+       "em": "funciona",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "refizeram",
+     "sons": [
+      {
+       "em": "teste",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "A idade? Há quem fale em milhares de anos. Mas certeza ninguém tem. Pedra não vem com certidão de nascimento.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0.4,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0,
+       "y": 0,
+       "z": -0.6,
+       "fora": true,
+       "h": 1.3,
+       "w": 3.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUANTOS ANOS?",
+       "em": "idade",
+       "cor": "branco",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_carinha",
+       "x": 0.4,
+       "y": 0,
+       "z": 0.75,
+       "esc": 1.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CERTIDÃO?",
+       "em": "certidão",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "certeza",
+     "sons": [
+      {
+       "em": "certidão",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "E o recado? Um diz que é um mapa de onde tem água. Outro vê estrelas, e até um calendário do sol.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "arqueologa",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.7,
+        0.3,
+        1.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "garrafa_agua",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.3,
+       "esc": 0.8
+      },
+      {
+       "tipo": "pedra_inga",
+       "x": 0,
+       "y": 0,
+       "z": -1.0,
+       "fora": true,
+       "h": 1.2,
+       "w": 3.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAPA DA ÁGUA?",
+       "em": "mapa",
+       "cor": "azul",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.35,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0.6,
+       "y": 0,
+       "z": -0.8,
+       "fora": true,
+       "h": 1.1,
+       "w": 1.8,
+       "n": 10
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESTRELAS?",
+       "em": "estrelas",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "Outro"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Agora, a virada. Em 1944, a pedra virou patrimônio nacional. Mesmo assim, anos depois, tinha gente quebrando rocha gravada, para calçar rua!",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "ministro",
+       "x": -0.3,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.9,
+       "fora": true,
+       "h": 1.4,
+       "w": 3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROTEGIDA!",
+       "em": "patrimônio",
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8,
+      "treme": 0.8
+     },
+     "gente": [
+      {
+       "quem": "pedreiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio",
+       "vira": 0.5
+      },
+      {
+       "quem": "arqueologa",
+       "x": 0.5,
+       "z": -0.1,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0.1,
+       "y": 0,
+       "z": -0.9,
+       "fora": true,
+       "h": 1.0,
+       "w": 2.2,
+       "n": 12
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "PARA!",
+       "em": "quebrando",
+       "y": 0.13,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "Mesmo",
+     "sons": [
+      {
+       "em": "quebrando",
+       "som": "batida"
+      },
+      {
+       "em": "rocha",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Tem gente que pode ter passado por cima do mistério, sem nem olhar para o chão.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": 0.45
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "calcada_inga",
+       "x": 0,
+       "y": 0,
+       "z": 0.75,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OLHA O CHÃO!",
+       "em": "cima",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f12"
+  },
+  {
+   "texto": "E você: o que acha que está escrito ali?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.3,
+       "z": 0.5,
+       "faz": "pensa",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedra_inga",
+       "x": 0.2,
+       "y": 0,
+       "z": -0.6,
+       "fora": true,
+       "h": 1.6,
+       "w": 3.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
