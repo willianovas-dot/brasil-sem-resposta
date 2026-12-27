@@ -10,7 +10,7 @@
   "2009": "dois mil e nove",
   "2018": "dois mil e dezoito",
   "2026": "dois mil e vinte e seis",
-  "ET": "ê tê",
+  "ET": "etê",
   "d’alva": "dalva",
   "Para-Sar": "parassár",
   "Hollanda": "Holanda"
@@ -6172,7 +6172,7 @@
   },
   {
    "id": "h09",
-   "texto": "Que era para parar. Fim da operação.",
+   "texto": "Uma ordem: parar tudo. Fim da operação.",
    "tom": [
     "serio",
     "serio"

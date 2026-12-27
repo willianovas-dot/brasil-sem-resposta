@@ -207,7 +207,7 @@ f("h07", "Segundo ele, a equipe fotografou e filmou tudo. Finalmente, a câmera 
 f("h08", "Em cinco de dezembro, o capitão foi contar a novidade ao brigadeiro que comandava a região. Era o maior relato da missão inteira. E sabe o que ele ouviu?", ["normal", "suspense", "suspense"],
   pl("quartel", G(1.2), [ge("capitao", -.6, "fala", "assustado", vira=.5), ge("brigadeiro", .6, "desconfia", "serio", vira=-.3)], (), [et("5 DE DEZEMBRO", "cinco", "branco")]),
   pl("quartel", cam("rosto", 1.62), [ge("brigadeiro", 0, "parado", "serio")], em="ouviu"), **S)
-f("h09", "Que era para parar. Fim da operação.", ["serio", "serio"],
+f("h09", "Uma ordem: parar tudo. Fim da operação.", ["serio", "serio"],
   pl("quartel", G(1.2), [ge("brigadeiro", 0, "nega", "serio")], [ob("carimbo", 1.1, 1.0, .1, esc=1.3)], [es("FIM", "Fim", .13)], sons=[so("Fim", "porta")]), pausa=.7, musica="nenhuma")
 f("h10", "É como ligar para o chefe e gritar: achei o tesouro! E ele responder: ótimo, então volta, que o almoço é meio-dia.", ["animado", "ironico"],
   pl("mata", G(1.2), [ge("explorador_jovem", -.5, "telefone", "festa")], [ob("fone", com="explorador_jovem"), ob("cofre", .9, 0, -.2, aberto=1, esc=.7)], [ba("ACHEI!", "explorador_jovem", "achei")]),
@@ -301,7 +301,7 @@ F.append(dict(id="tela-final", texto="", silencio=12.0, planos=[dict(lugar="prai
 
 V = json.loads(Path("episodios/vinheta/roteiro.json").read_text(encoding="utf-8"))["falas"][0]
 F.insert(next(i for i, x in enumerate(F) if x["id"] == "g03") + 1, V)
-pron = {"1977": "mil novecentos e setenta e sete", "1997": "mil novecentos e noventa e sete", "2008": "dois mil e oito", "2009": "dois mil e nove", "2018": "dois mil e dezoito", "2026": "dois mil e vinte e seis", "ET": "ê tê", "d’alva": "dalva", "Para-Sar": "parassár", "Hollanda": "Holanda"}
+pron = {"1977": "mil novecentos e setenta e sete", "1997": "mil novecentos e noventa e sete", "2008": "dois mil e oito", "2009": "dois mil e nove", "2018": "dois mil e dezoito", "2026": "dois mil e vinte e seis", "ET": "etê", "d’alva": "dalva", "Para-Sar": "parassár", "Hollanda": "Holanda"}
 d = Path("episodios/operacao-prato-longo")
 (d / "roteiro.json").write_text(json.dumps(dict(titulo="Operação Prato, a história completa", estilo=2, voz="faber", velocidade=.87, pronuncia=pron, falas=F), ensure_ascii=False, indent=1), encoding="utf-8")
 shutil.copy("episodios/et-de-varginha-longo/index.html", d / "index.html")
