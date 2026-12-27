@@ -40,16 +40,6 @@
   "quando": "2026-12-26T21:38:52-03:00"
  },
  {
-  "ep": "serra-pelada",
-  "gravacao": 52032072261,
-  "titulo": "Serra Pelada: 100 mil homens no mesmo buraco",
-  "descricao": "Serra Pelada, no Pará, foi o maior garimpo a céu aberto do mundo. Nos anos 1980, cerca de cem mil homens cavaram ali com as mãos. Saiu uma pepita de sessenta quilos. Hoje, o lugar é um lago. Nosso respeito aos trabalhadores que morreram ali.\n\nVocê largaria tudo para procurar ouro? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nPortal Amazônia: https://portalamazonia.com/amazonia/serra-pelada-maior-garimpo-ouro/\nToda Matéria: https://www.todamateria.com.br/serra-pelada/\nDiário do Pará: https://diariodopara.com.br/cotidiano/a-pepita-de-60-kg-encontrada-na-lama-de-serra-pelada-que-atravessou-geracoes/\nO Povo: https://opovo.com.br/trends/?p=16369\nInstituto Brasileiro de Mineração: https://ibram.org.br/?p=62679\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#serrapelada #ouro #para #garimpo #historia",
-  "tipo": "curto",
-  "segundos": 73,
-  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/serra-pelada-52032072261.mp4",
-  "quando": "2026-12-26T21:39:07-03:00"
- },
- {
   "ep": "titanic-brasileiro",
   "gravacao": 52032172479,
   "titulo": "Titanic brasileiro: o navio que afundou em 5 minutos",
@@ -188,5 +178,15 @@
   "segundos": 73,
   "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/manuscrito-512-52032904725.mp4",
   "quando": "2026-12-26T21:50:42-03:00"
+ },
+ {
+  "ep": "serra-pelada",
+  "gravacao": 52032910605,
+  "titulo": "Serra Pelada: 100 mil homens no mesmo buraco",
+  "descricao": "Serra Pelada, no Pará, foi o maior garimpo a céu aberto do mundo. Nos anos 1980, cerca de cem mil homens cavaram ali com as mãos. Saiu uma pepita de sessenta quilos. Hoje, o lugar é um lago. Nosso respeito aos trabalhadores que morreram ali.\n\nVocê largaria tudo para procurar ouro? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nPortal Amazônia: https://portalamazonia.com/amazonia/serra-pelada-maior-garimpo-ouro/\nToda Matéria: https://www.todamateria.com.br/serra-pelada/\nDiário do Pará: https://diariodopara.com.br/cotidiano/a-pepita-de-60-kg-encontrada-na-lama-de-serra-pelada-que-atravessou-geracoes/\nO Povo: https://opovo.com.br/trends/?p=16369\nInstituto Brasileiro de Mineração: https://ibram.org.br/?p=62679\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#serrapelada #ouro #para #garimpo #historia",
+  "tipo": "curto",
+  "segundos": 73,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/serra-pelada-52032910605.mp4",
+  "quando": "2026-12-26T21:51:24-03:00"
  }
 ]
