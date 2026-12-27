@@ -8,6 +8,7 @@ import '/motor/extra3.js';
 import '/motor/leva-a.js';
 import '/motor/leva-b.js';
 import '/motor/leva-c.js';
+import '/motor/longo-prato.js';
 const S = Math.sin, Q = new URLSearchParams(location.search), longo = Q.get('formato') === 'longo';
 const W = longo ? 1920 : 1080, H = longo ? 1080 : 1920, U = longo ? .78 : 1;
 const [R, tempos] = await Promise.all(['roteiro.json', 'tempos.json'].map(u => fetch(u).then(r => r.json())));

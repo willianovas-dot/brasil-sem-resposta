@@ -1,0 +1,8822 @@
+{
+ "titulo": "Operação Prato, a história completa",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 0.87,
+ "pronuncia": {
+  "1977": "mil novecentos e setenta e sete",
+  "1997": "mil novecentos e noventa e sete",
+  "2008": "dois mil e oito",
+  "2009": "dois mil e nove",
+  "2018": "dois mil e dezoito",
+  "2026": "dois mil e vinte e seis",
+  "ET": "ê tê",
+  "d’alva": "dalva",
+  "Para-Sar": "parassár",
+  "Hollanda": "Holanda"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Em 1977, a Força Aérea Brasileira montou uma missão secreta para caçar luzes no céu da Amazônia.",
+   "tom": "suspense",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.9,
+       "z": 0.3,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 0.9
+        }
+       ]
+      },
+      {
+       "quem": "militar2",
+       "x": -2.0,
+       "z": -0.1,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": -0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 1.7,
+       "y": 2.6,
+       "z": -1.2,
+       "fora": true,
+       "raio": 2.3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 2.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1977",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      },
+      {
+       "em": 0.2,
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.6,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      },
+      {
+       "quem": "militar2",
+       "x": 0.6,
+       "z": -0.1,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        1.2,
+        3,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "binoculo",
+       "x": 0,
+       "y": 0.64,
+       "z": -0.02,
+       "com": "militar"
+      },
+      {
+       "tipo": "luz",
+       "x": 1.4,
+       "y": 2.75,
+       "z": -2,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "suave",
+         "x": -0.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAÇA ÀS LUZES",
+       "em": "caçar",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "caçar"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "g02",
+   "texto": "Mandou binóculo, câmera e um capitão que não acreditava em nada daquilo.",
+   "tom": "ironico",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -0.45,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "camera_foto",
+       "x": 0.55,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DUVIDO!",
+       "de": "capitao",
+       "em": "acreditava"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "texto": "Quatro meses depois, veio a ordem de parar tudo. E o capitão já não era mais o mesmo.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "brigadeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "PAREM!",
+       "em": "ordem",
+       "y": 0.13,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "ordem",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "rosto",
+      "mira": [
+       0,
+       1.62,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": -0.9,
+       "y": 2.0,
+       "z": -2,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "E"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "O nome é Operação Prato. Hoje você vai ouvir a história inteira, do primeiro susto até um documento que saiu agora, em novembro de 2026.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.75,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.7,
+        1.2,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "prato",
+       "x": 0.75,
+       "y": 0.75,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OPERAÇÃO PRATO",
+       "em": "Operação",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.55,
+       "z": 0,
+       "faz": "segura",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pasta",
+       "x": 0,
+       "y": -0.25,
+       "z": 0.02,
+       "com": "narrador",
+       "esc": 0.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOVIDADE DE 2026",
+       "em": "documento",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "documento"
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "texto": "Eu vou separar o que está no papel do que é só palavra de alguém. No final, você decide o que era aquela luz.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pilha",
+       "x": -1.3,
+       "y": 0,
+       "z": -0.2
+      },
+      {
+       "tipo": "microfone",
+       "x": 1.25,
+       "y": 0.9,
+       "z": 0,
+       "esc": 2.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PAPEL",
+       "em": 0.5,
+       "cor": "branco",
+       "tam": 70,
+       "no": "pilha"
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "PALAVRA",
+       "em": "palavra",
+       "cor": "azul",
+       "tam": 70,
+       "no": "microfone"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 1.3,
+       "z": 0,
+       "fora": true,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O QUE ERA?",
+       "em": "decide",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "No",
+     "sons": [
+      {
+       "em": "aquela",
+       "som": "disco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "texto": "Parte um: a ilha que não dormia.",
+   "tom": "animado",
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.6,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A ILHA SEM SONO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Colares fica no nordeste do Pará, na baía do Marajó, a uns cem quilômetros de Belém. É lugar de pescador, de praia de água doce e de travessia de balsa.",
+   "tom": "normal",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "mapa",
+       "x": 0,
+       "y": 0.12,
+       "z": 0,
+       "ver": [
+        "COLARES",
+        "BELÉM"
+       ]
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COLARES",
+       "em": "pescador",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "É"
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 7.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "balsa",
+       "x": -1.2,
+       "y": 0,
+       "z": 0,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "travessia"
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "texto": "Em 1977, a pergunta de toda noite por lá não era o que tinha para o jantar. Era: será que ela vem hoje?",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso",
+       "vira": 0.3
+      },
+      {
+       "quem": "pescador",
+       "x": 0.5,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "E A JANTA?",
+       "de": "pescador",
+       "em": "jantar"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.45,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 1.6,
+       "y": 2.7,
+       "z": -3,
+       "fora": true,
+       "esc": 0.7
+      }
+     ],
+     "textos": [],
+     "em": "será"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "b03",
+   "texto": "Ela era uma luz.",
+   "tom": "suspense",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 4.2,
+       "z": -0.5,
+       "fora": true,
+       "raio": 2.6,
+       "mov": [
+        {
+         "em": 0.1,
+         "dur": 1,
+         "jeito": "suave",
+         "y": 2.8
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0.1,
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "b04",
+   "texto": "A conversa vinha de longe. Em abril daquele ano, já se falava em luzes estranhas no Maranhão. Depois, em Viseu, bem na divisa.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "reporter",
+       "x": -0.6,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "jornal",
+       "x": 0.75,
+       "y": 0.2,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ABRIL DE 1977",
+       "em": "abril",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "mapa",
+       "x": 0,
+       "y": 0.12,
+       "z": 0,
+       "rota": [
+        "MARANHÃO",
+        "VISEU"
+       ],
+       "ver": [
+        "MARANHÃO",
+        "VISEU",
+        "COLARES"
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "Maranhão",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "texto": "Mês a mês, o assunto foi andando pelo litoral, de vila em vila, até desembarcar na ilha. Fofoca não precisa de balsa.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "mapa",
+       "x": 0,
+       "y": 0.12,
+       "z": 0,
+       "rota": [
+        "VISEU",
+        "VIGIA",
+        "COLARES"
+       ]
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.75,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto",
+       "vira": 0.7
+      },
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "assustado",
+       "vira": 0.7
+      },
+      {
+       "quem": "pescador",
+       "x": 0.75,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "JÁ SOUBE?",
+       "de": "senhora",
+       "em": 0.1
+      }
+     ],
+     "em": "Fofoca"
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "texto": "Os moradores contavam quase a mesma coisa. A luz descia em silêncio. Vinha um raio, a pessoa sentia calor, e o corpo parava de obedecer.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.55,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "militar",
+       "x": 0.55,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0.1,
+       "faz": "parado",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 4.6,
+       "z": -0.4,
+       "fora": true,
+       "raio": 2.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.3,
+         "jeito": "suave",
+         "y": 2.95
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "descia",
+     "sons": [
+      {
+       "em": 0.1,
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "treme": 1
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0.1,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 2.95,
+       "z": -0.4,
+       "fora": true,
+       "raio": 2.8,
+       "cor": "#ff9a8a"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO CONSIGO ANDAR",
+       "em": "corpo",
+       "cor": "branco",
+       "tam": 74
+      }
+     ],
+     "em": "Vinha"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "b07",
+   "texto": "De manhã, apareciam as marcas. Manchas parecidas com queimadura e, segundo os relatos, dois furinhos, um do lado do outro.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "posto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste",
+       "vira": 0.3
+      },
+      {
+       "quem": "medica",
+       "x": 0.5,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AS MARCAS",
+       "em": "marcas",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        0.2,
+        1.45,
+        0.4
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DOIS FURINHOS",
+       "em": "furinhos",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Manchas",
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "b08",
+   "texto": "Pronto. Correu a fama de que a luz chupava sangue. E o povo batizou a bicha de chupa-chupa. Nome de pirulito, fama de vampiro.",
+   "tom": [
+    "ironico",
+    "suspense",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0.9,
+       "y": 2.4,
+       "z": -0.4,
+       "fora": true,
+       "cor": "#ff8a7a",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "suave",
+         "x": 0.1,
+         "y": 2.75
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUZ VAMPIRA",
+       "em": "sangue",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "bravo"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "nega",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "CHUPA-CHUPA!",
+       "em": "chupa-chupa",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "batizou",
+     "sons": [
+      {
+       "em": "chupa-chupa",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOME: PIRULITO",
+       "em": "pirulito",
+       "cor": "verde",
+       "tam": 88
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "FAMA: VAMPIRO",
+       "em": "vampiro",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "Nome",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "texto": "Agora tente dormir com isso. Teve família se juntando numa casa só. Teve gente virando a madrugada em volta da fogueira.",
+   "tom": [
+    "ironico",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0.55,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cama",
+       "x": 0,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SONO: ZERO",
+       "em": "dormir",
+       "cor": "azul",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -1.2,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado"
+      },
+      {
+       "quem": "moradora",
+       "x": -0.6,
+       "z": 0.2,
+       "faz": "abraca",
+       "cara": "assustado"
+      },
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.6,
+       "z": 0.2,
+       "faz": "abraca",
+       "cara": "assustado"
+      },
+      {
+       "quem": "aluno",
+       "x": 1.15,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CABE MAIS UM?",
+       "em": "casa",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "família"
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -0.9,
+       "z": -0.2,
+       "faz": "calma",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.9,
+       "z": -0.2,
+       "faz": "calma",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0,
+       "y": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [],
+     "em": "gente"
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "texto": "E tinha o kit de defesa: fogos de artifício, lata para bater, terço para rezar e, por garantia, espingarda.",
+   "tom": "animado",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "rojao",
+       "x": -1.7,
+       "y": 0.15,
+       "z": 0.2,
+       "esc": 1.25
+      },
+      {
+       "tipo": "panela",
+       "x": -0.35,
+       "y": 0.5,
+       "z": 0.2,
+       "esc": 1.5
+      },
+      {
+       "tipo": "terco",
+       "x": 0.95,
+       "y": 0.35,
+       "z": 0.2,
+       "esc": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "KIT ANTI-LUZ",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 100
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "FOGOS",
+       "em": "fogos",
+       "cor": "branco",
+       "tam": 70,
+       "no": "rojao"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "bravo"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "bravo",
+       "fase": 1
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogos",
+       "x": 0,
+       "y": 3.0,
+       "z": -1.4,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "XÔ!",
+       "de": "pescador",
+       "em": 0.2
+      }
+     ],
+     "em": "rezar",
+     "sons": [
+      {
+       "em": "rezar",
+       "som": "batida"
+      },
+      {
+       "em": "espingarda",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "texto": "O plano cobria tudo. Se fosse coisa do outro mundo, levava rojão. Se fosse assombração, levava reza. E, se fosse só o vizinho voltando da pesca, coitado do vizinho.",
+   "tom": [
+    "ironico",
+    "animado",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "carteiro_et",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogos",
+       "x": 0.9,
+       "y": 2.4,
+       "z": -1,
+       "fora": true,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LEVA ROJÃO",
+       "em": "rojão",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "rojão",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "capela_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "loira",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "terco",
+       "x": 1.0,
+       "y": 1.1,
+       "z": 0.2,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LEVA REZA",
+       "em": "reza",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "assombração"
+    },
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogos",
+       "x": -1,
+       "y": 2.4,
+       "z": -0.8,
+       "fora": true,
+       "esc": 0.8
+      },
+      {
+       "tipo": "fogos",
+       "x": 1,
+       "y": 2.1,
+       "z": -0.8,
+       "fora": true,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SOU EU, GENTE!",
+       "de": "pescador",
+       "em": "coitado"
+      }
+     ],
+     "em": "vizinho",
+     "sons": [
+      {
+       "em": "coitado",
+       "som": "batida"
+      },
+      {
+       "em": "pesca",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "texto": "Só que a graça acaba rápido. Muita gente parou de sair para pescar, e ali a pesca é o sustento. O medo tirava o sono, e depois tirava a comida.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -1.0,
+       "z": 0.4,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0.7,
+       "y": 0,
+       "z": -0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BARCO PARADO",
+       "em": "parou",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "aluna",
+       "x": 0.3,
+       "z": 0.15,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "medo"
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "b13",
+   "texto": "Alguns juntaram a família e foram embora da ilha.",
+   "tom": "serio",
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 6.6
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -1.0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "y": 0.42,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": -0.1
+        }
+       ]
+      },
+      {
+       "quem": "moradora",
+       "x": -0.35,
+       "z": 0,
+       "faz": "acena",
+       "cara": "triste",
+       "y": 0.42,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.55
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": -0.7,
+       "y": 0,
+       "z": 0.35,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "textos": []
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "p2",
+   "texto": "Parte dois: a médica e as marcas.",
+   "tom": "animado",
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "posto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "AS MARCAS",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "O posto de saúde de Colares tinha uma médica. E foi na mesa dela que o susto virou ficha.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "posto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.8,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "posto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.9,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "senhora",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": -0.3
+      },
+      {
+       "quem": "idoso",
+       "x": 0.7,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      },
+      {
+       "quem": "pescador",
+       "x": 1.35,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRÓXIMO!",
+       "em": "ficha",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "c02",
+   "texto": "O relatório da Aeronáutica diz que ela atendeu quatro pessoas. Uma mulher e três homens. Eles tinham queimadura leve, furinhos na pele e fraqueza.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.6,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pasta",
+       "x": 0.6,
+       "y": 0.55,
+       "z": 0,
+       "texto": "RELATÓRIO",
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 PACIENTES",
+       "em": "quatro",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "posto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -1.05,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      },
+      {
+       "quem": "pescador",
+       "x": -0.35,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "triste"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.35,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      },
+      {
+       "quem": "caminhoneiro",
+       "x": 1.05,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "mulher"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "c03",
+   "texto": "Ela chegou a escrever um documento para a Secretaria de Saúde. E não mandou. O motivo está lá, no relatório: medo de virar piada.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "posto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.7,
+       "z": 0,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.6,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO MANDOU",
+       "em": "não",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "não",
+     "sons": [
+      {
+       "em": "não",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.6,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "empresario",
+       "x": 0.6,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa",
+       "fase": 1
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MEDO DE VIRAR PIADA",
+       "em": "piada",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "medo",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "texto": "Anos depois, em entrevista, ela falou em cerca de quarenta casos, e até em mortes. Só que um estudo de universidade não achou nenhuma morte registrada em Colares.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": -0.4
+      },
+      {
+       "quem": "editor",
+       "x": -0.45,
+       "z": 0,
+       "faz": "entrevista",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "editor"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "40 CASOS?",
+       "em": "quarenta",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "professora",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NENHUM REGISTRO",
+       "em": "nenhuma",
+       "cor": "azul",
+       "tam": 88
+      }
+     ],
+     "em": "estudo"
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "c05",
+   "texto": "Quatro ou quarenta? Essa conta nunca fechou.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "professora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 OU 40?",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "texto": "Outro médico olhou para a mesma história e viu outra coisa. Um psiquiatra da própria Aeronáutica ouviu moradores de uma vila vizinha, e escreveu duas palavras: histeria coletiva.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "psiquiatra",
+       "x": -0.6,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "senhora",
+       "x": 0.3,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": -0.4
+      },
+      {
+       "quem": "pescador",
+       "x": 1.0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "psiquiatra",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HISTERIA COLETIVA",
+       "em": "histeria",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "escreveu",
+     "sons": [
+      {
+       "em": "histeria",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "texto": "Traduzindo: o medo é tão forte que passa de um para o outro, como bocejo, e o corpo responde de verdade. A pessoa não está mentindo. Ela sente mesmo.",
+   "tom": [
+    "animado",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -1.1,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      },
+      {
+       "quem": "idoso",
+       "x": -0.35,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "muda": [
+        {
+         "em": "passa",
+         "faz": "susto",
+         "cara": "assustado"
+        }
+       ]
+      },
+      {
+       "quem": "aluno",
+       "x": 0.35,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "muda": [
+        {
+         "em": "um",
+         "faz": "susto",
+         "cara": "assustado"
+        }
+       ]
+      },
+      {
+       "quem": "pescador",
+       "x": 1.05,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "muda": [
+        {
+         "em": "bocejo",
+         "faz": "susto",
+         "cara": "grito"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O MEDO PEGA",
+       "em": "bocejo",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "posto",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "pessoa"
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "texto": "E quem duvida lembra outro detalhe. O povo passava a noite soltando fogos, do lado de uma fogueira. Queimadura, ali, não precisava vir do céu.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -0.7,
+       "z": -0.1,
+       "faz": "comemora",
+       "cara": "bravo"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.7,
+       "z": -0.1,
+       "faz": "comemora",
+       "cara": "bravo",
+       "fase": 1
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0,
+       "y": 0,
+       "z": 0.3
+      },
+      {
+       "tipo": "fogos",
+       "x": 0.8,
+       "y": 2.8,
+       "z": -1.4,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "fogos",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.1,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.5,
+         "jeito": "pula",
+         "x": -0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "rojao",
+       "x": 0.55,
+       "y": 0.4,
+       "z": 0.1,
+       "tomba": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "MEU DEDO!",
+       "de": "idoso",
+       "em": 0.1
+      }
+     ],
+     "em": "Queimadura",
+     "sons": [
+      {
+       "em": "ali",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "texto": "Mas isso também não resolve tudo. Por que tanta gente, em vilas diferentes, contava a mesma história? Guarde essa pergunta.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "mapa",
+       "x": 0,
+       "y": 0.12,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#2f3f78",
+      "cor2": "#3a4c8c"
+     }
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POR QUÊ?",
+       "em": "Guarde",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "Guarde"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "p3",
+   "texto": "Parte três: uma operação com nome de louça.",
+   "tom": "animado",
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -0.6,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "prato",
+       "x": 0.65,
+       "y": 0.85,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "NOME DE LOUÇA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Um prefeito da região pediu socorro. Uns textos dizem que foi o de Colares. Outros, o de Vigia, a cidade ao lado. Medo não respeita divisa.",
+   "tom": [
+    "animado",
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "chefe"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SOCORRO!",
+       "de": "chefe",
+       "em": "socorro"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "vira": 0.3,
+       "para": [
+        0.7,
+        1.4,
+        0.3
+       ]
+      },
+      {
+       "quem": "ministro",
+       "x": 0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "vira": -0.3,
+       "para": [
+        -0.7,
+        1.4,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FOI ELE!",
+       "em": "Vigia",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Uns",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "texto": "O pedido foi parar no comando da Aeronáutica, em Belém. E o escolhido para chefiar a missão foi o capitão Hollanda.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "brigadeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BELÉM",
+       "em": "Belém",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "sobe": 0.2
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAPITÃO HOLLANDA",
+       "em": "capitão",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "capitão",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "texto": "Ele comandava o Para-Sar, a tropa de elite que faz busca e salvamento. Gente que pula de avião para resgatar os outros no meio da selva.",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.4,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": 1.3,
+       "z": -0.6,
+       "faz": "sentado",
+       "cara": "grito",
+       "fora": true,
+       "y": 1.3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4.5,
+         "jeito": "reto",
+         "y": -0.7
+        }
+       ]
+      },
+      {
+       "quem": "capitao",
+       "x": -1.1,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "orgulhoso",
+       "fora": true,
+       "y": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4.5,
+         "jeito": "reto",
+         "y": -0.9
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "paraquedas",
+       "x": 1.3,
+       "y": 1.3,
+       "z": -0.6,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4.5,
+         "jeito": "reto",
+         "y": -0.7
+        }
+       ]
+      },
+      {
+       "tipo": "paraquedas",
+       "x": -1.1,
+       "y": 0.9,
+       "z": 0,
+       "fora": true,
+       "cor": "#ffd23d",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4.5,
+         "jeito": "reto",
+         "y": -0.9
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TROPA DE ELITE",
+       "em": "elite",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.5
+      },
+      {
+       "quem": "cientista",
+       "x": 0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "meio"
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "texto": "E qual era o plano dele? Provar que aquilo não era nada. Ele mesmo contou que, no começo, desconfiava até de coruja.",
+   "tom": [
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO É NADA",
+       "em": "nada",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -0.65,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "coruja",
+       "x": 0.75,
+       "y": 0.75,
+       "z": 0,
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SUSPEITA Nº 1",
+       "em": "coruja",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "desconfiava",
+     "sons": [
+      {
+       "em": "coruja",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "texto": "Isso mesmo. Coruja. A pena dela refletindo a luz da lua. A coruja, até onde se sabe, tinha álibi.",
+   "tom": [
+    "ironico",
+    "ironico",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "coruja",
+       "x": 0,
+       "y": 0.15,
+       "z": 0,
+       "esc": 2.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EU?!",
+       "em": "Coruja",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.7,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mesa",
+       "x": 0.65,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "coruja",
+       "x": 0.65,
+       "y": 0.8,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ONDE A SENHORA|ESTAVA?",
+       "de": "policial",
+       "em": "sabe"
+      }
+     ],
+     "em": "até"
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "texto": "Faltava batizar a missão. Disco voador era óbvio demais para um segredo. Então ele pensou num parente do disco, e ficou prato. Operação Prato.",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -0.5,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": 0.85,
+       "y": 1.9,
+       "z": -0.3,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ÓBVIO DEMAIS",
+       "em": "óbvio",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "prato",
+       "x": 0,
+       "y": -0.02,
+       "z": 0.1,
+       "com": "capitao",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OPERAÇÃO PRATO",
+       "em": "Operação",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Então",
+     "sons": [
+      {
+       "em": "prato",
+       "som": "toc"
+      },
+      {
+       "em": "Operação",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "texto": "É o disfarce perfeito. Se alguém achasse o papel, ia pensar que era a compra de louça do refeitório.",
+   "tom": "ironico",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": -0.55,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso",
+       "vira": 0.3
+      },
+      {
+       "quem": "militar2",
+       "x": 0.55,
+       "z": 0,
+       "faz": "calma",
+       "cara": "maroto",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SÃO QUANTOS|PRATOS?",
+       "de": "secretaria",
+       "em": "compra"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "texto": "Sobre o tamanho da equipe, uns falam em meia dúzia de militares, outros em vinte. Levaram máquina fotográfica, filmadora, gravador e teodolito.",
+   "tom": "normal",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar2",
+       "x": -1.1,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      },
+      {
+       "quem": "capitao",
+       "x": -0.35,
+       "z": 0.2,
+       "faz": "marcha",
+       "cara": "serio"
+      },
+      {
+       "quem": "militar",
+       "x": 0.4,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      },
+      {
+       "quem": "piloto",
+       "x": 1.1,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A EQUIPE",
+       "em": "equipe",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": 0.2,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "camera_foto",
+       "x": -1.4,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "camera_tv",
+       "x": -0.55,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "gravador",
+       "x": 0.3,
+       "y": 0,
+       "z": 0.2
+      },
+      {
+       "tipo": "teodolito",
+       "x": 1.2,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEODOLITO",
+       "em": "teodolito",
+       "cor": "verde",
+       "tam": 74,
+       "no": "teodolito"
+      }
+     ],
+     "em": "Levaram"
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "texto": "Teodolito é aquele aparelho de topógrafo, de medir ângulo em terreno. Com ele, a equipe media o caminho das luzes. Agora, radar, que é bom, não tinha.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.65,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.6,
+        1.5,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "teodolito",
+       "x": 0.35,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MEDE ÂNGULO",
+       "em": "ângulo",
+       "cor": "verde",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -0.9,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "radar",
+       "x": 0.8,
+       "y": 0.2,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NÃO TEM",
+       "em": "radar",
+       "y": 0.3,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "Agora",
+     "sons": [
+      {
+       "em": "tinha",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "texto": "De dia, eles conversavam com os moradores e anotavam nome, lugar e hora. De noite, faziam turno, olhando para cima.",
+   "tom": "normal",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.55,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "senhora",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE DIA: CONVERSA",
+       "em": 0,
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.8,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      },
+      {
+       "quem": "militar2",
+       "x": 0,
+       "z": 0.1,
+       "faz": "pensa",
+       "cara": "dormindo"
+      },
+      {
+       "quem": "capitao",
+       "x": 0.8,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "binoculo",
+       "x": 0,
+       "y": 0.64,
+       "z": -0.02,
+       "com": "militar"
+      },
+      {
+       "tipo": "binoculo",
+       "x": 0,
+       "y": 0.64,
+       "z": -0.02,
+       "com": "capitao"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE NOITE: PESCOÇO DURO",
+       "em": "noite",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ],
+     "em": "noite"
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "texto": "E era tudo sigiloso. O país vivia uma ditadura militar, e o assunto não podia vazar. Só que era um monte de militar com tripé, numa ilha de pescador. Imagina se alguém ia reparar.",
+   "tom": [
+    "suspense",
+    "serio",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "brigadeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pasta",
+       "x": 0.9,
+       "y": 0.6,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SIGILO",
+       "em": "sigiloso",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": 0.1,
+       "z": 0.3,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arbusto",
+       "x": -0.9,
+       "y": 0,
+       "z": 0.1
+      },
+      {
+       "tipo": "camera_foto",
+       "x": 0.95,
+       "y": 0,
+       "z": 0.2
+      }
+     ],
+     "textos": [],
+     "em": "monte"
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": -1.0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso",
+       "vira": 0.4
+      },
+      {
+       "quem": "capitao",
+       "x": 0.8,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BOM DIA, MOÇO|DO SEGREDO",
+       "de": "pescador",
+       "em": "alguém"
+      }
+     ],
+     "em": "Imagina"
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "texto": "Parte quatro: o diário das luzes.",
+   "tom": "animado",
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.6,
+       "z": 0,
+       "faz": "le",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pasta",
+       "x": 0.6,
+       "y": 0.55,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O DIÁRIO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "Boa parte das anotações dessa equipe existe até hoje. E a leitura é curiosa. Tem dia, hora, direção e, do lado, a explicação mais sem graça do mundo.",
+   "tom": [
+    "normal",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXISTE ATÉ HOJE",
+       "em": "existe",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "militar2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 1.7,
+       "y": 2.6,
+       "z": -3,
+       "fora": true,
+       "esc": 0.5
+      }
+     ],
+     "textos": [],
+     "em": "Tem"
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "texto": "Satélite. Satélite. Mais um satélite. E, numa linha, satélite com ponto de interrogação. Nem o satélite tinha certeza.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.98,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "diario",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "linhas": [
+        "SATÉLITE",
+        "SATÉLITE",
+        "SATÉLITE",
+        "SATÉLITE (?)"
+       ],
+       "passo": 1.25
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0.2,
+       "som": "toc"
+      },
+      {
+       "em": 1.45,
+       "som": "toc"
+      },
+      {
+       "em": 2.7,
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "satelite",
+       "x": -1.7,
+       "y": 1.2,
+       "z": 0,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "suave",
+         "x": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SERÁ QUE SOU EU?",
+       "em": "certeza",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "Nem",
+     "sons": [
+      {
+       "em": "certeza",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "texto": "Mas, no meio disso, aparecem as linhas estranhas, sem explicação do lado. Só a palavra luz.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.98,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "diario",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "linhas": [
+        "SATÉLITE",
+        "LUZ",
+        "SATÉLITE",
+        "LUZ",
+        "LUZ"
+       ],
+       "passo": 0.8
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0.4,
+       "y": 2.2,
+       "z": -2,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "suave",
+         "x": 1.2
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "palavra",
+     "sons": [
+      {
+       "em": "palavra",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "e04",
+   "texto": "Madrugada de vinte e seis de outubro, três e vinte e cinco. O padre da ilha acorda com os cachorros latindo e vai olhar.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "relogio",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "hora": [
+        3,
+        25
+       ],
+       "esc": 1.15
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0.3,
+       "som": "toc"
+      },
+      {
+       "em": 1.3,
+       "som": "toc"
+      },
+      {
+       "em": 2.3,
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#2f3f78",
+      "cor2": "#3a4c8c"
+     }
+    },
+    {
+     "lugar": "capela_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0.55,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cachorro",
+       "x": -0.55,
+       "y": 0,
+       "z": 0.3,
+       "vira": 3.14,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AU! AU! AU!",
+       "em": "cachorros",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "O"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "e05",
+   "texto": "O relatório conta o que ele disse ter visto: um objeto baixo, sem barulho nenhum, com luz vermelha em cima e uma luz forte embaixo.",
+   "tom": "suspense",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "capela_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 5.8,
+      "fixo": true,
+      "zoom": 0.16
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": -1.0,
+       "z": 0.3,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": 0.9,
+       "y": 2.75,
+       "z": -0.4,
+       "esc": 1.0,
+       "feixe": 1
+      },
+      {
+       "tipo": "luz",
+       "x": 0.9,
+       "y": 3.25,
+       "z": -0.5,
+       "esc": 0.35,
+       "cor": "#ff5a4a",
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "objeto",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "e06",
+   "texto": "Repare no nível da testemunha. Não foi o primo do cunhado de alguém. Era o padre.",
+   "tom": [
+    "animado",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRIMO DO CUNHADO",
+       "em": "primo",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "capela_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "sobe": 0.2
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O PADRE",
+       "em": "padre",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "Era",
+     "sons": [
+      {
+       "em": "padre",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "texto": "Primeiro de novembro, sete da noite. Outra luz sobre Colares. Dessa vez, quem viu foram os próprios militares.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.6,
+       "z": 0.2,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      },
+      {
+       "quem": "militar2",
+       "x": 0.4,
+       "z": 0.1,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": -1.8,
+       "y": 2.75,
+       "z": -1.6,
+       "fora": true,
+       "mov": [
+        {
+         "em": "Outra",
+         "dur": 3,
+         "jeito": "suave",
+         "x": 1.8
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1º DE NOVEMBRO, 19h",
+       "em": 0,
+       "cor": "branco",
+       "tam": 74
+      }
+     ],
+     "sons": [
+      {
+       "em": "Outra",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "e08",
+   "texto": "Pouco depois, um helicóptero decola. E um morador jura que a luz foi atrás dele. O cara veio investigar a luz, e a luz foi investigar o cara.",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 7.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "helicoptero",
+       "x": -1.2,
+       "y": 0.3,
+       "z": 0,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 4,
+         "jeito": "suave",
+         "x": 1.2,
+         "y": 1.9
+        }
+       ]
+      },
+      {
+       "tipo": "luz",
+       "x": -4.2,
+       "y": 2.6,
+       "z": -0.6,
+       "fora": true,
+       "esc": 0.9,
+       "mov": [
+        {
+         "em": "luz",
+         "dur": 2,
+         "jeito": "suave",
+         "x": -1.8
+        }
+       ]
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "helicoptero",
+       "x": 0.9,
+       "y": 0.3,
+       "z": 0,
+       "fora": true,
+       "treme": 0.5
+      },
+      {
+       "tipo": "luz",
+       "x": -2.6,
+       "y": 1.4,
+       "z": 0,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "suave",
+         "x": -1.8
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM INVESTIGA QUEM?",
+       "em": "cara",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ],
+     "em": "O"
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "texto": "E a sorte de fotógrafo? Oito de novembro, cinco e vinte e um da manhã. Câmera pronta. A luz aparece. O militar levanta a câmera. E a luz some.",
+   "tom": [
+    "ironico",
+    "normal",
+    "normal",
+    "surpresa",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar2",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "camera_foto",
+       "x": 0.45,
+       "y": 0,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5h21 DA MANHÃ",
+       "em": "cinco",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "militar2",
+       "x": -0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "festa",
+       "muda": [
+        {
+         "em": "levanta",
+         "faz": "binoculo",
+         "cara": "serio"
+        },
+        {
+         "em": "some",
+         "faz": "ombros",
+         "cara": "triste"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "camera_foto",
+       "x": 0.35,
+       "y": 0,
+       "z": 0.1
+      },
+      {
+       "tipo": "luz",
+       "x": 1.5,
+       "y": 2.3,
+       "z": -0.8,
+       "fora": true,
+       "mov": [
+        {
+         "em": "some",
+         "dur": 0.15,
+         "jeito": "suave",
+         "esc": 0.001
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ?",
+       "em": "some",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "aparece",
+     "sons": [
+      {
+       "em": "aparece",
+       "som": "disco"
+      },
+      {
+       "em": "some",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "texto": "Quem já tentou filmar gato fazendo gracinha conhece essa dor.",
+   "tom": "ironico",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "camera_tv",
+       "x": 0.6,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GRAVOU? NÃO.",
+       "em": "dor",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "texto": "E aí vem a melhor página de todas. Uma das fotos mais fortes da missão mostrava um belo clarão no céu. O chefe da equipe comparou com outra foto dele, e levou um susto.",
+   "tom": [
+    "animado",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "para": [
+        0.7,
+        1.2,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "foto_luz",
+       "x": 0.75,
+       "y": 0.35,
+       "z": 0,
+       "texto": "OVNI?"
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": 0,
+       "z": -0.3,
+       "faz": "pensa",
+       "cara": "confuso",
+       "muda": [
+        {
+         "em": "susto",
+         "faz": "susto",
+         "cara": "assustado"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "foto_luz",
+       "x": -1.25,
+       "y": 0.5,
+       "z": 0,
+       "texto": "FOTO 1"
+      },
+      {
+       "tipo": "foto_luz",
+       "x": 1.25,
+       "y": 0.5,
+       "z": 0,
+       "texto": "FOTO 2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "IGUALZINHAS!",
+       "em": "susto",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "comparou",
+     "sons": [
+      {
+       "em": "susto",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "texto": "Era igualzinha à foto que ele tinha tirado da estrela d’alva. Que nem estrela é. É o planeta Vênus.",
+   "tom": [
+    "surpresa",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 1.3,
+       "z": 0,
+       "fora": true,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESTRELA D’ALVA",
+       "em": "estrela",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "venus",
+       "x": 0,
+       "y": 1.15,
+       "z": 0,
+       "esc": 0.3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.5,
+         "jeito": "pula",
+         "esc": 1.15
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OI, SOU VÊNUS",
+       "em": "Vênus",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "É",
+     "sons": [
+      {
+       "em": "Vênus",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "e13",
+   "texto": "O próprio relatório diz que, depois disso, ele passou a duvidar das fotos. Ou seja: foram caçar uma nave, e podem ter fotografado um planeta. Tecnicamente, é do espaço.",
+   "tom": [
+    "serio",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mural_fotos",
+       "x": 1.5,
+       "y": 0,
+       "z": -1.0,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E AGORA?",
+       "em": "duvidar",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.7,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "venus",
+       "x": 0.75,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É DO ESPAÇO, UÉ",
+       "em": "Tecnicamente",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "em": "planeta",
+     "fundo": {
+      "cor": "#2f3f78",
+      "cor2": "#3a4c8c"
+     }
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "texto": "Quem também corria atrás da luz era a imprensa. Um repórter de Belém ouviu umas oitenta pessoas. E, ele mesmo, nunca viu nada. Conta que a luz não aparecia onde ele estava.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "reporter",
+       "x": -0.6,
+       "z": 0,
+       "faz": "entrevista",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.3,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": -0.4
+      },
+      {
+       "quem": "idoso",
+       "x": 0.95,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "reporter"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "80 ENTREVISTAS",
+       "em": "oitenta",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "reporter",
+       "x": -0.3,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": "onde",
+         "faz": "ombros",
+         "cara": "triste"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "binoculo",
+       "x": 0,
+       "y": 0.64,
+       "z": -0.02,
+       "com": "reporter",
+       "mov": [
+        {
+         "em": "onde",
+         "dur": 0.05,
+         "jeito": "suave",
+         "esc": 0.001
+        }
+       ]
+      },
+      {
+       "tipo": "luz",
+       "x": 2.0,
+       "y": 2.4,
+       "z": -1.5,
+       "fora": true,
+       "esc": 0.7,
+       "mov": [
+        {
+         "em": "onde",
+         "dur": 0.2,
+         "jeito": "suave",
+         "esc": 0.001
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "nunca",
+     "sons": [
+      {
+       "em": "onde",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "texto": "Ele conta também que era seguido, e que militares pressionavam para o jornal falar menos. Naquela época, isso não era brincadeira.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "reporter",
+       "x": -0.3,
+       "z": 0.4,
+       "faz": "anda",
+       "cara": "assustado",
+       "vira": 1.0
+      },
+      {
+       "quem": "italiano",
+       "x": -1.5,
+       "z": -0.5,
+       "faz": "espreita",
+       "cara": "serio",
+       "vira": 0.9
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "reporter",
+       "x": -0.55,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.3
+      },
+      {
+       "quem": "brigadeiro",
+       "x": 0.55,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MENOS BARULHO",
+       "em": "menos",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "militares"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "p5",
+   "texto": "Parte cinco: a noite do rio.",
+   "tom": "animado",
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio",
+       "y": 0.42
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.35
+      },
+      {
+       "tipo": "binoculo",
+       "x": 0,
+       "y": 0.64,
+       "z": -0.02,
+       "com": "capitao"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A NOITE DO RIO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "A equipe já tinha visto luz para todo lado. E o capitão, nada de se convencer. Os colegas até provocavam: e agora, capitão, ainda não acredita?",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.9,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "vira": 0.3,
+       "para": [
+        -0.2,
+        3,
+        0
+       ]
+      },
+      {
+       "quem": "militar2",
+       "x": 0.9,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      },
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0.2,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": -1.9,
+       "y": 2.7,
+       "z": -2.5,
+       "fora": true,
+       "esc": 0.6
+      },
+      {
+       "tipo": "luz",
+       "x": 1.6,
+       "y": 2.9,
+       "z": -2.5,
+       "fora": true,
+       "esc": 0.5
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar2",
+       "x": -0.6,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto",
+       "vira": 0.6
+      },
+      {
+       "quem": "capitao",
+       "x": 0.5,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "E AGORA?",
+       "de": "militar2",
+       "em": "agora"
+      }
+     ],
+     "em": "provocavam"
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "texto": "Um deles brincava que o chefe só ia acreditar quando a coisa parasse em cima da cabeça dele.",
+   "tom": "ironico",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.4,
+      "fixo": true,
+      "zoom": 0.14
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo",
+       "muda": [
+        {
+         "em": "cabeça",
+         "cara": "confuso"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": 2.6,
+       "y": 2.75,
+       "z": 0,
+       "fora": true,
+       "mov": [
+        {
+         "em": "coisa",
+         "dur": 1.0,
+         "jeito": "suave",
+         "x": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CADÊ? NÃO VI",
+       "de": "capitao",
+       "em": "cima"
+      }
+     ],
+     "sons": [
+      {
+       "em": "coisa",
+       "som": "disco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "texto": "Daqui para a frente, preste atenção. O que vem agora é a palavra do capitão, contada vinte anos depois.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PALAVRA DELE",
+       "em": "palavra",
+       "cor": "azul",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#2f3f78",
+      "cor2": "#3a4c8c"
+     }
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "h04",
+   "texto": "Ele disse que estava com um sargento no rio Guajará-Mirim, perto de Belém. E que, de repente, apareceu uma coisa enorme.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -0.55,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "y": 0.42
+      },
+      {
+       "quem": "militar2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio",
+       "y": 0.42
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO GUAJARÁ-MIRIM",
+       "em": "rio",
+       "cor": "branco",
+       "tam": 74
+      }
+     ]
+    },
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 8.6
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -1.9,
+       "z": 1.4,
+       "faz": "susto",
+       "cara": "assustado",
+       "y": 0.42,
+       "vira": 0.8
+      },
+      {
+       "quem": "militar2",
+       "x": -1.0,
+       "z": 1.4,
+       "faz": "susto",
+       "cara": "assustado",
+       "y": 0.42,
+       "vira": 0.8
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": -1.45,
+       "y": 0,
+       "z": 1.75
+      },
+      {
+       "tipo": "objeto_rio",
+       "x": 7,
+       "y": 3.0,
+       "z": -3,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "suave",
+         "x": 1.6
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "apareceu",
+     "sons": [
+      {
+       "em": "apareceu",
+       "som": "disco"
+      },
+      {
+       "em": "enorme",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "h05",
+   "texto": "Uns cem metros de comprimento. Pontuda dos dois lados, como uma bola de futebol americano. E parada a setenta metros do barco.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 8.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "objeto_rio",
+       "x": 0,
+       "y": 2.1,
+       "z": -1,
+       "esc": 1.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "100 METROS",
+       "em": "cem",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       -0.2,
+       1.9,
+       0
+      ],
+      "dist": 8.6
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -2.3,
+       "z": 1.4,
+       "faz": "aponta",
+       "cara": "assustado",
+       "y": 0.42,
+       "vira": 0.8,
+       "para": [
+        1,
+        3,
+        -1
+       ]
+      },
+      {
+       "quem": "militar2",
+       "x": -1.3,
+       "z": 1.4,
+       "faz": "desespero",
+       "cara": "assustado",
+       "y": 0.42,
+       "vira": 0.8
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": -1.8,
+       "y": 0,
+       "z": 1.75
+      },
+      {
+       "tipo": "objeto_rio",
+       "x": 1.7,
+       "y": 2.9,
+       "z": -2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "70 METROS DE DISTÂNCIA",
+       "em": "setenta",
+       "cor": "branco",
+       "tam": 74
+      }
+     ],
+     "em": "parada"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "h06",
+   "texto": "Pense num quarteirão flutuando. Agora pense em você, numa canoa, embaixo dele.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 8.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 1.0,
+       "faz": "ombros",
+       "cara": "assustado",
+       "y": 0.42
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 1.35
+      },
+      {
+       "tipo": "objeto_rio",
+       "x": 0,
+       "y": 3.6,
+       "z": -1.5,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BOA NOITE...",
+       "de": "narrador",
+       "em": "canoa"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "h07",
+   "texto": "Segundo ele, a equipe fotografou e filmou tudo. Finalmente, a câmera funcionou.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "militar2",
+       "x": -0.75,
+       "z": 0,
+       "faz": "segura",
+       "cara": "assustado",
+       "y": 0.42,
+       "vira": 0.4
+      },
+      {
+       "quem": "capitao",
+       "x": 0.75,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado",
+       "y": 0.42
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.35
+      },
+      {
+       "tipo": "camera_foto",
+       "x": -0.1,
+       "y": 0.5,
+       "z": 0.05,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CLIQUE!",
+       "em": "fotografou",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "fotografou",
+       "som": "toc"
+      },
+      {
+       "em": "filmou",
+       "som": "toc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "texto": "Em cinco de dezembro, o capitão foi contar a novidade ao brigadeiro que comandava a região. Era o maior relato da missão inteira. E sabe o que ele ouviu?",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -0.6,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": 0.5
+      },
+      {
+       "quem": "brigadeiro",
+       "x": 0.6,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5 DE DEZEMBRO",
+       "em": "cinco",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "rosto",
+      "mira": [
+       0,
+       1.62,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "brigadeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "ouviu"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "h09",
+   "texto": "Que era para parar. Fim da operação.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "brigadeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "carimbo",
+       "x": 1.1,
+       "y": 1.0,
+       "z": 0.1,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "FIM",
+       "em": "Fim",
+       "y": 0.13,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "Fim",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "h10",
+   "texto": "É como ligar para o chefe e gritar: achei o tesouro! E ele responder: ótimo, então volta, que o almoço é meio-dia.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "explorador_jovem",
+       "x": -0.5,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "explorador_jovem"
+      },
+      {
+       "tipo": "cofre",
+       "x": 0.9,
+       "y": 0,
+       "z": -0.2,
+       "aberto": 1,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ACHEI!",
+       "de": "explorador_jovem",
+       "em": "achei"
+      }
+     ]
+    },
+    {
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "chefe"
+      },
+      {
+       "tipo": "prato",
+       "x": 1.2,
+       "y": 0.9,
+       "z": 0,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TRAZ O PÃO",
+       "de": "chefe",
+       "em": "almoço"
+      }
+     ],
+     "em": "ele"
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "texto": "Por que parar justo ali? Quem acredita vê segredo. Quem duvida vê um chefe cansado de pagar gente para olhar satélite. O motivo nunca ficou claro.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "ironico",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "italiano",
+       "x": -0.55,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "editor",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEGREDO!",
+       "em": "segredo",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "brigadeiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pilha",
+       "x": 0.7,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUANTA CONTA!",
+       "em": "pagar",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "em": "duvida"
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "motivo"
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "texto": "Para o público, a explicação saiu no jornal: ilusão de ótica, satélite, meteoro e medo. E nenhum sinal de extraterrestre.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "reporter",
+       "x": -0.65,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "jornal",
+       "x": 0.7,
+       "y": 0.2,
+       "z": 0,
+       "texto": "FOI SÓ|SATÉLITE"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VERSÃO OFICIAL",
+       "em": "explicação",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "satelite",
+       "x": -2.8,
+       "y": 1.9,
+       "z": 0,
+       "esc": 0.8,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.7,
+         "jeito": "suave",
+         "x": -1.1
+        }
+       ]
+      },
+      {
+       "tipo": "meteoro",
+       "x": 3.6,
+       "y": 2.4,
+       "z": 0,
+       "esc": 0.9,
+       "fora": true,
+       "mov": [
+        {
+         "em": "meteoro",
+         "dur": 0.7,
+         "jeito": "suave",
+         "x": 0.8,
+         "y": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "satélite"
+    },
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar2",
+       "x": -0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      },
+      {
+       "quem": "carteiro_et",
+       "x": 0.7,
+       "z": -0.6,
+       "faz": "acena",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA DE ET",
+       "em": "nenhum",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "nenhum",
+     "sons": [
+      {
+       "em": "nenhum",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "texto": "Parte seis: vinte anos de gaveta.",
+   "tom": "animado",
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar2",
+       "x": -0.7,
+       "z": 0,
+       "faz": "tranca",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.6,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A GAVETA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "O relatório foi guardado com carimbo de confidencial. E o capitão ficou calado por vinte anos.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pasta",
+       "x": 0,
+       "y": 0.15,
+       "z": 0,
+       "esc": 1.35
+      },
+      {
+       "tipo": "carimbo",
+       "x": 1.3,
+       "y": 0.9,
+       "z": 0.2,
+       "esc": 1.1,
+       "mov": [
+        {
+         "em": "carimbo",
+         "dur": 0.25,
+         "jeito": "suave",
+         "x": 0.45,
+         "y": 0.95
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "confidencial",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "casarao_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "capitao_velho",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1977",
+       "em": 0,
+       "cor": "branco",
+       "tam": 66
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "1997",
+       "em": "vinte",
+       "cor": "amarelo",
+       "tam": 66
+      }
+     ],
+     "em": "capitão"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "i02",
+   "texto": "Até que, em agosto de 1997, já aposentado, ele pegou o telefone e ligou para uma revista de discos voadores. Queria falar.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao_velho",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "capitao_velho"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AGOSTO DE 1997",
+       "em": "agosto",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "editor",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "assustado",
+       "muda": [
+        {
+         "em": "Queria",
+         "cara": "grito"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "editor"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUEM?!",
+       "de": "editor",
+       "em": "Queria"
+      }
+     ],
+     "em": "revista"
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "texto": "Falou de mais de quinhentas fotos, de dezesseis horas de filme e de umas duas mil páginas. E contou que tinha entrado para desmentir, e saído acreditando.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "fixo": true,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "capitao_velho",
+       "x": -0.65,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.3
+      },
+      {
+       "quem": "editor",
+       "x": 0.65,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "assustado",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "gravador",
+       "x": 0,
+       "y": 0,
+       "z": 0.7,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "500 FOTOS",
+       "em": "quinhentas",
+       "cor": "amarelo",
+       "tam": 62
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "16 HORAS DE FILME",
+       "em": "dezesseis",
+       "cor": "branco",
+       "tam": 62
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "2 MIL PÁGINAS",
+       "em": "duas",
+       "cor": "azul",
+       "tam": 62
+      }
+     ]
+    },
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado",
+       "y": 0.42,
+       "muda": [
+        {
+         "em": "acreditando",
+         "faz": "aponta_cima"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.35
+      },
+      {
+       "tipo": "luz",
+       "x": 1.2,
+       "y": 2.7,
+       "z": -1.5,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "contou"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "i04",
+   "texto": "Cerca de dois meses depois dessa entrevista, ele morreu. Muita gente quis encaixar isso na história das luzes.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "editor",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "Muita"
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "i05",
+   "texto": "O próprio editor que o entrevistou disse que não acreditava em conspiração nenhuma. Então, aqui, a gente respeita a família, e segue.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.9,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "editor",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "aqui"
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "i06",
+   "texto": "A partir de 2008, os papéis começaram a chegar ao Arquivo Nacional, para qualquer pessoa ler. São cerca de trezentas páginas e cento e cinquenta fotos.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": -0.9,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz",
+       "vira": 0.3
+      },
+      {
+       "quem": "cientista",
+       "x": 0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pilha",
+       "x": 0,
+       "y": 0.1,
+       "z": 0.02,
+       "com": "secretaria",
+       "esc": 0.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ARQUIVO NACIONAL",
+       "em": "Arquivo",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.9,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mural_fotos",
+       "x": 0.7,
+       "y": 0.1,
+       "z": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "300 PÁGINAS",
+       "em": "trezentas",
+       "cor": "branco",
+       "tam": 80
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "150 FOTOS",
+       "em": "cinquenta",
+       "cor": "azul",
+       "tam": 80
+      }
+     ],
+     "em": "São"
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "texto": "Faça a conta. Ele falou em duas mil páginas. Em quinhentas fotos. E em horas de filme. Cadê o resto?",
+   "tom": [
+    "ironico",
+    "normal",
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "professora",
+       "x": -0.7,
+       "z": 0,
+       "faz": "fala",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2.000 VIROU 300",
+       "em": "páginas",
+       "cor": "branco",
+       "tam": 62
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "500 VIROU 150",
+       "em": "fotos",
+       "cor": "azul",
+       "tam": 62
+      }
+     ]
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.7,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.7,
+       "y": 0,
+       "z": 0,
+       "vazio": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "CADÊ?",
+       "em": "Cadê",
+       "y": 0.2,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "Cadê",
+     "sons": [
+      {
+       "em": "Cadê",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i08",
+   "texto": "A Aeronáutica respondeu que tudo o que existia já foi entregue. Os pesquisadores do caso dizem que aquilo é só a ponta do iceberg.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É SÓ ISSO",
+       "em": "entregue",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "editor",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "bravo"
+      },
+      {
+       "quem": "italiano",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEM MAIS!",
+       "em": "ponta",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "pesquisadores"
+    }
+   ]
+  },
+  {
+   "id": "i09",
+   "texto": "Ou o capitão aumentou, ou alguém perdeu, ou alguém guardou. As três opções são bem brasileiras.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao_velho",
+       "x": -1.2,
+       "z": 0,
+       "faz": "calma",
+       "cara": "maroto"
+      },
+      {
+       "quem": "secretaria",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "militar2",
+       "x": 1.2,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pasta",
+       "x": 0,
+       "y": 0.15,
+       "z": 0.02,
+       "com": "militar2",
+       "esc": 0.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AUMENTOU? PERDEU? GUARDOU?",
+       "em": "aumentou",
+       "cor": "amarelo",
+       "tam": 74
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "texto": "E aqui entra a novidade. Em novembro de 2026, o governo dos Estados Unidos publicou um relatório de quinhentas e trinta e oito páginas, escrito lá em 2009.",
+   "tom": [
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "reporter",
+       "x": 0,
+       "z": 0,
+       "faz": "entrevista",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "reporter"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOVEMBRO DE 2026",
+       "em": "novembro",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "novidade",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.6,
+        1.2,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pilha",
+       "x": 0.7,
+       "y": 0,
+       "z": 0,
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "538 PÁGINAS",
+       "em": "quinhentas",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "relatório"
+    }
+   ]
+  },
+  {
+   "id": "i11",
+   "texto": "Uma empresa contratada pela inteligência militar americana tinha mandado gente ao Brasil, para estudar o caso. O banco de dados deles tinha cento e setenta e nove registros.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": -0.9,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      },
+      {
+       "quem": "turista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      },
+      {
+       "quem": "pescador",
+       "x": 1.0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "binoculo",
+       "x": 0,
+       "y": 0.64,
+       "z": -0.02,
+       "com": "ingles"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "LÁ VEM OUTRO",
+       "de": "pescador",
+       "em": "estudar"
+      }
+     ]
+    },
+    {
+     "lugar": "torre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "controlador",
+       "x": -0.8,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "radar",
+       "x": 0.7,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "179 REGISTROS",
+       "em": "setenta",
+       "cor": "azul",
+       "tam": 100
+      }
+     ],
+     "em": "banco"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "i12",
+   "texto": "E o resultado de tudo isso? Muita cópia de documento antigo. E nenhum pedaço de nave.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": -0.75,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pilha",
+       "x": 0.3,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "pilha",
+       "x": 1.1,
+       "y": 0,
+       "z": -0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CÓPIA DA CÓPIA",
+       "em": "cópia",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "prato",
+       "x": 0.75,
+       "y": 0.85,
+       "z": 0,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NAVE: ZERO",
+       "em": "nenhum",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "nenhum",
+     "sons": [
+      {
+       "em": "nave",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i13",
+   "texto": "Dois governos olharam para aquela luz. E ela continua sem nome, sem endereço e sem documento.",
+   "tom": [
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 1.4,
+       "z": 0,
+       "fora": true,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOME: ?",
+       "em": "nome",
+       "cor": "branco",
+       "tam": 80
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "CPF: ?",
+       "em": "documento",
+       "cor": "azul",
+       "tam": 80
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "Parte sete: a ilha fez as pazes.",
+   "tom": "animado",
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.8,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "estatua_et",
+       "x": 0.7,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "7",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A ILHA DO ET",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "j01",
+   "texto": "E Colares? A ilha que tinha pavor da luz descobriu uma coisa: turista adora um mistério.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.9,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa"
+      },
+      {
+       "quem": "moca1",
+       "x": -0.1,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "camera_foto",
+       "x": 0.8,
+       "y": 0,
+       "z": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TURISTA À VISTA",
+       "em": "turista",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "turista"
+    }
+   ]
+  },
+  {
+   "id": "j02",
+   "texto": "Hoje tem estátua de ET espalhada pela cidade. E, no Carnaval, sai até o Bloco do ET, com o povo fantasiado de verde.",
+   "tom": [
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.9,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "para": [
+        0.5,
+        1.4,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "estatua_et",
+       "x": 0.5,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "estatua_et",
+       "x": 1.9,
+       "y": 0,
+       "z": -1.2,
+       "fora": true,
+       "esc": 0.8
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "carteiro_et",
+       "x": -1.2,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      },
+      {
+       "quem": "et",
+       "x": -0.4,
+       "z": 0.2,
+       "faz": "danca",
+       "cara": "festa",
+       "fase": 1
+      },
+      {
+       "quem": "carteiro_et",
+       "x": 0.4,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa",
+       "id": "et3",
+       "fase": 2
+      },
+      {
+       "quem": "moradora",
+       "x": 1.2,
+       "z": 0.1,
+       "faz": "danca",
+       "cara": "festa",
+       "fase": 3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BLOCO DO ET",
+       "em": "Bloco",
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "em": "Carnaval",
+     "sons": [
+      {
+       "em": "Bloco",
+       "som": "torcida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "j03",
+   "texto": "Só que, em 2018, veio a reviravolta. A prefeitura contou que vândalos quebraram três das quatro estátuas.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.8,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "estatua_et",
+       "x": 0.6,
+       "y": 0,
+       "z": 0,
+       "quebrada": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "QUEBRARAM!",
+       "em": "quebraram",
+       "y": 0.16,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "quebraram",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "j04",
+   "texto": "Olha a volta que o mundo deu. Em 1977, o povo tinha medo do ET. Quarenta anos depois, quem precisava de vigia era o ET.",
+   "tom": [
+    "ironico",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.9,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": -0.8
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 1.4,
+       "y": 2.6,
+       "z": -0.8,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1977",
+       "em": "1977",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "medo",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "carteiro_et",
+       "x": -0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SERÁ QUE ELES|VÊM HOJE?",
+       "de": "carteiro_et",
+       "em": "precisava"
+      }
+     ],
+     "em": "Quarenta"
+    }
+   ]
+  },
+  {
+   "id": "k01",
+   "texto": "Então, o que era a luz de Colares? Sobram três respostas.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 RESPOSTAS",
+       "em": "três",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "entra": "cortina"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "k02",
+   "texto": "A primeira: satélite, meteoro, planeta Vênus e muito medo. É a versão oficial, e combina com boa parte do diário.",
+   "tom": [
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "venus",
+       "x": 1.2,
+       "y": 1.2,
+       "z": -0.3,
+       "esc": 0.75
+      },
+      {
+       "tipo": "satelite",
+       "x": -1.2,
+       "y": 1.3,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "ENGANO E MEDO",
+       "em": "medo",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "k03",
+   "texto": "A segunda: tinha uma coisa real ali, mas daqui mesmo. Um fenômeno da natureza que ninguém entendeu, ou um teste secreto de algum país.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 5.6,
+      "fixo": true,
+      "zoom": 0.16
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.9,
+       "z": 0.2,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "aviaozinho",
+       "x": -2.6,
+       "y": 2.4,
+       "z": -1.5,
+       "fora": true,
+       "esc": 0.8,
+       "mov": [
+        {
+         "em": "teste",
+         "dur": 2,
+         "jeito": "suave",
+         "x": 1.4
+        }
+       ]
+      },
+      {
+       "tipo": "luz",
+       "x": 0.8,
+       "y": 2.0,
+       "z": -2,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "COISA DAQUI",
+       "em": "daqui",
+       "cor": "verde",
+       "tam": 88
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "k04",
+   "texto": "A terceira: o capitão estava certo, e aquela visita não era da vizinhança.",
+   "tom": "suspense",
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.9,
+       0
+      ],
+      "dist": 7.6
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -1.5,
+       "z": 1.2,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        1,
+        3,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "objeto_rio",
+       "x": 1.0,
+       "y": 2.7,
+       "z": -1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "VISITA DE FORA",
+       "em": "visita",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "visita",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "k05",
+   "texto": "Cada uma tem um buraco. Se era só satélite, de onde vieram as marcas? Se era teste secreto, de quem? E, se era nave, cadê o filme?",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "posto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E AS MARCAS?",
+       "em": "marcas",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "brigadeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "MEU NÃO É",
+       "de": "brigadeiro",
+       "em": "quem"
+      }
+     ],
+     "em": "teste"
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "editor",
+       "x": -0.7,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.7,
+       "y": 0,
+       "z": 0,
+       "vazio": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ O FILME?",
+       "em": "filme",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "nave"
+    }
+   ]
+  },
+  {
+   "id": "k06",
+   "texto": "O que dá para afirmar é isto. O medo foi real. As noites sem dormir foram reais. E uma equipe da Força Aérea passou semanas olhando para o céu da Amazônia, e voltou sem concordar sobre o que viu.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.9,
+       "z": -0.1,
+       "faz": "abraca",
+       "cara": "assustado"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.9,
+       "z": -0.1,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0,
+       "y": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -1.1,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      },
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0.1,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "militar2",
+       "x": 1.1,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "binoculo",
+       "x": 0,
+       "y": 0.64,
+       "z": -0.02,
+       "com": "militar"
+      },
+      {
+       "tipo": "luz",
+       "x": 1.9,
+       "y": 2.6,
+       "z": -3,
+       "fora": true,
+       "esc": 0.6
+      }
+     ],
+     "textos": [],
+     "em": "equipe"
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "k07",
+   "texto": "E você, fica com qual? Escreve um, dois ou três nos comentários. E, se a sua família é do Pará, conta o que os mais velhos falavam dessa luz.",
+   "tom": [
+    "animado",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.3,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.4,
+        1.5
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1, 2 OU 3?",
+       "em": "Escreve",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": 0.3
+      },
+      {
+       "quem": "aluna",
+       "x": 0.4,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA PRA GENTE",
+       "em": "conta",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "família"
+    }
+   ]
+  },
+  {
+   "id": "k08",
+   "texto": "Este é o Brasil Sem Resposta. Se aparecer uma luz na sua janela, confere primeiro se não é Vênus. Até o próximo mistério.",
+   "tom": [
+    "animado",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 2.5,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.7,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "venus",
+       "x": 0.75,
+       "y": 1.05,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASIL SEM RESPOSTA",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 96
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "INSCREVA-SE",
+       "em": "Até",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "praia",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "danca",
+       "cara": "festa",
+       "vira": 0.35
+      },
+      {
+       "quem": "carteiro_et",
+       "x": 2.6,
+       "z": 1.0,
+       "faz": "danca",
+       "cara": "festa",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

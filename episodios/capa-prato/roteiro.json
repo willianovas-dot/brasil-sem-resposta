@@ -1,0 +1,53 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.95,
+       1.6,
+       0
+      ],
+      "dist": 3.4,
+      "giro": 0.05,
+      "zoom": 0
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": -0.45,
+       "z": 0.7,
+       "vira": 0.25,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "objeto_rio",
+       "x": 1.55,
+       "y": 2.98,
+       "z": -2.0,
+       "esc": 0.62
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "capa",
+       "texto": "|MANDARAM|PARAR!",
+       "em": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
