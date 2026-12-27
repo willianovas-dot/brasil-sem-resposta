@@ -77,10 +77,11 @@
  {
   "nome": "Edifício Joelma",
   "resumo": "O incêndio de 1974 e as histórias que ficaram",
-  "curto": "na fila",
+  "curto": "em produção",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 62
+  "nota": 62,
+  "pasta": "edificio-joelma"
  },
  {
   "nome": "Fordlândia",
