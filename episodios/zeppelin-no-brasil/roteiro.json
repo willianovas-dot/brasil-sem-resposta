@@ -1,0 +1,1263 @@
+{
+ "titulo": "Zeppelin no Brasil",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1930": "mil novecentos e trinta",
+  "1937": "mil novecentos e trinta e sete",
+  "274": "duzentos e setenta e quatro",
+  "Zeppelin": "Zépelin",
+  "Graf": "Gráfi",
+  "Hindenburg": "Rindenburgue"
+ },
+ "falas": [
+  {
+   "texto": "Um charuto gigante parou o Recife! Do tamanho de três aviões jumbo, boiando no céu.",
+   "tom": [
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_jiquia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "nordestino",
+       "x": -0.5,
+       "z": 0.3,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 0.3
+      },
+      {
+       "quem": "a_melindrosa",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_zepelim",
+       "x": 0.7,
+       "y": 1.75,
+       "z": -1.6,
+       "fora": true,
+       "esc": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O QUE É ISSO?!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "gigante",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_zepelim",
+       "x": 0,
+       "y": 1.4,
+       "z": 0,
+       "fora": true,
+       "esc": 0.46
+      },
+      {
+       "tipo": "aviaozinho",
+       "x": -0.55,
+       "y": 1.05,
+       "z": 0,
+       "esc": 0.24
+      },
+      {
+       "tipo": "aviaozinho",
+       "x": 0,
+       "y": 1.05,
+       "z": 0,
+       "esc": 0.24,
+       "id": "b"
+      },
+      {
+       "tipo": "aviaozinho",
+       "x": 0.55,
+       "y": 1.05,
+       "z": 0,
+       "esc": 0.24,
+       "id": "c"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "= 3 AVIÕES",
+       "em": "três",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "tamanho",
+     "sons": [
+      {
+       "em": "jumbo",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Vinte e dois de maio de 1930. Era o Graf Zeppelin, um dirigível alemão. Umas quinze mil pessoas foram ver.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_jiquia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_torre_zep",
+       "x": -0.55,
+       "y": 0,
+       "z": -0.6
+      },
+      {
+       "tipo": "a_zepelim",
+       "x": 0.35,
+       "y": 1.75,
+       "z": -0.8,
+       "fora": true,
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RECIFE, 1930",
+       "em": "1930",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_zepelim",
+       "x": 0.4,
+       "y": 0.85,
+       "z": 0,
+       "fora": true,
+       "esc": 0.46,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GRAF ZEPPELIN",
+       "em": "Zeppelin",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "Graf"
+    },
+    {
+     "lugar": "a_jiquia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "sinha",
+       "x": -0.6,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      },
+      {
+       "quem": "aluno2",
+       "x": 0,
+       "z": 0.2,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "nordestino",
+       "x": 0.6,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "15 MIL PESSOAS",
+       "em": "quinze",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Umas",
+     "sons": [
+      {
+       "em": "quinze",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Um jornal da cidade conta que teve arquibancada, e até ingresso pago. Show lotado, e o astro era um balão!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_jiquia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_garcom",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "maroto"
+      },
+      {
+       "quem": "a_melindrosa",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_ingresso",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "com": "a_garcom",
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INGRESSO?!",
+       "em": "ingresso",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "a_jiquia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "nordestino",
+       "x": -0.45,
+       "z": 0.2,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "sinha",
+       "x": 0.45,
+       "z": 0.2,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_zepelim",
+       "x": 0,
+       "y": 2.3,
+       "z": -1.2,
+       "fora": true,
+       "esc": 0.62
+      }
+     ],
+     "textos": [],
+     "em": "Show",
+     "sons": [
+      {
+       "em": "astro",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Difícil era estacionar aquilo. Centenas de soldados puxavam pelas cordas! Contam que amarraram uma corda numa palmeira. E o Zeppelin arrancou a palmeira do chão!",
+   "tom": [
+    "ironico",
+    "animado",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_jiquia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ A VAGA?",
+       "em": "estacionar",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "a_jiquia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_soldado30",
+       "x": -0.6,
+       "z": 0,
+       "faz": "a_puxa",
+       "cara": "bravo",
+       "vira": 0.5
+      },
+      {
+       "quem": "a_soldado30b",
+       "x": 0.05,
+       "z": 0.2,
+       "faz": "a_puxa",
+       "cara": "grito"
+      },
+      {
+       "quem": "a_soldado30",
+       "x": 0.65,
+       "z": 0,
+       "faz": "a_puxa",
+       "cara": "bravo",
+       "vira": -0.5,
+       "id": "s3"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_zepelim",
+       "x": 0,
+       "y": 2.1,
+       "z": -0.3,
+       "fora": true,
+       "esc": 0.5,
+       "cordas": 1
+      }
+     ],
+     "textos": [],
+     "em": "Centenas",
+     "sons": [
+      {
+       "em": "puxavam",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_jiquia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_soldado30b",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        0.5,
+        1.4,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_palmeira",
+       "x": 0.42,
+       "y": 0,
+       "z": -0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BOA IDEIA?",
+       "em": "corda",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "Contam"
+    },
+    {
+     "lugar": "a_jiquia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 5.4,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "a_soldado30b",
+       "x": -0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_palmeira",
+       "x": 0.42,
+       "y": 0,
+       "z": -0.1,
+       "arranca": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TCHAU, PALMEIRA!",
+       "em": "arrancou",
+       "cor": "vermelho",
+       "tam": 84
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "arrancou",
+       "som": "boing"
+      },
+      {
+       "em": "chão",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f04"
+  },
+  {
+   "texto": "Dias depois, foi a vez do Rio de Janeiro parar.",
+   "tom": "animado",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "a_casaca",
+       "x": -0.5,
+       "z": 0.5,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_melindrosa",
+       "x": 0.5,
+       "z": 0.5,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_zepelim",
+       "x": 0.4,
+       "y": 1.9,
+       "z": -1.2,
+       "fora": true,
+       "esc": 0.6,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": -0.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E NO RIO!",
+       "em": "Rio",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "De navio, vir da Europa levava umas duas semanas. De Zeppelin, uns três dias!",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.6,
+       "esc": 0.36
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2 SEMANAS",
+       "em": "duas",
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_zepelim",
+       "x": -0.9,
+       "y": 1.0,
+       "z": 0,
+       "fora": true,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 DIAS!",
+       "em": "três",
+       "cor": "verde",
+       "tam": 124
+      }
+     ],
+     "em": "Zeppelin",
+     "sons": [
+      {
+       "em": "três",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Lá dentro, tinha cabine com cama, cozinha, e uma vista de cair o queixo. Só não podia fumar.",
+   "tom": [
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_cabine_zep",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_melindrosa",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "para": [
+        0.3,
+        1.9,
+        -1.6
+       ]
+      },
+      {
+       "quem": "a_garcom",
+       "x": 0.42,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "prato_aveia",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_garcom",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE VISTA!",
+       "em": "vista",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "a_cabine_zep",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROIBIDO FUMAR",
+       "em": "fumar",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "Só",
+     "sons": [
+      {
+       "em": "fumar",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Sabe por quê? O charutão voava cheio de hidrogênio, um gás que pega fogo fácil!",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_cabine_zep",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_casaca",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POR QUÊ?",
+       "em": "quê",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4,
+      "livre": true,
+      "treme": 0.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_zepelim",
+       "x": 0,
+       "y": 0.75,
+       "z": 0,
+       "fora": true,
+       "esc": 0.52
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HIDROGÊNIO!",
+       "em": "hidrogênio",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "cheio",
+     "sons": [
+      {
+       "em": "fogo",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Virou linha regular. O Rio ganhou até garagem para ele, com 274 metros!",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_hangar_zep",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "a_comandante",
+       "x": -0.38,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_zepelim",
+       "x": 0.9,
+       "y": 1.1,
+       "z": -3.2,
+       "fora": true,
+       "esc": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.5,
+         "jeito": "reto",
+         "x": 0.2,
+         "z": -8
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GARAGEM GIGANTE",
+       "em": "garagem",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Depois, o governo nazista usou os dirigíveis como propaganda. Em 1937, o Hindenburg, ainda maior, pegou fogo nos Estados Unidos. Dezenas de pessoas morreram.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "jornal_a",
+       "x": 0,
+       "y": -0.12,
+       "z": 0,
+       "com": "jornalista",
+       "esc": 0.45,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROPAGANDA",
+       "em": "propaganda",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_zepelim",
+       "x": 0.3,
+       "y": 0.9,
+       "z": 0,
+       "fora": true,
+       "esc": 0.55,
+       "nome": 0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": -0.1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1937",
+       "em": "1937",
+       "cor": "branco",
+       "tam": 130
+      }
+     ],
+     "em": "1937"
+    },
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -0.45,
+       "y": 0.3,
+       "z": 0
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0,
+       "y": 0.3,
+       "z": 0.2,
+       "id": "v2"
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.45,
+       "y": 0.3,
+       "z": 0,
+       "id": "v3"
+      }
+     ],
+     "textos": [],
+     "em": "Dezenas"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f10"
+  },
+  {
+   "texto": "Ali acabou a era dos gigantes. A garagem do Rio continua de pé. E a torre do Recife é a última do mundo!",
+   "tom": [
+    "serio",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_hangar_zep",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.6,
+        1.9,
+        -2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "a_jiquia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": 0.45,
+       "z": 0,
+       "faz": "fotografa",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_torre_zep",
+       "x": -0.35,
+       "y": 0,
+       "z": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A ÚLTIMA!",
+       "em": "última",
+       "cor": "verde",
+       "tam": 112
+      }
+     ],
+     "em": "torre"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E você, teria coragem de embarcar nesse charuto?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_cabine_zep",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      },
+      {
+       "quem": "a_comandante",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
