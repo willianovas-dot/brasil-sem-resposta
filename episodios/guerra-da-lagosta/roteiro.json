@@ -1,0 +1,1233 @@
+{
+ "titulo": "A guerra da lagosta",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1961": "mil novecentos e sessenta e um",
+  "1963": "mil novecentos e sessenta e três"
+ },
+ "falas": [
+  {
+   "texto": "O Brasil quase foi à guerra por causa de lagosta!",
+   "tom": "surpresa",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar_guerra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.8,
+      "treme": 0.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "navio_guerra",
+       "x": -0.05,
+       "y": 0.25,
+       "z": -1.6,
+       "fora": true,
+       "esc": 0.9
+      },
+      {
+       "tipo": "lagosta",
+       "x": 0,
+       "y": 0.3,
+       "z": 0.5,
+       "esc": 1.35,
+       "pula": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUERRA DA",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 100
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "LAGOSTA",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "guerra",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "almirante",
+       "x": -0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "grito",
+       "para": [
+        0.3,
+        1.4,
+        0.4
+       ]
+      },
+      {
+       "quem": "capitao_frances",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "grito",
+       "para": [
+        -0.3,
+        1.4,
+        0.4
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É MINHA!",
+       "de": "almirante",
+       "em": 0.1
+      }
+     ],
+     "em": "causa"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Em 1961, barcos da França apareceram no Nordeste. Disseram que era só pesquisa.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [
+      {
+       "quem": "marujo_frances",
+       "x": -0.1,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio",
+       "y": 0.45,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0.1,
+       "z": 0.12
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NORDESTE, 1961",
+       "em": "1961",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "capitao_frances",
+       "x": -0.4,
+       "z": 0,
+       "faz": "calma",
+       "cara": "maroto"
+      },
+      {
+       "quem": "marujo_frances",
+       "x": 0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SÓ PESQUISA!",
+       "de": "capitao_frances",
+       "em": "pesquisa"
+      }
+     ],
+     "em": "Disseram"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Pesquisa com panela, né? Eles estavam era pegando lagosta. Muita lagosta!",
+   "tom": [
+    "ironico",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "marujo_frances",
+       "x": -0.35,
+       "z": 0,
+       "faz": "segura",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "panela",
+       "x": 0,
+       "y": 0.02,
+       "z": 0,
+       "com": "marujo_frances",
+       "esc": 1.2
+      },
+      {
+       "tipo": "lagosta",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PESQUISA?",
+       "em": "Pesquisa",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "panela",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "recife",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "lagosta",
+       "x": -0.35,
+       "y": 0.1,
+       "z": 0,
+       "esc": 0.75,
+       "anda": 1
+      },
+      {
+       "tipo": "lagosta",
+       "x": 0.35,
+       "y": 0.75,
+       "z": -0.3,
+       "esc": 0.75,
+       "id": "b"
+      },
+      {
+       "tipo": "lagosta",
+       "x": -0.2,
+       "y": 1.4,
+       "z": -0.5,
+       "esc": 0.75,
+       "id": "c"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MUITA!",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "Eles"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "O Brasil mandou parar. E aí começou a briga mais maluca da diplomacia: lagosta anda ou nada?",
+   "tom": [
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "nordestino",
+       "x": -0.42,
+       "z": 0,
+       "faz": "calma",
+       "cara": "bravo"
+      },
+      {
+       "quem": "almirante",
+       "x": 0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PODE PARAR!",
+       "em": "parar",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "parar",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "recife",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "lagosta",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.25,
+       "anda": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANDA?",
+       "em": "anda",
+       "cor": "amarelo",
+       "tam": 116
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "OU NADA?",
+       "em": "nada",
+       "cor": "azul",
+       "tam": 116
+      }
+     ],
+     "em": "maluca"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Parece piada, mas valia dinheiro. Bicho que vive no chão do mar era do Brasil. Peixe que nada era de quem pescasse.",
+   "tom": [
+    "ironico",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VALIA DINHEIRO",
+       "em": "dinheiro",
+       "cor": "verde",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "recife",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "lagosta",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "esc": 1.1,
+       "anda": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO CHÃO: BRASIL",
+       "em": "chão",
+       "cor": "verde",
+       "tam": 84
+      }
+     ],
+     "em": "Bicho"
+    },
+    {
+     "lugar": "recife",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "peixinho_a",
+       "x": -0.2,
+       "y": 1.15,
+       "z": 0,
+       "esc": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "suave",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA: DE TODOS",
+       "em": 0.3,
+       "cor": "azul",
+       "tam": 84
+      }
+     ],
+     "em": "Peixe"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "A França disse: a lagosta dá pulinhos na água. Então, é peixe!",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "capitao_frances",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ELA PULA!",
+       "de": "capitao_frances",
+       "em": "pulinhos"
+      }
+     ]
+    },
+    {
+     "lugar": "recife",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "lagosta",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.15,
+       "pula": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEIXE?",
+       "em": "peixe",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "Então",
+     "sons": [
+      {
+       "em": "peixe",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Aí um comandante brasileiro respondeu: se a lagosta é peixe porque pula, então o canguru é ave!",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "almirante",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A RESPOSTA",
+       "em": "respondeu",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "canguru",
+       "x": 0,
+       "y": 0.15,
+       "z": 0,
+       "asas": 1,
+       "bico": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CANGURU = AVE!",
+       "em": "canguru",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "então",
+     "sons": [
+      {
+       "em": "ave",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Só que a França não achou graça. Em fevereiro de 1963, bem na véspera do Carnaval, mandou um navio de guerra.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao_frances",
+       "x": 0,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM GRAÇA",
+       "em": "graça",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "mar_guerra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 6.2,
+      "treme": 0.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "navio_guerra",
+       "x": -0.15,
+       "y": 0.1,
+       "z": 0,
+       "cor": "#6b7f96",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.5,
+         "jeito": "reto",
+         "x": 0.15
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEM GUERRA?",
+       "em": "guerra",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "fevereiro",
+     "sons": [
+      {
+       "em": "guerra",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f08"
+  },
+  {
+   "texto": "O Brasil respondeu com navios e aviões. E o Carnaval virou plantão.",
+   "tom": [
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar_guerra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "navio_guerra",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "cor": "#8a978a",
+       "faixa": "#4b5a44"
+      },
+      {
+       "tipo": "aviaozinho",
+       "x": -0.4,
+       "y": 2.0,
+       "z": -0.6,
+       "fora": true,
+       "esc": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.7
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASIL NA ÁREA",
+       "em": "Brasil",
+       "cor": "verde",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "foliao_navio",
+       "x": -0.4,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "triste"
+      },
+      {
+       "quem": "marinheiro",
+       "x": 0.45,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E O MEU BLOCO?",
+       "em": "virou",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "Carnaval",
+     "sons": [
+      {
+       "em": "plantão",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f09"
+  },
+  {
+   "texto": "Os navios ficaram cara a cara. E, segundo um jornal, sabe o que os comandantes fizeram? Bateram continência.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar_guerra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "navio_guerra",
+       "x": -0.85,
+       "y": 0,
+       "z": 0,
+       "esc": 0.55,
+       "cor": "#8a978a",
+       "faixa": "#4b5a44"
+      },
+      {
+       "tipo": "navio_guerra",
+       "x": 0.85,
+       "y": 0,
+       "z": 0,
+       "esc": 0.55,
+       "vira": 3.14,
+       "cor": "#6b7f96",
+       "id": "n2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CARA A CARA",
+       "em": "cara",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "almirante",
+       "x": -0.42,
+       "z": 0,
+       "faz": "parado",
+       "cara": "bravo",
+       "vira": 0.5,
+       "muda": [
+        {
+         "em": "Bateram",
+         "faz": "continencia",
+         "cara": "orgulhoso"
+        }
+       ]
+      },
+      {
+       "quem": "capitao_frances",
+       "x": 0.42,
+       "z": 0,
+       "faz": "parado",
+       "cara": "bravo",
+       "vira": -0.5,
+       "muda": [
+        {
+         "em": "Bateram",
+         "faz": "continencia",
+         "cara": "orgulhoso"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BOM DIA!",
+       "em": "continência",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "segundo",
+     "sons": [
+      {
+       "em": "Bateram",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f10"
+  },
+  {
+   "texto": "Ninguém deu um tiro. Em março, os franceses foram embora. Depois, saiu um acordo: pescar, só por um tempo, e dividindo o lucro.",
+   "tom": [
+    "animado",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "nordestino",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.42,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa",
+       "fase": 1
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ZERO TIROS!",
+       "em": "tiro",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "tiro",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "navio_guerra",
+       "x": 0.15,
+       "y": 0.1,
+       "z": -0.5,
+       "vira": 3.14,
+       "cor": "#6b7f96",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": -0.15
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AU REVOIR!",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "março"
+    },
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "ministro",
+       "x": -0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.3
+      },
+      {
+       "quem": "capitao_frances",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACORDO!",
+       "em": "acordo",
+       "cor": "branco",
+       "tam": 116
+      }
+     ],
+     "em": "Depois"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E a lagosta nem ficou sabendo que era famosa. E você: ela anda, ou nada?",
+   "tom": [
+    "ironico",
+    "animado"
+   ],
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "recife",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "lagosta",
+       "x": 0,
+       "y": 0.15,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EU, HEIN?",
+       "em": "sabendo",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "lagosta",
+       "x": 0.45,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.75,
+       "pula": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "você"
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
