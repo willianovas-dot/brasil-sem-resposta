@@ -1,0 +1,1094 @@
+{
+ "titulo": "Chico Rei",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1904": "mil novecentos e quatro"
+ },
+ "falas": [
+  {
+   "texto": "Um rei africano comprou uma mina de ouro! É o que conta a lenda de Chico Rei.",
+   "tom": [
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_mina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true,
+      "treme": 0.3
+     },
+     "gente": [
+      {
+       "quem": "c_chico_rei",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "orgulhoso",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.5,
+         "jeito": "pula",
+         "y": 0.0
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_pepita",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "com": "c_chico_rei",
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O REI DA MINA",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "c_efigenia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_chico_rei",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHICO REI",
+       "em": "Chico",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "em": "É"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Contam que ele governava um povo no Congo. Foi capturado com a família, e trazido à força para o Brasil.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_congo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "c_chico_rei",
+       "x": -0.36,
+       "z": 0,
+       "faz": "fala",
+       "cara": "orgulhoso",
+       "vira": 0.2
+      },
+      {
+       "quem": "c_rainha",
+       "x": 0.4,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz",
+       "vira": -0.2
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO CONGO",
+       "em": "Congo",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 7.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_caravela",
+       "x": 0,
+       "y": 0,
+       "z": -2.5,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "em": "capturado"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f02"
+  },
+  {
+   "texto": "Numa das versões, ele perdeu a mulher e quase todos os filhos. Só um chegou com ele.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_chico",
+       "x": 0,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_chico",
+       "x": -0.3,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0.3
+      },
+      {
+       "quem": "c_chico_filho",
+       "x": 0.35,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PAI E FILHO",
+       "em": 0.2,
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "Só"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f03"
+  },
+  {
+   "texto": "Em Vila Rica, hoje Ouro Preto, ele foi obrigado a trabalhar nas minas. No batismo, virou Francisco. Chico.",
+   "tom": [
+    "serio",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_chico",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VILA RICA",
+       "em": "Vila",
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "c_mina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_chico",
+       "x": 0,
+       "z": 0,
+       "faz": "cava",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "obrigado",
+     "sons": [
+      {
+       "em": "minas",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "capela_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_chico",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FRANCISCO",
+       "em": "Francisco",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "No"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f04"
+  },
+  {
+   "texto": "Dizem que ele escondia ouro em pó nos cabelos. Aos poucos, juntou o preço da liberdade.",
+   "tom": [
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_mina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 3.0,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "c_chico",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_ouropo",
+       "x": 0,
+       "y": 0.85,
+       "z": -0.4,
+       "com": "c_chico"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OURO NO CABELO",
+       "em": "cabelos",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "ouro",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "c_casa_taipa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_alforria",
+       "x": 0,
+       "y": 0.25,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIVRE",
+       "em": "liberdade",
+       "cor": "verde",
+       "tam": 130
+      }
+     ],
+     "em": "Aos"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f05"
+  },
+  {
+   "texto": "Primeiro, a do filho. Depois, a dele. Até que comprou a própria mina: a Encardideira.",
+   "tom": [
+    "animado",
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_chico",
+       "x": -0.33,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "c_chico_filho",
+       "x": 0.36,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa",
+       "vira": -0.2
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "c_mina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_chico",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AGORA É DELE!",
+       "em": "mina",
+       "cor": "amarelo",
+       "tam": 98
+      }
+     ],
+     "em": "Até",
+     "sons": [
+      {
+       "em": "mina",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Com o ouro, ele teria libertado outras pessoas. E, juntas, elas ergueram a igreja de Santa Efigênia.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "c_irmao",
+       "x": -0.6,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "c_chico_rei",
+       "x": 0,
+       "z": -0.2,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "c_irmandade",
+       "x": 0.6,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIVRES!",
+       "em": "libertado",
+       "cor": "verde",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "c_efigenia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.9,
+       0
+      ],
+      "dist": 6.2,
+      "livre": true,
+      "sobe": 0.5
+     },
+     "gente": [
+      {
+       "quem": "c_irmandade",
+       "x": -0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.5
+      },
+      {
+       "quem": "c_irmao",
+       "x": 0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        0,
+        2.6,
+        -3
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SANTA EFIGÊNIA",
+       "em": "Santa",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "juntas"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "É uma história enorme. Só que nenhum documento da época confirma.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "arqueologa",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ O PAPEL?",
+       "em": "documento",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "Só",
+     "sons": [
+      {
+       "em": "confirma",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f08"
+  },
+  {
+   "texto": "Os historiadores só acharam a lenda num livro de 1904. E escondida, numa nota de rodapé!",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "cientista",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1904",
+       "em": "1904",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_rodape",
+       "x": 0,
+       "y": 0.05,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LETRA MIÚDA",
+       "em": "rodapé",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "nota",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Então é tudo mentira? Calma. Muita gente escravizada comprou mesmo a própria liberdade.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CALMA!",
+       "de": "narrador",
+       "em": "Calma"
+      }
+     ]
+    },
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_irmandade",
+       "x": -0.3,
+       "z": 0,
+       "faz": "segura",
+       "cara": "orgulhoso",
+       "vira": 0.2
+      },
+      {
+       "quem": "c_irmao",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.2
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_alforria",
+       "x": 0,
+       "y": -0.35,
+       "z": 0.05,
+       "com": "c_irmandade",
+       "esc": 0.45
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ISSO É REAL",
+       "em": "mesmo",
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "em": "Muita"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Para uma historiadora, Chico Rei junta muitas vidas reais numa só.",
+   "tom": "serio",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "folclorista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "c_efigenia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "c_ajudante",
+       "x": -0.62,
+       "z": -0.4,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "c_mae_isabel",
+       "x": 0.62,
+       "z": -0.4,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "c_chico",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MUITAS VIDAS",
+       "em": "vidas",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "junta"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Hoje, uma antiga mina de Ouro Preto leva o nome dele, e recebe visitantes.",
+   "tom": "normal",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_mina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fotografa",
+       "cara": "feliz",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "placa_madeira",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.2,
+       "texto": "CHICO REI",
+       "w": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DÁ PARA VISITAR",
+       "em": "visitantes",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "O rei, ninguém provou. A luta, ninguém apaga. Você já conhecia Chico Rei?",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal"
+   ],
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "c_efigenia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_chico_rei",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "Você"
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
