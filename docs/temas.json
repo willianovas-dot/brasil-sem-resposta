@@ -401,5 +401,11 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "cobra-que-fumou"
+ },
+ {
+  "nome": "Corpo-seco",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "corpo-seco"
  }
 ]
