@@ -1,0 +1,994 @@
+{
+ "titulo": "Pedra da Gávea",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1839": "mil oitocentos e trinta e nove",
+  "2000": "dois mil",
+  "Badezir": "Badezír"
+ },
+ "falas": [
+  {
+   "texto": "Tem um gigante de pedra encarando o Rio! Testa, olhos, nariz, e cara de poucos amigos.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 6.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "trilheiro",
+       "x": -0.75,
+       "z": 0.6,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 0.55
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEM UM ROSTO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       4.0,
+       0
+      ],
+      "dist": 9.5,
+      "zoom": 0.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [],
+     "em": "Testa"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "É a Pedra da Gávea. Mais de oitocentos e quarenta metros de altura, colada no mar.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "topo_pedra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "trilheiro",
+       "x": -0.45,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "moca2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        1.6,
+        0.9,
+        -0.6
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEDRA DA GÁVEA",
+       "em": "Gávea",
+       "cor": "amarelo",
+       "tam": 88
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "840 METROS",
+       "em": "oitocentos",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "E, do outro lado da pedra, aparecem uns riscos enormes. Parecem letras.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "topo_pedra",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "trilheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "riscos",
+       "x": 0,
+       "y": 0.45,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÃO LETRAS?",
+       "em": "letras",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "uns",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "musica": "suspense",
+   "id": "f03"
+  },
+  {
+   "texto": "Em 1839, um grupo de estudiosos foi olhar. E voltou com a resposta: ou é escrita antiga, ou não é nada.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "visconde",
+       "x": -0.45,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      },
+      {
+       "quem": "visitante",
+       "x": 0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1839",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "visconde",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PODE SER...|OU NÃO!",
+       "de": "visconde",
+       "em": "ou"
+      }
+     ],
+     "em": "ou",
+     "sons": [
+      {
+       "em": "nada",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Uns noventa anos depois, um pesquisador garantiu que leu tudo. Era o recado de um príncipe da Fenícia, chamado Badezir.",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "ourives",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CONSEGUI LER!",
+       "de": "ourives",
+       "em": "leu"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "fenicio",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BADEZIR",
+       "em": "príncipe",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "Era",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Os fenícios eram navegadores, de quase três mil anos atrás. Então o homem cruzou o oceano, só para riscar uma pedra no Rio?",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "navio_antigo",
+       "x": -0.4,
+       "y": 0.05,
+       "z": 0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.35
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OS FENÍCIOS",
+       "em": "fenícios",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "fenicio",
+       "x": -0.45,
+       "z": 0,
+       "faz": "martela",
+       "cara": "maroto",
+       "vira": 0.8
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "riscos",
+       "x": 0.75,
+       "y": 0.55,
+       "z": -0.1,
+       "esc": 0.62
+      },
+      {
+       "tipo": "martelo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "fenicio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BADEZIR|ESTEVE AQUI",
+       "de": "fenicio",
+       "em": 0.2
+      }
+     ],
+     "em": "riscar",
+     "sons": [
+      {
+       "em": "riscar",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f06"
+  },
+  {
+   "texto": "Pronto. A pedra virou túmulo de rei. Com túnel secreto e tudo.",
+   "tom": [
+    "animado",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "toca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "trilheiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TÚNEL SECRETO?",
+       "em": "túnel",
+       "cor": "vermelho",
+       "tam": 90
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f07"
+  },
+  {
+   "texto": "Só que, no ano 2000, geólogos foram conferir. Túnel? Nenhum. Túmulo? Nenhum.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "geologa",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "geologa",
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANO 2000",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "geologa",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TÚNEL: ZERO",
+       "em": "Nenhum",
+       "cor": "vermelho",
+       "tam": 92
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "TÚMULO: ZERO",
+       "em": "Túmulo",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "Túnel",
+     "sons": [
+      {
+       "em": "Nenhum",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "E as letras? São marcas de desgaste. A água da chuva comeu as partes mais moles da rocha, durante milhares de anos.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "riscos",
+       "x": 0,
+       "y": 0.45,
+       "z": 0
+      },
+      {
+       "tipo": "gota",
+       "x": 0,
+       "y": 1.35,
+       "z": 0.3,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FOI A CHUVA!",
+       "em": "desgaste",
+       "cor": "azul",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "chuva",
+       "som": "chuva"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "ceu_chuva",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "geologa",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EROSÃO",
+       "em": "rocha",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "durante"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "O rosto é a mesma coisa. Em cima, granito. Embaixo, outra rocha. Cada uma se gasta de um jeito.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       4.1,
+       0
+      ],
+      "dist": 10,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EM CIMA: GRANITO",
+       "em": "granito",
+       "cor": "branco",
+       "tam": 80
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "EMBAIXO: OUTRA",
+       "em": "outra",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "geologa",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        1.2,
+        2.6,
+        -0.6
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GASTA DIFERENTE",
+       "em": "gasta",
+       "cor": "verde",
+       "tam": 84
+      }
+     ],
+     "em": "Cada"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "O resto é culpa do cérebro, que enxerga cara em tudo. Até na tomada da sala.",
+   "tom": [
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É O CÉREBRO",
+       "em": "cérebro",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "tomada",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SOCORRO!",
+       "em": "tomada",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "Até",
+     "sons": [
+      {
+       "em": "tomada",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f11"
+  },
+  {
+   "texto": "Ou seja: ninguém esculpiu o gigante. Quem fez a obra foi o tempo. E de graça.",
+   "tom": [
+    "serio",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       3.4,
+       0
+      ],
+      "dist": 11.5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "topo_pedra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "trilheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AUTOR: O TEMPO",
+       "em": "tempo",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "em": "Quem"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E você: quando olha para ela, vê um rosto, ou só vê pedra?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "gavea",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.6,
+        2.4,
+        -0.6
+       ]
+      },
+      {
+       "quem": "moca2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
