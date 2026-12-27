@@ -272,5 +272,12 @@
   "falta": [],
   "titulo": "Cacareco: a rinoceronte que ganhou a eleição #shorts",
   "tipo": "curto"
+ },
+ "operacao-prato-longo": {
+  "nota": 100,
+  "chave": "operação prato",
+  "falta": [],
+  "titulo": "Operação Prato: a FAB caçou luzes e mandou parar tudo",
+  "tipo": "longo"
  }
 }
