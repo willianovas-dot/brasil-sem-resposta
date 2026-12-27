@@ -1,0 +1,1086 @@
+{
+ "titulo": "Zumbi dos Palmares",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1678": "mil seiscentos e setenta e oito",
+  "1694": "mil seiscentos e noventa e quatro",
+  "20": "vinte"
+ },
+ "falas": [
+  {
+   "texto": "Ninguém sabe como era o rosto de Zumbi! Os retratos dele foram imaginados, muito tempo depois.",
+   "tom": [
+    "surpresa",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_palmares_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_zumbi",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 3.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "z": -0.6
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM ROSTO",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_museu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "a_curadora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_moldura_vazia",
+       "x": 0.4,
+       "y": 0.35,
+       "z": -0.1,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "IMAGINADO",
+       "em": "imaginados",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Os"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f01"
+  },
+  {
+   "texto": "Mas o que ele liderou foi real. No século dezessete, quem escapava da escravidão subia a serra. Lá em cima nasceu Palmares.",
+   "tom": [
+    "serio",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_palmares_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_zumbi",
+       "x": 0,
+       "z": 0.3,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 3.0
+      },
+      {
+       "quem": "b_palm3",
+       "x": -0.72,
+       "z": -0.5,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_palm4",
+       "x": 0.72,
+       "z": -0.5,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O LÍDER",
+       "em": "liderou",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "b_brejo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_palm1",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": -0.1
+        }
+       ]
+      },
+      {
+       "quem": "b_palm2",
+       "x": 0.3,
+       "z": -0.3,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": 0.55
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RUMO À SERRA",
+       "em": "serra",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "escapava",
+     "sons": [
+      {
+       "em": "escapava",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_palmares",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "b_palm3",
+       "x": -0.55,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "b_palm4",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PALMARES",
+       "em": "Palmares",
+       "cor": "amarelo",
+       "tam": 124
+      }
+     ],
+     "em": "cima"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Não era uma aldeia só. Eram vários povoados, chamados mocambos, entre Alagoas e Pernambuco. Resistiram por quase cem anos.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_palmares",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_palm1",
+       "x": -0.6,
+       "z": 0,
+       "faz": "cava",
+       "cara": "feliz",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_roca",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OS MOCAMBOS",
+       "em": "mocambos",
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_palmares_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "b_palm4",
+       "x": -0.65,
+       "z": 0,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "b_palm3",
+       "x": 0,
+       "z": -0.25,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "b_palm2",
+       "x": 0.65,
+       "z": 0,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUASE 100 ANOS",
+       "em": "quase",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "resistiram"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Em 1678, veio um acordo com o governo. Quem nasceu em Palmares seria livre. Quem tinha fugido seria devolvido.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_governador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_tratado",
+       "x": 0.4,
+       "y": 0.4,
+       "z": 0.1,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1678",
+       "em": "1678",
+       "cor": "branco",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "lugar": "b_palmares",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_palm4",
+       "x": -0.42,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal"
+      },
+      {
+       "quem": "b_palm3",
+       "x": 0.42,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIVRES",
+       "em": "livre",
+       "cor": "verde",
+       "tam": 120
+      }
+     ],
+     "em": "nasceu"
+    },
+    {
+     "lugar": "b_palmares_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_palm2",
+       "x": -0.42,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      },
+      {
+       "quem": "b_palm1",
+       "x": 0.42,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E OS OUTROS?",
+       "em": "devolvido",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "fugido"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "O líder da época, Ganga Zumba, aceitou. Zumbi, não. E passou a comandar a resistência.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_palmares",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_ganga",
+       "x": -0.3,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_tratado",
+       "x": 0.5,
+       "y": 0.35,
+       "z": -0.2,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GANGA ZUMBA",
+       "em": "Ganga",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_palmares_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_zumbi",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "serio",
+       "vira": 3.0
+      },
+      {
+       "quem": "b_palm1",
+       "x": -0.62,
+       "z": -1.2,
+       "faz": "ergue",
+       "cara": "bravo"
+      },
+      {
+       "quem": "b_palm4",
+       "x": 0.62,
+       "z": -1.2,
+       "faz": "ergue",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ZUMBI DISSE NÃO",
+       "em": "não",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "Zumbi",
+     "sons": [
+      {
+       "em": "não",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Em 1694, tropas destruíram o povoado da Serra da Barriga. No ano seguinte, em 20 de novembro, Zumbi foi morto.",
+   "tom": "serio",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "b_palmares_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_nevoa",
+       "x": 0,
+       "y": 0,
+       "z": -2.0,
+       "cor": "#8a7a80"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1694",
+       "em": "1694",
+       "cor": "branco",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "lugar": "b_palmares_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_novembro",
+       "x": 0,
+       "y": 0.35,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1695",
+       "em": "seguinte",
+       "cor": "branco",
+       "tam": 130
+      }
+     ],
+     "em": "seguinte"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f06"
+  },
+  {
+   "texto": "E aqui começam as dúvidas. Dizem que um padre criou o menino e ensinou latim. Mas as cartas que contam isso, outros pesquisadores nunca viram.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "capela_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_jesuita",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LATIM?",
+       "em": "latim",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_arquivista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cartas_velhas",
+       "x": 0.42,
+       "y": 0.45,
+       "z": 0.1,
+       "esc": 0.85,
+       "selo": "CADÊ?"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM PROVA",
+       "em": "cartas",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "Mas"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Nem o nome é certeza. Zumbi pode ter sido um título.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "arqueologa",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOME OU TÍTULO?",
+       "em": "título",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Por que falta tanta coisa? Quase tudo foi escrito por quem atacava Palmares. De quem vivia lá, não se conhece um relato.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_governador",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ UM LADO",
+       "em": "tudo",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ]
+    },
+    {
+     "lugar": "b_palmares_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_palm2",
+       "x": -0.42,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_palm3",
+       "x": 0.42,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_moldura_vazia",
+       "x": 0,
+       "y": 0.5,
+       "z": -1.0,
+       "nada": 1,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E ESTE LADO?",
+       "em": "vivia",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "vivia"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Nos anos setenta, o movimento negro escolheu o 20 de novembro. Hoje é feriado: Dia da Consciência Negra.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "moca2",
+       "x": -0.6,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "jogador",
+       "x": 0,
+       "z": -0.3,
+       "faz": "ergue",
+       "cara": "orgulhoso",
+       "fase": 1
+      },
+      {
+       "quem": "moradora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "orgulhoso",
+       "fase": 2
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANOS 70",
+       "em": "setenta",
+       "cor": "branco",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "professora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.4,
+        1.2,
+        0.1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_novembro",
+       "x": 0.42,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FERIADO NACIONAL",
+       "em": "feriado",
+       "cor": "verde",
+       "tam": 84
+      }
+     ],
+     "em": "Hoje"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "O rosto se perdeu. A luta por liberdade, não.",
+   "tom": [
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_palmares_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_zumbi",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 3.0
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A LUTA FICOU",
+       "em": "luta",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Na sua escola, o que te contaram sobre Zumbi?",
+   "tom": "normal",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_palmares",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
