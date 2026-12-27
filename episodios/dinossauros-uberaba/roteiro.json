@@ -1,0 +1,1129 @@
+{
+ "titulo": "Dinossauros de Uberaba",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1945": "mil novecentos e quarenta e cinco",
+  "1974": "mil novecentos e setenta e quatro",
+  "2004": "dois mil e quatro",
+  "Llewellyn": "Luélin",
+  "Price": "Práice",
+  "Uberabatitan": "Uberaba titã"
+ },
+ "falas": [
+  {
+   "texto": "Foram abrir uma ferrovia, e acharam um dinossauro! Foi em Uberaba, Minas Gerais.",
+   "tom": [
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_corte_trem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "c_ferroviario",
+       "x": -0.5,
+       "z": 0,
+       "faz": "b_cava",
+       "cara": "assustado",
+       "muda": [
+        {
+         "em": "acharam",
+         "faz": "desespero",
+         "cara": "grito"
+        }
+       ]
+      },
+      {
+       "quem": "c_ferroviario2",
+       "x": 0.55,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1.0
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_ossao",
+       "x": 0,
+       "y": 0.05,
+       "z": 0.35,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DINOSSAURO?!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "fazenda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UBERABA, MG",
+       "em": "Uberaba",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Uberaba"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Em 1945, operários abriam o caminho do trem. E a pá bateu em osso, com milhões de anos.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_corte_trem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "c_ferroviario",
+       "x": -0.45,
+       "z": 0,
+       "faz": "b_cava",
+       "cara": "normal"
+      },
+      {
+       "quem": "c_ferroviario2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1945",
+       "em": "1945",
+       "cor": "amarelo",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "lugar": "c_corte_trem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_ossao",
+       "x": 0,
+       "y": 0.1,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TOC!",
+       "em": "osso",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "em": "pá",
+     "sons": [
+      {
+       "em": "bateu",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f02"
+  },
+  {
+   "texto": "No meio, tinha uma bola de pedra. Uma reportagem conta que os operários jogaram bocha com ela!",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_corte_trem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.55,
+       0
+      ],
+      "dist": 2.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_ovo_dino",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 1.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE BOLA É ESSA?",
+       "em": "bola",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "c_corte_trem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "c_ferroviario",
+       "x": -0.6,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "c_ferroviario2",
+       "x": 0.6,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_bochas",
+       "x": 0.15,
+       "y": 0,
+       "z": 0.35,
+       "esc": 0.8
+      },
+      {
+       "tipo": "c_ovo_dino",
+       "x": -0.5,
+       "y": 0,
+       "z": 0.6,
+       "esc": 1.0,
+       "rola": 6,
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BOCHA!",
+       "em": "bocha",
+       "cor": "amarelo",
+       "tam": 124
+      }
+     ],
+     "em": "reportagem",
+     "sons": [
+      {
+       "em": "bocha",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f03"
+  },
+  {
+   "texto": "Só que aquela bola era um ovo. De dinossauro. O primeiro achado na América do Sul!",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_ovo_dino",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 2.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ERA UM OVO",
+       "em": "ovo",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": "ovo",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "c_corte_trem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_ferroviario2",
+       "x": -0.42,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "c_ferroviario",
+       "x": 0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OPA...",
+       "de": "c_ferroviario",
+       "em": 0.3
+      }
+     ],
+     "em": "primeiro"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Quem estudou o achado foi Llewellyn Price, um gaúcho caçador de fósseis. Ele escavou por ali até 1974. Quase trinta anos!",
+   "tom": [
+    "animado",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "c_price",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_ovo_dino",
+       "x": 0,
+       "y": -0.1,
+       "z": 0.08,
+       "com": "c_price",
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LLEWELLYN PRICE",
+       "em": "Price",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "c_corte_trem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_price",
+       "x": -0.4,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "feliz",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_ossao",
+       "x": 0.4,
+       "y": 0.05,
+       "z": 0.2,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "30 ANOS CAVANDO",
+       "em": "trinta",
+       "cor": "branco",
+       "tam": 86
+      }
+     ],
+     "em": "escavou"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "O lugar preferido dele era o povoado de Peirópolis. Lá, a velha estação de trem ganhou moradores novos.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "c_price",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.7,
+        1.5,
+        0.4
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEIRÓPOLIS",
+       "em": "Peirópolis",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "c_estacao_dino",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 7,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_titanzao",
+       "x": -0.2,
+       "y": 0,
+       "z": -0.6,
+       "esc": 0.95
+      }
+     ],
+     "textos": [],
+     "em": "velha",
+     "sons": [
+      {
+       "em": "moradores",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Os dinossauros! Ela virou museu nos anos noventa. É o único trem que chegou com setenta milhões de anos de atraso.",
+   "tom": [
+    "animado",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_estacao_dino",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "c_guia",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.4,
+        2.0,
+        -1
+       ]
+      },
+      {
+       "quem": "aluno",
+       "x": 0.45,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MUSEU!",
+       "em": "museu",
+       "cor": "verde",
+       "tam": 124
+      }
+     ]
+    },
+    {
+     "lugar": "c_estacao_dino",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ATRASADO",
+       "em": "atraso",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "único",
+     "sons": [
+      {
+       "em": "atraso",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Em 2004, foram duplicar uma estrada ali perto. Apareceu o maior dinossauro já achado no Brasil.",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rodovia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_engenheira",
+       "x": -0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.5,
+        0.5,
+        0.5
+       ]
+      },
+      {
+       "quem": "pedreiro",
+       "x": 0.45,
+       "z": 0,
+       "faz": "b_cava",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2004",
+       "em": "2004",
+       "cor": "amarelo",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "lugar": "c_rodovia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_engenheira",
+       "x": -0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito"
+      },
+      {
+       "quem": "pedreiro",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_ossao",
+       "x": 0,
+       "y": 0.05,
+       "z": 0.45,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE NOVO?!",
+       "em": "maior",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "Apareceu",
+     "sons": [
+      {
+       "em": "Apareceu",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "É o Uberabatitan. Tinha vinte e seis metros, mais que dois ônibus em fila. E só comia planta!",
+   "tom": [
+    "animado",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_cretaceo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 6.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_titanzao",
+       "x": -0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 0.92
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UBERABATITAN",
+       "em": 0.2,
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_titanzao",
+       "x": -0.1,
+       "y": 0.92,
+       "z": 0,
+       "esc": 0.46,
+       "folha": 1
+      },
+      {
+       "tipo": "c_onibus_fila",
+       "x": 0.08,
+       "y": 0.45,
+       "z": 0.3,
+       "esc": 0.72
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "26 METROS",
+       "em": "seis",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "em": "vinte",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "c_cretaceo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 3.6,
+      "livre": true,
+      "giro": 0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_titanzao",
+       "x": -1.0,
+       "y": 0,
+       "z": 0,
+       "folha": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NHAC!",
+       "em": "planta",
+       "cor": "verde",
+       "tam": 120
+      }
+     ],
+     "em": "só",
+     "sons": [
+      {
+       "em": "planta",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Em Uberaba, também saiu da pedra um ninho com dez ovos. Os cientistas acham que as mães voltavam sempre ao mesmo lugar.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_cretaceo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.65,
+       0
+      ],
+      "dist": 3.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_ninho",
+       "x": 0,
+       "y": 0.05,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "10 OVOS",
+       "em": "dez",
+       "cor": "amarelo",
+       "tam": 124
+      }
+     ]
+    },
+    {
+     "lugar": "c_cretaceo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_titanzao",
+       "x": -0.42,
+       "y": 0,
+       "z": -0.4,
+       "esc": 0.88,
+       "cor": "#c98f7a",
+       "barriga": "#ecc8b0"
+      },
+      {
+       "tipo": "c_ninho",
+       "x": 0.45,
+       "y": 0.02,
+       "z": 0.7,
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MATERNIDADE",
+       "em": "voltavam",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "cientistas"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Hoje, turistas do Brasil inteiro vão a Peirópolis. E ninguém chuta pedra sem olhar duas vezes.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_estacao_dino",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fotografa",
+       "cara": "feliz"
+      },
+      {
+       "quem": "moca3",
+       "x": 0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.35,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "confuso",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_ovo_dino",
+       "x": 0.4,
+       "y": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É OVO?",
+       "em": "olhar",
+       "cor": "amarelo",
+       "tam": 124
+      }
+     ],
+     "em": "ninguém"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E você, já achou alguma coisa estranha no chão?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "c_corte_trem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": 0.2
+      },
+      {
+       "quem": "c_price",
+       "x": 0.42,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_ovo_dino",
+       "x": 0,
+       "y": -0.1,
+       "z": 0.08,
+       "com": "c_price",
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
