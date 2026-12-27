@@ -9,9 +9,11 @@ from radar import baixa
 
 SP, ARQ = ZoneInfo("America/Sao_Paulo"), Path(os.environ.get("DADOS", "docs")) / "alta.json"
 HT = "{https://trends.google.com/trending/rss}"
-NICHO = 'mistério|ovni|"lenda urbana"|"caso real"|"história do brasil"|folclore'
+NICHO = 'mistério|ovni|extraterrestre|"lenda urbana"|"caso real"|"história do brasil"|folclore'
 norma = lambda s: re.sub(r"[^a-z0-9 ]", " ", "".join(c for c in unicodedata.normalize("NFD", s.lower()) if not unicodedata.combining(c)))
-SINAIS = "misterio misterios ovni ovnis ufo alien et lenda lendas folclore assombrado assombrada fantasma desaparecido desaparecida desaparecimento sumiu tesouro naufragio arqueologia arqueologos fossil dinossauro eclipse meteoro meteorito cometa ilha caverna piramide mumia vulcao terremoto roubo assalto sequestro historia historico centenario aniversario museu amazonia pantanal".split()
+SINAIS = "misterio misterios misterioso misteriosa ovni ovnis ufo alienigena alienigenas extraterrestre extraterrestres lenda lendas folclore assombrado assombrada fantasma fantasmas sobrenatural desaparecido desaparecida desaparecimento sumiu tesouro naufragio arqueologia arqueologo arqueologos fossil dinossauro eclipse meteoro meteorito cometa caverna piramide mumia segredo segredos inexplicavel lobisomem chupacabra saci curupira".split()
+FORA = "presidente governo ministro ministra deputado senador eleicao eleicoes partido guerra trump lula bolsonaro stf congresso prefeito governador".split()  # política atual não entra no canal
+JOGO = re.compile(r"\b(x|vs|nba|nfl|futebol|placar|escalacao)\b")
 
 
 def buscas(x):  # "2000+" vira 2000, "20 mil+" vira 20000
@@ -30,8 +32,11 @@ def trends(antes, agora, banco):
         noticia = (n.findtext(HT + "news_item_title") or "").strip() if n is not None else ""
         link = (n.findtext(HT + "news_item_url") or "").strip() if n is not None else ""
         tudo = f" {norma(nome + ' ' + noticia)} "
-        tema = next((b["nome"] for b in banco if f" {norma(b['busca'])} " in tudo), None)
-        sinal = next((s for s in SINAIS if f" {s} " in tudo), None)
+        pol = any(f" {w} " in tudo for w in FORA)
+        if JOGO.search(tudo) and "gta" not in tudo:  # placar de esporte não vira história
+            continue
+        tema = None if pol else next((b["nome"] for b in banco if f" {norma(b['busca'])} " in tudo), None)
+        sinal = None if pol else next((s for s in SINAIS if f" {s} " in tudo), None)
         saida.append({"nome": nome, "buscas": buscas(i.findtext(HT + "approx_traffic")), "noticia": noticia[:160], "link": link if link.startswith("https://") else "", "desde": desde.get(nome, agora), "combina": 2 if tema else 1 if sinal else 0} | ({"tema": tema} if tema else {}))
     return sorted(saida, key=lambda x: (-x["combina"], -x["buscas"]))[:20]
 
@@ -43,11 +48,13 @@ def nicho():
     cred = Credentials.from_authorized_user_info(json.loads(os.environ["YT_TOKEN"]))
     cred.refresh(Request())
     yt, agora = build("youtube", "v3", credentials=cred, cache_discovery=False), datetime.now(ZoneInfo("UTC"))
-    r = yt.search().list(part="id", type="video", order="viewCount", regionCode="BR", relevanceLanguage="pt", q=NICHO, maxResults=30, publishedAfter=f"{agora - timedelta(days=3):%Y-%m-%dT%H:%M:%SZ}").execute()
+    r = yt.search().list(part="id", type="video", order="viewCount", regionCode="BR", relevanceLanguage="pt", q=NICHO, maxResults=50, publishedAfter=f"{agora - timedelta(days=3):%Y-%m-%dT%H:%M:%SZ}").execute()
     ids = [i["id"]["videoId"] for i in r["items"]]
     saida = []
     for v in yt.videos().list(part="snippet,statistics", id=",".join(ids)).execute()["items"] if ids else []:
         s = v["snippet"]
+        if not set(norma(s["title"] + " " + " ".join(s.get("tags", [])[:12])).split()) & set(SINAIS):
+            continue
         if not (s.get("defaultAudioLanguage") or s.get("defaultLanguage") or "pt").startswith("pt"):
             continue
         horas = max(1, (agora - datetime.fromisoformat(s["publishedAt"].replace("Z", "+00:00"))).total_seconds() / 3600)
@@ -61,13 +68,13 @@ if __name__ == "__main__":
     agora = datetime.now(SP).isoformat(timespec="minutes")
     d = velho | {"quando": agora}
     t = trends(velho.get("alta", []), agora, json.loads(Path("estudio/banco-de-temas.json").read_text(encoding="utf-8")))
-    if t:
+    if t is not None:
         d["alta"] = t
-    elif t is None:
+    else:
         d["quando"] = velho.get("quando", agora)
-    if not velho.get("nicho_quando") or datetime.fromisoformat(agora) - datetime.fromisoformat(velho["nicho_quando"]) >= timedelta(hours=6):
+    if not velho.get("nicho_quando") or datetime.fromisoformat(agora) - datetime.fromisoformat(velho["nicho_quando"]) >= timedelta(hours=6) or not velho.get("nicho") or velho.get("v") != 2:
         try:
-            d |= {"nicho": nicho(), "nicho_quando": agora}
+            d |= {"nicho": nicho(), "nicho_quando": agora, "v": 2}
         except Exception as e:
             print("nicho:", type(e).__name__, str(e)[:200])
     ARQ.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
