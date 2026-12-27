@@ -3,9 +3,7 @@
  "estilo": 2,
  "voz": "faber",
  "velocidade": 1.0,
- "pronuncia": {
-  "boto-cor-de-rosa": "boto, cor de rosa"
- },
+ "pronuncia": {},
  "falas": [
   {
    "texto": "O galã da festa era um golfinho! Pelo menos, é o que se conta na beira do rio.",
@@ -102,7 +100,7 @@
    "id": "f01"
   },
   {
-   "texto": "Essa é a lenda do boto-cor-de-rosa, uma das mais famosas da Amazônia.",
+   "texto": "Essa é a lenda do boto, uma das mais famosas da Amazônia.",
    "tom": "animado",
    "pausa": 0.32,
    "planos": [
