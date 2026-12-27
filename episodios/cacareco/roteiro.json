@@ -1,0 +1,1126 @@
+{
+ "titulo": "Cacareco",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1958": "mil novecentos e cinquenta e oito",
+  "1959": "mil novecentos e cinquenta e nove",
+  "450": "quatrocentos e cinquenta",
+  "York": "Iórque"
+ },
+ "falas": [
+  {
+   "texto": "Uma rinoceronte ganhou a eleição em São Paulo! E não foi por pouco. Foram uns cem mil votos.",
+   "tom": [
+    "surpresa",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "povo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "eleitora",
+       "x": -0.62,
+       "z": -0.5,
+       "faz": "comemora",
+       "cara": "festa",
+       "fora": true
+      },
+      {
+       "quem": "torcedor",
+       "x": 0.62,
+       "z": -0.5,
+       "faz": "comemora",
+       "cara": "festa",
+       "fora": true,
+       "fase": 1
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "rinoceronte",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "esc": 0.9,
+       "faixa": "VOTE!"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RINOCERONTE",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 100
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "ELEITA!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "urna",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "100 MIL VOTOS",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Foram",
+     "sons": [
+      {
+       "em": "cem",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "O nome dela era Cacareco. Nasceu no zoológico do Rio, filha da Terezinha com o Britador.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "zoologico",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "rinoceronte",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "flor": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CACARECO",
+       "em": "Cacareco",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "zoologico",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "rinoceronte",
+       "x": 0.1,
+       "y": 0,
+       "z": -0.6,
+       "esc": 1.05,
+       "flor": 1,
+       "id": "mae"
+      },
+      {
+       "tipo": "rinoceronte",
+       "x": -0.15,
+       "y": 0,
+       "z": 0.95,
+       "esc": 0.5,
+       "id": "filha"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FAMÍLIA",
+       "em": "filha",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "filha",
+     "sons": [
+      {
+       "em": "Britador",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Em 1958, foi emprestada para a inauguração do zoológico de São Paulo. E virou a estrela do lugar.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "caminhao_rino",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1958",
+       "em": "1958",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "zoologico",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "chefe",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "moca1",
+       "x": 0.42,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INAUGUROU!",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "inauguração"
+    },
+    {
+     "lugar": "zoologico",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "aluno",
+       "x": -0.7,
+       "z": 0.6,
+       "faz": "bate_palma",
+       "cara": "festa"
+      },
+      {
+       "quem": "aluna",
+       "x": -0.3,
+       "z": 0.7,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "rinoceronte",
+       "x": 0.35,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A ESTRELA!",
+       "em": "estrela",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "estrela",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Aí veio a eleição para vereador, em 1959. Eram uns 450 candidatos. E muita gente não gostava de nenhum.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.6,
+       "z": 0,
+       "faz": "fala",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "chefe",
+       "x": 0.05,
+       "z": -0.2,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      },
+      {
+       "quem": "empresario",
+       "x": 0.62,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOTE EM MIM!",
+       "em": "candidatos",
+       "cor": "branco",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "eleitora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "bravo"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NENHUM PRESTA!",
+       "de": "eleitora",
+       "em": "nenhum"
+      }
+     ],
+     "em": "muita"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Um jornalista deu a ideia, de brincadeira: votem na Cacareco!",
+   "tom": "animado",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "maroto",
+       "muda": [
+        {
+         "em": "votem",
+         "faz": "aponta_cima",
+         "cara": "festa"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CACARECO!",
+       "de": "jornalista",
+       "em": "votem"
+      }
+     ],
+     "sons": [
+      {
+       "em": "votem",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "E dava para votar nela. Não existia urna eletrônica. A pessoa escrevia o nome no papel.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "mesario",
+       "x": -0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "urna",
+       "x": 0.42,
+       "y": 0.1,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM TELINHA",
+       "em": "eletrônica",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cedula",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO PAPEL!",
+       "em": "papel",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "pessoa",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Quando abriram as urnas: Cacareco. Cacareco. Cacareco de novo.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "mesario",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso",
+       "muda": [
+        {
+         "em": 1.6,
+         "faz": "desespero",
+         "cara": "grito"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DE NOVO?!",
+       "de": "mesario",
+       "em": 1.9
+      }
+     ],
+     "sons": [
+      {
+       "em": "Cacareco",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cedula",
+       "x": -0.25,
+       "y": 0.15,
+       "z": -0.1,
+       "esc": 0.95
+      },
+      {
+       "tipo": "cedula",
+       "x": 0.15,
+       "y": 0.75,
+       "z": 0,
+       "esc": 0.95,
+       "id": "b"
+      },
+      {
+       "tipo": "cedula",
+       "x": -0.1,
+       "y": 1.35,
+       "z": 0.1,
+       "esc": 0.95,
+       "id": "c"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE NOVO!",
+       "em": "novo",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": 2.6,
+     "sons": [
+      {
+       "em": "novo",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Ela teve mais votos que qualquer partido! Sem prometer nada. Aliás, sem falar nada. Vai ver foi por isso.",
+   "tom": [
+    "surpresa",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "zoologico",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "eleitora",
+       "x": -0.72,
+       "z": -0.5,
+       "faz": "comemora",
+       "cara": "festa",
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "rinoceronte",
+       "x": 0.05,
+       "y": 0,
+       "z": 0.1,
+       "faixa": "ELEITA"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1º LUGAR",
+       "em": "mais",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": "partido",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0.85,
+       "z": 0.2,
+       "faz": "entrevista",
+       "cara": "feliz",
+       "vira": -0.9
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "rinoceronte",
+       "x": -0.35,
+       "y": 0,
+       "z": -0.3,
+       "esc": 0.95
+      },
+      {
+       "tipo": "microfone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "jornalista"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "...",
+       "em": 0.2,
+       "cor": "branco",
+       "tam": 130
+      }
+     ],
+     "em": "Aliás",
+     "sons": [
+      {
+       "em": "isso",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f08"
+  },
+  {
+   "texto": "Só que rinoceronte não pode ser vereadora. Os votos foram todos anulados.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "casarao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": -0.0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO PODE!",
+       "em": "pode",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cedula",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.35,
+       "nula": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANULADOS",
+       "em": "anulados",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "votos",
+     "sons": [
+      {
+       "em": "anulados",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "E a campeã nem viu a festa. Dois dias antes da eleição, ela tinha voltado para o Rio.",
+   "tom": [
+    "ironico",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "povo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      },
+      {
+       "quem": "eleitora",
+       "x": 0.42,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CADÊ ELA?",
+       "de": "torcedor",
+       "em": 0.2
+      }
+     ]
+    },
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "caminhao_rino",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "tchau": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TCHAU!",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "em": "Dois",
+     "sons": [
+      {
+       "em": "voltado",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "A história saiu em jornal de Nova York. E inspirou um partido de verdade, no Canadá: o Partido Rinoceronte!",
+   "tom": [
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "jornal",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.25,
+       "texto": "RINO VENCE|NO BRASIL"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOVA YORK",
+       "em": "Nova",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "canadense",
+       "x": -0.62,
+       "z": 0.2,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "rinoceronte",
+       "x": 0.35,
+       "y": 0,
+       "z": -0.5,
+       "esc": 0.8,
+       "faixa": "PARTIDO"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO CANADÁ!",
+       "em": "Canadá",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "inspirou",
+     "sons": [
+      {
+       "em": "Rinoceronte",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Qual bicho você acha que ganharia uma eleição hoje?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "zoologico",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.55,
+       "z": 0.5,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "rinoceronte",
+       "x": 0.3,
+       "y": 0,
+       "z": -0.4,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
