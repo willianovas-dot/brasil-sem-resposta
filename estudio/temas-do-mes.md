@@ -1,5 +1,7 @@
 # 90 Shorts do mês (pedido do William em 26/12/2026)
 
+TODOS FEITOS em 27/12/2026.
+
 Feitos antes: Operação Prato, Loira do Banheiro, Mapinguari, Ilha das Cobras, O padre dos balões, Césio 137, Fordlândia, Noite dos Discos Voadores, Coronel Fawcett.
 
 ## Leva 1
@@ -15,4 +17,4 @@ Feitos antes: Operação Prato, Loira do Banheiro, Mapinguari, Ilha das Cobras, 
 ## Leva 3
 - A: Gripe espanhola no Brasil; Maria Quitéria; A fuga de Anita Garibaldi; Santos Dumont e o relógio; O balão de Bartolomeu de Gusmão; Dom Pedro II e o telefone; O roubo do Masp; Tunguska brasileiro; Cratera de Colônia
 - B: Comadre Fulozinha; Mãe do Ouro; O cachorro do jogo de 1962; Cassinos proibidos em 1946; República de Cunani; Zumbi dos Palmares; Revolta da Chibata; Saci; O dedo quebrado do Cristo Redentor
-- C: Transamazônica; Dinossauros de Uberaba; Tesouro de Ilhabela; O monge do Contestado; Caramuru; Quilombo do Quariterê; A carta de Caminha; O dia em que São Paulo ficou sem luz do sol; O navio fantasma da Ilha do Mel
+- C: Transamazônica; Dinossauros de Uberaba; Tesouro de Ilhabela; O monge do Contestado; Caramuru; Quilombo do Quariterê; A carta de Caminha; O dia em que São Paulo ficou sem luz do sol; Pisadeira

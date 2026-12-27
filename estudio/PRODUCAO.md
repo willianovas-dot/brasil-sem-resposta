@@ -35,3 +35,5 @@ Rosto coberto, gente ou objeto cortado, texto em cima de texto, cena que não co
 - Só envie quando o desenho estiver final: regravar gasta máquina.
 - Fato com uma fonte só: corte, ou ponha na boca de alguém. Não deixe para o relatório.
 - Siglas soam mal na voz: escreva o nome por extenso ou use `pronuncia`.
+- Sons que viram palavrão na voz faber: "cor-de-rosa", "Boston", "Curuçá", "Oswaldo Cruz", "Portinari", "portão". Troque a palavra na fala e deixe o nome escrito na tela.
+- Conflito em `docs/temas.json` ao enviar: `git checkout --ours docs/temas.json` no rebase, depois `python3 estudio/tema.py` de novo.
