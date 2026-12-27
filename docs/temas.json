@@ -365,5 +365,11 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "meneghetti"
+ },
+ {
+  "nome": "Café contrabandeado",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "cafe-contrabandeado"
  }
 ]
