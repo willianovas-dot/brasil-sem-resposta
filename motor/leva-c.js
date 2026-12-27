@@ -454,6 +454,11 @@ Object.assign(LARG2, { c_cartona: .52, c_papagaio: .2, c_papelada: .5 });
 Object.assign(FIG, {
   c_escrivao: { pele: '#eab890', camisa: '#6b4a7a', manga: '#6b4a7a', calca: '#3f3a4e', sapato: '#3a2418', cabelo: '#8b8078', barba: '#8b8078', nariz: 1.35, cinto: '#e4b04a', ex: ['boina', 'b_golao'] },
   c_capitao1500: { pele: '#e3a67c', camisa: '#a8362f', manga: '#a8362f', calca: '#3a2f3a', bota: '#3a2418', cabelo: '#4a2d1c', barba: '#4a2d1c', nariz: 1.25, cinto: '#e4b04a', gordo: 1, ex: ['b_golao'] },
-  c_genro: { pele: '#e3a67c', camisa: '#c9b48a', calca: '#6b5a44', sapato: '#3a2418', cabelo: '#241a17', barba: '#241a17', nariz: 1.2, ex: ['b_remendo'] },
+  c_genro: { pele: '#e3a67c', camisa: '#c9b48a', calca: '#6b5a44', sapato: '#3a2418', cabelo: '#241a17', barba: '#241a17', nariz: 1.2 },
   c_arquivista: { pele: '#f3c9a8', camisa: '#3f5a78', manga: '#3f5a78', calca: '#e9e2cf', sapato: '#17120f', cabelo: '#efeae0', oculos: 1, nariz: 1.4, botoes: 1, ex: ['b_peruca'] },
 });
+Object.assign(lugares, {
+  c_trono: { luz: luz('#d8b98a', '#8a5a4a', '#ffeccc', 1.55, 1.8), monta: c => { parede(c, { chao: '#a87a5a', parede: '#c9a878', friso: '#7a4a34' }); for (const x of [-1.7, 1.7]) c.add(cil(.24, .28, 6, '#efe0c0', x, 3, -1.3, 18), cil(.36, .36, .2, '#d9c49a', x, .1, -1.3, 18)); c.add(cx(1.5, 3.4, .06, '#8a2f3f', 0, 2.3, -1.62), cx(1.6, .1, .08, '#e4b04a', 0, 4.0, -1.6), cx(1.0, 2.1, .16, '#7a4a2a', 0, 1.2, -1.2), cx(.8, 1.7, .06, '#b83a48', 0, 1.25, -1.1), cx(1.1, .14, .7, '#7a4a2a', 0, .6, -.95)); for (const s of [-1, 1]) c.add(malha(bola(.11, 1, 1, 1, 14), '#e4b04a').translateX(.46 * s).translateY(2.32).translateZ(-1.2)); c.add(cx(1.5, .02, 5, '#a83244', 0, .01, 1, { semTraco: true })); } },
+});
+Object.assign(objetos, { c_galho() { const o = g(); o.alto = .8; o.add(canoC([[.5, -.2, -.1], [.3, .55, 0], [-.02, .72, 0], [-.35, .74, .02]], .045, '#8a5f3c', 24)); for (const [x, y] of [[.32, .6], [-.33, .8], [.1, .78]]) o.add(malha(bola(.1, 1.5, .5, .4, 10), '#57b060').translateX(x).translateY(y)); return o; } });
+Object.assign(LARG2, { c_galho: .45 });
