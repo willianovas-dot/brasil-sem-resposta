@@ -1,0 +1,1109 @@
+{
+ "titulo": "Bateau Mouche",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1988": "mil novecentos e oitenta e oito",
+  "31": "trinta e um",
+  "Bateau": "Batô",
+  "Mouche": "Muche"
+ },
+ "falas": [
+  {
+   "texto": "O barco afundou a dez minutos do Ano-Novo. E tinha sido parado pela fiscalização, menos de duas horas antes.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 6.4,
+      "treme": 0.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco_festa",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "cheio": true,
+       "balanco": 0.16
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ÚLTIMO PASSEIO",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARE!",
+       "em": "parado",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f01"
+  },
+  {
+   "texto": "Era 31 de dezembro de 1988, no Rio de Janeiro. O Bateau Mouche levava gente para ver os fogos, em Copacabana.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "convidada",
+       "x": -0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "convidado",
+       "x": 0.5,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "feliz",
+       "fase": 1
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogos",
+       "x": 0,
+       "y": 3.3,
+       "z": -3,
+       "esc": 1.3,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO, 1988",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco_festa",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "cheio": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.2,
+         "jeito": "reto",
+         "x": 0.35
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BATEAU MOUCHE",
+       "em": "Bateau",
+       "cor": "branco",
+       "tam": 90
+      }
+     ],
+     "em": "O"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "A bordo, umas cento e cinquenta pessoas. O número certo, ninguém sabe. Não havia lista de passageiros.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -0.7,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "tia",
+       "x": 0,
+       "z": 0.1,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      },
+      {
+       "quem": "convidada",
+       "x": 0.7,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CERCA DE 150",
+       "em": "cento",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "carta",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM LISTA",
+       "em": "lista",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "Não",
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Ele nasceu menor, em Fortaleza, nos anos setenta. Depois, foi reformado para virar passeio. E ganhou um piso de concreto, lá em cima.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco_festa",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O COMEÇO",
+       "em": "nasceu",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco_festa",
+       "x": 0,
+       "y": 0.1,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A REFORMA",
+       "em": "reformado",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "Depois"
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco_festa",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "balanco": 0.08,
+       "piso": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS PESO",
+       "em": "concreto",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "concreto",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Perto das dez da noite, a Marinha desconfiou do excesso de gente. E mandou o barco voltar para o cais.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GENTE DEMAIS?",
+       "em": "excesso",
+       "cor": "branco",
+       "tam": 90
+      }
+     ]
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco_festa",
+       "x": 0.2,
+       "y": 0.1,
+       "z": 0,
+       "cheio": true,
+       "vira": 3.14,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "x": -0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE VOLTA",
+       "em": "voltar",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Só que, pouco depois, ele foi liberado. Essa parte, até hoje, não foi bem explicada.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco_festa",
+       "x": -0.2,
+       "y": 0.1,
+       "z": 0,
+       "cheio": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "x": 0.35
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIBERADO",
+       "em": "liberado",
+       "cor": "verde",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POR QUÊ?",
+       "em": "explicada",
+       "cor": "branco",
+       "tam": 120
+      }
+     ],
+     "em": "Essa"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f06"
+  },
+  {
+   "texto": "O mar estava agitado. O barco balançava muito. Passageiros contaram que pediram para voltar.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.2,
+      "treme": 0.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco_festa",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "cheio": true,
+       "balanco": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAR AGITADO",
+       "em": "agitado",
+       "cor": "azul",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "treme": 0.5
+     },
+     "gente": [
+      {
+       "quem": "tia",
+       "x": -0.45,
+       "z": 0,
+       "faz": "calma",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "convidado",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        -1.4,
+        1.4,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VAMOS VOLTAR!",
+       "de": "convidado",
+       "em": "pediram"
+      }
+     ],
+     "em": "Passageiros"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Perto do Pão de Açúcar, a água entrou. O barco virou. E afundou.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.2,
+      "treme": 0.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco_festa",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "balanco": 0.1,
+       "mov": [
+        {
+         "em": "água",
+         "dur": 1.4,
+         "jeito": "suave",
+         "deita": 0.3,
+         "y": -0.15
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "23H50",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": "entrou",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "boia",
+       "x": 0,
+       "y": -0.1,
+       "z": 0,
+       "esc": 1.2,
+       "boia": true
+      }
+     ],
+     "textos": [],
+     "em": "O"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f08"
+  },
+  {
+   "texto": "Quem salvou muita gente foi uma traineira, que é um barco de pesca. E também um iate. Eles tiraram pessoas da água, no escuro.",
+   "tom": [
+    "animado",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": -0.6,
+       "y": 0.05,
+       "z": 0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O SOCORRO",
+       "em": "salvou",
+       "cor": "verde",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pescador2",
+       "x": -0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "grito"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        1.4,
+        0.9,
+        0.6
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "boia",
+       "x": 0,
+       "y": 0.8,
+       "z": 0.35,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SEGURA AQUI!",
+       "de": "pescador2",
+       "em": 0.15
+      }
+     ],
+     "em": "Eles"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Enquanto isso, em Copacabana, os fogos começavam.",
+   "tom": "suspense",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 7.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "fogos",
+       "x": -0.5,
+       "y": 2.4,
+       "z": -1,
+       "esc": 1.2
+      },
+      {
+       "tipo": "fogos",
+       "x": 0.6,
+       "y": 3.2,
+       "z": -1.4,
+       "id": "f2",
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "fogos",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "respira": 0.4,
+   "id": "f10"
+  },
+  {
+   "texto": "Cinquenta e cinco pessoas morreram. A maioria foi salva.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -0.65,
+       "y": 0.02,
+       "z": 0,
+       "boia": true
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0,
+       "y": 0.02,
+       "z": -0.7,
+       "id": "b",
+       "boia": true
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.65,
+       "y": 0.02,
+       "z": 0.1,
+       "id": "c",
+       "boia": true
+      },
+      {
+       "tipo": "vela_flor",
+       "x": -0.3,
+       "y": 0.02,
+       "z": -1.8,
+       "id": "d",
+       "boia": true
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.5,
+       "y": 0.02,
+       "z": -2.4,
+       "id": "e",
+       "boia": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "55 VIDAS",
+       "em": "Cinquenta",
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f11"
+  },
+  {
+   "texto": "Peritos apontaram gente demais, peso no lugar errado, e água entrando por onde não podia.",
+   "tom": "serio",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GENTE DEMAIS",
+       "em": "gente",
+       "cor": "branco",
+       "tam": 80
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "PESO ERRADO",
+       "em": "peso",
+       "cor": "amarelo",
+       "tam": 80
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "ÁGUA ENTRANDO",
+       "em": "água",
+       "cor": "azul",
+       "tam": 80
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Hoje, barco que vai ver os fogos passa por vistoria antes. E você: confere o colete quando sobe num barco?",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.45,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VISTORIA",
+       "em": "vistoria",
+       "cor": "verde",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.6,
+        0.9,
+        0.1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "colete",
+       "x": 0.5,
+       "y": 0.45,
+       "z": 0.1,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI",
+       "em": 0.1,
+       "cor": "azul",
+       "tam": 92
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
