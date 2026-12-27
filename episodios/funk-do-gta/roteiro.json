@@ -1,0 +1,1013 @@
+{
+ "titulo": "O funk que parou o GTA",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "GTA": "gê tê á",
+  "2010": "dois mil e dez",
+  "4": "quatro",
+  "6": "seis"
+ },
+ "falas": [
+  {
+   "texto": "Um funk brasileiro parou o GTA! E a ordem valia para o mundo inteiro.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "d_loja",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "d_vendedor",
+       "x": -0.35,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "d_oficial",
+       "x": 0.45,
+       "z": 0.35,
+       "faz": "corre",
+       "cara": "bravo",
+       "vira": -0.9
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "d_jogo",
+       "x": 0.05,
+       "y": 0.75,
+       "z": 0.75,
+       "esc": 0.5,
+       "treme": 1,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROIBIDO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 125
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "funk",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "d_globo",
+       "x": 0,
+       "y": 1.15,
+       "z": 0,
+       "esc": 0.78,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO MUNDO TODO",
+       "em": "ordem",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Foi em 2010. Um tribunal de Barueri, em São Paulo, mandou recolher uma expansão do GTA 4. Em quarenta e oito horas.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "martelo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "juiz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BARUERI, 2010",
+       "em": "tribunal",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "tribunal",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "d_loja",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_oficial",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.6,
+        1.1,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "d_jogo",
+       "x": 0.55,
+       "y": 0.55,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "48 HORAS",
+       "em": "quarenta",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "mandou"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "O motivo? O funk Bota o Dedinho pro Alto. Obra de um compositor de Duque de Caxias, cantada pelo filho dele, ainda criança.",
+   "tom": [
+    "suspense",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "d_estudio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_compositor",
+       "x": -0.35,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "d_caixa_som",
+       "x": 0.6,
+       "y": 0,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O FUNK!",
+       "em": "funk",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": "funk",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "d_estudio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_compositor",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DUQUE DE CAXIAS",
+       "em": "Duque",
+       "cor": "verde",
+       "tam": 84
+      }
+     ],
+     "em": "Obra"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "A música foi parar na trilha do jogo. E o pai dizia: ninguém me pediu!",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_vendedor",
+       "x": -0.35,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.55,
+       "y": 0,
+       "z": -0.2,
+       "tela": "♪ ♫ ♪"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TOCOU NO JOGO",
+       "em": "trilha",
+       "cor": "azul",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "d_estudio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_compositor",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NINGUÉM ME PEDIU!",
+       "de": "d_compositor",
+       "em": "ninguém"
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "ninguém",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "A empresa mostrou uma autorização assinada. Mas o advogado da família disse que a assinatura era falsa.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_executivo",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        0.5,
+        1.2,
+        0.1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "d_autorizacao",
+       "x": 0.45,
+       "y": 0.35,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TÁ AQUI!",
+       "em": "autorização",
+       "cor": "verde",
+       "tam": 105
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "d_autorizacao",
+       "x": 0,
+       "y": 0.15,
+       "z": 0,
+       "duvida": true,
+       "esc": 1.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SERÁ?",
+       "em": "assinatura",
+       "cor": "vermelho",
+       "tam": 125
+      }
+     ],
+     "em": "Mas",
+     "sons": [
+      {
+       "em": "falsa",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "É tipo bilhete da mãe, com letra de aluno.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "aluno",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      },
+      {
+       "quem": "professora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "le",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "“ASS: MAMÃE”",
+       "em": "letra",
+       "cor": "branco",
+       "tam": 90
+      }
+     ],
+     "sons": [
+      {
+       "em": "letra",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f06"
+  },
+  {
+   "texto": "Só que esse bilhete custava caro. Multa de cinco mil reais por dia. E a família pedia mais quinhentos mil.",
+   "tom": [
+    "ironico",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_executivo",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5 MIL POR DIA",
+       "em": "cinco",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "cinco",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_compositor",
+       "x": -0.35,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      },
+      {
+       "quem": "juiz",
+       "x": 0.45,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "R$ 500 MIL",
+       "em": "quinhentos",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Agora imagine o oficial de Barueri, recolhendo jogo lá no Japão. Com mandado, carimbo e tudo.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "d_japao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "d_oficial",
+       "x": -0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.3
+      },
+      {
+       "quem": "d_vendedor",
+       "x": 0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SOU DE BARUERI!",
+       "de": "d_oficial",
+       "em": "Barueri"
+      }
+     ],
+     "sons": [
+      {
+       "em": "Japão",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f08"
+  },
+  {
+   "texto": "Não chegou a tanto. A empresa falou que nem tinha sido avisada. E, tempos depois, a ordem caiu.",
+   "tom": [
+    "ironico",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_executivo",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AVISO? QUE AVISO?",
+       "de": "d_executivo",
+       "em": "nem"
+      }
+     ]
+    },
+    {
+     "lugar": "d_loja",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_vendedor",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "d_jogo",
+       "x": 0.5,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOLTOU!",
+       "em": "ordem",
+       "cor": "verde",
+       "tam": 120
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "caiu",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "E o dono do funk, recebeu? O final desse processo não foi divulgado.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "d_estudio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_compositor",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RECEBEU?",
+       "em": "recebeu",
+       "cor": "amarelo",
+       "tam": 118
+      }
+     ]
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "vazio": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM RESPOSTA",
+       "em": "divulgado",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "processo"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f10"
+  },
+  {
+   "texto": "Hoje, o GTA 6 bate recorde, e tem até música brasileira no rádio. Tomara que tenham conferido a assinatura.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "moca1",
+       "x": -0.45,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      },
+      {
+       "quem": "d_vendedor",
+       "x": 0.4,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa",
+       "fase": 1
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MÚSICA DO BRASIL",
+       "em": "música",
+       "cor": "verde",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_executivo",
+       "x": -0.4,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "binoculo",
+       "x": 0,
+       "y": 0.64,
+       "z": -0.02,
+       "com": "d_executivo"
+      },
+      {
+       "tipo": "d_autorizacao",
+       "x": 0.55,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONFERE AÍ!",
+       "em": "conferido",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "Tomara",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E você: ficava do lado do pai, ou do jogo?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "d_compositor",
+       "x": -0.6,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo",
+       "vira": 0.3
+      },
+      {
+       "quem": "d_executivo",
+       "x": 0.6,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "d_controle",
+       "x": 0,
+       "y": 0.7,
+       "z": 0.3,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PAI OU JOGO?",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 112
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": "lado",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}

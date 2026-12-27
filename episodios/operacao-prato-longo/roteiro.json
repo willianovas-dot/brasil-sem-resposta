@@ -193,7 +193,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.45,
        "z": 0,
        "faz": "desconfia",
@@ -212,7 +212,7 @@
       {
        "tipo": "balao",
        "texto": "DUVIDO!",
-       "de": "capitao",
+       "de": "p_capitao",
        "em": "acreditava"
       }
      ]
@@ -276,7 +276,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0,
        "z": 0,
        "faz": "parado",
@@ -642,7 +642,7 @@
      "gente": [],
      "objetos": [
       {
-       "tipo": "mapa",
+       "tipo": "p_mapa",
        "x": 0,
        "y": 0.12,
        "z": 0,
@@ -659,7 +659,7 @@
      }
     },
     {
-     "lugar": "praia",
+     "lugar": "p_praia",
      "camera": {
       "plano": "geral",
       "mira": [
@@ -930,7 +930,7 @@
      "gente": [],
      "objetos": [
       {
-       "tipo": "mapa",
+       "tipo": "p_mapa",
        "x": 0,
        "y": 0.12,
        "z": 0,
@@ -978,7 +978,7 @@
      "gente": [],
      "objetos": [
       {
-       "tipo": "mapa",
+       "tipo": "p_mapa",
        "x": 0,
        "y": 0.12,
        "z": 0,
@@ -1843,7 +1843,7 @@
    "pausa": 0.3,
    "planos": [
     {
-     "lugar": "praia",
+     "lugar": "p_praia",
      "camera": {
       "plano": "geral",
       "mira": [
@@ -2800,7 +2800,7 @@
      "gente": [],
      "objetos": [
       {
-       "tipo": "mapa",
+       "tipo": "p_mapa",
        "x": 0,
        "y": 0.12,
        "z": 0
@@ -2864,7 +2864,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.6,
        "z": 0,
        "faz": "continencia",
@@ -3054,7 +3054,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0,
        "z": 0,
        "faz": "continencia",
@@ -3122,7 +3122,7 @@
        ]
       },
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -1.1,
        "z": 0,
        "faz": "sentado",
@@ -3194,7 +3194,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.5,
        "z": 0,
        "faz": "anda",
@@ -3237,7 +3237,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0,
        "z": 0,
        "faz": "desconfia",
@@ -3267,7 +3267,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.65,
        "z": 0,
        "faz": "desconfia",
@@ -3416,7 +3416,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.5,
        "z": 0,
        "faz": "pensa",
@@ -3457,7 +3457,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0,
        "z": 0,
        "faz": "ergue",
@@ -3470,7 +3470,7 @@
        "x": 0,
        "y": -0.02,
        "z": 0.1,
-       "com": "capitao",
+       "com": "p_capitao",
        "esc": 0.6
       }
      ],
@@ -3550,7 +3550,7 @@
    "pausa": 0.3,
    "planos": [
     {
-     "lugar": "praia",
+     "lugar": "p_praia",
      "camera": {
       "plano": "geral",
       "mira": [
@@ -3568,7 +3568,7 @@
        "cara": "serio"
       },
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.35,
        "z": 0.2,
        "faz": "marcha",
@@ -3607,7 +3607,7 @@
      ]
     },
     {
-     "lugar": "praia",
+     "lugar": "p_praia",
      "camera": {
       "plano": "geral",
       "mira": [
@@ -3721,7 +3721,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.9,
        "z": 0,
        "faz": "ombros",
@@ -3831,7 +3831,7 @@
        "cara": "dormindo"
       },
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0.8,
        "z": 0,
        "faz": "binoculo",
@@ -3851,7 +3851,7 @@
        "x": 0,
        "y": 0.64,
        "z": -0.02,
-       "com": "capitao"
+       "com": "p_capitao"
       }
      ],
      "textos": [
@@ -3928,7 +3928,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0.1,
        "z": 0.3,
        "faz": "espreita",
@@ -3980,7 +3980,7 @@
        "vira": 0.4
       },
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0.8,
        "z": 0,
        "faz": "acena",
@@ -5460,7 +5460,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0,
        "z": 0,
        "faz": "binoculo",
@@ -5480,7 +5480,7 @@
        "x": 0,
        "y": 0.64,
        "z": -0.02,
-       "com": "capitao"
+       "com": "p_capitao"
       }
      ],
      "textos": [
@@ -5543,7 +5543,7 @@
        "cara": "festa"
       },
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0,
        "z": 0.2,
        "faz": "desconfia",
@@ -5590,7 +5590,7 @@
        "vira": 0.6
       },
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0.5,
        "z": 0,
        "faz": "nega",
@@ -5632,7 +5632,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0,
        "z": 0,
        "faz": "desconfia",
@@ -5666,7 +5666,7 @@
       {
        "tipo": "balao",
        "texto": "CADÊ? NÃO VI",
-       "de": "capitao",
+       "de": "p_capitao",
        "em": "cima"
       }
      ],
@@ -5748,7 +5748,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.55,
        "z": 0,
        "faz": "parado",
@@ -5796,7 +5796,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -1.9,
        "z": 1.4,
        "faz": "susto",
@@ -5909,7 +5909,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -2.3,
        "z": 1.4,
        "faz": "aponta",
@@ -6050,7 +6050,7 @@
        "vira": 0.4
       },
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0.75,
        "z": 0,
        "faz": "aponta_cima",
@@ -6117,7 +6117,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.6,
        "z": 0,
        "faz": "fala",
@@ -6699,7 +6699,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.5,
        "z": 0,
        "faz": "parado",
@@ -6914,7 +6914,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0,
        "z": 0,
        "faz": "parado",
@@ -7032,7 +7032,7 @@
      "textos": []
     },
     {
-     "lugar": "praia",
+     "lugar": "p_praia",
      "camera": {
       "plano": "geral",
       "mira": [
@@ -7512,7 +7512,7 @@
    "pausa": 0.3,
    "planos": [
     {
-     "lugar": "praia",
+     "lugar": "p_praia",
      "camera": {
       "plano": "geral",
       "mira": [
@@ -7763,7 +7763,7 @@
    "pausa": 0.45,
    "planos": [
     {
-     "lugar": "praia",
+     "lugar": "p_praia",
      "camera": {
       "plano": "geral",
       "mira": [
@@ -7846,7 +7846,7 @@
      "textos": []
     },
     {
-     "lugar": "praia",
+     "lugar": "p_praia",
      "camera": {
       "plano": "geral",
       "mira": [
@@ -8353,7 +8353,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -1.5,
        "z": 1.2,
        "faz": "aponta",
@@ -8577,7 +8577,7 @@
        "cara": "serio"
       },
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": 0,
        "z": 0.1,
        "faz": "parado",
@@ -8772,7 +8772,7 @@
    "silencio": 12.0,
    "planos": [
     {
-     "lugar": "praia",
+     "lugar": "p_praia",
      "entra": "cortina",
      "camera": {
       "plano": "geral",

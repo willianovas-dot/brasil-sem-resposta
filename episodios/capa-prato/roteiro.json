@@ -22,7 +22,7 @@
      },
      "gente": [
       {
-       "quem": "capitao",
+       "quem": "p_capitao",
        "x": -0.45,
        "z": 0.7,
        "vira": 0.25,

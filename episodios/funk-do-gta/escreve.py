@@ -1,0 +1,46 @@
+from atalhos import *
+jogo = lambda x=0, y=.3, z=0, **k: ob("d_jogo", x, y, z, **k)
+F = [
+fa("Um funk brasileiro parou o GTA! E a ordem valia para o mundo inteiro.", ["surpresa", "ironico"],
+  pl("d_loja", cam(y=1.3, dist=5), [ge("d_vendedor", -.35, "desespero", "grito"), ge("d_oficial", .45, "corre", "bravo", z=.35, vira=-.9)], [jogo(.05, .75, .75, esc=.5, treme=1, fora=True)], [et("PROIBIDO!", 0, "vermelho", 125)], sons=[so(0, "batida"), so("funk", "boing")]),
+  pl("ceu_noite", cam(y=1.2, dist=4.8), [], [ob("d_globo", 0, 1.15, 0, esc=.78, fora=True)], [et("NO MUNDO TODO", "ordem", tam=96)], em="E")),
+fa("Foi em 2010. Um tribunal de Barueri, em São Paulo, mandou recolher uma expansão do GTA 4. Em quarenta e oito horas.", ["normal", "serio", "suspense"],
+  pl("d_tribunal", cam(y=1.3), [ge("juiz", 0, "martela", "serio")], [ob("martelo", com="juiz")], [et("BARUERI, 2010", "tribunal", tam=88)], sons=[so("tribunal", "batida")]),
+  pl("d_loja", cam(y=1.2), [ge("d_oficial", -.4, "aponta", "bravo", para=[.6, 1.1, .2])], [jogo(.55, .55, 0, esc=1.1)], [et("48 HORAS", "quarenta", "vermelho", 110)], em="mandou")),
+fa("O motivo? O funk Bota o Dedinho pro Alto. Obra de um compositor de Duque de Caxias, cantada pelo filho dele, ainda criança.", ["suspense", "animado", "normal"],
+  pl("d_estudio", cam(y=1.2), [ge("d_compositor", -.35, "danca", "festa")], [ob("d_caixa_som", .6, 0, 0, esc=.85)], [et("O FUNK!", "funk", tam=120)], sons=[so("funk", "toc")]),
+  pl("d_estudio", cam(y=1.3), [ge("d_compositor", 0, "aponta_cima", "orgulhoso")], [], [et("DUQUE DE CAXIAS", "Duque", "verde", 84)], em="Obra")),
+fa("A música foi parar na trilha do jogo. E o pai dizia: ninguém me pediu!", ["normal", "surpresa"],
+  pl("sala_casa", cam(y=1.2), [ge("d_vendedor", -.35, "danca", "festa")], [ob("tv", .55, 0, -.2, tela="♪ ♫ ♪")], [et("TOCOU NO JOGO", "trilha", "azul", 88)]),
+  pl("d_estudio", med(), [ge("d_compositor", 0, "desespero", "grito")], [], [ba("NINGUÉM ME PEDIU!", "d_compositor", "ninguém")], em="E", sons=[so("ninguém", "batida")])),
+fa("A empresa mostrou uma autorização assinada. Mas o advogado da família disse que a assinatura era falsa.", ["normal", "suspense"],
+  pl("d_tribunal", cam(y=1.2), [ge("d_executivo", -.5, "aponta", "orgulhoso", para=[.5, 1.2, .1])], [ob("d_autorizacao", .45, .35, 0)], [et("TÁ AQUI!", "autorização", "verde", 105)]),
+  pl("liso", cam(y=.9, dist=3.5), [], [ob("d_autorizacao", 0, .15, 0, duvida=True, esc=1.05)], [et("SERÁ?", "assinatura", "vermelho", 125)], em="Mas", fundo=ROXO, sons=[so("falsa", "batida")])),
+fa("É tipo bilhete da mãe, com letra de aluno.", "ironico",
+  pl("escola", cam(y=1.2), [ge("aluno", -.4, "ombros", "maroto"), ge("professora", .4, "le", "bravo")], [], [et("“ASS: MAMÃE”", "letra", "branco", 90)], sons=[so("letra", "boing")]), musica="nenhuma"),
+fa("Só que esse bilhete custava caro. Multa de cinco mil reais por dia. E a família pedia mais quinhentos mil.", ["ironico", "surpresa", "normal"],
+  pl("d_tribunal", med(), [ge("d_executivo", 0, "desespero", "assustado")], [], [et("5 MIL POR DIA", "cinco", "vermelho", 92)], sons=[so("cinco", "batida")]),
+  pl("d_tribunal", cam(y=1.2), [ge("d_compositor", -.35, "desconfia", "bravo"), ge("juiz", .45, "le", "serio")], [], [et("R$ 500 MIL", "quinhentos", tam=112)], em="E")),
+fa("Agora imagine o oficial de Barueri, recolhendo jogo lá no Japão. Com mandado, carimbo e tudo.", ["animado", "ironico"],
+  pl("d_japao", cam(y=1.35, dist=5), [ge("d_oficial", -.4, "acena", "feliz", vira=.3), ge("d_vendedor", .45, "ombros", "confuso", vira=-.3)], [], [ba("SOU DE BARUERI!", "d_oficial", "Barueri")], sons=[so("Japão", "boing")]), musica="nenhuma"),
+fa("Não chegou a tanto. A empresa falou que nem tinha sido avisada. E, tempos depois, a ordem caiu.", ["ironico", "normal", "suspense"],
+  pl("redacao", med(), [ge("d_executivo", 0, "ombros", "maroto")], [], [ba("AVISO? QUE AVISO?", "d_executivo", "nem")]),
+  pl("d_loja", cam(y=1.2), [ge("d_vendedor", -.4, "comemora", "festa")], [jogo(.5, .5, 0, esc=1.1)], [et("VOLTOU!", "ordem", "verde", 120)], em="E", sons=[so("caiu", "porta")])),
+fa("E o dono do funk, recebeu? O final desse processo não foi divulgado.", ["suspense", "serio"],
+  pl("d_estudio", cam(y=1.3), [ge("d_compositor", 0, "pensa", "serio")], [], [et("RECEBEU?", "recebeu", tam=118)]),
+  pl("sala_cofre", cam(y=1.2), [ge("narrador", -.45, "ombros", "confuso")], [ob("arquivo", .5, 0, 0, vazio=True)], [et("SEM RESPOSTA", "divulgado", "branco", 96)], em="processo"), musica="suspense"),
+fa("Hoje, o GTA 6 bate recorde, e tem até música brasileira no rádio. Tomara que tenham conferido a assinatura.", ["animado", "ironico"],
+  pl("rua", cam(y=1.2, dist=5), [ge("moca1", -.45, "danca", "festa"), ge("d_vendedor", .4, "danca", "festa", fase=1)], [], [et("MÚSICA DO BRASIL", "música", "verde", 84)]),
+  pl("liso", cam(y=1.2), [ge("d_executivo", -.4, "binoculo", "serio")], [ob("binoculo", 0, .64, -.02, com="d_executivo"), ob("d_autorizacao", .55, .5, 0, esc=.85)], [et("CONFERE AÍ!", "conferido", tam=104)], em="Tomara", fundo=CORAL)),
+fa("E você: ficava do lado do pai, ou do jogo?", "animado",
+  pl("liso", cam(y=1.2), [ge("d_compositor", -.6, "desconfia", "bravo", vira=.3), ge("d_executivo", .6, "desconfia", "bravo", vira=-.3)], [ob("d_controle", 0, .7, .3, esc=.7)], [et("PAI OU JOGO?", 0, tam=112), et("COMENTA AÍ!", "lado", "verde", 92)], fundo=AZUL)),
+]
+salva("funk-do-gta", "O funk que parou o GTA", F, dict(titulo="GTA proibido no mundo todo por causa de um funk", chave="GTA",
+ resumo="GTA e funk brasileiro no mesmo processo: em 2010, um tribunal de Barueri, em São Paulo, mandou recolher uma expansão do GTA 4 no mundo inteiro. O motivo era a música Bota o Dedinho pro Alto, que o compositor disse não ter autorizado. A ordem caiu tempos depois, e o final do processo não foi divulgado.",
+ pergunta="E você, ficava do lado do pai ou do jogo?",
+ fontes=[("Exame, 2010", "https://exame.com/tecnologia/justica-de-barueri-proibe-expansao-de-gta-iv-em-todo-o-mundo/"), ("Kotaku, 2010 (inglês)", "https://kotaku.com/brazilian-court-forbids-the-sale-of-episodes-from-liber-5666949"), ("MCV, 2010 (inglês)", "https://mcvuk.com/business-news/brazil-looks-for-global-gta-recall/"), ("GameVicio", "https://www.gamevicio.com/noticias/2010/10/decisao-judicial-impede-venda-e-determina-recolhimento-do-jogo-gta-episodes-from-liberty-city/"), ("TechTudo", "https://www.techtudo.com.br/listas/2022/11/gta-completa-25-anos-relembre-6-polemicas-famosas-dos-games-da-franquia.ghtml"), ("Canaltech", "https://canaltech.com.br/games/jogos-banidos-proibidos-no-brasil/"), ("Drops de Jogos, GTA 6", "https://dropsdejogos.uai.com.br/noticias/industria/cinco-vezes-em-que-o-brasil-aparece-no-gta-6/")],
+ hashtags="#gta #gta6 #funk #games #curiosidades", tags=["gta", "gta 6", "gta 4", "gta proibido", "funk", "bota o dedinho pro alto", "barueri", "duque de caxias", "jogos proibidos", "games"]),
+ pronuncia={"GTA": "gê tê á", "2010": "dois mil e dez", "4": "quatro", "6": "seis"})
+p = Path("episodios/funk-do-gta/publicar.json"); d = json.loads(p.read_text(encoding="utf-8"))
+d["descricao"] = d["descricao"].replace("Animação com personagens inventados.", "Vídeo independente, sem ligação com a Rockstar Games. Nenhuma imagem ou música do jogo foi usada. Animação com personagens inventados.")
+p.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
