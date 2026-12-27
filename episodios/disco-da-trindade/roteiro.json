@@ -1,0 +1,1164 @@
+{
+ "titulo": "O disco voador da Ilha da Trindade",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1958": "mil novecentos e cinquenta e oito",
+  "2010": "dois mil e dez"
+ },
+ "falas": [
+  {
+   "texto": "Um disco voador apareceu para um navio da Marinha! E teve foto.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "grito",
+       "para": [
+        0.3,
+        2.6,
+        -0.8
+       ]
+      },
+      {
+       "quem": "almirante",
+       "x": 0.45,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "disco_anel",
+       "x": -0.1,
+       "y": 2.5,
+       "z": -1.8,
+       "fora": true,
+       "esc": 0.62,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "suave",
+         "x": 0.15
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DISCO VOADOR!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "foto_disco",
+       "x": 0,
+       "y": 0.45,
+       "z": 0,
+       "circulo": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEM FOTO!",
+       "em": "foto",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "teve",
+     "sons": [
+      {
+       "em": "foto",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Foi em 16 de janeiro de 1958, na Ilha da Trindade, a mais de mil quilômetros da costa. O navio Almirante Saldanha estava parado ali.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "ilhota",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TRINDADE, 1958",
+       "em": "Trindade",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LONGE DE TUDO",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "mais"
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "veleiro_branco",
+       "x": 0,
+       "y": 0.1,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O NAVIO",
+       "em": 0.2,
+       "cor": "branco",
+       "tam": 110
+      }
+     ],
+     "em": "navio"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Era quase meio-dia e meia, quando alguém gritou. Um objeto cinza vinha pelo céu, com um anel em volta. Parecia o planeta Saturno.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "OLHA LÁ!",
+       "em": "gritou",
+       "y": 0.13,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "gritou",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "disco_anel",
+       "x": -0.2,
+       "y": 1.0,
+       "z": 0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "suave",
+         "x": 0.2,
+         "y": 1.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ O MOTOR?",
+       "em": "anel",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "objeto"
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "saturno",
+       "x": 0,
+       "y": 1.1,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SATURNO?",
+       "em": "Saturno",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "Parecia"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f03"
+  },
+  {
+   "texto": "No convés, estava um fotógrafo. Ele agarrou a câmera, e disparou. Quatro fotos pegaram a tal nave.",
+   "tom": [
+    "animado",
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "fotografo",
+       "x": -0.05,
+       "z": 0,
+       "faz": "fotografa",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "camera_mao",
+       "x": -0.05,
+       "y": 1.27,
+       "z": 0.34,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CLIC! CLIC!",
+       "em": "câmera",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": "câmera",
+       "som": "toc"
+      },
+      {
+       "em": "disparou",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "foto_disco",
+       "x": -0.36,
+       "y": 0.55,
+       "z": 0,
+       "esc": 0.5
+      },
+      {
+       "tipo": "foto_disco",
+       "x": 0.38,
+       "y": 0.5,
+       "z": -0.05,
+       "esc": 0.5,
+       "id": "f2"
+      },
+      {
+       "tipo": "foto_disco",
+       "x": -0.34,
+       "y": 1.2,
+       "z": -0.1,
+       "esc": 0.5,
+       "id": "f3"
+      },
+      {
+       "tipo": "foto_disco",
+       "x": 0.4,
+       "y": 1.15,
+       "z": 0,
+       "esc": 0.5,
+       "id": "f4"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 FOTOS",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 116
+      }
+     ],
+     "em": "Quatro",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Naquele tempo, foto precisava ser revelada. O comandante mandou fazer isso ali mesmo, num banheiro do navio!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "almirante",
+       "x": -0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.5,
+        1.3,
+        0.3
+       ]
+      },
+      {
+       "quem": "fotografo",
+       "x": 0.45,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AGORA!",
+       "de": "almirante",
+       "em": "comandante"
+      }
+     ]
+    },
+    {
+     "lugar": "banheiro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "fotografo",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO BANHEIRO",
+       "em": "banheiro",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "mesmo",
+     "sons": [
+      {
+       "em": "banheiro",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f05"
+  },
+  {
+   "texto": "As fotos chegaram até o presidente Juscelino, e foram parar nos jornais. O país inteiro só falava nisso.",
+   "tom": [
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "ministro",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O PRESIDENTE",
+       "em": "presidente",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "jornal",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.25,
+       "texto": "DISCO VOADOR!",
+       "foto": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXTRA! EXTRA!",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "jornais",
+     "sons": [
+      {
+       "em": "jornais",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "A Marinha analisou, e ficou em cima do muro. Disse que só as fotos não provavam nada.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "almirante",
+       "x": 0,
+       "z": -0.95,
+       "faz": "sentado",
+       "cara": "confuso",
+       "y": 1.27
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EM CIMA DO MURO",
+       "em": "muro",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ],
+     "sons": [
+      {
+       "em": "muro",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Só que tinha um porém. Quatro anos antes, esse mesmo fotógrafo publicou como se faz uma foto falsa de disco voador. Ops!",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PORÉM...",
+       "em": "porém",
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "fotografo",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "fotografo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FOTO FALSA",
+       "em": "falsa",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "mesmo"
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "fotografo",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OPS!",
+       "de": "fotografo",
+       "em": 0.1
+      }
+     ],
+     "em": "Ops",
+     "sons": [
+      {
+       "em": "Ops",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f08"
+  },
+  {
+   "texto": "E em 2010 veio a bomba. Na TV, uma amiga da família contou o segredo que ele teria revelado.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "amiga",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2010",
+       "em": "2010",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "amiga",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "camera_tv",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O SEGREDO",
+       "em": "segredo",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "amiga"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f09"
+  },
+  {
+   "texto": "A nave seria feita com duas colheres, grudadas uma na outra. E o céu? A porta da geladeira!",
+   "tom": [
+    "surpresa",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "colheres",
+       "x": 0,
+       "y": 0.55,
+       "z": 0,
+       "junta": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2 COLHERES!",
+       "em": "colheres",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": "grudadas",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "fotografo",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fotografa",
+       "cara": "maroto",
+       "vira": 0.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "geladeira",
+       "x": 0.45,
+       "y": 0,
+       "z": -0.5
+      },
+      {
+       "tipo": "camera_mao",
+       "x": -0.3,
+       "y": 1.27,
+       "z": 0.26,
+       "vira": 0.7,
+       "fora": true
+      },
+      {
+       "tipo": "colheres",
+       "x": 0.47,
+       "y": 1.05,
+       "z": -0.05,
+       "esc": 0.4,
+       "fora": true,
+       "junta": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A GELADEIRA!",
+       "em": "geladeira",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "céu",
+     "sons": [
+      {
+       "em": "geladeira",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f10"
+  },
+  {
+   "texto": "Ele já tinha morrido, e não pôde responder. E quem defende as fotos lembra: várias pessoas no navio juraram que viram.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "mesa",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      },
+      {
+       "tipo": "camera_foto",
+       "x": 0,
+       "y": 0.7,
+       "z": 0,
+       "esc": 0.55
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "serio"
+      },
+      {
+       "quem": "cientista",
+       "x": 0.02,
+       "z": -0.2,
+       "faz": "fala",
+       "cara": "serio"
+      },
+      {
+       "quem": "militar",
+       "x": 0.62,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EU VI!",
+       "em": "juraram",
+       "cor": "azul",
+       "tam": 116
+      }
+     ],
+     "em": "defende"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f11"
+  },
+  {
+   "texto": "E aí: nave, ou talher? Comenta o seu voto!",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.1,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "disco_anel",
+       "x": -0.4,
+       "y": 2.45,
+       "z": -1.4,
+       "esc": 0.45,
+       "fora": true
+      },
+      {
+       "tipo": "colheres",
+       "x": 0.45,
+       "y": 2.2,
+       "z": -1.2,
+       "esc": 0.5,
+       "fora": true,
+       "junta": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NAVE OU TALHER?",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 88
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
