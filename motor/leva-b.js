@@ -286,6 +286,6 @@ Object.assign(FIG, {
   b_boliviano: { pele: '#b5774c', camisa: '#4f5f8a', manga: '#4f5f8a', calca: '#3a4668', cabelo: '#17120f', nariz: 1.25, oculos: 1, ex: ['gravata'] },
 });
 Object.assign(extras, {
-  b_faixa_pres(p, o) { const L = o.gordo ? 1.3 : 1; for (const [k, r] of [['#2f9e55', .0], ['#ffd23d', .035]]) { const m = malha(new T.TorusGeometry(.26, .028, 6, 34), k, { semTraco: true }); m.scale.set(.86 * L, 1.02, .62 * L); m.rotation.z = -.62; m.position.set(-.0, .235 - r, .008); p.tronco.add(m); } const e = disco(.05, '#ef5a4b', -.12 * L, .08, .165 * L); p.tronco.add(e); },
+  b_faixa_pres(p, o) { const L = o.gordo ? 1.3 : 1, n = 14; for (const [k, d] of [['#2f9e55', .026], ['#ffd23d', -.026]]) for (let i = 0; i <= n; i++) { const u = i / n, x = -.15 + u * .3, y = .46 - u * .44 + d * .8, l = y > .3 ? 1 : L, X = (x + d * .8) * (u < .4 ? 1 : l), z = .143 * l * Math.sqrt(Math.max(.05, 1 - (x / .215) ** 2)) + (o.gordo && y < .3 ? .03 : .012), m = cx(.056, .05, .016, k, X, y, z, { semTraco: true }); m.rotation.set(0, x * 2.6, -.95); p.tronco.add(m); } const e = disco(.055, '#ef5a4b', .15 * L, .03, .155 * L); e.rotation.y = .5; p.tronco.add(e); },
   b_coroa_papel(p) { const n = 7, q = cil(.165, .16, .1, '#ffd23d', 0, .27, -.005, 24); p.cabeca.add(q); for (let i = 0; i < n; i++) { const a = i / n * PI * 2, c = malha(new T.ConeGeometry(.055, .13, 4), '#ffd23d'); c.position.set(S(a) * .15, .37, C(a) * .15 - .005); p.cabeca.add(c, disco(.02, '#ef5a4b', S(a) * .172, .27, C(a) * .172)); } },
 });
