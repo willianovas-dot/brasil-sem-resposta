@@ -730,16 +730,6 @@
   "quando": "2026-12-27T07:06:43-03:00"
  },
  {
-  "ep": "pedro-e-o-telefone",
-  "gravacao": 52093252018,
-  "titulo": "Dom Pedro II e o telefone: ele disse mesmo “isto fala”?",
-  "descricao": "Dom Pedro II ajudou a salvar a estreia do telefone, em 1876, na Filadélfia. Os jurados já iam embora quando o imperador reconheceu Graham Bell. Mas a frase famosa tem mais de uma versão.\n\nVocê atende ligação ou só responde mensagem? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nInstituto Franklin: https://fi.edu/en/news/case-files-alexander-graham-bell\nEBSCO: https://www.ebsco.com/research-starters/history/bell-demonstrates-telephone\nThe Digital Antiquarian: https://www.filfre.net/?p=4985\nComputer Images: https://computerimages.com/musings/alec-bell.html\nElectric Scotland: https://electricscotland.com/history/other/alexander_bell.htm\nFundação Perseu Abramo: https://fpabramo.org.br/os-150-anos-do-telefone-o-aparelho-que-mudou-a-comunicacao-do-mundo-e-o-que-o-brasil-tem-a-ver-com-isso/\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#dompedroii #telefone #historia #invencoes #curiosidades",
-  "tipo": "curto",
-  "segundos": 71,
-  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/pedro-e-o-telefone-52093252018.mp4",
-  "quando": "2026-12-27T07:19:28-03:00"
- },
- {
   "ep": "comadre-fulozinha",
   "gravacao": 52093331293,
   "titulo": "Comadre Fulozinha: a lenda que dá surra de cabelo",
@@ -878,5 +868,15 @@
   "segundos": 68,
   "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/pisadeira-52095835844.mp4",
   "quando": "2026-12-27T07:41:01-03:00"
+ },
+ {
+  "ep": "pedro-e-o-telefone",
+  "gravacao": 52095721603,
+  "titulo": "Dom Pedro II e o telefone: ele disse mesmo “isto fala”?",
+  "descricao": "Dom Pedro II ajudou a salvar a estreia do telefone, em 1876, na Filadélfia. Os jurados já iam embora quando o imperador reconheceu Graham Bell. Mas a frase famosa tem mais de uma versão.\n\nVocê atende ligação ou só responde mensagem? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nInstituto Franklin: https://fi.edu/en/news/case-files-alexander-graham-bell\nEBSCO: https://www.ebsco.com/research-starters/history/bell-demonstrates-telephone\nThe Digital Antiquarian: https://www.filfre.net/?p=4985\nComputer Images: https://computerimages.com/musings/alec-bell.html\nElectric Scotland: https://electricscotland.com/history/other/alexander_bell.htm\nFundação Perseu Abramo: https://fpabramo.org.br/os-150-anos-do-telefone-o-aparelho-que-mudou-a-comunicacao-do-mundo-e-o-que-o-brasil-tem-a-ver-com-isso/\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#dompedroii #telefone #historia #invencoes #curiosidades",
+  "tipo": "curto",
+  "segundos": 70,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/pedro-e-o-telefone-52095721603.mp4",
+  "quando": "2026-12-27T07:41:04-03:00"
  }
 ]
