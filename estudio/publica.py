@@ -88,6 +88,8 @@ while r is None:
         _, r = pedido.next_chunk()
     except (HttpError, OSError) as e:
         if isinstance(e, HttpError) and e.resp.status < 500:
+            if "exceeded the number of videos" in str(e):
+                raise SystemExit("O YouTube recusou por hoje: o canal chegou ao limite de envios por dia. O vídeo continua no app. Aprove de novo daqui a 24 horas.")
             raise SystemExit(f"O YouTube recusou o envio: {e.reason}")
         falhas += 1
         if falhas > 6:

@@ -1,12 +1,14 @@
-"""Lê os números do canal uma vez por dia e tira lições. Só leitura: não muda nada no YouTube.
+"""Lê os números do canal a cada 15 minutos e tira lições e decisões. Só leitura: não muda nada no YouTube.
 Sempre: visualizações, curtidas e comentários. Com a permissão yt-analytics na chave: de onde o público vem, o que pesquisou, quanto assistiu e onde saiu.
-Com o segredo SENHA_DO_APP, o arquivo que o app lê sai trancado (AES-GCM) e só abre com o login."""
-import base64, json, math, os, re, statistics
+Os detalhes do YouTube Analytics (origem, retenção) são lidos a cada 3 horas, porque o próprio YouTube demora 1 ou 2 dias para fechar esses dados.
+A pasta de saída vem de DADOS (no GitHub, o ramo "dados", que não mexe no projeto). Com o segredo SENHA_DO_APP, o arquivo que o app lê sai trancado (AES-GCM) e só abre com o login."""
+import base64, json, math, os, re, statistics, urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-ABERTO, COFRE = Path("docs/numeros.json"), Path("docs/cofre.json")
+PASTA = Path(os.environ.get("DADOS", "docs"))
+ABERTO, COFRE, VELHO = PASTA / "numeros.json", PASTA / "cofre.json", Path("docs/cofre.json")
 USUARIO, VOLTAS, SP = "william", 600_000, ZoneInfo("America/Sao_Paulo")
 b64, de64 = lambda b: base64.b64encode(b).decode(), base64.b64decode
 FONTES = {"SHORTS": "Feed dos Shorts", "YT_SEARCH": "Pesquisa do YouTube", "SUBSCRIBER": "Página inicial e inscrições", "RELATED_VIDEO": "Vídeos sugeridos", "YT_CHANNEL": "Página do canal", "EXT_URL": "Sites e aplicativos de fora", "NO_LINK_OTHER": "Direto ou desconhecido", "YT_OTHER_PAGE": "Outras páginas do YouTube", "PLAYLIST": "Playlists", "NOTIFICATION": "Notificações", "END_SCREEN": "Tela final", "HASHTAGS": "Hashtags"}
@@ -21,8 +23,8 @@ def chave(senha, sal):
 def abre(senha):
     from cryptography.exceptions import InvalidTag
     from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-    if senha and COFRE.exists():
-        c = json.loads(COFRE.read_text())
+    if senha and (COFRE.exists() or VELHO.exists()):
+        c = json.loads((COFRE if COFRE.exists() else VELHO).read_text())
         try:
             return json.loads(AESGCM(chave(senha, de64(c["sal"]))).decrypt(de64(c["iv"]), de64(c["dados"]), None)), de64(c["sal"])
         except InvalidTag:
@@ -49,14 +51,164 @@ def analytics(yt2, vid, inicio, fim):
     x = {}
     if r := q("averageViewDuration,averageViewPercentage,shares,subscribersGained"):
         x |= dict(zip(("segundos", "porcento", "compartilhou", "inscritos"), r[0]))
+    try:  # quem parou para assistir, em vez de passar para o próximo
+        if (r := q("views,engagedViews")) and r[0][0]:
+            x["ficaram"] = round(100 * r[0][1] / r[0][0])
+    except Exception as e:
+        print("engagedViews:", type(e).__name__)
     x["origens"] = [[FONTES.get(a, a.replace("_", " ").capitalize()), n] for a, n in q("views", "insightTrafficSourceType", sort="-views")][:6]
     x["pesquisas"] = [a for a, _ in q("views", "insightTrafficSourceDetail", sort="-views", maxResults=10, f=["insightTrafficSourceType==YT_SEARCH"])]
     curva = [[float(a), float(b)] for a, b in q("audienceWatchRatio", "elapsedVideoTimeRatio")]
     if len(curva) > 20:
-        x["curva"] = [round(b, 2) for _, b in curva[::4]]
+        x["curva"] = [round(b, 3) for _, b in curva]  # 100 pontos, um para cada 1% do vídeo
         passos = [(curva[i][1] - curva[i + 5][1], curva[i][0]) for i in range(len(curva) - 5)]
         x["maior_queda"] = round(max(passos)[1], 2)
     return x
+
+
+DETALHES = ("segundos", "porcento", "compartilhou", "inscritos", "origens", "pesquisas", "curva", "maior_queda", "ficaram")
+NOMES = {"curto": "Shorts", "longo": "vídeos longos"}
+milhar = lambda n: f"{round(n):,}".replace(",", ".")
+
+
+def enxuga(serie, agora):
+    """Guarda tudo das últimas 48 horas, uma leitura por hora nas primeiras 48 horas de vida e até 8 dias, e uma por dia no resto."""
+    fora, vistos = [], set()
+    for x in serie:
+        idade = agora - x[0]
+        k = x[0] if idade <= 2880 else ("h", x[0] // 60) if idade <= 11520 or x[0] - serie[0][0] <= 2940 else ("d", x[0] // 1440)
+        if k not in vistos:
+            vistos.add(k)
+            fora.append(x)
+    return fora
+
+
+def valor(serie, minuto):
+    """Visualizações naquele minuto, por linha reta entre as leituras. None quando não dá para saber (mais de 3 horas sem ler)."""
+    if not serie or minuto < serie[0][0] or minuto > serie[-1][0]:
+        return None
+    for a, b in zip(serie, serie[1:]):
+        if a[0] <= minuto <= b[0]:
+            if minuto in (a[0], b[0]):
+                return a[1] if minuto == a[0] else b[1]
+            return None if b[0] - a[0] > 180 else a[1] + (b[1] - a[1]) * (minuto - a[0]) / (b[0] - a[0])
+    return serie[-1][1]
+
+
+def mede(videos, agora):
+    """Velocidade de cada vídeo e comparação com os outros do mesmo tipo na mesma idade."""
+    for v in videos:
+        s, t = v["serie"], agora
+        v["no_ar"] = max(0, t - v["nasceu"])
+        for nome, atras in (("hora", 60), ("hora_antes", 120), ("dia", 1440)):
+            x = valor(s, t - atras)
+            v[nome] = None if x is None else round(v["visualizacoes"] - x)
+        if v["hora"] is not None and v["hora_antes"] is not None:
+            v["hora_antes"] -= v["hora"]
+    for v in videos:
+        ate = min(v["no_ar"], 2880)
+        outros = [x for o in videos if o is not v and o["tipo"] == v["tipo"] and o["no_ar"] >= ate and (x := valor(o["serie"], o["nasceu"] + ate)) is not None]
+        eu = valor(v["serie"], v["nasceu"] + ate)
+        v["mesma_idade"] = [ate, round(eu), round(statistics.median(outros)), len(outros)] if ate >= 60 and outros and eu is not None else None
+
+
+def por_hora(videos, agora):
+    """Visualizações ganhas pelo canal em cada hora, da mais antiga para a de agora. None = sem leitura."""
+    fim = agora // 60 * 60
+    saida = []
+    for h in range(47, -1, -1):
+        a, b = fim - h * 60, min(fim - h * 60 + 60, agora)
+        g, leu = 0, False
+        for v in videos:
+            x, y = valor(v["serie"], max(a, v["serie"][0][0])), valor(v["serie"], b)
+            if x is not None and y is not None and b > v["serie"][0][0]:
+                leu, g = True, g + y - x
+        saida.append([a, round(g) if leu else None])
+    return saida
+
+
+def falas(ep):
+    """Texto, cena e segundos de cada fala do vídeo que foi ao ar."""
+    d = Path("episodios") / ep
+    try:
+        t = d / "tempos-aprovados.json"
+        if t.exists():
+            tempos = json.loads(t.read_text(encoding="utf-8"))
+        else:  # voz gravada na nuvem: fica no ramo do vídeo
+            with urllib.request.urlopen(f"https://raw.githubusercontent.com/{os.environ.get('GITHUB_REPOSITORY', 'willianovas-dot/brasil-sem-resposta')}/voz-{ep}/episodios/{ep}/tempos-aprovados.json", timeout=20) as r:
+                tempos = json.load(r)
+        cenas = {f["id"]: f["planos"][0]["lugar"] for f in json.loads((d / "roteiro.json").read_text(encoding="utf-8"))["falas"]}
+    except (OSError, ValueError, KeyError):
+        return []
+    return [(x["ini"], x["fim"], " ".join(p[2] for p in x["pal"]) or ("Vinheta" if x["id"] == "vinheta" else "Tela final"), cenas.get(x["id"], "")) for x in tempos]
+
+
+def retencao(v):
+    """Diz quanta gente fica e em qual fala as pessoas saem ou voltam. A curva mostra onde; o porquê é uma pista, não uma prova."""
+    c = v.get("curva") or []
+    fs = falas(v.get("ep", "")) if len(c) >= 90 else []
+    if not fs:
+        return None
+    total = fs[-1][1]
+    em = lambda seg: (lambda p: c[int(p)] + (c[min(int(p) + 1, len(c) - 1)] - c[int(p)]) * (p % 1))(max(0, min(len(c) - 1, seg / total * len(c) - .5)))
+    base = max(em(0), .01)
+    comeco = 3 if v["tipo"] == "curto" else 30
+    passo, piso = [], em(0)
+    for a, b, t, l in fs:
+        if b - a > .8 and t != "Tela final":  # perda conta só abaixo do menor ponto até ali: a volta de um pico não é gente saindo
+            sobe = em(b) - em(a)
+            passo.append((100 * (piso - em(b) if em(b) < piso else -max(0, sobe)) / base, a, t, l))
+        piso = min(piso, em(b))
+    meio = [x for x in passo if x[1] >= comeco]
+    trecho = lambda x: {"pontos": round(abs(x[0])), "seg": round(x[1]), "fala": x[2][:140], "cena": x[3].replace("_", " ")}
+    perde, ganha = max(meio, default=None), min(meio, default=None)
+    normal = statistics.median(x[0] for x in meio) if meio else 0
+    r = {"comeco_seg": comeco, "comeco": round(100 * em(comeco) / base), "metade": round(100 * em(total / 2) / base), "fim": round(100 * em(total * .93) / base), "certeza": v["visualizacoes"] >= 100}
+    if perde and perde[0] >= 4 and perde[0] >= 2 * max(normal, 1):
+        r["saiu"] = trecho(perde)
+    if ganha and ganha[0] <= -2:
+        r["voltou"] = trecho(ganha)
+    alvo = 70 if v["tipo"] == "curto" else 60
+    if not r["certeza"]:
+        r["leitura"] = ["espera", "Ainda é pouca gente para julgar. A partir de 100 visualizações eu digo se está bom."]
+    elif r["comeco"] < alvo:
+        r["leitura"] = ["comeco", f"O começo não segurou: só {r['comeco']}% passaram dos {comeco} segundos. Quase sempre é a primeira cena ou a primeira frase, não a história."]
+    elif "saiu" in r:
+        r["leitura"] = ["trecho", "O começo segurou, mas um trecho fez muita gente sair de uma vez. Veja a fala e a cena logo abaixo."]
+    elif (v.get("porcento") or 100 * sum(c) / len(c)) < (70 if v["tipo"] == "curto" else 35):
+        r["leitura"] = ["ritmo", "A saída é aos poucos, sem um ponto ruim. Costuma ser ritmo: frases a mais, ou cena que demora para mudar."]
+    else:
+        r["leitura"] = ["bom", "As pessoas estão ficando. É sinal de que a história e o desenho agradaram. Vale repetir este jeito."]
+    return r
+
+
+def decide(videos, agora, sem_video):
+    """O que fazer agora, sempre com o número que levou à sugestão. Cada item: [urgência, título, motivo, tela do app]."""
+    d = []
+    for v in videos:
+        t, n = f"“{v['titulo']}”", v["visualizacoes"]
+        if v["hora"] is not None and v["hora_antes"] is not None and v["hora"] >= 20 and v["hora"] >= 1.5 * max(v["hora_antes"], 1):
+            d.append([3, f"{t} está acelerando", f"Ganhou {milhar(v['hora'])} visualizações na última hora, contra {milhar(v['hora_antes'])} na hora anterior. Boa hora para responder comentários e compartilhar o link.", "inicio"])
+        if (m := v["mesma_idade"]) and m[3] >= 3:  # com menos de 3 para comparar, seria chute
+            ate, eu, meio, q = m
+            idade = f"{ate // 60} horas" if ate >= 120 else "1 hora"
+            pe = f" Comparei com {q} vídeos na mesma idade."
+            if eu >= 1.5 * max(meio, 10):
+                d.append([2, f"{t} está acima do normal", f"Com {idade} no ar tem {milhar(eu)} visualizações. O normal do canal é {milhar(meio)}.{pe} Vale fazer mais um tema parecido.", "temas"])
+            elif meio >= 20 and eu <= .5 * meio and ate >= 180:
+                d.append([2, f"{t} está abaixo do normal", f"Com {idade} no ar tem {milhar(eu)} visualizações. O normal do canal é {milhar(meio)}.{pe} Teste um título novo.", "seo"])
+        if n >= 100 and v["no_ar"] >= 180 and v["curtidas"] / n < .015:
+            d.append([1, f"Pouca curtida em {t}", f"{100 * v['curtidas'] / n:.1f}% de quem viu curtiu. Peça a curtida no texto do próximo e veja se o final entrega o que o título promete.".replace(".", ",", 1), "numeros"])
+        if (z := v.get("retencao")) and z["certeza"] and z["leitura"][0] != "bom":
+            x = z.get("saiu") if z["leitura"][0] == "trecho" else None
+            d.append([2, {"comeco": f"O começo de {t} não segura", "trecho": f"Um trecho de {t} espanta gente", "ritmo": f"{t} perde gente aos poucos"}[z["leitura"][0]], z["leitura"][1] if not x else f"{x['pontos']} de cada 100 pessoas saíram na fala “{x['fala']}”, aos {x['seg'] // 60}:{x['seg'] % 60:02}.", "numeros"])
+        elif v.get("porcento") and n >= 100 and not v.get("retencao"):
+            alvo = 70 if v["tipo"] == "curto" else 35
+            if v["porcento"] < alvo:
+                d.append([1, f"Muita gente sai antes do fim em {t}", f"Cada pessoa assiste em média {round(v['porcento'])}% do vídeo. A meta para {NOMES[v['tipo']]} é {alvo}%." + (" A maior perda é logo no começo." if v.get("maior_queda", 1) < .1 else ""), "numeros"])
+    if sem_video:
+        d.append([3, "O canal vai ficar sem vídeo novo", sem_video, "inicio"])
+    return sorted(d, key=lambda x: -x[0])[:6]
 
 
 def aprende(videos, agora):
@@ -92,6 +244,11 @@ def aprende(videos, agora):
             cedo = [v for v in com if v.get("maior_queda", 1) < .1]
             if len(cedo) * 2 > len(com):
                 licoes.append(f"{nome[0].upper() + nome[1:]}: na maioria, a maior perda de gente é logo no começo. Começar mais rápido.")
+        lidos = [v["retencao"] for v in g if v.get("retencao") and v["retencao"]["certeza"]]
+        if len(lidos) >= 3:
+            q = {k: sum(z["leitura"][0] == k for z in lidos) for k in ("comeco", "trecho", "ritmo", "bom")}
+            pior = max(q, key=q.get)
+            licoes.append(f"{nome[0].upper() + nome[1:]}, retenção: " + {"comeco": "o ponto fraco é o começo. A primeira cena precisa de mais ação.", "trecho": "o começo segura, mas um trecho no meio espanta. Cortar falas parecidas com as que derrubaram: ", "ritmo": "a perda é aos poucos. Encurtar falas e trocar de cena mais rápido.", "bom": "a maioria segura bem. Manter o jeito atual de desenhar e contar."}[pior] + ("; ".join(f"“{z['saiu']['fala'][:70]}”" for z in lidos if "saiu" in z)[:260] + "." if pior == "trecho" else "") + f" ({q[pior]} de {len(lidos)} vídeos)")
         busca = [v["titulo"] for v in g if (o := v.get("origens")) and o[0][0] == "Pesquisa do YouTube"]
         if busca:
             licoes.append(f"Achado principalmente pela pesquisa: “{busca[0]}”. Vale fazer mais temas parecidos.")
@@ -120,17 +277,27 @@ def main():
     yt, agora = build("youtube", "v3", credentials=cred, cache_discovery=False), datetime.now(SP)
     lista = {v["link"].split("?")[0].rstrip("/").split("/")[-1]: v for v in json.loads(Path("docs/videos.json").read_text(encoding="utf-8")) if datetime.fromisoformat(v["quando"]) <= agora}
     antigo, sal = abre(senha)
+    minuto = int(agora.timestamp() // 60)
+    antes = {v["id"]: v for v in antigo.get("videos", [])}
     ids, stats = list(lista), {}
     for n in range(0, len(ids), 50):
         stats |= {i["id"]: i["statistics"] for i in yt.videos().list(part="statistics", id=",".join(ids[n:n + 50])).execute()["items"]}
+    canal = yt.channels().list(part="statistics", mine=True).execute()["items"][0]["statistics"]
     pode = any("yt-analytics" in s for s in info.get("scopes") or [])
-    yt2, hoje, videos = build("youtubeAnalytics", "v2", credentials=cred, cache_discovery=False) if pode else None, f"{agora:%Y-%m-%d}", []
+    lido = antigo.get("detalhes")
+    hora_de_ler = pode and (not lido or agora - datetime.fromisoformat(lido) >= timedelta(minutes=175))
+    yt2, hoje, videos = build("youtubeAnalytics", "v2", credentials=cred, cache_discovery=False) if hora_de_ler else None, f"{agora:%Y-%m-%d}", []
     hist = [h for h in antigo.get("historico", []) if h["dia"] != hoje][-89:]
-    aviso = "" if pode else "Falta a permissão nova na chave do YouTube."
+    aviso = antigo.get("aviso", "") if pode and not hora_de_ler else "" if pode else "Falta a permissão nova na chave do YouTube."
     if curta:
         print("A SENHA_DO_APP precisa ter 12 letras ou mais. O login ainda não foi ligado.")
     for i, s in stats.items():
         v = lista[i] | {"id": i, "visualizacoes": int(s.get("viewCount", 0)), "curtidas": int(s.get("likeCount", 0)), "comentarios": int(s.get("commentCount", 0))}
+        velho = antes.get(i, {})
+        v["nasceu"] = int(datetime.fromisoformat(v["quando"]).timestamp() // 60)
+        serie = velho.get("serie") or [[v["nasceu"], 0]] + ([[int(datetime.fromisoformat(antigo["quando"]).timestamp() // 60), velho["visualizacoes"]]] if velho else [])
+        v["serie"] = enxuga([x for x in serie if x[0] < minuto] + [[minuto, v["visualizacoes"]]], minuto)
+        v |= {k: velho[k] for k in DETALHES if k in velho}
         if hist and i in hist[-1]["videos"]:
             v["ontem"] = hist[-1]["videos"][i][0]
         if yt2:
@@ -141,12 +308,21 @@ def main():
                 print("Analytics:", e.reason)
                 yt2 = None
         videos.append(v)
-    hist.append({"dia": hoje, "videos": {v["id"]: [v["visualizacoes"], v["curtidas"], v["comentarios"]] for v in videos}})
+    for v in videos:
+        if z := retencao(v):
+            v["retencao"] = z
+    if yt2:
+        lido = agora.isoformat(timespec="minutes")
+    hist.append({"dia": hoje, "inscritos": int(canal.get("subscriberCount", 0)), "videos": {v["id"]: [v["visualizacoes"], v["curtidas"], v["comentarios"]] for v in videos}})
+    mede(videos, minuto)
     licoes, pesos = aprende(videos, agora)
-    guarda({"quando": agora.isoformat(timespec="minutes"), "completo": bool(yt2), "aviso": aviso, "videos": sorted(videos, key=lambda v: -v["visualizacoes"]), "historico": hist, "licoes": licoes}, senha, sal)
+    futuros = sorted(datetime.fromisoformat(v["quando"]) for v in json.loads(Path("docs/videos.json").read_text(encoding="utf-8")) if datetime.fromisoformat(v["quando"]) > agora)
+    sem_video = "" if futuros and futuros[0] - agora <= timedelta(hours=24) else "Não há nada marcado para as próximas 24 horas. Aprove um vídeo na tela Início."
+    guarda({"quando": agora.isoformat(timespec="minutes"), "detalhes": lido, "completo": bool(lido), "aviso": aviso, "canal": {"inscritos": int(canal.get("subscriberCount", 0)), "visualizacoes": int(canal.get("viewCount", 0))},
+            "horas": por_hora(videos, minuto), "decisoes": decide(videos, minuto, sem_video), "videos": sorted(videos, key=lambda v: -v["visualizacoes"]), "historico": hist, "licoes": licoes}, senha, sal)
     Path("docs/pesos.json").write_text(json.dumps(pesos, ensure_ascii=False), encoding="utf-8")
-    Path("LICOES.md").write_text("# Lições tiradas dos números\n\nEscrito sozinho todo dia por `estudio/numeros.py`. Leia antes de escrever um roteiro novo.\n\n" + "".join(f"- {l}\n" for l in licoes), encoding="utf-8")
-    print(f"{len(videos)} vídeos lidos. Detalhes: {'sim' if yt2 else 'não'}. Trancado com senha: {'sim' if senha else 'não'}. {aviso}")
+    Path("LICOES.md").write_text("# Lições tiradas dos números\n\nEscrito sozinho por `estudio/numeros.py`. Leia antes de escrever um roteiro novo.\n\n" + "".join(f"- {l}\n" for l in licoes), encoding="utf-8")
+    print(f"{len(videos)} vídeos lidos. Detalhes lidos agora: {'sim' if yt2 else 'não'}. Trancado com senha: {'sim' if senha else 'não'}. {aviso}")
 
 
 if __name__ == "__main__":

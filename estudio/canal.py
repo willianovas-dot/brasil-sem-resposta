@@ -104,7 +104,8 @@ def comentarios(yt):
         if meu(c) or any(meu(x) for x in t.get("replies", {}).get("comments", [])):
             continue
         itens.append({"id": c["id"], "video": nomes.get(t["snippet"].get("videoId"), ""), "texto": c["snippet"]["textOriginal" if "textOriginal" in c["snippet"] else "textDisplay"][:500], "quando": c["snippet"]["publishedAt"]} | ({"resposta": antes[c["id"]]} if antes.get(c["id"]) else {}))
-    grava(ARQ, {"quando": datetime.now(SP).isoformat(timespec="minutes"), "pode": True, "itens": itens[:30]})
+    if le(ARQ, {}).get("itens") != itens[:30] or not le(ARQ, {}).get("pode"):  # só grava quando muda, para não encher o projeto
+        grava(ARQ, {"quando": datetime.now(SP).isoformat(timespec="minutes"), "pode": True, "itens": itens[:30]})
     return f"{len(itens)} comentários esperando resposta."
 
 

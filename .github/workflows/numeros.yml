@@ -1,29 +1,50 @@
 name: Números do canal
+# De 15 em 15 minutos, e na hora em que o dono toca em "Ler agora" no app.
+# O que muda toda hora fica no ramo "dados" (um commit só, sempre trocado). O projeto (main) só recebe o que mudou de verdade.
 on:
   schedule:
-    - cron: "5 8 * * *" # 05:05 em São Paulo, antes do radar
-    - cron: "5 0 * * *" # 21:05, antes da tarefa do vídeo longo
+    - cron: "4,19,34,49 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: numeros
+concurrency: { group: numeros, cancel-in-progress: false }
 jobs:
   numeros:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      DADOS: ${{ github.workspace }}/dados
     steps:
       - uses: actions/checkout@v4
+      - name: Pegar a leitura anterior
+        run: |
+          mkdir -p "$DADOS"
+          if git ls-remote --exit-code origin refs/heads/dados > /dev/null; then
+            git fetch -q --depth=1 origin dados
+            for f in cofre.json numeros.json alta.json; do git show "FETCH_HEAD:$f" > "$DADOS/$f" 2>/dev/null || rm -f "$DADOS/$f"; done
+          fi
       - run: pip install -q google-api-python-client google-auth cryptography
       - run: python estudio/numeros.py
         env:
           YT_TOKEN: ${{ secrets.YT_TOKEN }}
           SENHA_DO_APP: ${{ secrets.SENHA_DO_APP }}
+      - run: python estudio/alta.py
+        continue-on-error: true
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
       - run: python estudio/canal.py comentarios
         continue-on-error: true
         env:
           YT_TOKEN: ${{ secrets.YT_TOKEN }}
-      - run: |
+      - name: Guardar no ramo dados
+        run: |
+          git config --global user.name "Números"; git config --global user.email "actions@github.com"
+          t=$(mktemp -d); cp "$DADOS"/*.json "$t"/; url=$(git remote get-url origin); h=$(git config --get http.https://github.com/.extraheader)
+          cd "$t"; git init -q -b dados; git add .; git commit -qm "Leitura de $(TZ=America/Sao_Paulo date '+%d/%m %H:%M')"
+          git -c "http.https://github.com/.extraheader=$h" push -q -f "$url" dados
+      - name: Guardar no projeto só o que mudou
+        run: |
+          rm -rf "$DADOS"
           git add -A docs LICOES.md; git diff --cached --quiet && exit 0
-          git config user.name "Números"; git config user.email "actions@github.com"
-          git commit -qm "Números do dia"
+          git commit -qm "Lições e comentários novos"
           for n in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null; sleep 3; done; exit 1

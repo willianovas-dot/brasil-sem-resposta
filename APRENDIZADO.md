@@ -32,6 +32,10 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Só personagens, objetos, músicas e efeitos criados aqui. Nenhum rosto real, marca ou logotipo.
 - Fato com fonte. O que não é certo aparece como dúvida ("a polícia disse que").
 
+## Retenção (pedido do William, 27/12/2026)
+- Gente ficando quer dizer que a história e o desenho agradaram. Gente saindo quer dizer que algo está errado: ache a fala e a cena onde saíram (tela Números do app) e não repita no próximo.
+- Só julgue com 100 visualizações ou mais. A curva mostra onde a pessoa saiu; o motivo é uma pista, confirme em mais de um vídeo.
+
 ## Números do YouTube
 - 26/12/2026, Short da taça, 3h40 no ar: 730 visualizações, 40,8% continuaram e 59,2% passaram para o próximo. 94,8% vieram do feed dos Shorts e só 1,5% da pesquisa. Ficou parado 1 hora e só depois começou a subir.
 - Conclusão (um vídeo só, confirmar com os próximos): quem fica assiste bastante; a perda está nos 2 primeiros segundos.

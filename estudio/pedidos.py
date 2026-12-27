@@ -20,7 +20,7 @@ def gh(*a, **campos):
 def roda(*a, **amb):
     r = subprocess.run([sys.executable, *a], capture_output=True, text=True, env=os.environ | amb)
     print(r.stdout[-1500:], r.stderr[-1500:])
-    return r.returncode, r.stdout.strip().split("\n")
+    return r.returncode, (r.stdout.strip() + ("\n" + r.stderr.strip() if r.returncode else "")).split("\n")  # o motivo do erro sai em stderr
 
 
 def guarda(msg):
@@ -53,6 +53,8 @@ def atende(i):
         _, linhas = roda("estudio/canal.py", p["modo"], p["alvo"], GITHUB_OUTPUT="", **texto)
         roda("estudio/seo.py")
         return linhas[-1] or "Deu erro. Tente de novo.", True
+    if p["acao"] == "ler":
+        gh("-X", "POST", f"repos/{R}/actions/workflows/numeros.yml/dispatches", ref="main")
     return p["resposta"], p["acao"] != "guardar"
 
 

@@ -1,7 +1,7 @@
 name: Radar de temas
 on:
   schedule:
-    - cron: "20 8 * * *" # 05:20 em São Paulo, antes da rotina do dia
+    - cron: "20 2,8,14,20 * * *" # 05:20, 11:20, 17:20 e 23:20 em São Paulo
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,5 +17,5 @@ jobs:
       - run: |
           git add docs; git diff --cached --quiet && exit 0
           git config user.name "Radar"; git config user.email "actions@github.com"
-          git commit -qm "Radar: temas mais procurados de hoje"
+          git commit -qm "Radar: fila arrumada pela procura"
           for n in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null; sleep 3; done; exit 1

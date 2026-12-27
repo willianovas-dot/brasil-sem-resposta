@@ -65,6 +65,8 @@ def comando(titulo, texto):
         return {"acao": "canal", "modo": "responder", "alvo": p[1]}
     if acao in ("playlists", "comentarios") and len(p) == 1:
         return {"acao": "canal", "modo": acao, "alvo": ""}
+    if acao == "atualizar" and len(p) == 1:
+        return {"acao": "ler", "resposta": "Lendo o YouTube agora. Os números novos chegam em 1 minuto."}
     if acao == "mudar":
         return {"acao": "guardar", "resposta": "Pedido guardado. O Claude lê na próxima rotina e refaz o vídeo."}
     raise SystemExit("Não entendi esse pedido.")

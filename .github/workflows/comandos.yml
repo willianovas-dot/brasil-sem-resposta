@@ -8,7 +8,7 @@ on:
 permissions:
   contents: write
   issues: write
-  actions: read
+  actions: write # para o botão "Ler agora" ligar a leitura dos números
 concurrency: { group: comandos, cancel-in-progress: false }
 jobs:
   pedido:
