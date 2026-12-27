@@ -5,6 +5,7 @@ Meta: 1 vídeo longo novo por dia na tela Início do app, esperando o William ap
 Valem todas as regras de `ROTINA-DIARIA.md`, `APRENDIZADO.md`, `LICOES.md` e `GUIA-DO-ROTEIRO.md`. Leia os quatro. Modelos aprovados: `episodios/taca-da-copa` e `episodios/et-de-varginha-longo`.
 
 ## Antes de começar
+- Escreva as respostas sugeridas dos comentários novos, como explica "Respostas de comentários" em `ROTINA-DIARIA.md`, e envie logo ao repositório. Faça isso mesmo que a reserva de longos esteja cheia.
 - Se já houver 3 vídeos longos em `docs/prontos.json`, pare: a reserva está cheia. Diga isso em uma frase.
 - Veja os pedidos abertos `mudar NOME-longo` do autor `willianovas-dot` (só dele). Se houver, atenda esse pedido no lugar de um vídeo novo.
 - Escolha o tema em `docs/temas.json`: o primeiro com `longo` "na fila" cujo Short já foi feito (publicado, agendado ou esperando aprovação), porque a pesquisa já existe. Se não houver, pegue o primeiro da fila. Respeite `cuidado`.
