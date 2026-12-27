@@ -1,7 +1,8 @@
 """Grava a narração de um episódio e calcula o tempo de cada palavra.
 Uso: python estudio/voz.py episodios/NOME   (cria voz.wav e tempos.json)
 Vozes: faber, cadu, jeff (Piper, treinadas com brasileiros, dados CC0), pm_alex (Kokoro) ou orion (voz oficial do Grok, paga por letra; precisa do segredo XAI_API_KEY).
-No ensaio (RAPIDO=1) a orion é trocada pela faber, para não gastar."""
+gemini-NOME (gemini-algenib, gemini-charon...): voz do Google, na cota grátis; precisa do segredo GEMINI_API_KEY (estudio/voz_gemini.py).
+No ensaio (RAPIDO=1) a orion e a gemini são trocadas pela faber, para não gastar."""
 import difflib
 import io
 import json
@@ -36,12 +37,15 @@ if certa.exists() and marca.exists():  # voz que o dono do canal já ouviu e apr
     print("Usando a voz aprovada")
     raise SystemExit(0)
 pronuncia, voz, vel = dados.get("pronuncia", {}), dados["voz"], dados.get("velocidade", 1)
-if voz in GROK and os.environ.get("RAPIDO"):
+if (voz in GROK or voz.startswith("gemini-")) and os.environ.get("RAPIDO"):
     voz = "faber"
 if voz in GROK:
     chave_grok, SR = os.environ.get("XAI_API_KEY", "").strip(), 24000
     if not chave_grok:
         raise SystemExit("Falta o segredo XAI_API_KEY no GitHub para usar a voz " + voz + ".")
+elif voz.startswith("gemini-"):
+    import voz_gemini
+    SR = voz_gemini.SR
 elif voz.startswith("pm_"):
     from kokoro_onnx import Kokoro
     SR, motor = 24000, Kokoro("modelos/kokoro-v1.0.onnx", "modelos/voices-v1.0.bin")
@@ -55,7 +59,7 @@ else:
 TONS = {"normal": (1.04, .75, .85, 0), "animado": (.98, .9, .95, 4), "ironico": (1.1, .85, .95, 1), "suspense": (1.18, .6, .8, -4), "serio": (1.12, .6, .8, -2), "surpresa": (1.02, .95, .95, 5)}
 OUVIDO = Path("modelos/sherpa-onnx-whisper-small")
 ouvinte = None
-if voz not in GROK and not voz.startswith("pm_") and OUVIDO.exists() and not os.environ.get("RAPIDO"):  # um programa que transcreve escolhe a gravação mais clara
+if voz not in GROK and not voz.startswith(("pm_", "gemini-")) and OUVIDO.exists() and not os.environ.get("RAPIDO"):  # um programa que transcreve escolhe a gravação mais clara
     import sherpa_onnx as so
     ouvinte = so.OfflineRecognizer.from_whisper(encoder=f"{OUVIDO}/small-encoder.int8.onnx", decoder=f"{OUVIDO}/small-decoder.int8.onnx", tokens=f"{OUVIDO}/small-tokens.txt", language="pt", num_threads=2)
 notas = []
@@ -151,6 +155,14 @@ def grava_fala(f):
 
 
 falas, pasta = dados["falas"], Path("voz-partes")
+if voz.startswith("gemini-"):  # a primeira máquina grava tudo num pedido só; as outras descansam
+    faltam = [f for f in falas if "silencio" not in f and not (pasta / f"{f['id']}.npz").exists()]
+    pasta.mkdir(exist_ok=True)
+    if faltam and (len(sys.argv) < 4 or sys.argv[2] == "0"):
+        for k, (som, lista) in voz_gemini.tudo(faltam, voz[7:]).items():
+            np.savez(pasta / f"{k}.npz", som=som, lista=json.dumps(lista), texto=next(f["texto"] for f in falas if f["id"] == k))
+    if len(sys.argv) > 3:
+        raise SystemExit(0)
 if len(sys.argv) > 3:  # python estudio/voz.py EP PARTE TOTAL: grava só uma parte das falas
     pasta.mkdir(exist_ok=True)
     for f in [f for f in falas if "silencio" not in f][int(sys.argv[2])::int(sys.argv[3])]:
