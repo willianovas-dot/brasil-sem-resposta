@@ -270,7 +270,7 @@ def semana(videos, hist, inscritos, agora):
     por_dia = len({h["dia"] for h in hist if h["dia"] > ini})
     novos = [v for v in videos if v["quando"][:10] > ini]
     r = {"de": f"{agora - timedelta(days=6):%d/%m}", "ate": f"{agora:%d/%m}", "dias": min(7, por_dia), "visualizacoes": sum(map(ganho, videos)), "publicados": len(novos),
-         "inscritos": inscritos - next((h["inscritos"] for h in ([base] if base else []) + hist if "inscritos" in h), inscritos), "vale": bool(base) or por_dia >= 7, "linhas": []}
+         "inscritos": inscritos - base["inscritos"] if base and "inscritos" in base else None, "total": inscritos, "vale": bool(base) or por_dia >= 7, "linhas": []}
     prontos = []
     for v in novos:
         m = v.get("mesma_idade")
