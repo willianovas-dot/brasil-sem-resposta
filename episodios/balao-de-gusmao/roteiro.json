@@ -1,0 +1,1176 @@
+{
+ "titulo": "O balão de Bartolomeu de Gusmão",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1709": "mil setecentos e nove"
+ },
+ "falas": [
+  {
+   "texto": "Um padre quase botou fogo no palácio! E o rei estava olhando.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_gusmao",
+       "x": -0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "a_criado",
+       "x": 0.55,
+       "z": -0.3,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": 0.05,
+       "y": 1.75,
+       "z": -0.5,
+       "esc": 0.95,
+       "fecha": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FOGO NO PALÁCIO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "fogo",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "c_rei_portugal",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O REI!",
+       "em": "rei",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "em": "rei"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Lisboa, 1709. O padre era Bartolomeu de Gusmão, nascido em Santos, no litoral paulista. Tinha uns vinte e quatro anos.",
+   "tom": [
+    "normal",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_terreiro1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LISBOA, 1709",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "a_terreiro1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_gusmao",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE SANTOS!",
+       "em": "Santos",
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "em": "padre"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Ele pediu licença ao rei para criar um instrumento de andar pelo ar. E o rei assinou embaixo!",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gusmao",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": 0.3
+      },
+      {
+       "quem": "c_rei_portugal",
+       "x": 0.5,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DÁ PRA|VOAR!",
+       "de": "a_gusmao",
+       "em": "instrumento"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_peticao",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ASSINADO",
+       "em": "assinou",
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "em": "assinou",
+     "sons": [
+      {
+       "em": "assinou",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Primeiro teste: um balãozinho de papel, com fogo embaixo. Subiu? Nada. Virou churrasco, ainda no chão.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gusmao",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        0.4,
+        1.0,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": 0.4,
+       "y": 0.05,
+       "z": 0.1,
+       "esc": 1.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TESTE NÚMERO 1",
+       "em": "teste",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "esc": 1.35,
+       "fecha": 0.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHURRASCO",
+       "em": "churrasco",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "Subiu",
+     "sons": [
+      {
+       "em": "Virou",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Dias depois, outra tentativa. Dessa vez, subiu! Uns quatro metros, com chama e tudo. Pertinho das cortinas.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gusmao",
+       "x": -0.5,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": 0.35,
+       "y": 0.5,
+       "z": 0.1,
+       "esc": 1.0,
+       "mov": [
+        {
+         "em": "vez",
+         "dur": 1.6,
+         "jeito": "suave",
+         "y": 1.7
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TESTE NÚMERO 2",
+       "em": "tentativa",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.9,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "a_dama2",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_gusmao",
+       "x": 0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": 0.0,
+       "y": 2.3,
+       "z": -0.5,
+       "esc": 0.85,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "suave",
+         "y": 2.75
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 METROS!",
+       "em": "quatro",
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "em": "Uns",
+     "sons": [
+      {
+       "em": "quatro",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 3.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": -0.1,
+       "y": 1.95,
+       "z": -0.9,
+       "esc": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "suave",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A CORTINA!",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "Pertinho",
+     "sons": [
+      {
+       "em": "cortinas",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Dois criados entraram em pânico, e derrubaram o balão. Foram os primeiros bombeiros da aviação!",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_criado",
+       "x": -0.55,
+       "z": 0,
+       "faz": "martela",
+       "cara": "grito",
+       "vira": 0.4
+      },
+      {
+       "quem": "a_criado2",
+       "x": 0.6,
+       "z": 0,
+       "faz": "martela",
+       "cara": "grito",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": 0.02,
+       "y": 1.75,
+       "z": -0.2,
+       "esc": 0.9,
+       "mov": [
+        {
+         "em": "derrubaram",
+         "dur": 0.7,
+         "jeito": "reto",
+         "y": 0.05,
+         "deita": 1.2
+        }
+       ]
+      },
+      {
+       "tipo": "a_vara",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_criado"
+      },
+      {
+       "tipo": "a_vara",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_criado2",
+       "id": "v2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TOMA!",
+       "em": "derrubaram",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": "derrubaram",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_criado",
+       "x": -0.45,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "a_criado2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MISSÃO CUMPRIDA",
+       "em": "bombeiros",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "em": "Foram"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Na plateia, estava um cardeal que depois virou papa. Ele contou tudo numa carta.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_palacio1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_cardeal",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FUTURO PAPA",
+       "em": "papa",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_cardeal",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EU VI!",
+       "em": "carta",
+       "cor": "branco",
+       "tam": 116
+      }
+     ],
+     "em": "contou"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Depois, ele soltou um balão ao ar livre. Esse subiu bem alto, e só desceu quando o fogo apagou.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_terreiro1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "a_gusmao",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      },
+      {
+       "quem": "sinha",
+       "x": 0.5,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": 0.05,
+       "y": 1.3,
+       "z": -0.6,
+       "esc": 0.95,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4.5,
+         "jeito": "suave",
+         "y": 2.6
+        }
+       ]
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": -0.1,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "y": 0.95
+        }
+       ]
+      },
+      {
+       "tipo": "passaro",
+       "x": 0.5,
+       "y": 1.65,
+       "z": -0.4,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LÁ NO ALTO",
+       "em": "alto",
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "em": "alto"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Ganhou o apelido de padre voador. Mas ele nunca saiu do chão! O balão era pequeno demais.",
+   "tom": [
+    "animado",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_terreiro1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_gusmao",
+       "x": 0,
+       "z": 0,
+       "faz": "a_equilibra",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PADRE VOADOR",
+       "em": "padre",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "a_terreiro1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.65,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "a_gusmao",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": 0,
+       "y": 0.02,
+       "z": 0.0,
+       "com": "a_gusmao",
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO CABE!",
+       "em": "pequeno",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "Mas",
+     "sons": [
+      {
+       "em": "chão",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Correu até um desenho de um navio com cara de pássaro. Um pesquisador diz que era pegadinha, para esconder o truque. Mas era simples: ar quente sobe.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_passarola",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A PASSAROLA",
+       "em": "navio",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "pássaro",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "folclorista",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEGADINHA?",
+       "em": "pegadinha",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "pesquisador"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_balaozinho",
+       "x": 0,
+       "y": 0.25,
+       "z": 0,
+       "esc": 1.35,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "y": 0.55
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AR QUENTE SOBE",
+       "em": "quente",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "simples",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Setenta e quatro anos depois, dois irmãos franceses fizeram um balão enorme. E ficaram com a fama!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_colina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.9,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "a_frances1",
+       "x": -0.5,
+       "z": 0.3,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_frances2",
+       "x": 0.5,
+       "z": 0.3,
+       "faz": "acena",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_balao_grande",
+       "x": 0,
+       "y": 1.35,
+       "z": -1.6,
+       "esc": 0.78
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1783",
+       "em": "Setenta",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": "fama",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E para você, quem inventou o balão: o brasileiro, ou os franceses?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_terreiro1709",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gusmao",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.6,
+        1.5,
+        0.2
+       ]
+      },
+      {
+       "quem": "a_frances1",
+       "x": 0.5,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
