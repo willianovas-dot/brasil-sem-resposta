@@ -521,5 +521,11 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "carta-de-caminha"
+ },
+ {
+  "nome": "Transamazônica",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "transamazonica"
  }
 ]
