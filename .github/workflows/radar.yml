@@ -9,10 +9,12 @@ concurrency: radar
 jobs:
   radar:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - run: python3 estudio/radar.py
+      - run: python3 estudio/potencial.py # nota de cada vídeo que espera aprovação
+        continue-on-error: true
       - run: python3 estudio/seo.py
       - run: |
           git add docs; git diff --cached --quiet && exit 0

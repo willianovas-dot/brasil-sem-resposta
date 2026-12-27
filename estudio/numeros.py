@@ -261,6 +261,38 @@ def aprende(videos, agora):
     return licoes, pesos
 
 
+def semana(videos, hist, inscritos, agora):
+    """Resumo dos últimos 7 dias, refeito a cada leitura: ganho, melhor, pior e o que repetir. Só compara com vídeos da mesma idade."""
+    ini = (agora - timedelta(days=7)).strftime("%Y-%m-%d")
+    velhos = [h for h in hist if h["dia"] <= ini]
+    base = velhos[-1] if velhos else None
+    ganho = lambda v: v["visualizacoes"] - (base["videos"].get(v["id"], [0])[0] if base else 0)
+    por_dia = len({h["dia"] for h in hist if h["dia"] > ini})
+    novos = [v for v in videos if v["quando"][:10] > ini]
+    r = {"de": f"{agora - timedelta(days=6):%d/%m}", "ate": f"{agora:%d/%m}", "dias": min(7, por_dia), "visualizacoes": sum(map(ganho, videos)), "publicados": len(novos),
+         "inscritos": inscritos - (base or hist[0])["inscritos"] if hist else 0, "vale": bool(base) or por_dia >= 7, "linhas": []}
+    prontos = []
+    for v in novos:
+        m = v.get("mesma_idade")
+        if m and m[0] >= 1440 and m[3] >= 3:  # 1 dia no ar e 3 vídeos do mesmo tipo para comparar
+            prontos.append((m[1] / max(m[2], 1), v))
+    prontos.sort(key=lambda x: -x[0])
+    if len(prontos) < 3:
+        lider = max(videos, key=ganho, default=None)
+        if lider:
+            r["linhas"].append(["Mais visto", f"“{lider['titulo']}” ganhou {milhar(ganho(lider))} visualizações."])
+        r["linhas"].append(["Melhor e pior", f"Ainda é cedo para dizer. Preciso de 3 vídeos da semana com 1 dia no ar e outros 3 do mesmo tipo para comparar. Tenho {len(prontos)}."])
+        return r
+    (a, bom), (z, ruim) = prontos[0], prontos[-1]
+    conta = lambda x: f"{x:.1f}".replace(".", ",") + " vezes o normal do canal, na mesma idade"
+    r["linhas"] += [["Melhor", f"“{bom['titulo']}”: {conta(a)}."], ["Mais fraco", f"“{ruim['titulo']}”: {conta(z)}."]]
+    lb, lr = bom.get("retencao"), ruim.get("retencao")
+    r["linhas"].append(["O que repetir", f"Fazer mais um tema parecido com “{bom['titulo']}”" + (f". {lb['comeco']}% passaram do começo: use a mesma abertura." if lb and lb["certeza"] else ".")])
+    if lr and lr["certeza"] and lr["leitura"][0] != "bom":
+        r["linhas"].append(["O que mudar", lr["leitura"][1]])
+    return r
+
+
 def main():
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
@@ -319,7 +351,7 @@ def main():
     futuros = sorted(datetime.fromisoformat(v["quando"]) for v in json.loads(Path("docs/videos.json").read_text(encoding="utf-8")) if datetime.fromisoformat(v["quando"]) > agora)
     sem_video = "" if futuros and futuros[0] - agora <= timedelta(hours=24) else "Não há nada marcado para as próximas 24 horas. Aprove um vídeo na tela Início."
     guarda({"quando": agora.isoformat(timespec="minutes"), "detalhes": lido, "completo": bool(lido), "aviso": aviso, "canal": {"inscritos": int(canal.get("subscriberCount", 0)), "visualizacoes": int(canal.get("viewCount", 0))},
-            "horas": por_hora(videos, minuto), "decisoes": decide(videos, minuto, sem_video), "videos": sorted(videos, key=lambda v: -v["visualizacoes"]), "historico": hist, "licoes": licoes}, senha, sal)
+            "horas": por_hora(videos, minuto), "decisoes": decide(videos, minuto, sem_video), "videos": sorted(videos, key=lambda v: -v["visualizacoes"]), "historico": hist, "licoes": licoes, "semana": semana(videos, hist, int(canal.get("subscriberCount", 0)), agora)}, senha, sal)
     Path("docs/pesos.json").write_text(json.dumps(pesos, ensure_ascii=False), encoding="utf-8")
     Path("LICOES.md").write_text("# Lições tiradas dos números\n\nEscrito sozinho por `estudio/numeros.py`. Leia antes de escrever um roteiro novo.\n\n" + "".join(f"- {l}\n" for l in licoes), encoding="utf-8")
     print(f"{len(videos)} vídeos lidos. Detalhes lidos agora: {'sim' if yt2 else 'não'}. Trancado com senha: {'sim' if senha else 'não'}. {aviso}")

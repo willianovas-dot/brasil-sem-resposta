@@ -37,3 +37,7 @@ Rosto coberto, gente ou objeto cortado, texto em cima de texto, cena que não co
 - Siglas soam mal na voz: escreva o nome por extenso ou use `pronuncia`.
 - Sons que viram palavrão na voz faber: "cor-de-rosa", "Boston", "Curuçá", "Oswaldo Cruz", "Portinari", "portão". Troque a palavra na fala e deixe o nome escrito na tela.
 - Conflito em `docs/temas.json` ao enviar: `git checkout --ours docs/temas.json` no rebase, depois `python3 estudio/tema.py` de novo.
+
+## Título com 3 opções e nota de potencial (27/12/2026)
+- Em todo vídeo novo, ponha em `salva(...)` o campo `titulos=[opção 2, opção 3]`. O app mostra as três e o William escolhe ao aprovar. Regras: a palavra-chave no começo, até 62 letras, verdade contada no vídeo, no máximo uma palavra em maiúscula, e nenhuma em caso com mortes. Longo: escreva direto em `docs/titulos.json`.
+- `estudio/potencial.py` dá a nota que ordena a tela Aprovar (4 vezes por dia, com o Radar, e logo depois de gravar). Se a palavra-chave leva ao assunto errado na Wikipédia, acrescente o artigo certo em `estudio/artigos.json`. História com dia marcado: `estudio/datas.json` (mês-dia).

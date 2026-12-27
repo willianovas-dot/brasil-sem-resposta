@@ -41,4 +41,7 @@ def salva(nome, titulo, falas, pub, pronuncia=None):
     desc = f"{pub['resumo']}\n\n{pub['pergunta']} Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\n{fontes}\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n{pub['hashtags']}"
     tags = pub["tags"] + ["mistério", "história do brasil", "curiosidades", "animação", "brasil sem resposta"]
     (d / "publicar.json").write_text(json.dumps(dict(tipo="curto", titulo=pub["titulo"] + " #shorts", chave=pub["chave"], descricao=desc, tags=tags), ensure_ascii=False, indent=1), encoding="utf-8")
+    if pub.get("titulos"):  # mais 2 opções, para o William escolher no app
+        a = Path("docs/titulos.json"); t = json.loads(a.read_text(encoding="utf-8")) if a.exists() else {}
+        a.write_text(json.dumps(t | {nome: pub["titulos"][:2]}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(nome, len(" ".join(f["texto"] for f in falas).split()), "palavras")

@@ -3,7 +3,7 @@ Assim nenhum pedido se perde: se dez chegarem juntos, a última execução atend
 import json, os, re, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from app import comando
+from app import comando, escolhe
 
 R, DONO = os.environ["GITHUB_REPOSITORY"], int(os.environ["DONO"])
 BOM = re.compile(r"^(Enviado para|O vídeo entrou|Já existe|O acesso|Canal errado|Esse horário|O YouTube recusou|A conexão caiu|Não achei|Título ou)")
@@ -45,6 +45,10 @@ def atende(i):
         pasta = f"/tmp/pronto-{ep}-{run}"
         if subprocess.run(["gh", "run", "download", run, "-R", R, "-n", f"video-{ep}", "-D", pasta]).returncode:
             return "Não achei a gravação desse vídeo. Peça para gravar de novo.", True
+        try:
+            escolhe(ep, i["body"] or "")
+        except SystemExit as e:
+            return str(e), True
         cod, linhas = roda("estudio/publica.py", f"episodios/{ep}", f"{pasta}/video.mp4", "agendado", QUANDO=p["quando"])
         if not cod:
             subprocess.run([sys.executable, "estudio/app.py", "enviado", ep], check=True)

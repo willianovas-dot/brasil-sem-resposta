@@ -22,6 +22,25 @@ def situacao(ep, texto):
     grava("docs/temas.json", fila)
 
 
+def escolhe(ep, texto):
+    """Título escolhido na hora de aprovar. Só vale um dos que o app mostrou. Devolve o título trocado ou None."""
+    m = re.search(r"^Título: (.+)$", texto.replace("\r", ""), re.M)
+    arq = Path(f"episodios/{ep}/publicar.json")
+    if not m or not arq.exists():
+        return None
+    novo, d = m.group(1).strip(), json.loads(arq.read_text(encoding="utf-8"))
+    velho = d["titulo"].replace(" #shorts", "")
+    opcoes = json.loads(Path("docs/titulos.json").read_text(encoding="utf-8")).get(ep, []) if Path("docs/titulos.json").exists() else []
+    if novo == velho:
+        return None
+    if novo not in opcoes:
+        raise SystemExit("Esse título não está entre as opções do app. Nada foi enviado.")
+    grava(arq, d | {"titulo": novo + (" #shorts" if "#shorts" in d["titulo"] else "")})
+    grava("docs/titulos.json", le("docs/titulos.json") | {ep: [velho if t == novo else t for t in opcoes]})
+    grava("docs/prontos.json", [x | {"titulo": novo} if x["ep"] == ep else x for x in le("docs/prontos.json")])
+    return novo
+
+
 def comando(titulo, texto):
     p = titulo.strip().split()
     acao = p[0].lower() if p else ""
