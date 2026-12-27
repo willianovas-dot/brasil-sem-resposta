@@ -32,7 +32,7 @@ fa("E a campeã nem viu a festa. Dois dias antes da eleição, ela tinha voltado
   pl("povo", cam(y=1.3, dist=4.8), [ge("torcedor", -.4, "ombros", "confuso"), ge("eleitora", .42, "binoculo", "normal")], [], [ba("CADÊ ELA?", "torcedor", .2)]),
   pl("estrada", cam(y=1.1, dist=6.2), [], [ob("caminhao_rino", 0, 0, 0, tchau=1)], [et("TCHAU!", .1, "amarelo", 116)], em="Dois", sons=[so("voltado", "passos")])),
 fa("A história saiu em jornal de Nova York. E inspirou um partido de verdade, no Canadá: o Partido Rinoceronte!", ["animado", "surpresa"],
-  pl("redacao", cam(y=1.1, dist=4.0), [], [ob("jornal", 0, .4, 0, esc=1.25, texto="RINO VENCE|NO BRASIL")], [et("NOVA YORK", "Nova", "branco", 104)]),
+  pl("redacao", cam(y=1.1, dist=4.0), [], [ob("jornal_a", 0, .4, 0, esc=1.25, texto="RINO VENCE|NO BRASIL")], [et("NOVA YORK", "Nova", "branco", 104)]),
   pl("neve", cam(y=1.3, dist=5.2), [ge("canadense", -.62, "comemora", "festa", z=.2)], [CA(.35, 0, -.5, esc=.8, faixa="PARTIDO")], [et("NO CANADÁ!", "Canadá", "vermelho", 104)], em="inspirou", sons=[so("Rinoceronte", "torcida")])),
 fa("Qual bicho você acha que ganharia uma eleição hoje?", "animado",
   pl("zoologico", cam(y=1.15, dist=5.4), [ge("narrador", -.55, "fala", "feliz", z=.5)], [CA(.3, 0, -.4, esc=.85)], [et("COMENTA AÍ!", .1, "verde", 100)])),

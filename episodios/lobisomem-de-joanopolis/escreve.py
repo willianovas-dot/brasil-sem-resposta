@@ -24,7 +24,7 @@ fa("Aí, na lua cheia, ele se transforma e sai correndo. Só que precisa voltar 
   pl("sala_casa", cam(y=1.3, dist=4.8), [ge("senhora", -.42, "abraca", "bravo"), ge("lobisomem", .45, "ombros", "triste")], [], [ba("ISSO SÃO HORAS?", "senhora", "adolescente")], em="precisa", sons=[so("Igual", "porta")])),
 fa("Em 1983, uma folclorista da cidade estudou a lenda. E um jornal deu a ideia do título: capital do lobisomem!", ["normal", "animado"],
   pl("escola", cam(y=1.3), [ge("folclorista", 0, "le", "feliz")], [ob("livro", 0, 0, 0, com="folclorista")], [et("1983", "1983", "amarelo", 130)]),
-  pl("redacao", cam(y=1.1, dist=4.0), [], [ob("jornal", 0, .4, 0, esc=1.25, texto="CAPITAL DO|LOBISOMEM")], [et("O TÍTULO", "título", "branco", 104)], em="jornal", sons=[so("capital", "batida")])),
+  pl("redacao", cam(y=1.1, dist=4.0), [], [ob("jornal_a", 0, .4, 0, esc=1.25, texto="CAPITAL DO|LOBISOMEM")], [et("O TÍTULO", "título", "branco", 104)], em="jornal", sons=[so("capital", "batida")])),
 fa("Nem todo mundo gostou. Mas, em 1998, gravaram ali um comercial com lobisomem. Aí a cidade abraçou o bicho.", ["ironico", "normal", "animado"],
   pl("praca", cam(y=1.3, dist=4.6), [ge("senhora", -.4, "nega", "bravo"), ge("padre", .45, "nega", "serio")], [], [et("CREDO!", "gostou", "vermelho", 110)]),
   pl("praca", cam(y=1.3, dist=4.8), [ge("lobisomem", -.3, "acena", "festa")], [ob("camera_tv", .55, 0, .1)], [et("GRAVANDO!", "comercial", "amarelo", 104)], em="gravaram"),

@@ -19,7 +19,7 @@ fa("Naquele tempo, foto precisava ser revelada. O comandante mandou fazer isso a
   pl("banheiro", cam(y=1.3, dist=4.8), [ge("fotografo", 0, "le", "serio")], [], [et("NO BANHEIRO", "banheiro", "amarelo", 100)], em="mesmo", sons=[so("banheiro", "porta")]), musica="nenhuma"),
 fa("As fotos chegaram até o presidente Juscelino, e foram parar nos jornais. O país inteiro só falava nisso.", ["animado", "animado"],
   pl("sala_trofeus", cam(y=1.3, dist=4.8), [ge("ministro", 0, "susto", "assustado")], [], [et("O PRESIDENTE", "presidente", "branco", 96)]),
-  pl("redacao", cam(y=1.1, dist=4.0), [], [ob("jornal", 0, .4, 0, esc=1.25, texto="DISCO VOADOR!", foto=1)], [et("EXTRA! EXTRA!", .1, "vermelho", 96)], em="jornais", sons=[so("jornais", "batida")])),
+  pl("redacao", cam(y=1.1, dist=4.0), [], [ob("jornal_a", 0, .4, 0, esc=1.25, texto="DISCO VOADOR!", foto=1)], [et("EXTRA! EXTRA!", .1, "vermelho", 96)], em="jornais", sons=[so("jornais", "batida")])),
 fa("A Marinha analisou, e ficou em cima do muro. Disse que só as fotos não provavam nada.", ["normal", "ironico"],
   pl("terreno", cam(y=1.75, dist=5.6), [ge("almirante", 0, "sentado", "confuso", y=1.27, z=-.95)], [], [et("EM CIMA DO MURO", "muro", "amarelo", 80)], sons=[so("muro", "boing")])),
 fa("Só que tinha um porém. Quatro anos antes, esse mesmo fotógrafo publicou como se faz uma foto falsa de disco voador. Ops!", ["suspense", "surpresa", "ironico"],
