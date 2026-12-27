@@ -1,0 +1,1225 @@
+{
+ "titulo": "Revolta da Vacina",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1904": "mil novecentos e quatro",
+  "1908": "mil novecentos e oito",
+  "1980": "mil novecentos e oitenta"
+ },
+ "falas": [
+  {
+   "texto": "Teve guerra na rua por causa da vacina! Bonde virado, barricada e tiro.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_rua_antiga_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.2,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "a_estivador",
+       "x": -0.45,
+       "z": 0.5,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 0.5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": -0.32
+        }
+       ]
+      },
+      {
+       "quem": "a_guarda20",
+       "x": 0.5,
+       "z": 0.3,
+       "faz": "corre",
+       "cara": "bravo",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bonde",
+       "x": 0,
+       "y": 0.1,
+       "z": -1.5,
+       "virado": 1,
+       "fogo": 1,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUERRA DA VACINA!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "rua",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_rua_antiga_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_lavadeira",
+       "x": -0.45,
+       "z": -0.75,
+       "faz": "ergue",
+       "cara": "bravo"
+      },
+      {
+       "quem": "a_estivador",
+       "x": 0.4,
+       "z": -0.75,
+       "faz": "aponta",
+       "cara": "grito",
+       "para": [
+        1.2,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_barricada",
+       "x": 0,
+       "y": 0,
+       "z": 0.1
+      }
+     ],
+     "textos": [],
+     "em": "barricada",
+     "sons": [
+      {
+       "em": "tiro",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Rio de Janeiro, novembro de 1904. A varíola matava, e deixava marcas para sempre.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "a_dama1",
+       "x": 0.75,
+       "z": 0.5,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": -0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bonde",
+       "x": -0.1,
+       "y": 0,
+       "z": -0.6,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.25
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO, 1904",
+       "em": "1904",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_variola",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A VARÍOLA",
+       "em": "varíola",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "A",
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "O médico Oswaldo Cruz queria vacinar todo mundo. O governo fez uma lei. Vacina obrigatória!",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_doutor",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_frasco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_doutor",
+       "esc": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OSWALDO CRUZ",
+       "em": "Oswaldo",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_presidente",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_folha_lei",
+       "x": 0,
+       "y": -0.2,
+       "z": 0,
+       "com": "a_presidente",
+       "esc": 0.6,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OBRIGATÓRIA!",
+       "em": "obrigatória",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "governo",
+     "sons": [
+      {
+       "em": "obrigatória",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Só que o povo já estava no limite. A prefeitura derrubava os cortiços do centro. Milhares de pobres ficaram sem casa.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_estivador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      },
+      {
+       "quem": "a_lavadeira",
+       "x": 0.42,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_cortico",
+       "x": 0,
+       "y": 0,
+       "z": -0.8,
+       "abre": "cortiços"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ABAIXO!",
+       "em": "cortiços",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "A",
+     "sons": [
+      {
+       "em": "centro",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_lavadeira",
+       "x": -0.35,
+       "z": 0,
+       "faz": "segura",
+       "cara": "triste"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM CASA",
+       "em": "sem",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "Milhares"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Tinha agente entrando na casa dos outros, atrás de rato e mosquito. Imagina: você de pijama, e a visita é o fiscal do rato!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_agente",
+       "x": -0.35,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "serio",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pernilongo",
+       "x": 0.5,
+       "y": 1.35,
+       "z": 0.1,
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ O RATO?",
+       "em": "rato",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "entrando",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_pijama",
+       "x": -0.42,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "a_agente",
+       "x": 0.45,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BOM DIA!",
+       "de": "a_agente",
+       "em": "visita"
+      }
+     ],
+     "em": "Imagina",
+     "sons": [
+      {
+       "em": "fiscal",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Explicar a vacina? Quase ninguém explicou. Aí o boato correu mais que o bonde.",
+   "tom": [
+    "ironico",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_agente",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E A EXPLICAÇÃO?",
+       "em": "Quase",
+       "cor": "branco",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_dama1",
+       "x": -0.42,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "assustado",
+       "vira": 0.5
+      },
+      {
+       "quem": "a_lavadeira",
+       "x": 0.4,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SABIA QUE...",
+       "de": "a_dama1",
+       "em": 0.1
+      }
+     ],
+     "em": "Aí",
+     "sons": [
+      {
+       "em": "bonde",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Vazou o plano: sem vacina, nada de emprego, de escola, e nem de casamento!",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "jornal_a",
+       "x": 0,
+       "y": -0.2,
+       "z": 0,
+       "com": "jornalista",
+       "esc": 0.6,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VAZOU!",
+       "em": "vazou",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "capela_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_casaca",
+       "x": -0.42,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "a_dama1",
+       "x": 0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NEM CASAR?!",
+       "em": "casamento",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "escola",
+     "sons": [
+      {
+       "em": "casamento",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "A cidade explodiu. Foi uma semana de revolta. Militares até tentaram derrubar o presidente, e não conseguiram.",
+   "tom": [
+    "surpresa",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_rua_antiga_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2,
+      "treme": 0.5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_bonde",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "virado": 1,
+       "fogo": 1,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UMA SEMANA",
+       "em": "semana",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_marechal",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.6,
+        1.4,
+        0
+       ]
+      },
+      {
+       "quem": "a_presidente",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GOLPE?",
+       "em": "derrubar",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "Militares"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f08"
+  },
+  {
+   "texto": "O saldo foi triste. Trinta mortos, mais de cem feridos, e centenas de presos mandados para o Acre.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -0.45,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.45,
+       "y": 0,
+       "z": 0,
+       "id": "v2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "30 MORTOS",
+       "em": "Trinta",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "b_porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_estivador",
+       "x": -0.55,
+       "z": 0,
+       "faz": "anda",
+       "cara": "triste",
+       "vira": 0.5
+      },
+      {
+       "quem": "catador",
+       "x": 0.02,
+       "z": -0.2,
+       "faz": "anda",
+       "cara": "triste",
+       "vira": 0.5
+      },
+      {
+       "quem": "a_guarda20",
+       "x": 0.65,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARA O ACRE",
+       "em": "Acre",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "centenas"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "O governo recuou, e suspendeu a obrigação. Mas a varíola não recuou. Em 1908, matou mais de seis mil pessoas no Rio.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_presidente",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SUSPENSA",
+       "em": "suspendeu",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "a_rua_antiga_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_variola",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.6,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "suave",
+         "esc": 1.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELA VOLTOU",
+       "em": "varíola",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "Mas"
+    },
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_doutor",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "6 MIL MORTES",
+       "em": "seis",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "1908"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "E como acabou? Com campanha e muita vacina, a doença sumiu do Brasil. Em 1980, sumiu do planeta inteiro!",
+   "tom": [
+    "suspense",
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.42,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      },
+      {
+       "quem": "a_lavadeira",
+       "x": 0.42,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_frasco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "medica",
+       "esc": 0.45
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "d_globo",
+       "x": 0,
+       "y": 0.55,
+       "z": -0.3,
+       "esc": 0.8
+      },
+      {
+       "tipo": "a_variola",
+       "x": 0,
+       "y": 0.6,
+       "z": 1.1,
+       "esc": 0.75,
+       "fora": true,
+       "mov": [
+        {
+         "em": "planeta",
+         "dur": 0.8,
+         "jeito": "suave",
+         "esc": 0.01,
+         "y": 1.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VARÍOLA: ZERO!",
+       "em": "planeta",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "em": "Em",
+     "sons": [
+      {
+       "em": "planeta",
+       "som": "boing"
+      },
+      {
+       "em": "inteiro",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E você, em 1904, ia para a barricada ou para a fila da vacina?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      },
+      {
+       "quem": "medica",
+       "x": 0.42,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_barricada",
+       "x": -0.5,
+       "y": 0,
+       "z": -1.2,
+       "fora": true
+      },
+      {
+       "tipo": "a_frasco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "medica",
+       "esc": 0.45
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
