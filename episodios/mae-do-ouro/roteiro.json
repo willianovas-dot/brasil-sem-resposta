@@ -1,0 +1,1153 @@
+{
+ "titulo": "Mãe do Ouro",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {},
+ "falas": [
+  {
+   "texto": "Uma bola de fogo mostra onde tem ouro! É a lenda da Mãe do Ouro.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro",
+       "x": -0.35,
+       "z": 0,
+       "faz": "corre",
+       "cara": "festa",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_bola_ouro",
+       "x": -0.1,
+       "y": 1.75,
+       "z": -0.6,
+       "cauda": 1.3,
+       "esc": 0.8,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SIGA O FOGO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "fogo",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_mae_ouro",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MÃE DO OURO",
+       "em": "Mãe",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "É"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Corre pelo interior do Brasil, desde a corrida do ouro, há uns trezentos anos.",
+   "tom": "normal",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_acampamento_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_avo",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0.45,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LENDA ANTIGA",
+       "em": "interior",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "c_vila_ouro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro2",
+       "x": -0.4,
+       "z": 0,
+       "faz": "corre",
+       "cara": "festa",
+       "vira": 0.8
+      },
+      {
+       "quem": "c_minerador",
+       "x": 0.45,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORRIDA DO OURO",
+       "em": "corrida",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ],
+     "em": "corrida"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "De noite, a bola voa sobre os morros. E o povo já quer cavar. É um detector de metais com asas!",
+   "tom": [
+    "suspense",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_bola_ouro",
+       "x": -0.6,
+       "y": 1.0,
+       "z": -0.4,
+       "cauda": 1.35,
+       "esc": 1.05,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OLHA LÁ!",
+       "em": "voa",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "b_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "b_cava",
+       "cara": "feliz",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_veio",
+       "x": 0.4,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAVA, CAVA!",
+       "em": "cavar",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "povo"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_detector",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PIPIPIPI!",
+       "em": "detector",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "detector",
+     "sons": [
+      {
+       "em": "detector",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "E ela se transforma: vira mulher de cabelo dourado e vestido branco.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_bola_ouro",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SE TRANSFORMA!",
+       "em": "transforma",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "b_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_mae_ouro",
+       "x": 0,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TCHARAM!",
+       "em": "mulher",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "em": "mulher",
+     "sons": [
+      {
+       "em": "mulher",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Só que ela não dá ouro. Ela é a guarda! Protege o ouro, os rios e as montanhas.",
+   "tom": [
+    "ironico",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro2",
+       "x": -0.4,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_mae_ouro",
+       "x": 0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PODE PARAR",
+       "de": "b_mae_ouro",
+       "em": 0.3
+      }
+     ]
+    },
+    {
+     "lugar": "b_riacho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_mae_ouro",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A GUARDIÃ",
+       "em": "guarda",
+       "cor": "verde",
+       "tam": 112
+      }
+     ],
+     "em": "guarda",
+     "sons": [
+      {
+       "em": "guarda",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Uma versão se passa em Mato Grosso. Um homem escravizado tinha que achar ouro para um senhor cruel. Ele chorou no mato.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_mina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_antonio",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "b_senhor_mina",
+       "x": 0.5,
+       "z": -0.4,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        -0.8,
+        1.2,
+        0.4
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MATO GROSSO",
+       "em": "Mato",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_brejo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_antonio",
+       "x": 0,
+       "z": 0,
+       "faz": "a_senta_chao",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "chorou"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f06"
+  },
+  {
+   "texto": "A Mãe do Ouro apareceu. Pediu fitas coloridas e um espelho. Em troca, mostrou o ouro. E pediu segredo.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_brejo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_antonio",
+       "x": -0.42,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_mae_ouro",
+       "x": 0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_fitas_espelho",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O PEDIDO DELA",
+       "em": "fitas",
+       "cor": "azul",
+       "tam": 92
+      }
+     ],
+     "em": "Pediu",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "b_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_mae_ouro",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        0.4,
+        0.3
+       ]
+      },
+      {
+       "quem": "b_antonio",
+       "x": 0.1,
+       "z": -0.5,
+       "faz": "agachado",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_veio",
+       "x": 0.55,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEGREDO!",
+       "em": "segredo",
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "em": "troca"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "O senhor castigou o homem até descobrir o lugar. E cavou, cavou. O ouro parecia sem fim.",
+   "tom": [
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_mina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_senhor_mina",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELE DESCOBRIU",
+       "em": "descobrir",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "b_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "b_senhor_mina",
+       "x": -0.75,
+       "z": 0.9,
+       "faz": "ergue",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_mina",
+       "x": 0.3,
+       "y": 0,
+       "z": -0.4,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM FIM?",
+       "em": "fim",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "em": "cavou"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Aí ela avisou: saia antes do meio-dia! O homem saiu. E a mina desabou.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_mae_ouro",
+       "x": -0.42,
+       "z": 0,
+       "faz": "calma",
+       "cara": "assustado",
+       "vira": 0.3
+      },
+      {
+       "quem": "b_antonio",
+       "x": 0.42,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SAIA JÁ!",
+       "de": "b_mae_ouro",
+       "em": "saia"
+      }
+     ]
+    },
+    {
+     "lugar": "b_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5.4,
+      "treme": 0.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_mina",
+       "x": 0,
+       "y": 0,
+       "z": -0.2,
+       "cai": 1,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACABOU A GANÂNCIA",
+       "em": "mina",
+       "cor": "vermelho",
+       "tam": 76
+      }
+     ],
+     "em": "homem",
+     "sons": [
+      {
+       "em": "desabou",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Em outra versão, ela prende marido ruim na caverna e arruma um melhor para a esposa. Bola de fogo e cupido!",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_gruta",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "b_mae_ouro",
+       "x": 0.45,
+       "z": 0,
+       "faz": "tranca",
+       "cara": "maroto",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TCHAU, QUERIDO",
+       "em": "marido",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "caverna",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa",
+       "vira": 0.3
+      },
+      {
+       "quem": "pescador",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_bola_ouro",
+       "x": 0,
+       "y": 1.5,
+       "z": -0.6,
+       "esc": 0.45
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CUPIDO!",
+       "em": "cupido",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "em": "arruma",
+     "sons": [
+      {
+       "em": "cupido",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "E a luz no céu? Astrônomos chamam meteoros muito brilhantes de bola de fogo. Foi isso que o povo viu? Ninguém provou.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "astronomo",
+       "x": -0.35,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "meteoro",
+       "x": 0.4,
+       "y": 1.4,
+       "z": -0.6,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "METEORO?",
+       "em": "meteoros",
+       "cor": "azul",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "b_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "astronomo",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      },
+      {
+       "quem": "b_mae_ouro",
+       "x": 0.42,
+       "z": 0,
+       "faz": "b_ri",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM PROVOU",
+       "em": "provou",
+       "cor": "branco",
+       "tam": 84
+      }
+     ],
+     "em": "Foi"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "No seu quintal, você ia cavar ou correr?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_bola_ouro",
+       "x": 0.4,
+       "y": 0.5,
+       "z": -0.2,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAVAR OU CORRER?",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
