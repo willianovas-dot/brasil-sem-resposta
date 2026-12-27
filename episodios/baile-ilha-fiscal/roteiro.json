@@ -1,0 +1,1267 @@
+{
+ "titulo": "Baile da Ilha Fiscal",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1889": "mil oitocentos e oitenta e nove"
+ },
+ "falas": [
+  {
+   "texto": "Deram uma festança, e perderam o país! Seis dias depois do baile, o Brasil não tinha mais imperador.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_dama2",
+       "x": -0.55,
+       "z": 0,
+       "faz": "a_valsa",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_imperador",
+       "x": 0.1,
+       "z": 0.3,
+       "faz": "a_tropeca",
+       "cara": "assustado"
+      },
+      {
+       "quem": "a_oficial",
+       "x": 0.7,
+       "z": 0,
+       "faz": "a_valsa",
+       "cara": "festa",
+       "fase": 2
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PERDERAM O PAÍS!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "6 DIAS DEPOIS",
+       "em": "Seis",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Seis",
+     "sons": [
+      {
+       "em": "imperador",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Nove de novembro de 1889, Rio de Janeiro. O castelinho da Ilha Fiscal brilha com luz elétrica, uma novidade.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_castelo",
+       "x": 0,
+       "y": 0.25,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO, 1889",
+       "em": "1889",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "sinha",
+       "x": -0.62,
+       "z": 0.8,
+       "faz": "bate_palma",
+       "cara": "festa"
+      },
+      {
+       "quem": "visitante",
+       "x": 0.62,
+       "z": 0.8,
+       "faz": "aponta",
+       "cara": "festa",
+       "para": [
+        0,
+        1.7,
+        -1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_castelo",
+       "x": 0,
+       "y": 1.0,
+       "z": -2.6,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUZ ELÉTRICA!",
+       "em": "luz",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "brilha"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "A festa era para os oficiais de um navio do Chile. Foram uns três mil convites. E apareceu gente a mais, claro.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_oficial",
+       "x": -0.4,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "a_dama1",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VISITA DO CHILE",
+       "em": "Chile",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_casaca",
+       "x": -0.75,
+       "z": 0,
+       "faz": "corre",
+       "cara": "festa",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": -0.5
+        }
+       ]
+      },
+      {
+       "quem": "a_dama2",
+       "x": 0.05,
+       "z": 0,
+       "faz": "anda",
+       "cara": "festa",
+       "vira": 0.6
+      },
+      {
+       "quem": "barao",
+       "x": 0.75,
+       "z": -0.4,
+       "faz": "corre",
+       "cara": "festa",
+       "vira": 0.9
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 MIL CONVITES",
+       "em": "três",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Foram",
+     "sons": [
+      {
+       "em": "apareceu",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "E a comida? Oitocentos quilos de camarão. Quinhentos perus. Dez mil litros de cerveja. Parece a tia que exagera no churrasco!",
+   "tom": [
+    "animado",
+    "surpresa",
+    "surpresa",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "barao",
+       "x": -0.6,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_camaroes",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 1.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "800 kg DE CAMARÃO",
+       "em": "Oitocentos",
+       "cor": "vermelho",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 3.7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_peru",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "500 PERUS",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "em": "Quinhentos",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_barril",
+       "x": -0.45,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "a_barril",
+       "x": 0.45,
+       "y": 0,
+       "z": 0,
+       "id": "b2"
+      },
+      {
+       "tipo": "a_barril",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "id": "b3"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "10 MIL LITROS",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Dez",
+     "sons": [
+      {
+       "em": "cerveja",
+       "som": "torcida"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "tia",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.6,
+        1.2,
+        1
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "COME MAIS!",
+       "de": "tia",
+       "em": 0.1
+      }
+     ],
+     "em": "Parece",
+     "sons": [
+      {
+       "em": "churrasco",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "A conta deu uns duzentos e cinquenta contos de réis. Era quase dez por cento do orçamento da província do Rio.",
+   "tom": [
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "ministro",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "250 CONTOS",
+       "em": "duzentos",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "ministro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "moedas",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUASE 10%",
+       "em": "dez",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "quase",
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Aí chega Dom Pedro Segundo. Conta a história que ele tropeçou na entrada, e brincou.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_imperatriz",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "a_imperador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DOM PEDRO 2º",
+       "em": "Pedro",
+       "cor": "azul",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": 0,
+       "z": 0,
+       "faz": "a_tropeca",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OPA!",
+       "em": 0.15,
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "em": "tropeçou",
+     "sons": [
+      {
+       "em": "tropeçou",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "O imperador tropeçou, mas o Império não caiu! Falou cedo demais.",
+   "tom": [
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": -0.35,
+       "z": 0,
+       "faz": "fala",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_oficial",
+       "x": 0.42,
+       "z": -0.2,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "O IMPÉRIO|NÃO CAIU!",
+       "de": "a_imperador",
+       "em": "Império"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "IH...",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "em": "Falou",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Segundo os relatos, naquela mesma noite, militares se reuniam na cidade. O assunto? Derrubar o governo.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_marechal",
+       "x": 0,
+       "z": -0.1,
+       "faz": "cochicha",
+       "cara": "serio"
+      },
+      {
+       "quem": "guarda_antigo",
+       "x": -0.62,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio",
+       "vira": 0.5
+      },
+      {
+       "quem": "capitao",
+       "x": 0.62,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ENQUANTO ISSO...",
+       "em": "noite",
+       "cor": "branco",
+       "tam": 86
+      }
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "guarda_antigo",
+       "x": -0.35,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      },
+      {
+       "quem": "capitao",
+       "x": 0.38,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0,
+        1.7,
+        1
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FIM DO IMPÉRIO?",
+       "em": "Derrubar",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "Derrubar"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f08"
+  },
+  {
+   "texto": "Na ilha, ninguém desconfiava. Dançaram até de madrugada.",
+   "tom": [
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_casaca",
+       "x": -0.72,
+       "z": 0,
+       "faz": "a_valsa",
+       "cara": "festa",
+       "vira": 0.4
+      },
+      {
+       "quem": "a_dama1",
+       "x": -0.1,
+       "z": 0,
+       "faz": "a_valsa",
+       "cara": "festa",
+       "fase": 1.5
+      },
+      {
+       "quem": "a_oficial",
+       "x": 0.4,
+       "z": -0.5,
+       "faz": "a_valsa",
+       "cara": "festa",
+       "fase": 3
+      },
+      {
+       "quem": "a_dama2",
+       "x": 0.85,
+       "z": 0,
+       "faz": "a_valsa",
+       "cara": "festa",
+       "fase": 4.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE FESTA!",
+       "em": "Dançaram",
+       "cor": "verde",
+       "tam": 108
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Diz a lenda que, depois, acharam de tudo por lá: ligas, corpetes, e até almofadas. Imagina quem foi buscar!",
+   "tom": [
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "guarda_antigo",
+       "x": -0.62,
+       "z": -0.5,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_achados",
+       "x": 0.2,
+       "y": 0.25,
+       "z": 0.1,
+       "esc": 0.9
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "barao",
+       "x": -0.45,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "assustado"
+      },
+      {
+       "quem": "guarda_antigo",
+       "x": 0.5,
+       "z": 0,
+       "faz": "segura",
+       "cara": "maroto",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É DE UM AMIGO...",
+       "de": "barao",
+       "em": 0.15
+      }
+     ],
+     "em": "Imagina",
+     "sons": [
+      {
+       "em": "buscar",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Seis dias depois, quinze de novembro. O marechal Deodoro lidera o golpe, e a monarquia acaba.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "guarda_antigo",
+       "x": -0.65,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      },
+      {
+       "quem": "a_marechal",
+       "x": 0,
+       "z": 0.2,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        1.2,
+        2.2,
+        0.8
+       ]
+      },
+      {
+       "quem": "capitao",
+       "x": 0.65,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "15 DE NOVEMBRO",
+       "em": "quinze",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "Deodoro",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_barril",
+       "x": -0.55,
+       "y": 0.46,
+       "z": 0.2,
+       "deita": -1.57
+      },
+      {
+       "tipo": "a_camaroes",
+       "x": 0.45,
+       "y": 0,
+       "z": -0.9,
+       "esc": 0.3
+      },
+      {
+       "tipo": "a_peru",
+       "x": -0.5,
+       "y": 0,
+       "z": -0.9,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACABOU!",
+       "em": 0.15,
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "monarquia"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Dois dias depois, a família imperial foi embora de navio, ainda de madrugada. Sem valsa, e sem camarão.",
+   "tom": [
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": 0,
+       "y": 0,
+       "z": -0.6,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RUMO AO EXÍLIO",
+       "em": "navio",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "a_imperatriz",
+       "x": 0.5,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_castelo",
+       "x": 0,
+       "y": 1.1,
+       "z": -3.4,
+       "apagado": 1,
+       "esc": 0.8,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "Sem"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f12"
+  },
+  {
+   "texto": "E você, iria nessa festa? Conta o que ia comer primeiro!",
+   "tom": [
+    "animado",
+    "animado"
+   ],
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.55,
+       "z": 0,
+       "faz": "fala",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_camaroes",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0,
+       "cor": "azul",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
