@@ -1,0 +1,1261 @@
+{
+ "titulo": "Boto cor-de-rosa",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {},
+ "falas": [
+  {
+   "texto": "O galã da festa era um golfinho! Pelo menos, é o que se conta na beira do rio.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_galante",
+       "x": 0,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      },
+      {
+       "quem": "b_caboclinha",
+       "x": -0.72,
+       "z": -0.5,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELE É UM BOTO!",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "b_margem_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_boto",
+       "x": 0,
+       "y": 0.0,
+       "z": -1.3,
+       "salta": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O GALÃ",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "Pelo",
+     "sons": [
+      {
+       "em": "rio",
+       "som": "chuva"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Essa é a lenda do boto-cor-de-rosa, uma das mais famosas da Amazônia.",
+   "tom": "animado",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_margem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_ribeirinho",
+       "x": -0.5,
+       "z": 0.1,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_boto",
+       "x": 0.45,
+       "y": 0.0,
+       "z": -1.4,
+       "corte": 1,
+       "y0": 0.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A LENDA DO BOTO",
+       "em": "lenda",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ]
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "É noite de festa junina. Tem fogueira, sanfona e milho. De repente, chega um rapaz que ninguém conhece.",
+   "tom": [
+    "animado",
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_sanfoneiro",
+       "x": -0.45,
+       "z": 0,
+       "faz": "b_sanfona",
+       "cara": "festa"
+      },
+      {
+       "quem": "b_caboclinha2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_sanfona",
+       "x": 0,
+       "y": 0.2,
+       "z": 0.02,
+       "com": "b_sanfoneiro"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÃO JOÃO!",
+       "em": "festa",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_ribeirinho",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_espiga",
+       "x": 0,
+       "y": 0.18,
+       "z": 0.03,
+       "com": "b_ribeirinho",
+       "esc": 1.3
+      }
+     ],
+     "textos": [],
+     "em": "milho"
+    },
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_galante",
+       "x": 0,
+       "z": -0.8,
+       "faz": "anda",
+       "cara": "maroto",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "z": 0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM É ESSE?",
+       "em": "ninguém",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "repente",
+     "sons": [
+      {
+       "em": "chega",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f03"
+  },
+  {
+   "texto": "Terno branco, sapato branco, chapéu na cabeça. Fala bonito, e dança melhor ainda.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 4.9,
+      "sobe": 0.35
+     },
+     "gente": [
+      {
+       "quem": "b_galante",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TODO DE BRANCO",
+       "em": "branco",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_galante",
+       "x": 0.4,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa",
+       "vira": -0.4
+      },
+      {
+       "quem": "b_caboclinha",
+       "x": -0.4,
+       "z": 0,
+       "faz": "danca",
+       "cara": "feliz",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PÉ DE VALSA",
+       "em": "dança",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Fala"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "As moças suspiram. Os outros rapazes não acham graça nenhuma.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_caboclinha",
+       "x": -0.38,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "feliz"
+      },
+      {
+       "quem": "b_caboclinha2",
+       "x": 0.38,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AI, AI...",
+       "de": "b_caboclinha",
+       "em": 0.3
+      }
+     ]
+    },
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_ribeirinho",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HUMPF!",
+       "em": "graça",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "outros"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Só uma coisa é estranha. O moço não tira o chapéu por nada. Nem naquele calorão.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.9
+     },
+     "gente": [
+      {
+       "quem": "b_galante",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO TIRA!",
+       "em": "tira",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_galante",
+       "x": 0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "maroto"
+      },
+      {
+       "quem": "b_caboclinha2",
+       "x": -0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TÔ BEM ASSIM",
+       "de": "b_galante",
+       "em": 0.1
+      }
+     ],
+     "em": "Nem"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f06"
+  },
+  {
+   "texto": "É que a transformação sai com defeito. No alto da cabeça, sobra o buraquinho por onde o boto respira!",
+   "tom": [
+    "ironico",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_margem_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_galante_sem",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEFEITO!",
+       "em": "defeito",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "b_margem_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 2.5
+     },
+     "gente": [
+      {
+       "quem": "b_galante_sem",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BURAQUINHO",
+       "em": "buraquinho",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "No",
+     "sons": [
+      {
+       "em": "buraquinho",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "É igual fantasia de última hora. Sempre fica alguma coisa de fora.",
+   "tom": [
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "b_fantasiado",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": -0.1
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FANTASIA RUIM",
+       "em": "fantasia",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Por isso, dizem que em festa de junho é bom pedir: moço, tira o chapéu, por favor?",
+   "tom": [
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.55,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": 0.5
+      },
+      {
+       "quem": "b_ribeirinho",
+       "x": 0.1,
+       "z": -0.2,
+       "faz": "ombros",
+       "cara": "confuso"
+      },
+      {
+       "quem": "b_galante",
+       "x": 0.68,
+       "z": -0.5,
+       "faz": "espreita",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTROLE DE CHAPÉU",
+       "em": "junho",
+       "cor": "branco",
+       "tam": 76
+      }
+     ]
+    },
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_galante",
+       "x": 0,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0.5,
+         "dur": 1.4,
+         "jeito": "reto",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OPA! TCHAU!",
+       "de": "b_galante",
+       "em": 0.1
+      }
+     ],
+     "em": "moço",
+     "sons": [
+      {
+       "em": "favor",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Antes do sol nascer, ele corre para o rio. Tchibum! E volta a ser boto.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_margem_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_galante",
+       "x": -0.7,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 1.3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LÁ VEM O SOL!",
+       "em": "sol",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_margem_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_boto",
+       "x": 0,
+       "y": 0,
+       "z": -1.2,
+       "salta": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TCHIBUM!",
+       "em": "Tchibum",
+       "cor": "azul",
+       "tam": 124
+      }
+     ],
+     "em": "Tchibum",
+     "sons": [
+      {
+       "em": "Tchibum",
+       "som": "chuva"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Tem gente que conta mais: o chapéu era uma arraia, e a espada, um peixe-elétrico.",
+   "tom": [
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_margem_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_arraia",
+       "x": 0,
+       "y": 0.1,
+       "z": 0.2,
+       "esc": 0.92
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O CHAPÉU",
+       "em": "chapéu",
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "b_margem_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_poraque",
+       "x": 0,
+       "y": 0.15,
+       "z": 0.3,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A ESPADA",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "espada",
+     "sons": [
+      {
+       "em": "peixe-elétrico",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Já o boto de verdade é o maior golfinho de rio do mundo. Tem mais de dois metros, e pode chegar a duzentos quilos. Imagina na quadrilha!",
+   "tom": [
+    "animado",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_rio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_boto",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "salta": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O MAIOR!",
+       "em": "maior",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "chuva"
+      }
+     ]
+    },
+    {
+     "lugar": "b_margem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.6,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_boto",
+       "x": 0.25,
+       "y": 0.3,
+       "z": 0.3,
+       "y0": 0.15,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "200 KG",
+       "em": "duzentos",
+       "cor": "branco",
+       "tam": 130
+      }
+     ],
+     "em": "Tem"
+    },
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_caboclinha2",
+       "x": -0.65,
+       "z": 0,
+       "faz": "danca",
+       "cara": "assustado",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_boto",
+       "x": 0.55,
+       "y": 0.85,
+       "z": 0,
+       "deita": 1.45,
+       "treme": 1.5,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANARRIÊ!",
+       "em": 0.2,
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "Imagina",
+     "sons": [
+      {
+       "em": "quadrilha",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Ele nasce cinza, e fica rosa com o tempo, de tanto raspão e cicatriz.",
+   "tom": "normal",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_rio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_boto",
+       "x": 0,
+       "y": -0.12,
+       "z": 0,
+       "cinza": 1,
+       "y0": 0.2,
+       "esc": 1.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BEBÊ CINZA",
+       "em": "cinza",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_rio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_boto",
+       "x": 0,
+       "y": -0.1,
+       "z": 0,
+       "y0": 0.08
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ADULTO ROSA",
+       "em": "rosa",
+       "cor": "#f7a8bc",
+       "tam": 96
+      }
+     ],
+     "em": "rosa"
+    }
+   ],
+   "id": "f13"
+  },
+  {
+   "texto": "E a vida real não tem festa. O boto é caçado para virar isca, e corre risco de extinção.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_margem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "veterinaria",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "triste",
+       "para": [
+        0.4,
+        0.5,
+        -1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_boto",
+       "x": 0.45,
+       "y": 0,
+       "z": -1.3,
+       "corte": 1,
+       "y0": 0.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EM PERIGO",
+       "em": "caçado",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f14"
+  },
+  {
+   "texto": "E na sua festa, você ia pedir para ele tirar o chapéu?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_arraial",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        0.4,
+        1.75,
+        0
+       ]
+      },
+      {
+       "quem": "b_galante",
+       "x": 0.45,
+       "z": 0,
+       "faz": "nega",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f15"
+  }
+ ]
+}
