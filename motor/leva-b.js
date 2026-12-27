@@ -491,3 +491,48 @@ Object.assign(objetos, {
   b_chapeu_palha() { const o = g(); o.alto = .4; o.add(cil(.46, .48, .035, '#e0c07a', 0, .02, 0, 28), cil(.2, .26, .24, '#e0c07a', 0, .15, 0, 24), cil(.258, .264, .05, '#8a5a3a', 0, .07, 0, 24)); return o; },
 });
 Object.assign(LARG2, { b_lamparina: .3, b_chapeu_palha: .5 });
+
+// ---------- O cachorro de 1962 ----------
+// vira-lata nosso: rajado, uma orelha em pé e outra caída, língua de fora
+Object.assign(objetos, {
+  b_cao(op = {}) {
+    const o = g(), c = g(0, .36, 0); o.alto = .8; o.add(c); const M = '#8a5a34', E = '#5b3a22', K = '#f0dcb8';
+    const co = malha(bola(.165, 1.6, .9, .9), M), pe = malha(bola(.12, .9, .95, .95), K); pe.position.set(.2, -.02, 0); c.add(co, pe);
+    for (const x of [-.14, -.03, .08]) { const l = malha(new T.TorusGeometry(.148 - Math.abs(x) * .12, .018, 6, 20), E, { semTraco: true }); l.rotation.y = PI / 2; l.position.set(x, .012, 0); c.add(l); }
+    const ca = g(.28, .2, .02); c.add(ca); ca.add(malha(bola(.14), M)); const fo = malha(bola(.08, 1.4, .8, .95), K); fo.position.set(.13, -.035, .02); const na = malha(bola(.032), '#17120f'); na.position.set(.235, -.01, .025); ca.add(fo, na);
+    const e1 = malha(new T.ConeGeometry(.055, .17, 10), E); e1.position.set(-.04, .16, .07); e1.rotation.x = .25; const e2 = malha(bola(.065, .6, 1.3, .35), E); e2.position.set(-.05, .08, -.13); e2.rotation.x = -.5; ca.add(e1, e2);
+    const ol = [[.045, .13], [.115, .1]].map(([x, z]) => { const q = g(x, .045, z); q.rotation.y = .5; q.add(disco(.034, '#fffaf0'), disco(.02, '#17120f', .006, 0, .003)); ca.add(q); return q; });
+    const li = malha(bola(.03, .8, 1.7, .5, 10), '#ef7a8a'); li.position.set(.17, -.12, .05); ca.add(li);
+    const ps = []; for (const x of [-.17, .15]) for (const z of [-.08, .08]) { const p = g(x, -.04, z); const q = malha(caps(.045, .035, .24, 8), M); q.position.y = -.02; const m = malha(bola(.045, 1.3, .7, 1, 8), K); m.position.set(.015, -.29, 0); p.add(q, m); c.add(p); ps.push(p); }
+    const r = g(-.25, .08, 0), rb = malha(caps(.035, .015, .25, 8), E); rb.rotation.z = -2.5; r.add(rb); c.add(r);
+    if (op.faixa) { const f = malha(new T.TorusGeometry(.17, .03, 8, 22), '#2f9e55'); f.rotation.set(0, PI / 2, .0); f.rotation.x = .5; f.position.set(.1, .02, 0); c.add(f); }
+    if (op.medalha) { const m = disco(.055, '#ffd23d', .33, -.06, .13), n = ret(.02, .13, '#2f9e55', .31, .03, .125); c.add(n, m); }
+    const xs = op.xixi ? Array.from({ length: 9 }, (_, i) => { const d = malha(bola(.024, .9, 1.5, .9, 8), '#ffe04a', { luz: 1 }); d.i = i; o.add(d); return d; }) : [];
+    o.anima = q => {
+      r.rotation.x = S(q * 18) * .6; li.scale.y = 1.7 + S(q * 9) * .3; ol.forEach(e => e.scale.y = S(q * 2.1) > .97 ? .1 : 1); ca.rotation.z = S(q * 3) * .12;
+      if (op.pose === 'corre') { const k = S(q * 20); c.position.y = .4 + Math.abs(k) * .1; c.rotation.z = k * .13; ps.forEach((p, i) => p.rotation.z = (i < 2 ? -1 : 1) * k * .95); ca.rotation.z = -c.rotation.z; }
+      else if (op.pose === 'senta') { c.rotation.z = .6; c.position.y = .33; ca.rotation.z = -.55 + S(q * 4) * .1; ps.forEach((p, i) => p.rotation.z = i < 2 ? .75 : -.6); }
+      else if (op.pose === 'drible') { c.rotation.y = S(q * 9) * .7; c.position.x = S(q * 9) * .12; c.position.y = .36 + Math.abs(S(q * 9)) * .12; ps.forEach((p, i) => p.rotation.z = S(q * 18 + i * 1.6) * .5); }
+      else if (op.pose === 'colo') { ps.forEach((p, i) => p.rotation.z = (i < 2 ? .5 : -.4) + S(q * 5 + i) * .12); }
+      else c.position.y = .36 + Math.abs(S(q * 6)) * .015;
+      xs.forEach(d => { const k = (q * 1.5 + d.i / 9) % 1; d.position.set(-.1 - S(k * 2) * .04, .27 - k * .75, .16 + k * .06); });
+    }; return o;
+  },
+  // vento de quem passou raspando
+  b_vento() { const o = g(); o.alto = .6; const ls = [0, 1, 2, 3].map(i => { const l = ret(.5 - i * .06, .03, '#fffaf0', 0, .12 + i * .15, 0); o.add(l); return l; }); o.anima = t => ls.forEach((l, i) => { const k = (t * 2.2 + i * .27) % 1; l.position.x = .3 - k * .6; l.scale.x = Math.max(.01, S(k * PI)); }); return o; },
+  // chapéu do sorteio com papeizinhos pulando
+  b_sorteio() { const o = g(); o.alto = .75; o.add(cil(.24, .2, .34, '#2b2f38', 0, .2, 0, 24), cil(.38, .38, .03, '#2b2f38', 0, .37, 0, 28), cil(.225, .225, .012, '#17120f', 0, .39, 0, 24), cil(.243, .236, .06, '#d0453a', 0, .31, 0, 24)); const ps = Array.from({ length: 7 }, (_, i) => { const p = cx(.15, .1, .01, i % 2 ? '#fffaf0' : '#ffe9a8'); o.add(p); return p; }); o.anima = t => ps.forEach((p, i) => { const k = (t * .9 + i / 7) % 1; p.position.set(S(i * 2.4) * .22 * k * 1.6, .36 + S(k * PI) * .5, .05 + C(i * 2.4) * .1); p.rotation.set(t * 4 + i, t * 3, i); }); return o; },
+});
+Object.assign(LARG2, { b_cao: .42, b_vento: .3, b_sorteio: .4 });
+Object.assign(lugares, {
+  // estádio entre as montanhas do Chile
+  b_estadio_chile: { luz: luz('#a9dcef', '#5fa65a', '#fff2cf', 1.7, 2.4), longe: 60, monta: c => { const a = lugares.estadio.monta(c, { faixa: 'CHILE  ★  1962  ★  CHILE' }); monte(c, '#7f94b8', [[-16, 5], [-11, 10], [-8, 8], [-4.4, 12.4], [-1.5, 9], [2.2, 13], [5.6, 9.2], [9, 11.4], [16, 6]], -20); for (const [x, y, w] of [[-4.4, 12.4, 1.1], [2.2, 13, 1.25], [9, 11.4, 1]]) c.add(forma([[x - w, y - w * 1.08], [x, y], [x + w, y - w * 1.1], [x + w * .45, y - w * .85], [x, y - w * 1.25], [x - w * .5, y - w * .8]], '#ffffff', -19.9)); return a; } },
+});
+Object.assign(FIG, {
+  b_ponta: { pele: '#7f5236', camisa: '#ffd23d', calca: '#2f62a8', cabelo: '#17120f', topete: 1, mangaCurta: 1, sapato: '#17120f', nariz: 1.2, ex: ['faixa'] },
+  b_atacante_ing: { pele: '#f0c3a0', camisa: '#fffaf0', calca: '#33427a', cabelo: '#6b4226', topete: 1, mangaCurta: 1, sapato: '#17120f', nariz: 1.1 },
+  b_zagueiro_ing: { pele: '#f3cdb0', camisa: '#fffaf0', calca: '#33427a', cabelo: '#c98a4a', mangaCurta: 1, sapato: '#17120f', nariz: 1.35 },
+  b_goleiro_ing: { pele: '#eab890', camisa: '#4f8a6a', manga: '#4f8a6a', calca: '#22242c', cabelo: '#4a2d1c', sapato: '#17120f', nariz: 1.2, escala: 1.05 },
+  b_juiz_campo: { pele: '#e3a67c', camisa: '#22242c', manga: '#22242c', calca: '#22242c', cabelo: '#33261f', bigode: '#33261f', sapato: '#17120f', nariz: 1.3, ex: ['b_apito'] },
+});
+extras.b_apito = p => { p.tronco.add(ret(.012, .2, '#ffd23d', 0, .4, .15)); const a = malha(bola(.035, 1.3, 1, 1, 10), '#ffd23d'); a.position.set(0, .29, .16); p.tronco.add(a); };

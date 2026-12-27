@@ -1,0 +1,1309 @@
+{
+ "titulo": "O cachorro do jogo de 1962",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1962": "mil novecentos e sessenta e dois",
+  "Jimmy": "Djími",
+  "Greaves": "Grívis"
+ },
+ "falas": [
+  {
+   "texto": "Um cachorro driblou o Garrincha na Copa! E o jogo inteiro parou por causa dele.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_ponta",
+       "x": -0.65,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": -0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0.2,
+       "y": 0,
+       "z": 0.35,
+       "pose": "corre",
+       "esc": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 0.32
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DRIBLOU O GARRINCHA!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "torcida"
+      },
+      {
+       "em": "Copa",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_juiz_campo",
+       "x": -0.45,
+       "z": 0,
+       "faz": "calma",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0.45,
+       "y": 0,
+       "z": 0.2,
+       "pose": "senta",
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PAROU!",
+       "de": "b_juiz_campo",
+       "em": 0.15
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Foi no Chile, em 1962. Brasil e Inglaterra jogavam por uma vaga na semifinal.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [
+      {
+       "quem": "jogador2",
+       "x": -0.6,
+       "z": 0,
+       "faz": "corre",
+       "cara": "feliz",
+       "vira": 0.8
+      },
+      {
+       "quem": "b_zagueiro_ing",
+       "x": 0.55,
+       "z": 0,
+       "faz": "corre",
+       "cara": "bravo",
+       "vira": -0.8
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "bola",
+       "x": 0,
+       "y": 0,
+       "z": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHILE, 1962",
+       "em": "Chile",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "jogador3",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "b_goleiro_ing",
+       "x": 0.45,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASIL X INGLATERRA",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 80
+      }
+     ],
+     "em": "Brasil",
+     "sons": [
+      {
+       "em": "Brasil",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "De repente, um vira-lata entrou em campo. Não pagou ingresso, nem pediu licença.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": -0.9,
+       "y": 0,
+       "z": 0,
+       "pose": "corre",
+       "esc": 1.3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": -0.05
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INVASOR!",
+       "em": "entrou",
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "campo",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": -0.05,
+       "y": 0,
+       "z": 0,
+       "pose": "senta",
+       "esc": 1.45
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM INGRESSO",
+       "em": "ingresso",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Não"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "O goleiro inglês tentou agarrar o bicho. Só agarrou vento.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_goleiro_ing",
+       "x": -0.7,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "bravo",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0.5,
+         "dur": 1.6,
+         "jeito": "reto",
+         "x": -0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0.3,
+       "y": 0,
+       "z": 0.2,
+       "pose": "drible",
+       "esc": 1.05,
+       "mov": [
+        {
+         "em": 1.2,
+         "dur": 0.8,
+         "jeito": "suave",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEM CÁ!",
+       "em": 0.15,
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 4.4,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_goleiro_ing",
+       "x": -0.45,
+       "z": 0,
+       "faz": "engatinha",
+       "cara": "triste",
+       "vira": 0.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_vento",
+       "x": 0.1,
+       "y": 0.1,
+       "z": 0.3
+      },
+      {
+       "tipo": "b_cao",
+       "x": 0.35,
+       "y": 0,
+       "z": 0.2,
+       "pose": "corre",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "reto",
+         "x": 1.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ VENTO",
+       "em": 0.1,
+       "cor": "azul",
+       "tam": 104
+      }
+     ],
+     "em": "Só",
+     "sons": [
+      {
+       "em": "vento",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Aí veio o Garrincha, o rei do drible. Cercou de um lado, cercou do outro. E o cachorro passou. Provou do próprio remédio!",
+   "tom": [
+    "animado",
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_ponta",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O REI DO DRIBLE",
+       "em": "rei",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "Garrincha",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_ponta",
+       "x": -0.6,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0.9,
+         "dur": 0.8,
+         "jeito": "suave",
+         "x": -0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0.35,
+       "y": 0,
+       "z": 0.35,
+       "pose": "drible",
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "em": "Cercou"
+    },
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_ponta",
+       "x": 0.1,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0.3,
+       "y": 0,
+       "z": 0.6,
+       "pose": "corre",
+       "esc": 1.15,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.3,
+         "jeito": "reto",
+         "x": -0.45
+        }
+       ],
+       "vira": 3.14
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PASSOU!",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "passou",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_ponta",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "Provou"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Então Jimmy Greaves, atacante da Inglaterra, ficou de quatro na grama. E chamou o bichinho, com jeitinho.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 5.0,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_atacante_ing",
+       "x": -0.42,
+       "z": 0,
+       "faz": "engatinha",
+       "cara": "maroto",
+       "vira": 0.95
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0.55,
+       "y": 0,
+       "z": 0.2,
+       "vira": 3.14,
+       "esc": 1.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE QUATRO!",
+       "em": "quatro",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ]
+    },
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 4.4,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_atacante_ing",
+       "x": -0.42,
+       "z": 0,
+       "faz": "engatinha",
+       "cara": "feliz",
+       "vira": 0.95
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.2,
+       "vira": 3.14,
+       "mov": [
+        {
+         "em": 0.4,
+         "dur": 1.6,
+         "jeito": "suave",
+         "x": 0.38
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AU AU?",
+       "em": "chamou",
+       "cor": "branco",
+       "tam": 108
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Deu certo! Ele pegou o cachorro no colo, e ganhou um presente. Xixi na camisa toda!",
+   "tom": [
+    "surpresa",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "b_atacante_ing",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0,
+       "y": -0.12,
+       "z": 0.02,
+       "com": "b_atacante_ing",
+       "pose": "colo",
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEGOU!",
+       "em": "pegou",
+       "cor": "verde",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": "certo",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "b_atacante_ing",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0,
+       "y": -0.12,
+       "z": 0.02,
+       "com": "b_atacante_ing",
+       "pose": "colo",
+       "xixi": true,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "XIXI!",
+       "em": "Xixi",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "em": "Xixi",
+     "sons": [
+      {
+       "em": "Xixi",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Ele contou que não tinha outra camisa. Jogou fedendo até o fim. E brincava que o cheiro espantava a defesa do Brasil.",
+   "tom": [
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_atacante_ing",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ TINHA UMA",
+       "em": "camisa",
+       "cor": "branco",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_atacante_ing",
+       "x": 0.4,
+       "z": 0,
+       "faz": "corre",
+       "cara": "feliz",
+       "vira": -0.6
+      },
+      {
+       "quem": "jogador3",
+       "x": -0.45,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito",
+       "vira": -0.9,
+       "mov": [
+        {
+         "em": 0.4,
+         "dur": 2.6,
+         "jeito": "suave",
+         "x": -0.6
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUE CHEIRO!",
+       "de": "jogador3",
+       "em": 0.4
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "cheiro",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Não adiantou. Garrincha fez dois gols, e o Brasil ganhou de três a um.",
+   "tom": [
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_estadio_chile",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_ponta",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "jogador2",
+       "x": -0.65,
+       "z": -0.5,
+       "faz": "comemora",
+       "cara": "festa",
+       "fase": 1
+      },
+      {
+       "quem": "jogador3",
+       "x": 0.65,
+       "z": -0.5,
+       "faz": "comemora",
+       "cara": "festa",
+       "fase": 2
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 X 1",
+       "em": "três",
+       "cor": "verde",
+       "tam": 150
+      }
+     ],
+     "sons": [
+      {
+       "em": "gols",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "E o cachorro? Virou estrela. Veio para o Brasil e foi sorteado entre os jogadores. Adivinha quem ganhou?",
+   "tom": [
+    "suspense",
+    "animado",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 4.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "aviaozinho",
+       "x": 0,
+       "y": 1.0,
+       "z": 0,
+       "esc": 0.55
+      },
+      {
+       "tipo": "b_cao",
+       "x": -0.03,
+       "y": 1.36,
+       "z": 0.1,
+       "pose": "senta",
+       "faixa": true,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESTRELA!",
+       "em": "estrela",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ]
+    },
+    {
+     "lugar": "b_vestiario",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "jogador",
+       "x": -0.65,
+       "z": -0.3,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      },
+      {
+       "quem": "jogador2",
+       "x": 0.65,
+       "z": -0.3,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        0.9,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mesa",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.75
+      },
+      {
+       "tipo": "b_sorteio",
+       "x": 0,
+       "y": 0.62,
+       "z": 0.05,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SORTEIO",
+       "em": "sorteado",
+       "cor": "azul",
+       "tam": 108
+      }
+     ],
+     "em": "Veio"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Ele mesmo, o Garrincha! E o Brasil foi bicampeão. Por isso, o cachorro ganhou o nome de Bi.",
+   "tom": [
+    "surpresa",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_vestiario",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_ponta",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0,
+       "y": -0.12,
+       "z": 0.02,
+       "com": "b_ponta",
+       "pose": "colo",
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "ELE!",
+       "em": 0.1,
+       "y": 0.13,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "pose": "senta",
+       "medalha": true,
+       "faixa": true,
+       "esc": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BI",
+       "em": "Bi",
+       "cor": "verde",
+       "tam": 170
+      }
+     ],
+     "em": "Por",
+     "sons": [
+      {
+       "em": "Bi",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "O invasor da Copa foi morar com o craque que ele driblou. E você, levava esse cachorro para casa?",
+   "tom": [
+    "ironico",
+    "animado"
+   ],
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_ponta",
+       "x": -0.35,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0.45,
+       "y": 0,
+       "z": 0.25,
+       "pose": "senta",
+       "faixa": true,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LAR, DOCE LAR",
+       "em": "morar",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cao",
+       "x": 0.45,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.15,
+       "vira": 3.14
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
