@@ -69,7 +69,7 @@ def aprende(videos, agora):
         for p in re.split(r",\s*", t.get("pasta", "")):
             f = Path(f"episodios/{p}/publicar.json")
             if p and f.exists():
-                pasta[json.loads(f.read_text(encoding="utf-8"))["titulo"].replace(" #shorts", "")] = cat.get(t["nome"])
+                pasta[p] = cat.get(t["nome"])
     maduros = [v for v in videos if agora - datetime.fromisoformat(v["quando"]) >= timedelta(days=2)]
     por_cat = {}
     for tipo, nome in (("curto", "Shorts"), ("longo", "vídeos longos")):
@@ -83,7 +83,7 @@ def aprende(videos, agora):
         g.sort(key=lambda v: -ritmo[v["id"]])
         licoes.append(f"{nome[0].upper() + nome[1:]}: o que mais rende é “{g[0]['titulo']}”. O que menos rende é “{g[-1]['titulo']}”.")
         for v in g:
-            if c := pasta.get(v["titulo"]):
+            if c := pasta.get(v.get("ep")):
                 por_cat.setdefault(c, []).append(math.log2(max(ritmo[v["id"]], .5) / meio))
         com = [v for v in g if v.get("porcento")]
         if len(com) >= 4:

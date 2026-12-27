@@ -59,6 +59,12 @@ def comando(titulo, texto):
             a[tipo] = h
         grava("agenda.json", a)
         return {"acao": "salvar", "resposta": f"Horários novos. Shorts: {', '.join(a['curto'])}. Longos: {', '.join(a['longo'])}. Vale para os próximos agendamentos."}
+    if acao == "titulo" and len(p) == 2 and re.fullmatch(r"[a-z0-9-]+", p[1]):
+        return {"acao": "canal", "modo": "titulo", "alvo": p[1]}
+    if acao == "responder" and len(p) == 2 and re.fullmatch(r"[\w.-]{10,90}", p[1]):
+        return {"acao": "canal", "modo": "responder", "alvo": p[1]}
+    if acao in ("playlists", "comentarios") and len(p) == 1:
+        return {"acao": "canal", "modo": acao, "alvo": ""}
     if acao == "mudar":
         return {"acao": "guardar", "resposta": "Pedido guardado. O Claude lê na próxima rotina e refaz o vídeo."}
     raise SystemExit("Não entendi esse pedido.")

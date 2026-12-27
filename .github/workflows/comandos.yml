@@ -29,6 +29,20 @@ jobs:
         run: |
           git add docs agenda.json; git config user.name "App"; git config user.email "actions@github.com"
           git diff --cached --quiet || { git commit -qm "Pedido do app"; git pull -q --rebase origin main; git push -q origin HEAD:main; }
+      - name: Mexer no canal a pedido do dono
+        id: y
+        if: steps.c.outputs.acao == 'canal'
+        env:
+          YT_TOKEN: ${{ secrets.YT_TOKEN }}
+          TEXTO: ${{ github.event.issue.body }}
+          MODO: ${{ steps.c.outputs.modo }}
+          ALVO: ${{ steps.c.outputs.alvo }}
+        run: |
+          pip install -q google-api-python-client google-auth
+          python3 estudio/canal.py "$MODO" "$ALVO"
+          python3 estudio/seo.py > /dev/null
+          git add docs episodios; git config user.name "App"; git config user.email "actions@github.com"
+          git diff --cached --quiet || { git commit -qm "Pedido do app: $MODO"; for n in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; git rebase --abort 2>/dev/null; sleep 3; done; }
       - name: Publicar o vídeo aprovado
         id: p
         if: steps.c.outputs.acao == 'aprovar'
@@ -49,7 +63,7 @@ jobs:
       - name: Responder
         if: always()
         env:
-          MSG: ${{ steps.p.outputs.resposta || steps.c.outputs.resposta || 'Deu erro. Tente de novo.' }}
+          MSG: ${{ steps.p.outputs.resposta || steps.y.outputs.resposta || steps.c.outputs.resposta || 'Deu erro. Tente de novo.' }}
           ACAO: ${{ steps.c.outputs.acao }}
         run: |
           gh issue comment "$N" -R "$R" --body "$MSG"
