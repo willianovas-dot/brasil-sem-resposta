@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27T18:17-03:00",
+ "quando": "2026-12-27T18:19-03:00",
  "videos": {
   "bateau-mouche": {
    "nota": 56,
@@ -701,6 +701,42 @@
     "procura subiu 128% na semana"
    ]
   },
+  "luzia": {
+   "nota": 21,
+   "partes": [
+    16,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "1.241 leituras na Wikipédia no mês"
+   ]
+  },
+  "padre-landell": {
+   "nota": 21,
+   "partes": [
+    16,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "780 leituras na Wikipédia no mês"
+   ]
+  },
+  "lobisomem-de-joanopolis": {
+   "nota": 21,
+   "partes": [
+    16,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "1.149 leituras na Wikipédia no mês"
+   ]
+  },
   "preguica-gigante": {
    "nota": 20,
    "partes": [
@@ -748,6 +784,19 @@
    ],
    "motivos": [
     "354 leituras na Wikipédia no mês"
+   ]
+  },
+  "disco-da-trindade": {
+   "nota": 19,
+   "partes": [
+    4,
+    10,
+    5,
+    0
+   ],
+   "motivos": [
+    "a data da história é daqui a 20 dias",
+    "162 leituras na Wikipédia no mês"
    ]
   },
   "pedra-da-gavea": {
@@ -810,16 +859,16 @@
     "228 leituras na Wikipédia no mês"
    ]
   },
-  "disco-da-trindade": {
-   "nota": 16,
+  "zeppelin-no-brasil": {
+   "nota": 17,
    "partes": [
-    1,
-    10,
+    12,
+    0,
     5,
     0
    ],
    "motivos": [
-    "a data da história é daqui a 20 dias"
+    "510 leituras na Wikipédia no mês"
    ]
   },
   "boi-voador": {
@@ -868,18 +917,6 @@
    ],
    "motivos": [
     "404 leituras na Wikipédia no mês"
-   ]
-  },
-  "luzia": {
-   "nota": 13,
-   "partes": [
-    8,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "41 leituras na Wikipédia no mês"
    ]
   },
   "imperio-do-acre": {
@@ -979,16 +1016,6 @@
     "procura subiu 54% na semana"
    ]
   },
-  "padre-landell": {
-   "nota": 8,
-   "partes": [
-    3,
-    0,
-    5,
-    0
-   ],
-   "motivos": []
-  },
   "sementes-de-borracha": {
    "nota": 7,
    "partes": [
@@ -1001,7 +1028,7 @@
     "74 leituras na Wikipédia no mês"
    ]
   },
-  "zeppelin-no-brasil": {
+  "tunguska-brasileiro": {
    "nota": 7,
    "partes": [
     2,
@@ -1010,10 +1037,10 @@
     0
    ],
    "motivos": [
-    "36 leituras na Wikipédia no mês"
+    "98 leituras na Wikipédia no mês"
    ]
   },
-  "tunguska-brasileiro": {
+  "dia-virou-noite": {
    "nota": 7,
    "partes": [
     2,
@@ -1035,26 +1062,6 @@
     "85 leituras na Wikipédia no mês"
    ]
   },
-  "lobisomem-de-joanopolis": {
-   "nota": 6,
-   "partes": [
-    1,
-    0,
-    5,
-    0
-   ],
-   "motivos": []
-  },
-  "dia-virou-noite": {
-   "nota": 6,
-   "partes": [
-    1,
-    0,
-    5,
-    0
-   ],
-   "motivos": []
-  },
   "carnaval-1912": {
    "nota": 5,
    "partes": [
@@ -1073,7 +1080,9 @@
     3,
     0
    ],
-   "motivos": []
+   "motivos": [
+    "107 leituras na Wikipédia no mês"
+   ]
   }
  }
 }
