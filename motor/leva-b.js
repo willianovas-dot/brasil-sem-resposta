@@ -325,3 +325,49 @@ Object.assign(extras, {
   b_chifres(p) { for (const s of [-1, 1]) { const c = malha(new T.ConeGeometry(.045, .18, 10), '#17120f'); c.position.set(.09 * s, .36, .02); c.rotation.z = -.3 * s; p.cabeca.add(c); } },
 });
 acoes.b_bumbo = (p, t, w) => { const k = Math.max(0, S(t * 11)); p.andar(t * 6, .7); p.alcance('D', w([.34 - k * .12, 1.22 + (1 - k) * .3, .44]), [1, .1, 0]); p.punho('D', .85); p.alcance('E', w([-.32, 1.06, .32]), [-1, -.4, 0]); p.punho('E', .5); p.cabeca.rotation.z = S(t * 5.5) * .12; };
+
+// ---------- Camisa amarela ----------
+// camisa de cabide com cara: sem escudo, sem marca
+const CAMISA = [[-.2, 1.2], [-.5, 1.1], [-.72, .72], [-.53, .6], [-.42, .76], [-.42, .08], [.42, .08], [.42, .76], [.53, .6], [.72, .72], [.5, 1.1], [.2, 1.2], [.1, 1.1], [-.1, 1.1]];
+const camisa = (op = {}) => {
+  const o = g(), q = g(); o.alto = 1.45; o.add(q); const cor = op.cor ?? '#ffd23d', gola = op.gola ?? '#2f9e55';
+  q.add(forma(CAMISA, cor, -.05, .1));
+  const f = (pts, c, z = .056) => q.add(forma(pts, c, z));
+  for (const s of [-1, 1]) f([[.72 * s, .72], [.53 * s, .6], [.505 * s, .655], [.69 * s, .775]], gola);
+  f([[-.2, 1.2], [-.1, 1.1], [.1, 1.1], [.2, 1.2], [.13, 1.04], [-.13, 1.04]], gola);
+  if (op.listra) for (let i = 0; i < 5; i++) q.add(ret(.84, .075, op.listra, 0, .18 + i * .17, .058));
+  if (op.faixa) { const l = ret(1.15, .2, op.faixa, 0, .5, .059); l.rotation.z = .72; q.add(l); }
+  if (op.cabide !== false) { const h = new T.Mesh(new T.TorusGeometry(.07, .014, 8, 18, 4.4), plano('#5b6672')); h.position.set(0, 1.36, 0); h.rotation.z = -.6; q.add(h, cx(.02, .1, .02, '#5b6672', 0, 1.25, 0)); }
+  if (op.cara) {
+    const olhos = [-1, 1].map(s => { const e = g(.15 * s, .72, .07); e.add(disco(.095, '#17120f'), disco(.082, '#fffaf0', 0, 0, .004), disco(.042, '#17120f', 0, op.cara === 'triste' ? -.03 : .01, .008)); q.add(e); return e; });
+    const b = new T.Mesh(new T.TorusGeometry(.11, .017, 8, 20, PI), plano('#17120f')); b.position.set(0, op.cara === 'triste' ? .42 : .53, .075); if (op.cara !== 'triste') b.rotation.z = PI; q.add(b);
+    if (op.cara === 'triste') { const gs = [-1, 1].map(s => { const d = disco(.035, '#6fc3e8', .16 * s, .6, .09); d.scale.y = 1.5; q.add(d); return d; }); o.anima = t => { gs.forEach((d, i) => { const k = (t * .8 + i * .5) % 1; d.position.y = .62 - k * .5; d.scale.x = 1 - k * .5; }); q.rotation.z = S(t * 2.4) * .04; }; }
+    else o.anima = t => { q.rotation.z = S(t * 5) * .07; q.position.y = Math.abs(S(t * 5)) * .05; olhos.forEach(e => e.scale.y = S(t * 1.9) > .97 ? .1 : 1); };
+  } else o.anima = t => { q.rotation.z = S(t * 2.2 + (op.fase ?? 0)) * .035; };
+  return o;
+};
+Object.assign(objetos, {
+  b_camisa: camisa,
+  // o conjunto montado peça por peça
+  b_uniforme(op = {}) { const o = g(); o.alto = 2.35; const a = camisa({ cabide: false }); a.scale.setScalar(.82); a.position.y = 1.15; const c = g(0, .62, 0); c.add(forma([[-.35, .5], [.35, .5], [.44, 0], [.05, 0], [0, .16], [-.05, 0], [-.44, 0]], '#2f62a8', -.05, .1), ret(.7, .05, '#fffaf0', 0, .47, .056)); for (const s of [-1, 1]) { const l = ret(.03, .46, '#fffaf0', .385 * s, .25, .056); l.rotation.z = .17 * s; c.add(l); } const m = g(0, 0, 0); for (const s of [-1, 1]) m.add(cx(.16, .5, .1, '#fffaf0', .2 * s, .3, 0), cx(.2, .11, .22, '#17120f', .2 * s, .06, .05), ret(.165, .05, '#2f9e55', .2 * s, .5, .056)); o.add(a, c, m); const ps = [[a, 1.15], [c, .62], [m, 0]], q = [op.t1 ?? .1, op.t2 ?? .9, op.t3 ?? 1.7]; o.anima = t => ps.forEach(([p, y], i) => { const k = clamp((t - q[i]) * 5); p.visible = k > 0; p.position.y = y + (1 - k) * .5; }); return o; },
+  // quatro potes de tinta
+  b_tintas() { const o = g(); o.alto = .75; const cs = ['#2f9e55', '#ffd23d', '#2f62a8', '#fffaf0'], ps = cs.map((k, i) => { const p = g(-.66 + i * .44, 0, 0); p.add(cil(.18, .16, .42, '#c9ccd2', 0, .21, 0, 20), cil(.185, .185, .05, '#8d97a5', 0, .42, 0, 20), cil(.16, .16, .03, k, 0, .45, 0, 20)); const f = ret(.22, .2, k, 0, .2, .185); p.add(f); const d = malha(bola(.05, 1, 1.5, 1, 10), k); d.position.set(.08, .37, .17); p.add(d); o.add(p); return p; }); o.anima = t => ps.forEach((p, i) => p.position.y = Math.max(0, S(t * 6 - i * .8)) * .14); return o; },
+  // desenhos voando
+  b_desenhos(op = {}) { const o = g(), r = rng(12); o.alto = 2.4; const K = [['#fffaf0', '#2f62a8'], ['#2f9e55', '#ffd23d'], ['#ffd23d', '#2f62a8'], ['#2f62a8', '#fffaf0'], ['#8fd06b', '#ffd23d']]; const fs = Array.from({ length: op.n ?? 12 }, (_, i) => { const f = g(), [a, b] = K[i % 5]; f.add(cx(.5, .6, .012, '#fffaf0')); const c = camisa({ cor: a, gola: b, cabide: false, ...(i % 3 === 0 ? { listra: b } : i % 3 === 1 ? { faixa: b } : {}) }); c.scale.set(.32, .32, .05); c.position.set(0, -.2, .02); f.add(c); f.r = [r(), r(), r()]; o.add(f); return f; }); o.anima = t => fs.forEach((f, i) => { const k = (f.r[0] + t * .16) % 1; f.position.set((i % 2 ? 1 : -1) * (.45 + f.r[2] * .55) + S(t * 2 + i) * .1, 2.6 - k * 2.6, -.5 - f.r[1] * .6); f.rotation.set(S(t * 3 + i) * .4, S(t * 2 + i) * .5, S(t * 2.5 + i) * .4); }); return o; },
+});
+Object.assign(LARG2, { b_camisa: .75, b_uniforme: .62, b_tintas: .88, b_desenhos: .8 });
+Object.assign(lugares, {
+  b_quarto_desenho: { luz: luz('#f6dcb0', '#a87f55', '#fff0cf'), monta: c => { comodo(c, { chao: '#a9764a', parede: '#7fb8ad', friso: '#fffaf0' }); const K = [['#fffaf0', '#2f62a8'], ['#2f9e55', '#ffd23d'], ['#2f62a8', '#fffaf0'], ['#ffd23d', '#2f9e55']]; for (let i = 0; i < 12; i++) { const f = g(-2.5 + (i % 6) * 1.0 + S(i * 7) * .08, i < 6 ? 2.55 : 1.55, -1.68); f.rotation.z = S(i * 3.1) * .12; f.add(ret(.62, .76, '#fff6e0')); const [a, b] = K[(i * 3 + (i > 5)) % 4], q = camisa({ cor: a, gola: b, cabide: false, ...(i % 3 === 0 ? { listra: b } : i % 3 === 1 ? { faixa: b } : {}) }); q.scale.set(.4, .4, .05); q.position.set(0, -.27, .015); f.add(q, disco(.03, '#ef5a4b', 0, .33, .02)); c.add(f); } for (const s of [-1.95, 1.95]) c.add(cx(.9, .07, .6, '#8a5a3a', s, .85, -1.1), cx(.07, .85, .07, '#6b4329', s - .38, .42, -1.1), cx(.07, .85, .07, '#6b4329', s + .38, .42, -1.1)); } },
+  b_vestiario: { luz: luz('#cfe0d8', '#8fa39a', '#fffaf0'), monta: c => { comodo(c, { chao: '#8fa8a0', parede: '#dfe9e2', friso: '#4f7f72' }); for (let i = -5; i < 6; i++) { c.add(cx(.66, 2.1, .3, i % 2 ? '#5f9a8a' : '#6faa9a', i * .7, 1.5, -1.55), ret(.36, .03, '#3f6f62', i * .7, 2.35, -1.39), ret(.36, .03, '#3f6f62', i * .7, 2.27, -1.39), cil(.025, .025, .04, '#ffd23d', i * .7 + .22, 1.5, -1.38, 10)); } c.add(cx(9, .09, .45, '#c08a50', 0, .48, -1.1)); for (const x of [-2.4, -.9, .9, 2.4]) c.add(cx(.09, .45, .35, '#8a5a3a', x, .23, -1.1)); } },
+});
+Object.assign(FIG, {
+  b_desenhista: { pele: '#eab890', camisa: '#c9574a', calca: '#4a5a78', cabelo: '#3a2418', topete: 1, mangaCurta: 1, nariz: 1.15, sapato: '#5b3a22' },
+  b_desenhista_velho: { pele: '#eab890', camisa: '#5f7fa8', calca: '#4f4538', cabelo: '#d8d2c6', bigode: '#d8d2c6', oculos: 1, nariz: 1.3 },
+  b_celeste: { pele: '#e3a67c', camisa: '#8fd0f0', calca: '#22242c', cabelo: '#17120f', bigode: '#17120f', mangaCurta: 1, sapato: '#17120f', nariz: 1.25 },
+  b_celeste2: { pele: '#8a5a3c', camisa: '#8fd0f0', calca: '#22242c', cabelo: '#17120f', mangaCurta: 1, sapato: '#17120f', nariz: 1.05 },
+  b_jog_branco: { pele: '#8a5a3c', camisa: '#fffaf0', calca: '#fffaf0', cabelo: '#17120f', mangaCurta: 1, sapato: '#17120f', nariz: 1.1 },
+  b_jog_branco2: { pele: '#c98a5e', camisa: '#fffaf0', calca: '#fffaf0', cabelo: '#33261f', topete: 1, mangaCurta: 1, sapato: '#17120f', nariz: 1.2 },
+  b_jog_azul: { pele: '#8a5a3c', camisa: '#2f62a8', calca: '#fffaf0', cabelo: '#17120f', mangaCurta: 1, sapato: '#17120f', nariz: 1.05 },
+  b_papagaio: { pele: '#c98a5e', camisa: '#2f9e55', manga: '#ffd23d', calca: '#2f62a8', cabelo: '#2f9e55', sapato: '#fffaf0', nariz: .5, gordo: 1, ex: ['b_plumas'] },
+});
+extras.b_plumas = p => { const b = malha(new T.ConeGeometry(.06, .15, 12), '#ff9a3a'); b.position.set(0, .1, .2); b.rotation.x = PI / 2 + .5; p.cabeca.add(b); ['#2f62a8', '#2f9e55', '#ffd23d', '#2f9e55', '#2f62a8'].forEach((k, i) => { const f = malha(bola(.045, .8, 3.4, .5, 10), k); f.position.set((i - 2) * .06, .42 - Math.abs(i - 2) * .035, -.02); f.rotation.z = -(i - 2) * .3; p.cabeca.add(f); }); for (const s of [-1, 1]) for (let i = 0; i < 3; i++) { const f = malha(bola(.06, .7, 2.6, .5, 10), ['#ffd23d', '#6fc3e8', '#fffaf0'][i]); f.position.set((.2 + i * .05) * s, .3 - i * .1, -.12); f.rotation.z = .7 * s; p.tronco.add(f); } };
