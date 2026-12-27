@@ -76,7 +76,7 @@ def grok(fala, tom):
     corpo = json.dumps({"text": fala, "voice_id": voz, "language": "pt-BR", "speed": round(min(1.5, max(.7, ritmo)), 2), "output_format": {"codec": "wav", "sample_rate": SR}}).encode()
     for n in range(5):
         try:
-            r = urllib.request.Request(os.environ.get("XAI_URL", "https://api.x.ai/v1/tts"), corpo, {"Authorization": "Bearer " + chave_grok, "Content-Type": "application/json", "User-Agent": "BrasilSemResposta/1.0"})
+            r = urllib.request.Request(os.environ.get("XAI_URL", "https://api.grok.com/v1/tts"), corpo, {"Authorization": "Bearer " + chave_grok, "Content-Type": "application/json", "User-Agent": "BrasilSemResposta/1.0"})
             with urllib.request.urlopen(r, timeout=90) as x:
                 som, sr = sf.read(io.BytesIO(x.read()), dtype="float32")
             letras += len(fala)
@@ -84,7 +84,7 @@ def grok(fala, tom):
             return som if sr == SR else resample_poly(som, SR, sr).astype("float32")
         except urllib.error.HTTPError as e:
             if e.code in (401, 402, 403):
-                raise SystemExit("O Grok recusou a chave ou acabou o crédito. Confira em console.x.ai.")
+                raise SystemExit("O Grok recusou a chave ou acabou o crédito. Confira no console do Grok.")
             if e.code not in (429, 500, 502, 503) or n == 4:
                 raise SystemExit(f"O Grok deu erro {e.code} na voz.")
         except (OSError, RuntimeError):
