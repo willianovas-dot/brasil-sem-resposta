@@ -61,7 +61,7 @@ ouvinte = None
 if voz not in GROK and not voz.startswith("pm_") and OUVIDO.exists() and not os.environ.get("RAPIDO"):  # um programa que transcreve escolhe a gravação mais clara
     import sherpa_onnx as so
     ouvinte = so.OfflineRecognizer.from_whisper(encoder=f"{OUVIDO}/small-encoder.int8.onnx", decoder=f"{OUVIDO}/small-decoder.int8.onnx", tokens=f"{OUVIDO}/small-tokens.txt", language="pt", num_threads=2)
-notas = []
+notas, ouvido = [], [""]
 
 
 def clareza(som, frase):
@@ -69,6 +69,7 @@ def clareza(som, frase):
     st = ouvinte.create_stream()
     st.accept_waveform(SR, np.concatenate([np.zeros(SR // 4, "float32"), som, np.zeros(SR // 2, "float32")]))
     ouvinte.decode_stream(st)
+    ouvido[0] = st.result.text.strip()
     return difflib.SequenceMatcher(None, limpa(frase), limpa(st.result.text), autojunk=False).ratio()
 
 
@@ -99,28 +100,61 @@ def grok(fala, tom):
 REF = "Em mil novecentos e oitenta e três, a taça da Copa do Mundo sumiu, no Rio de Janeiro. O vidro era à prova de balas... mas ninguém precisou quebrar o vidro. E a cópia? Estava bem guardada. Dentro do cofre. Até hoje, ninguém sabe onde a taça foi parar."
 
 
-def misterio(fala, frase, tom):
-    """Grava até 4 vezes e fica com a mais clara: às vezes o modelo inventa uma palavra no começo."""
+def misterio(fala, frase, tom, vezes=4):
+    """Lê o trecho inteiro de uma vez, para a entonação ficar natural. Grava mais de uma vez e fica com a leitura mais fiel, contando as perguntas."""
     global motor
     import subprocess, zlib, torch
     if motor is None:
         from qwen_tts import Qwen3TTSModel
-        m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-0.6B-Base", device_map="cpu", dtype=torch.float32)
+        m = Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-Base", device_map="cpu", dtype=torch.float32)
         motor = (m, m.create_voice_clone_prompt(ref_audio="estudio/voz-misterio.flac", ref_text=REF))
-    melhor, teto = None, 3 + len(fala) * .16  # mais comprido que isso é porque travou
-    for n in range(4):
+    melhor, teto = None, 3 + len(fala) * .13  # mais comprido que isso é porque travou
+    for n in range(vezes):
         torch.manual_seed(zlib.crc32(frase.encode()) % 99991 + n)
         w, sr = motor[0].generate_voice_clone(text=fala, language="Portuguese", voice_clone_prompt=motor[1], max_new_tokens=int(teto * 12.5) + 12)
         som = np.asarray(w[0], "float32").squeeze()
-        nota = (clareza(som, frase) if ouvinte else 1) - (.3 if len(som) / sr > teto else 0)
+        nota = 1
+        if ouvinte:
+            nota = clareza(som, frase) - .04 * abs(frase.count("?") - ouvido[0].count("?"))  # a pergunta tem que soar como pergunta
+        nota -= .3 if len(som) / sr > teto else 0
         if melhor is None or nota > melhor[0]:
-            melhor = (nota, som)
-        if nota > .93:
+            melhor = (nota, som, ouvido[0])
+        if nota > .96:
             break
-    notas.append((round(melhor[0], 2), frase))
-    ritmo = 1.12 * vel * {"suspense": .95, "serio": .97, "animado": 1.06, "surpresa": 1.05}.get(tom, 1)
+    notas.append((round(melhor[0], 2), f"{frase[:70]} -> {melhor[2][:90]}"))
+    ritmo = 1.1 * vel * {"suspense": .96, "serio": .97, "animado": 1.05, "surpresa": 1.04}.get(tom, 1)
     r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", f"atempo={ritmo:.3f}", "-f", "f32le", "-ar", str(SR), "-"], input=melhor[1].tobytes(), capture_output=True, check=True)
     return np.frombuffer(r.stdout, "float32").copy()
+
+
+def corta(som, frases):
+    """Acha, no som do parágrafo, onde acaba cada frase: escolhe as pausas mais perto do lugar esperado. None se não der para confiar."""
+    n, passo = len(frases) - 1, SR // 100
+    e = np.array([np.sqrt(np.mean(som[i:i + passo] ** 2)) for i in range(0, len(som) - passo, passo)])
+    quieto, pausas, k = e < max(.012, .06 * np.percentile(e, 95)), [], 0
+    while k < len(quieto):
+        f = k
+        while f < len(quieto) and quieto[f]:
+            f += 1
+        if f - k >= 12 and k > 10 and f < len(quieto) - 10:  # 0,12 s ou mais
+            pausas.append((k, f))
+        k = max(f, k + 1)
+    peso = np.cumsum([len(re.sub(r"\W", "", x)) + 6 for x in frases])
+    alvos, cortes = [peso[i] / peso[-1] * len(e) for i in range(n)], []
+    if len(pausas) < n:
+        return None
+    # programação dinâmica: pausa longa e perto do alvo custa menos
+    custo = lambda i, p: abs((p[0] + p[1]) / 2 - alvos[i]) / len(e) - .12 * min(1, (p[1] - p[0]) / 60)
+    T = [[(custo(0, p), None) for p in pausas]]
+    for i in range(1, n):
+        T.append([min(((T[-1][a][0] + custo(i, p), a) for a in range(b)), default=(9, None)) for b, p in enumerate(pausas)])
+    b = min(range(len(pausas)), key=lambda q: T[-1][q][0])
+    for i in range(n - 1, -1, -1):
+        if b is None or abs((pausas[b][0] + pausas[b][1]) / 2 - alvos[i]) > .16 * len(e):
+            return None
+        cortes.append(pausas[b])
+        b = T[i][b][1]
+    return [(a * passo, z * passo) for a, z in cortes[::-1]]
 
 
 def brilho(x, f=3000, ganho=4.5, q=.9):  # realça as consoantes
@@ -130,10 +164,14 @@ def brilho(x, f=3000, ganho=4.5, q=.9):  # realça as consoantes
     return lfilter(b / a[0], a / a[0], x).astype("float32")
 
 
-def grava(frase, tom):
-    fala = frase
+def fonetica(frase):
     for nome, som in pronuncia.items():
-        fala = re.sub(rf"\b{re.escape(nome)}\b", lambda _: som, fala)
+        frase = re.sub(rf"\b{re.escape(nome)}\b", lambda _: som, frase)
+    return frase
+
+
+def grava(frase, tom):
+    fala = fonetica(frase)
     if voz in GROK or voz == "misterio":
         som = grok(fala, tom) if voz in GROK else misterio(fala, frase, tom)
         som = som * min(.09 / np.sqrt(np.mean(som[np.abs(som) > .01] ** 2)), .95 / np.abs(som).max())
@@ -165,9 +203,18 @@ def grava_fala(f):
     tons = [tons] * len(frases) if isinstance(tons, str) else tons
     if len(tons) != len(frases):
         raise SystemExit(f"fala {f['id']}: {len(frases)} frases e {len(tons)} tons")
+    inteiros = []
+    if voz == "misterio" and 1 < len(frases) <= 6:
+        todo = grava(f["texto"], tons[0])
+        if c := corta(todo, frases):
+            ini = [0] + [z for _, z in c]
+            fim = [a for a, _ in c] + [len(todo)]
+            inteiros = [(todo[a:b], min((z - b) / SR, .6)) for a, b, z in zip(ini, fim, fim[:0] + [z for _, z in c] + [len(todo)])]
+        else:
+            print(f"{f['id']}: não achei as pausas, gravei frase por frase")
     for i, frase in enumerate(frases):
-        som = grava(frase, tons[i])
-        pausa = np.zeros(int((f.get("respira", 0.28) if i < len(frases) - 1 else f.get("pausa", 0.25)) * SR), "float32")
+        som = inteiros[i][0] if inteiros else grava(frase, tons[i])
+        pausa = np.zeros(int(((max(.18, inteiros[i][1]) if inteiros else f.get("respira", 0.28)) if i < len(frases) - 1 else f.get("pausa", 0.25)) * SR), "float32")
         palavras = frase.split()
         pesos = [len(re.sub(r"\W", "", p)) * (2.2 if p[0].isdigit() else 1) + 1.6 + (1.8 if p[-1] in ":,.!?" else 0) for p in palavras]
         a, dur = t, len(som) / SR
