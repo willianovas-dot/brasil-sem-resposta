@@ -1,0 +1,1151 @@
+{
+ "titulo": "Maria Bonita",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1930": "mil novecentos e trinta",
+  "1938": "mil novecentos e trinta e oito",
+  "8": "oito"
+ },
+ "falas": [
+  {
+   "texto": "Ninguém chamava Maria Bonita de Maria Bonita! O apelido só pegou depois que ela morreu.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_maria",
+       "x": -0.35,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": 0.3
+      },
+      {
+       "quem": "reporter",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOME ERRADO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_etiqueta_nome",
+       "x": 0,
+       "y": 0.45,
+       "z": 0,
+       "risco": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ DEPOIS",
+       "em": "depois",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "apelido",
+     "sons": [
+      {
+       "em": "depois",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "O nome era Maria Gomes de Oliveira. No sertão da Bahia, era a Maria de Déa, nome da mãe.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_casa_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_maria_moca",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MARIA GOMES",
+       "em": "Gomes",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "b_casa_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_dona_dea",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "bravo",
+       "vira": 0.3
+      },
+      {
+       "quem": "b_maria_moca",
+       "x": 0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "feliz",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "MARIA! ENTRA!",
+       "de": "b_dona_dea",
+       "em": "Déa"
+      }
+     ],
+     "em": "Bahia",
+     "sons": [
+      {
+       "em": "mãe",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Até o aniversário dá confusão. Por anos, disseram 8 de março, Dia da Mulher. Um pesquisador diz que achou o documento: era janeiro.",
+   "tom": [
+    "ironico",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_folhinha",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "mes": "MARÇO",
+       "dia": "8",
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARABÉNS?",
+       "em": "aniversário",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "arqueologo",
+       "x": -0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_folhinha",
+       "x": 0.42,
+       "y": 0.4,
+       "z": 0,
+       "mes": "JANEIRO",
+       "dia": "17",
+       "esc": 0.72
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OPA!",
+       "em": "janeiro",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "em": "pesquisador"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Ela casou com um sapateiro, e foi infeliz. Aí apareceu Lampião, o homem mais procurado do sertão.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_sapataria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_sapateiro",
+       "x": -0.42,
+       "z": 0,
+       "faz": "martela",
+       "cara": "bravo",
+       "vira": -0.3
+      },
+      {
+       "quem": "b_maria_moca",
+       "x": 0.42,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O SAPATEIRO",
+       "em": "sapateiro",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "sapateiro",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "b_casa_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_maria_moca",
+       "x": -0.42,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "normal",
+       "vira": 0.5
+      },
+      {
+       "quem": "b_chefe_bando",
+       "x": 0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LAMPIÃO",
+       "em": "Lampião",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "Aí",
+     "sons": [
+      {
+       "em": "Lampião",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Em 1930, ela largou o marido e seguiu o bando. É lembrada como a primeira mulher do cangaço.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_chefe_bando",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.2,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ]
+      },
+      {
+       "quem": "b_maria_moca",
+       "x": -0.95,
+       "z": 0.2,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.2,
+         "jeito": "reto",
+         "x": -0.45
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1930",
+       "em": "1930",
+       "cor": "amarelo",
+       "tam": 140
+      }
+     ],
+     "sons": [
+      {
+       "em": "seguiu",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_acampamento",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_do_bando",
+       "x": -0.62,
+       "z": -0.2,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_maria",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "b_do_bando2",
+       "x": 0.62,
+       "z": -0.2,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A PRIMEIRA",
+       "em": "primeira",
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "em": "lembrada"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Não era novela. O bando roubava e matava. Muitas mulheres foram levadas à força.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "sertaneja",
+       "x": -0.4,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      },
+      {
+       "quem": "sertanejo",
+       "x": 0.4,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MEDO DE VERDADE",
+       "em": "matava",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "b_acampamento_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_da_bando",
+       "x": 0,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM ESCOLHA",
+       "em": "força",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "mulheres"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f06"
+  },
+  {
+   "texto": "A vida era andar pela caatinga, com colares e sem casa. Imagina: mudança toda hora, sem caminhão!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_bornais",
+       "x": 0,
+       "y": 0.15,
+       "z": 0,
+       "esc": 0.85
+      },
+      {
+       "tipo": "b_colares",
+       "x": 0,
+       "y": 0.95,
+       "z": 0.0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TUDO NAS COSTAS",
+       "em": "colares",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "b_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_maria",
+       "x": -0.3,
+       "z": 0,
+       "faz": "b_carrega",
+       "cara": "bravo",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": 0,
+       "y": 0.92,
+       "z": -0.1,
+       "com": "b_maria",
+       "sem": 1,
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE NOVO?!",
+       "em": "mudança",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "Imagina",
+     "sons": [
+      {
+       "em": "caminhão",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Uma biógrafa conta que ela pedia a Lampião para poupar gente. Ainda ria das pernas finas dele!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_acampamento",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_maria",
+       "x": -0.4,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_chefe_bando",
+       "x": 0.4,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DEIXA ELES",
+       "de": "b_maria",
+       "em": "poupar"
+      }
+     ]
+    },
+    {
+     "lugar": "b_acampamento",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_maria",
+       "x": -0.42,
+       "z": 0,
+       "faz": "b_ri",
+       "cara": "festa",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_chefe_bando",
+       "x": 0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OLHA O GAMBITO!",
+       "de": "b_maria",
+       "em": 0.2
+      }
+     ],
+     "em": "ainda",
+     "sons": [
+      {
+       "em": "pernas",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Tiveram uma filha, Expedita. Mas acampamento não era lugar para bebê. Outra família criou a menina.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_acampamento_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_maria",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_trouxinha",
+       "x": 0,
+       "y": 0.02,
+       "z": 0.06,
+       "com": "b_maria"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXPEDITA",
+       "em": "Expedita",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ]
+    },
+    {
+     "lugar": "b_casa_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "fazendeira",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz",
+       "vira": 0.2
+      },
+      {
+       "quem": "b_maria",
+       "x": 0.45,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_trouxinha",
+       "x": 0,
+       "y": 0.02,
+       "z": 0.06,
+       "com": "fazendeira"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DESPEDIDA",
+       "em": "Outra",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "Outra"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Em julho de 1938, a polícia cercou o bando em Sergipe. Maria e Lampião morreram ali.",
+   "tom": "serio",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "b_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_soldado",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SERGIPE, 1938",
+       "em": "1938",
+       "cor": "branco",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "b_acampamento_vazio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_bornais",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.6
+      }
+     ],
+     "textos": [],
+     "em": "Maria"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f10"
+  },
+  {
+   "texto": "O apelido? Uns dizem que foi um soldado. Outros, jornalistas do Rio. Ninguém tem certeza.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_soldado",
+       "x": -0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.5,
+        1.4,
+        0.3
+       ],
+       "vira": 0.3
+      },
+      {
+       "quem": "jornalista",
+       "x": 0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        -0.5,
+        1.4,
+        0.3
+       ],
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM INVENTOU?",
+       "em": "apelido",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_etiqueta_nome",
+       "x": 0,
+       "y": 0.45,
+       "z": 0,
+       "cima": "QUEM ME DEU",
+       "nome": "ESSE NOME?",
+       "cor": "#2f7f8f"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM SABE",
+       "em": "certeza",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "Ninguém",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Ela virou lenda com um nome que talvez nunca tenha ouvido.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_maria",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BONITA? EU?",
+       "de": "b_maria",
+       "em": "nome"
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Você sabia que o nome era outro?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_casa_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
