@@ -1,0 +1,1109 @@
+{
+ "titulo": "República de Cunani",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1886": "mil oitocentos e oitenta e seis",
+  "1887": "mil oitocentos e oitenta e sete",
+  "1900": "mil e novecentos",
+  "Jules": "Jile",
+  "Gros": "Grô",
+  "home": "rôume",
+  "office": "ófice"
+ },
+ "falas": [
+  {
+   "texto": "Esse presidente nunca pisou no próprio país! E o país ficava no Amapá.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_paris_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_gros",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_confete",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRESIDENTE?!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_vila_cunani",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_cunani1",
+       "x": -0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      },
+      {
+       "quem": "b_cunani2",
+       "x": 0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CADÊ ELE?",
+       "de": "b_cunani1",
+       "em": "Amapá"
+      }
+     ],
+     "em": "ficava",
+     "sons": [
+      {
+       "em": "Amapá",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Essa é a República de Cunani, o país que quase existiu.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_vila_cunani",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_mapa_cunani",
+       "x": 0,
+       "y": 0.25,
+       "z": 0,
+       "nome": "CUNANI",
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUASE UM PAÍS",
+       "em": "país",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "No século dezenove, Brasil e França disputavam um pedaço enorme do Amapá. E ninguém resolvia. A terra ficou sem dono.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_casaca",
+       "x": -0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "vira": 0.5,
+       "para": [
+        0.6,
+        1.5,
+        0.2
+       ]
+      },
+      {
+       "quem": "b_frances",
+       "x": 0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "vira": -0.5,
+       "para": [
+        -0.6,
+        1.5,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É MEU! NÃO, É MEU!",
+       "em": "disputavam",
+       "cor": "vermelho",
+       "tam": 76
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_mapa_cunani",
+       "x": 0,
+       "y": 0.25,
+       "z": 0,
+       "nome": "DE QUEM?",
+       "w": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM DONO",
+       "em": "dono",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "em": "ninguém",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Ali ficava a vila de Cunani, com umas trezentas pessoas. Muita gente tinha fugido da escravidão.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_vila_cunani",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_cunani3",
+       "x": -0.6,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      },
+      {
+       "quem": "b_cunani2",
+       "x": 0.05,
+       "z": -0.3,
+       "faz": "parado",
+       "cara": "feliz"
+      },
+      {
+       "quem": "b_cunani1",
+       "x": 0.65,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "300 PESSOAS",
+       "em": "trezentas",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_vila_cunani",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_cunani1",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIBERDADE",
+       "em": "escravidão",
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "em": "Muita"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f04"
+  },
+  {
+   "texto": "Em 1886, veio a ideia: vamos virar um país! O presidente seria Jules Gros, um jornalista francês.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_vila_cunani",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "aventureiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "festa"
+      },
+      {
+       "quem": "b_cunani3",
+       "x": 0.45,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1886",
+       "em": "1886",
+       "cor": "amarelo",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "lugar": "b_paris_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_gros_civil",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        0.0,
+        1.3,
+        0.5
+       ],
+       "lado": "D"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUEM, EU?",
+       "de": "b_gros_civil",
+       "em": 0.3
+      }
+     ],
+     "em": "presidente",
+     "sons": [
+      {
+       "em": "Gros",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Só que ele governava de Paris. Mais de cem anos antes da moda, um presidente em home office!",
+   "tom": [
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_paris_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_gros",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DIRETO DE PARIS",
+       "em": "Paris",
+       "cor": "azul",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "b_paris_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_gros",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HOME OFFICE",
+       "em": "home",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "presidente",
+     "sons": [
+      {
+       "em": "office",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "O país tinha selo e moeda. E tinha a medalha Estrela de Cunani, com vagas ilimitadas para cavaleiro! Um historiador conta que dava até para comprar.",
+   "tom": [
+    "normal",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_selo_cunani",
+       "x": -0.42,
+       "y": 0.45,
+       "z": 0,
+       "esc": 0.72
+      },
+      {
+       "tipo": "moedas",
+       "x": 0.5,
+       "y": 0.45,
+       "z": 0,
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SELO E MOEDA",
+       "em": "selo",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "b_paris_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_gros",
+       "x": 0,
+       "z": -0.2,
+       "faz": "ergue",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_medalhas_chuva",
+       "x": 0,
+       "y": 0,
+       "z": 0.2,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ILIMITADAS!",
+       "em": "ilimitadas",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "medalha",
+     "sons": [
+      {
+       "em": "ilimitadas",
+       "som": "chuva"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_medalha",
+       "x": -0.12,
+       "y": 0.3,
+       "z": 0,
+       "preco": "OFERTA",
+       "esc": 1.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LEVE A SUA",
+       "em": "comprar",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "historiador",
+     "sons": [
+      {
+       "em": "comprar",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Em 1887, Brasil e França enfim concordaram em alguma coisa: esse país não vale!",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_casaca",
+       "x": -0.4,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_frances",
+       "x": 0.4,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AGORA SIM",
+       "em": "concordaram",
+       "cor": "verde",
+       "tam": 108
+      }
+     ]
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 3.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_nota_conjunta",
+       "x": 0,
+       "y": 0.45,
+       "z": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1887",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 130
+      }
+     ],
+     "em": "esse",
+     "sons": [
+      {
+       "em": "vale",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f08"
+  },
+  {
+   "texto": "Gros brigou com a própria equipe e demitiu quase todo mundo. Virou presidente de si mesmo.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_paris_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_gros",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.9,
+        1.5,
+        0.2
+       ]
+      },
+      {
+       "quem": "empresario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1.1
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RUA!",
+       "em": "demitiu",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": "demitiu",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "b_paris_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_gros",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SOBROU ELE",
+       "em": "mesmo",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "Virou"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Depois que ele morreu, outro francês tentou de novo. Não colou.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_paris_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_brezet",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TENTATIVA 2",
+       "em": "outro",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "colou",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Em 1900, a Suíça foi chamada para decidir. E a terra ficou com o Brasil.",
+   "tom": [
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SUÍÇA, 1900",
+       "em": "Suíça",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "b_vila_cunani",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_mapa_cunani",
+       "x": 0,
+       "y": 0.25,
+       "z": 0,
+       "nome": "BRASIL!",
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DECIDIDO",
+       "em": "ficou",
+       "cor": "verde",
+       "tam": 112
+      }
+     ],
+     "em": "terra",
+     "sons": [
+      {
+       "em": "Brasil",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E a vila? Continua lá, e hoje é reconhecida como quilombo. O país de papel sumiu. O povo ficou.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_vila_cunani",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_cunani2",
+       "x": -0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "b_cunani3",
+       "x": 0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CUNANI HOJE",
+       "em": "hoje",
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_vila_cunani",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_cunani3",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz"
+      },
+      {
+       "quem": "b_cunani1",
+       "x": 0.05,
+       "z": 0,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "b_cunani2",
+       "x": 0.65,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O POVO FICOU",
+       "em": "povo",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "país"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Se você criasse um país, qual seria o nome?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_vila_cunani",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
