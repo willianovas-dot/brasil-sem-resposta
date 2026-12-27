@@ -71,9 +71,10 @@
   "nome": "Máscaras de Chumbo",
   "resumo": "Dois homens achados num morro em Niterói, em 1966",
   "cuidado": "Morte real: tom sério, sem piada com as vítimas",
-  "curto": "na fila",
+  "curto": "em produção",
   "longo": "na fila",
-  "nota": 65
+  "nota": 65,
+  "pasta": "mascaras-de-chumbo"
  },
  {
   "nome": "Edifício Joelma",
