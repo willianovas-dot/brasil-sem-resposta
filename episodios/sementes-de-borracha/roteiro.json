@@ -1,0 +1,1248 @@
+{
+ "titulo": "O sequestro das sementes de borracha",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1876": "mil oitocentos e setenta e seis",
+  "1912": "mil novecentos e doze",
+  "Henry": "Rênri",
+  "Wickham": "Uíquam",
+  "sir": "sêr"
+ },
+ "falas": [
+  {
+   "texto": "Esse inglês quebrou a Amazônia com umas sementes! E, no fim, ainda virou sir.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.0,
+      "livre": true,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": -0.05,
+       "z": 0.3,
+       "faz": "corre",
+       "cara": "maroto",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "x": 0.28
+        }
+       ]
+      },
+      {
+       "quem": "seringueiro",
+       "x": -0.6,
+       "z": -0.9,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cesto",
+       "x": 0.55,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.95,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "x": 0.62
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LEVOU TUDO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "Amazônia",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.7
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": 0,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SIR?!",
+       "em": "sir",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "em": "no",
+     "sons": [
+      {
+       "em": "sir",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "No século dezenove, o mundo inteiro queria borracha. E ela vinha da seringueira, uma árvore da Amazônia.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pneu",
+       "x": -0.42,
+       "y": 0.55,
+       "z": 0,
+       "esc": 0.9
+      },
+      {
+       "tipo": "c_bola_borracha",
+       "x": 0.42,
+       "y": 0.6,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BORRACHA!",
+       "em": "borracha",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "c_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.1,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        -1.2,
+        1.3,
+        -1.2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SERINGUEIRA",
+       "em": "seringueira",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "em": "ela"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Belém e Manaus nadavam em dinheiro. Só que os ingleses queriam plantar a deles.",
+   "tom": [
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_rico",
+       "x": -0.1,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "moedas",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE FASE!",
+       "em": "dinheiro",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "dinheiro",
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU QUERO!",
+       "de": "c_ingles_semente",
+       "em": "queriam"
+      }
+     ],
+     "em": "Só"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Aí entra Henry Wickham, um aventureiro que andava por Santarém, no Pará. Em 1876, ele juntou setenta mil sementes!",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso",
+       "y": -0.38
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_canoa",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HENRY WICKHAM",
+       "em": "Wickham",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "c_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": -0.4,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "festa",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cesto",
+       "x": 0.4,
+       "y": 0,
+       "z": 0.1
+      },
+      {
+       "tipo": "c_semente",
+       "x": 0.75,
+       "y": 0,
+       "z": 0.5,
+       "esc": 0.4
+      },
+      {
+       "tipo": "c_semente",
+       "x": 0.05,
+       "y": 0,
+       "z": 0.6,
+       "esc": 0.4,
+       "id": "s2",
+       "fase": 2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "70 MIL!",
+       "em": "setenta",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "Em"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Colocou tudo num navio. E o nome do navio era: Amazonas. Bem discreto, né?",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": -0.25,
+       "z": 0,
+       "faz": "b_carrega",
+       "cara": "serio",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cesto",
+       "x": -0.25,
+       "y": 1.75,
+       "z": 0,
+       "esc": 0.7,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "tudo",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_vapor",
+       "x": -0.05,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM VAI NOTAR",
+       "em": "discreto",
+       "cor": "branco",
+       "tam": 80
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f05"
+  },
+  {
+   "texto": "Na alfândega, ele disse que levava plantas delicadas, para um jardim botânico. Faltou contar o resto do plano.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_alfandega",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": -0.42,
+       "z": 0,
+       "faz": "calma",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "c_fiscal",
+       "x": 0.45,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SÃO PLANTINHAS!",
+       "de": "c_ingles_semente",
+       "em": "disse"
+      }
+     ]
+    },
+    {
+     "lugar": "c_alfandega",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OPS...",
+       "em": "Faltou",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "em": "Faltou",
+     "sons": [
+      {
+       "em": "resto",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f06"
+  },
+  {
+   "texto": "Em Londres, plantaram tudo correndo. Das setenta mil, nasceram menos de quatro mil. Parece pouco, né?",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_estufa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_jardineiro",
+       "x": 0,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": 0.25
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RÁPIDO!",
+       "em": "correndo",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "correndo",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_semente",
+       "x": 0,
+       "y": 0.25,
+       "z": 0.3,
+       "broto": 1,
+       "esc": 1.1
+      },
+      {
+       "tipo": "c_semente",
+       "x": -0.55,
+       "y": 0.35,
+       "z": -0.3,
+       "triste": 1,
+       "esc": 0.85,
+       "id": "b",
+       "fase": 1
+      },
+      {
+       "tipo": "c_semente",
+       "x": 0.55,
+       "y": 0.35,
+       "z": -0.3,
+       "triste": 1,
+       "esc": 0.85,
+       "id": "c",
+       "fase": 2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ ALGUMAS!",
+       "em": "nasceram",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Das",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Pois bastou. As mudas foram parar na Ásia. Lá, viraram milhões de árvores, plantadas em fila.",
+   "tom": [
+    "serio",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_estufa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_jardineiro",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_muda",
+       "x": 0,
+       "y": -0.05,
+       "z": 0,
+       "com": "c_jardineiro",
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RUMO À ÁSIA",
+       "em": "Ásia",
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "c_seringal_asia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.4,
+      "sobe": 0.5
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": 0,
+       "z": 0.4,
+       "faz": "comemora",
+       "cara": "festa",
+       "esc": 0.85
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MILHÕES!",
+       "em": "milhões",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "Lá"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Aqui, o seringueiro andava pela mata, de uma árvore até a outra. Lá, era quase um corredor de supermercado.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "seringueiro2",
+       "x": -0.45,
+       "z": 0,
+       "faz": "anda",
+       "cara": "triste",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.4,
+         "jeito": "reto",
+         "x": 0.45
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "FALTA MUITO?",
+       "de": "seringueiro2",
+       "em": "mata"
+      }
+     ],
+     "sons": [
+      {
+       "em": "andava",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "c_seringal_asia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_jardineiro",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORREDOR 3",
+       "em": "corredor",
+       "cor": "azul",
+       "tam": 108
+      }
+     ],
+     "em": "corredor",
+     "sons": [
+      {
+       "em": "corredor",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "A borracha de lá saía mais barata. E, por volta de 1912, a festa na Amazônia acabou.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_bola_borracha",
+       "x": 0,
+       "y": 0.6,
+       "z": 0,
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROMOÇÃO",
+       "em": "barata",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_rico",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1912: FIM",
+       "em": "1912",
+       "cor": "branco",
+       "tam": 110
+      }
+     ],
+     "em": "volta"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f10"
+  },
+  {
+   "texto": "Agora, a surpresa. Todo mundo chama de roubo. Mas não havia lei que proibisse levar sementes. E a fuga de cinema? Quem espalhou foi ele mesmo!",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.2,
+        1.3,
+        1.2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LADRÃO?",
+       "em": "roubo",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO HAVIA LEI",
+       "em": "lei",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "Mas"
+    },
+    {
+     "lugar": "cinema",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU FUI UM HERÓI!",
+       "de": "c_ingles_semente",
+       "em": "Quem"
+      }
+     ],
+     "em": "fuga",
+     "sons": [
+      {
+       "em": "mesmo",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Resumindo: ele ganhou título de cavaleiro. E a Amazônia ficou com a conta.",
+   "tom": [
+    "ironico",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "c_ingles_semente",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SIR HENRY",
+       "em": "título",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "título",
+       "som": "torcida"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "c_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.35,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_semente",
+       "x": 0.45,
+       "y": 0.45,
+       "z": 0.3,
+       "triste": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E A CONTA?",
+       "em": "conta",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Para você, foi roubo ou esperteza?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "c_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_semente",
+       "x": 0.45,
+       "y": 0.4,
+       "z": 0.3,
+       "broto": 1,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
