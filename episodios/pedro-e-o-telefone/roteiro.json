@@ -1,0 +1,1178 @@
+{
+ "titulo": "Dom Pedro II e o telefone",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1876": "mil oitocentos e setenta e seis",
+  "Graham": "Grêiam",
+  "Bell": "Béu",
+  "Shakespeare": "Xêiquispir",
+  "Boston": "Bóston",
+  "Alexander": "Alecsânder"
+ },
+ "falas": [
+  {
+   "texto": "O telefone quase foi ignorado na estreia! Quem salvou foi o imperador do Brasil.",
+   "tom": [
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_inventor",
+       "x": -0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "a_jurado1",
+       "x": 0.45,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM LIGOU!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "ignorado",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DOM PEDRO II",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "Quem"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Filadélfia, junho de 1876. Uma feira gigante mostrava as invenções.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [
+      {
+       "quem": "a_dama1",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_doutor",
+       "x": 0.4,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FILADÉLFIA, 1876",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_dama2",
+       "x": 0.55,
+       "z": 0,
+       "faz": "susto",
+       "cara": "festa",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_passarola",
+       "x": -0.35,
+       "y": 0.1,
+       "z": -0.6,
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INVENÇÕES!",
+       "em": "invenções",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "feira"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "No fim da fila, um professor esperava a vez dele: Alexander Graham Bell.",
+   "tom": "normal",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_inventor",
+       "x": -0.5,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bell_mesa",
+       "x": 0.35,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O ÚLTIMO DA FILA",
+       "em": "fila",
+       "cor": "branco",
+       "tam": 84
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "GRAHAM BELL",
+       "em": "Graham",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Fazia um calorão, e os jurados já queriam ir embora.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_jurado2",
+       "x": -0.42,
+       "z": 0,
+       "faz": "a_revira",
+       "cara": "triste"
+      },
+      {
+       "quem": "a_jurado1",
+       "x": 0.42,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE CALOR!",
+       "em": "calorão",
+       "cor": "vermelho",
+       "tam": 104
+      },
+      {
+       "tipo": "balao",
+       "texto": "TCHAU!",
+       "de": "a_jurado1",
+       "em": "embora"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Aí apareceu Dom Pedro Segundo. E ele reconheceu o professor! Os dois tinham se visto em Boston, onde Bell dava aula para alunos surdos.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": -0.7,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.9,
+         "jeito": "reto",
+         "x": 0.05
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OLHA QUEM VEM",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "para": [
+        0.3,
+        1.5,
+        0.2
+       ]
+      },
+      {
+       "quem": "a_inventor",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PROFESSOR!",
+       "de": "a_imperador",
+       "em": 0.2
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "reconheceu",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_inventor",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      },
+      {
+       "quem": "aluna",
+       "x": 0.15,
+       "z": 0.1,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "aluno",
+       "x": 0.65,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AULA EM BOSTON",
+       "em": "Boston",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "Os"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "É tipo encontrar o professor na fila do pastel. Só que o aluno é um imperador!",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "professora",
+       "x": -0.42,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      },
+      {
+       "quem": "a_imperador",
+       "x": 0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_pastel",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "professora",
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NA FILA DO PASTEL",
+       "em": "pastel",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Dom Pedro quis ver a invenção. E quando um imperador para, todo mundo para. Os jurados voltaram.",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "feliz",
+       "vira": 0.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bell_mesa",
+       "x": 0.4,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_jurado1",
+       "x": -0.7,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.5,
+         "jeito": "reto",
+         "x": -0.05
+        }
+       ]
+      },
+      {
+       "quem": "a_jurado2",
+       "x": 0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OPA, VOLTA!",
+       "em": "voltaram",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "quando",
+     "sons": [
+      {
+       "em": "para",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Bell foi para a outra ponta do salão, e falou no aparelho. Recitou até Shakespeare: ser ou não ser.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_inventor",
+       "x": -0.6,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.8
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bell_mesa",
+       "x": 0.3,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ALÔ?",
+       "em": "falou",
+       "cor": "branco",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 4.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_fio_voz",
+       "x": 0,
+       "y": 0.2,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PELO FIO!",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "Recitou",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Dom Pedro, de ouvido grudado, levou um susto. E teria gritado: meu Deus, isto fala!",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_fone_antigo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_imperador",
+       "esc": 1.25
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2,
+      "treme": 0.5
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_fone_antigo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_imperador",
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "ISTO FALA!",
+       "em": "isto",
+       "y": 0.115,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "Deus",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Teria. Porque cada um conta de um jeito. Em outra versão, ele gritou em inglês: eu ouço, eu ouço! A frase perfeita pode ser lenda.",
+   "tom": [
+    "ironico",
+    "normal",
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": -0.42,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "confuso"
+      },
+      {
+       "quem": "editor",
+       "x": 0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SERÁ?",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "a_imperador",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_fone_antigo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_imperador",
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EU OUÇO!",
+       "em": "ouço",
+       "cor": "branco",
+       "tam": 112
+      }
+     ],
+     "em": "Em"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PODE SER LENDA",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "A",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "O resto deu certo. Os jurados fizeram fila para ouvir, e Bell levou o prêmio máximo da feira.",
+   "tom": [
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_jurado1",
+       "x": -0.55,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_jurado2",
+       "x": 0.1,
+       "z": -0.2,
+       "faz": "bate_palma",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_doutor",
+       "x": 0.72,
+       "z": -0.3,
+       "faz": "a_revira",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_fone_antigo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_jurado1",
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AGORA EU!",
+       "em": "fila",
+       "cor": "verde",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_inventor",
+       "x": -0.35,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_medalha",
+       "x": 0.5,
+       "y": 0.55,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRÊMIO MÁXIMO",
+       "em": "prêmio",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Bell",
+     "sons": [
+      {
+       "em": "prêmio",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Tanto esforço para inventar o telefone. E hoje ele toca, e a gente nem atende!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_inventor",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_fone_antigo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_inventor",
+       "esc": 1.25
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "aluno",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "celular",
+       "x": 0.5,
+       "y": 0.8,
+       "z": 0.1,
+       "esc": 0.42,
+       "treme": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO CONHEÇO...",
+       "em": "atende",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "toca",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E você, atende ligação, ou só responde mensagem?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_expo1876",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      },
+      {
+       "quem": "a_imperador",
+       "x": 0.42,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_fone_antigo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_imperador",
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
