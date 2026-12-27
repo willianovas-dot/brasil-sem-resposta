@@ -371,5 +371,11 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "cafe-contrabandeado"
+ },
+ {
+  "nome": "Revolta da Vacina",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "revolta-da-vacina"
  }
 ]
