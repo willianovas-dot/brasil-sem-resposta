@@ -1,0 +1,1105 @@
+{
+ "titulo": "Serra Pelada",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1979": "mil novecentos e setenta e nove",
+  "1983": "mil novecentos e oitenta e três",
+  "1992": "mil novecentos e noventa e dois"
+ },
+ "falas": [
+  {
+   "texto": "Cem mil homens cavando o mesmo buraco! E um deles achou uma pepita de sessenta quilos.",
+   "tom": [
+    "surpresa",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro",
+       "x": -0.5,
+       "z": 1.0,
+       "faz": "martela",
+       "cara": "grito"
+      },
+      {
+       "quem": "b_garimpeiro2",
+       "x": 0.5,
+       "z": 0.7,
+       "faz": "b_carrega",
+       "cara": "serio",
+       "vira": -0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_picareta",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "b_garimpeiro"
+      },
+      {
+       "tipo": "b_saco_terra",
+       "x": 0,
+       "y": 0.68,
+       "z": -0.36,
+       "com": "b_garimpeiro2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "100 MIL HOMENS!",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro3",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_pepita",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "b_garimpeiro3",
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "60 QUILOS!",
+       "em": "sessenta",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "sessenta",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Serra Pelada, no Pará. Tudo começou em 1979, com ouro achado numa fazenda.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [
+      {
+       "quem": "b_fazendeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SERRA PELADA",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_fazendeiro",
+       "x": -0.35,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "assustado",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_pepita",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.3,
+       "esc": 0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "UÉ, BRILHA!",
+       "de": "b_fazendeiro",
+       "em": "ouro"
+      }
+     ],
+     "em": "Tudo",
+     "sons": [
+      {
+       "em": "ouro",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "A notícia correu. E veio gente do Brasil inteiro, com o mesmo plano: ficar rico até sexta.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro2",
+       "x": -0.8,
+       "z": 0,
+       "faz": "corre",
+       "cara": "festa",
+       "vira": 0.9
+      },
+      {
+       "quem": "catador",
+       "x": 0,
+       "z": 0.3,
+       "faz": "corre",
+       "cara": "festa",
+       "vira": 0.9
+      },
+      {
+       "quem": "seringueiro",
+       "x": 0.8,
+       "z": 0,
+       "faz": "corre",
+       "cara": "festa",
+       "vira": 0.9
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BORA FICAR RICO!",
+       "em": "plano",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "O morro virou uma cratera. E cada pedaço era de dois metros por três. Menor que uma vaga de carro.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.6,
+       0
+      ],
+      "dist": 7.4,
+      "sobe": 0.7
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O MORRO SUMIU",
+       "em": "cratera",
+       "cor": "branco",
+       "tam": 90
+      }
+     ]
+    },
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro3",
+       "x": -0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      },
+      {
+       "quem": "b_garimpeiro",
+       "x": 0.42,
+       "z": 0.05,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_lote",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2 x 3 METROS",
+       "em": "dois",
+       "cor": "amarelo",
+       "tam": 100,
+       "ate": "Menor"
+      },
+      {
+       "tipo": "balao",
+       "texto": "CHEGA PRA LÁ!",
+       "de": "b_garimpeiro",
+       "em": "Menor"
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "Menor",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "E a terra subia como? No ombro. Sacos de trinta quilos ou mais, escada acima. A escada tinha até apelido: adeus, mamãe.",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "b_carrega",
+       "cara": "triste",
+       "vira": 0.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_saco_terra",
+       "x": 0,
+       "y": 0.68,
+       "z": -0.36,
+       "com": "b_garimpeiro"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "30 QUILOS",
+       "em": "trinta",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 5.4,
+      "sobe": 0.6
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro2",
+       "x": 0,
+       "z": 0,
+       "faz": "b_sobe",
+       "cara": "serio",
+       "y": 0.3,
+       "vira": 3.14,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.4,
+         "jeito": "reto",
+         "y": 1.5
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_escada_mao",
+       "x": 0,
+       "y": 0,
+       "z": -0.42,
+       "h": 5
+      },
+      {
+       "tipo": "b_saco_terra",
+       "x": 0,
+       "y": 0.68,
+       "z": -0.36,
+       "com": "b_garimpeiro2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ADEUS, MAMÃE",
+       "em": "adeus",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "escada"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Quem carregava ganhou um apelido: formiga. E o garimpo virou o formigueiro humano.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "formiga",
+       "x": -0.35,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.5
+      },
+      {
+       "tipo": "b_saco_terra",
+       "x": -0.38,
+       "y": 1.0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FORMIGA",
+       "em": "formiga",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": "formiga",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       3.0,
+       0
+      ],
+      "dist": 8.5
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FORMIGUEIRO HUMANO",
+       "em": "formigueiro",
+       "cor": "branco",
+       "tam": 74
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "O governo pôs um militar para mandar ali. Bebida, arma, mulher: tudo proibido lá dentro.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AQUI TEM REGRA!",
+       "de": "policial",
+       "em": "mandar"
+      }
+     ],
+     "sons": [
+      {
+       "em": "Bebida",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.45,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      },
+      {
+       "quem": "policial",
+       "x": 0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROIBIDO",
+       "em": "proibido",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "mulher",
+     "sons": [
+      {
+       "em": "proibido",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Em 1983, saiu a maior pepita de todas. Ela pesa quase o mesmo que uma pessoa, e hoje é do Banco Central.",
+   "tom": [
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro2",
+       "x": -0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_pepita",
+       "x": 0.4,
+       "y": 0,
+       "z": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1983",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": "pepita",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pedestal",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "fora": true
+      },
+      {
+       "tipo": "b_pepita",
+       "x": 0.4,
+       "y": 0.95,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DO BANCO CENTRAL",
+       "em": "Banco",
+       "cor": "branco",
+       "tam": 80
+      }
+     ],
+     "em": "Ela"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Mas o preço foi alto. Barrancos desabaram, e mataram trabalhadores.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_flores",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.4
+      },
+      {
+       "tipo": "luz",
+       "x": -0.55,
+       "y": 1.3,
+       "z": -1,
+       "esc": 0.3,
+       "cor": "#ffe9b0"
+      },
+      {
+       "tipo": "luz",
+       "x": 0.55,
+       "y": 1.3,
+       "z": -1,
+       "esc": 0.3,
+       "cor": "#ffe9b0",
+       "id": "b"
+      }
+     ],
+     "textos": [],
+     "em": "Barrancos"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Em uns dez anos, saíram dali mais de quarenta toneladas de ouro.",
+   "tom": [
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_pepita",
+       "x": -0.35,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.9
+      },
+      {
+       "tipo": "b_pepita",
+       "x": 0.4,
+       "y": 0.3,
+       "z": -0.1,
+       "esc": 0.9,
+       "id": "p2"
+      },
+      {
+       "tipo": "b_pepita",
+       "x": 0,
+       "y": 0.85,
+       "z": -0.1,
+       "esc": 0.9,
+       "id": "p3"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "40 TONELADAS",
+       "em": "quarenta",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "toneladas",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Em 1992, o garimpo foi fechado. Sem bomba para tirar a água, o buraco encheu.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_garimpeiro3",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FECHADO",
+       "em": "fechado",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": "fechado",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "b_lago_cratera",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ENCHEU",
+       "em": "encheu",
+       "cor": "azul",
+       "tam": 120
+      }
+     ],
+     "em": "Sem",
+     "sons": [
+      {
+       "em": "encheu",
+       "som": "chuva"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f11"
+  },
+  {
+   "texto": "Hoje, onde era o formigueiro, tem um lago. Quieto. Parece que nunca aconteceu nada.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_lago_cratera",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "b_garimpeiro2",
+       "x": -0.35,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HOJE",
+       "em": "Hoje",
+       "cor": "branco",
+       "tam": 120
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f12"
+  },
+  {
+   "texto": "E você: largaria tudo para procurar ouro num buraco desses?",
+   "tom": [
+    "animado"
+   ],
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_garimpo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.3,
+       "z": 0,
+       "faz": "martela",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_picareta",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "narrador"
+      },
+      {
+       "tipo": "b_pepita",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": 0,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "buraco",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
