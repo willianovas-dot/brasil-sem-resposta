@@ -1,0 +1,1128 @@
+{
+ "titulo": "O dedo quebrado do Cristo Redentor",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "2014": "dois mil e catorze",
+  "16": "dezesseis"
+ },
+ "falas": [
+  {
+   "texto": "Um raio quebrou o dedo do Cristo Redentor! E não foi a primeira vez.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_corcovado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.8,
+      "livre": true,
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "z": 0.3,
+       "faz": "desespero",
+       "cara": "grito",
+       "esc": 0.78
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_mao_cristo",
+       "x": 0.15,
+       "y": 1.2,
+       "z": 0,
+       "esc": 0.8,
+       "quebra": 0.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEBROU O DEDO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "dedo",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_corcovado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "narrador",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE NOVO?!",
+       "em": "primeira",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Era a noite de 16 de janeiro de 2014, no Rio de Janeiro. Caía um temporal daqueles.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_corcovado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cristo",
+       "x": 0,
+       "y": 0,
+       "z": -0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO, 2014",
+       "em": "2014",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "chuva"
+      }
+     ]
+    },
+    {
+     "lugar": "casarao_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TROVÃO!",
+       "em": "temporal",
+       "cor": "azul",
+       "tam": 112
+      }
+     ],
+     "em": "Caía",
+     "sons": [
+      {
+       "em": "temporal",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f02"
+  },
+  {
+   "texto": "O raio acertou a mão direita da estátua. E lá se foi a pontinha de um dedo.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_corcovado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "livre": true,
+      "treme": 0.5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cristo",
+       "x": 0,
+       "y": 0,
+       "z": -0.6
+      },
+      {
+       "tipo": "b_raio",
+       "x": -1.2,
+       "y": 2.2,
+       "z": -0.4,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MÃO DIREITA",
+       "em": "mão",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "raio",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_corcovado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_mao_cristo",
+       "x": 0.1,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.8,
+       "sem": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ?",
+       "em": "pontinha",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "pontinha",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Coitada dessa mão. No mês anterior, outro raio já tinha machucado outro dedo dela.",
+   "tom": [
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.4,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "turista",
+       "x": 0.45,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PACIENTE: MÃO",
+       "em": 0.15,
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "b_corcovado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_mao_cristo",
+       "x": 0.1,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.8
+      },
+      {
+       "tipo": "b_raio",
+       "x": 0.2,
+       "y": 1.9,
+       "z": 0.3,
+       "esc": 0.6,
+       "cada": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OUTRO RAIO!",
+       "em": "outro",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "outro",
+     "sons": [
+      {
+       "em": "outro",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Mas por que logo ele? Pensa bem. São trinta metros de estátua, no alto de um morro de setecentos, com os braços abertos. Para um raio, é quase um convite.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_corcovado",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POR QUE ELE?",
+       "em": "ele",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "b_corcovado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.4,
+      "livre": true,
+      "sobe": 0.25
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cristo",
+       "x": 0,
+       "y": 0,
+       "z": -0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "30 METROS",
+       "em": "trinta",
+       "cor": "amarelo",
+       "tam": 104
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "+ 700 DE MORRO",
+       "em": "setecentos",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "em": "São"
+    },
+    {
+     "lugar": "b_corcovado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cristo",
+       "x": 0,
+       "y": 0,
+       "z": -0.6
+      },
+      {
+       "tipo": "b_raio",
+       "x": 0.3,
+       "y": 3.05,
+       "z": -0.7,
+       "esc": 0.6
+      },
+      {
+       "tipo": "b_raio",
+       "x": 1.2,
+       "y": 2.3,
+       "z": -0.7,
+       "esc": 0.8,
+       "fase": 0.4,
+       "id": "r2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PODE CAIR!",
+       "em": "convite",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "Para",
+     "sons": [
+      {
+       "em": "convite",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Pela conta dos cientistas, são uns seis raios por ano.",
+   "tom": [
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "6 POR ANO",
+       "em": "seis",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "E ele tinha para-raios! Só que, naquela noite, o dedo ficou desprotegido.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_corcovado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.55,
+       0
+      ],
+      "dist": 3.6,
+      "livre": true,
+      "giro": 0.05
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cristo",
+       "x": 0,
+       "y": 0,
+       "z": -0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TINHA PARA-RAIOS",
+       "em": "para-raios",
+       "cor": "verde",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "b_corcovado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OPS...",
+       "em": 0.15,
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "em": "Só",
+     "sons": [
+      {
+       "em": "dedo",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Como consertar? Não dava para montar andaime. Então foi gente pendurada em corda, igual alpinista.",
+   "tom": [
+    "suspense",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_corcovado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_engenheira",
+       "x": -0.4,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      },
+      {
+       "quem": "pedreiro",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E AGORA?",
+       "em": 0.15,
+       "cor": "branco",
+       "tam": 108
+      }
+     ]
+    },
+    {
+     "lugar": "b_corcovado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.95,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cristo",
+       "x": 0,
+       "y": 0,
+       "z": -0.6,
+       "gente": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NA CORDA!",
+       "em": "corda",
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "em": "Então"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Foi a manicure mais alta do Brasil!",
+   "tom": "ironico",
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "b_nas_alturas",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_cordas2",
+       "x": -0.62,
+       "z": 0.35,
+       "faz": "b_pendura",
+       "cara": "feliz",
+       "y": 0.35,
+       "esc": 0.85,
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_mao_cristo",
+       "x": 0.45,
+       "y": 0.75,
+       "z": -0.1,
+       "esc": 0.68,
+       "sem": true
+      },
+      {
+       "tipo": "b_lixa",
+       "x": -0.22,
+       "y": 1.55,
+       "z": 0.72
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MANICURE",
+       "em": "manicure",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "manicure",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "E tem outro trabalhão. A pele da estátua é um mosaico de pedra-sabão. São uns seis milhões de pedrinhas, em forma de triângulo.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_nas_alturas",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_mao_cristo",
+       "x": 0.1,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEDRA-SABÃO",
+       "em": "pedra-sabão",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_engenheira",
+       "x": -0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_mosaico",
+       "x": 0.35,
+       "y": 0.1,
+       "z": -0.2,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "6 MILHÕES!",
+       "em": "milhões",
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "em": "São"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Em julho, a obra terminou. O dedo voltou para o lugar, e o para-raios ficou maior.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_nas_alturas",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_cordas1",
+       "x": -0.66,
+       "z": 0.3,
+       "faz": "b_pendura",
+       "cara": "festa",
+       "y": 0.5,
+       "esc": 0.8,
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_mao_cristo",
+       "x": 0.42,
+       "y": 0.6,
+       "z": 0,
+       "esc": 0.7,
+       "novo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEDO NOVO!",
+       "em": "dedo",
+       "cor": "verde",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "dedo",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_corcovado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 6.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cristo",
+       "x": 0,
+       "y": 0,
+       "z": -0.6,
+       "pararaio": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARA-RAIOS MAIOR",
+       "em": "para-raios",
+       "cor": "azul",
+       "tam": 84
+      }
+     ],
+     "em": "para-raios"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E os raios? Continuam caindo. Mas o Cristo continua lá, de braços abertos.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_corcovado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.0,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cristo",
+       "x": 0,
+       "y": 0,
+       "z": -0.6,
+       "pararaio": true
+      },
+      {
+       "tipo": "b_raio",
+       "x": 0,
+       "y": 3.2,
+       "z": -0.7,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LÁ VEM OUTRO!",
+       "em": "caindo",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "caindo",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_corcovado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 6.8,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.65,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "esc": 0.8
+      },
+      {
+       "quem": "moca2",
+       "x": 0.65,
+       "z": 1.0,
+       "faz": "fotografa",
+       "cara": "feliz",
+       "esc": 0.8,
+       "vira": 2.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cristo",
+       "x": 0,
+       "y": 0,
+       "z": -0.6,
+       "pararaio": true
+      }
+     ],
+     "textos": [],
+     "em": "Mas"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E você, trabalharia pendurado lá em cima?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_nas_alturas",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 4.6,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_cordas1",
+       "x": -0.38,
+       "z": 0,
+       "faz": "b_pendura",
+       "cara": "festa",
+       "y": 0.25
+      },
+      {
+       "quem": "b_cordas2",
+       "x": 0.42,
+       "z": 0,
+       "faz": "b_pendura",
+       "cara": "assustado",
+       "y": 0.05
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TOPA OU NÃO?",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
