@@ -1,0 +1,1153 @@
+{
+ "titulo": "Saci",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1917": "mil novecentos e dezessete",
+  "31": "trinta e um"
+ },
+ "falas": [
+  {
+   "texto": "Tem alguém dentro desse redemoinho! É o que diz a lenda do Saci.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_bambuzal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.8,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci",
+       "x": 0.35,
+       "z": 0,
+       "faz": "b_gira",
+       "cara": "festa"
+      },
+      {
+       "quem": "fazendeiro",
+       "x": -0.55,
+       "z": 0.3,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_redemoinho",
+       "x": 0.35,
+       "y": 0,
+       "z": -0.1,
+       "r": 0.55,
+       "h": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEM ALGUÉM AÍ!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "chuva"
+      },
+      {
+       "em": 0.1,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_bambuzal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci",
+       "x": 0,
+       "z": 0,
+       "faz": "b_ri",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SACI",
+       "em": "Saci",
+       "cor": "verde",
+       "tam": 160
+      }
+     ],
+     "em": "É",
+     "sons": [
+      {
+       "em": "Saci",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Uma perna só, gorro vermelho, e um único trabalho: bagunçar o seu dia.",
+   "tom": [
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci",
+       "x": 0,
+       "z": 0,
+       "faz": "b_pula",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UMA PERNA SÓ",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_saci",
+       "x": 0.42,
+       "z": -0.2,
+       "faz": "b_ri",
+       "cara": "festa"
+      },
+      {
+       "quem": "fazendeira",
+       "x": -0.45,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BAGUNÇA!",
+       "em": "bagunçar",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "em": "bagunçar",
+     "sons": [
+      {
+       "em": "bagunçar",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "O leite azedou? Saci. A crina do cavalo amanheceu cheia de nó? Saci. A tesoura sumiu? Você já sabe.",
+   "tom": [
+    "normal",
+    "ironico",
+    "normal",
+    "ironico",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "fazendeira",
+       "x": -0.4,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_leite",
+       "x": 0.42,
+       "y": 0.2,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ECA!",
+       "em": "azedou",
+       "cor": "verde",
+       "tam": 124
+      }
+     ]
+    },
+    {
+     "lugar": "b_curral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [
+      {
+       "quem": "fazendeiro",
+       "x": -0.85,
+       "z": -0.2,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cavalo",
+       "x": 0.3,
+       "y": 0,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM PENTEOU?",
+       "em": "crina",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "crina",
+     "sons": [
+      {
+       "em": "nó",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 4.9,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci",
+       "x": 0,
+       "z": 0,
+       "faz": "b_pula",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_tesoura",
+       "x": 0.5,
+       "y": 1.3,
+       "z": 0.2,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FOI ELE",
+       "em": "Você",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "tesoura",
+     "sons": [
+      {
+       "em": "Você",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "A lenda nasceu com os povos guaranis, no sul do continente. E um escritor guarani conta uma coisa curiosa: no começo, ele tinha as duas pernas!",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_acampamento_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_contador",
+       "x": -0.35,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POVO GUARANI",
+       "em": "guaranis",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_yaci",
+       "x": 0,
+       "z": 0,
+       "faz": "danca",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_redemoinho",
+       "x": 0,
+       "y": 0,
+       "z": -0.8,
+       "r": 0.5,
+       "h": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DUAS PERNAS?!",
+       "em": "duas",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "curiosa",
+     "sons": [
+      {
+       "em": "duas",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Depois, os africanos escravizados abraçaram a história, e ele virou um menino negro. O gorro veio da Europa.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_acampamento_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci",
+       "x": 0.35,
+       "z": 0,
+       "faz": "b_ri",
+       "cara": "feliz"
+      },
+      {
+       "quem": "folclorista",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOVA HISTÓRIA",
+       "em": "história",
+       "cor": "branco",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_gorro",
+       "x": 0,
+       "y": 0.75,
+       "z": 0,
+       "boia": 1,
+       "esc": 1.1
+      },
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": -0.8,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DA EUROPA",
+       "em": "Europa",
+       "cor": "azul",
+       "tam": 108
+      }
+     ],
+     "em": "gorro"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Ou seja: o Saci é uma vitamina de Brasil.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci",
+       "x": 0,
+       "z": 0,
+       "faz": "b_gira",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_redemoinho",
+       "x": 0,
+       "y": 0,
+       "z": -0.1,
+       "r": 0.55,
+       "h": 1.4,
+       "cor": "#ffd23d"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TUDO MISTURADO",
+       "em": "vitamina",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "vitamina",
+       "som": "disco"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Quer pegar o Saci? Espere um redemoinho e jogue uma peneira em cima. Depois, tire o gorro. O poder dele mora ali.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_bambuzal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "cacador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto",
+       "vira": 0.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_redemoinho",
+       "x": 0.3,
+       "y": 0,
+       "z": -0.1
+      },
+      {
+       "tipo": "b_peneira",
+       "x": 0.3,
+       "y": 2.3,
+       "z": 0,
+       "deitada": true,
+       "mov": [
+        {
+         "em": "peneira",
+         "dur": 0.35,
+         "jeito": "reto",
+         "y": 1.55
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PENEIRA!",
+       "em": "peneira",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "peneira",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "b_bambuzal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci_sem",
+       "x": 0.42,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "cacador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "segura",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_gorro",
+       "x": 0,
+       "y": -0.05,
+       "z": 0.05,
+       "com": "cacador",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TIROU!",
+       "em": "gorro",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "tire",
+     "sons": [
+      {
+       "em": "gorro",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f07"
+  },
+  {
+   "texto": "Aí, é só prender na garrafa. Pronto: ele obedece. Meio emburrado, mas obedece.",
+   "tom": [
+    "normal",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_garrafa_saci",
+       "x": 0,
+       "y": 0.1,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRESO!",
+       "em": "garrafa",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": "garrafa",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci_sem",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "HUNF!",
+       "de": "b_saci_sem",
+       "em": 0.3
+      }
+     ],
+     "em": "Meio"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Ele correu atrás de você? Jogue uma corda cheia de nós. O Saci para tudo, e desata um por um!",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_bambuzal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.8,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.42,
+       "z": 0.3,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": -0.7
+      },
+      {
+       "quem": "b_saci",
+       "x": 0.45,
+       "z": 0,
+       "faz": "b_pula",
+       "cara": "maroto",
+       "vira": -0.7
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORRE!",
+       "em": 0.2,
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_bambuzal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci",
+       "x": 0,
+       "z": -0.2,
+       "faz": "tranca",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_nos",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.25,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÓ POR NÓ",
+       "em": "desata",
+       "cor": "azul",
+       "tam": 108
+      }
+     ],
+     "em": "corda"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Em 1917, um jornal perguntou aos leitores: quem conhece o Saci? Choveu carta. Virou até livro.",
+   "tom": [
+    "normal",
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1917",
+       "em": "1917",
+       "cor": "amarelo",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": -0.2,
+       "faz": "desespero",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cartas_chuva",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHOVEU CARTA!",
+       "em": "Choveu",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "Choveu",
+     "sons": [
+      {
+       "em": "Choveu",
+       "som": "chuva"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Hoje, ele tem até dia próprio: 31 de outubro. Bem no Dia das Bruxas. E não foi por acaso!",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_bambuzal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_confete",
+       "x": 0,
+       "y": 0,
+       "z": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "31 DE OUTUBRO",
+       "em": "outubro",
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_saci",
+       "x": -0.4,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_bruxa",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É MINHA VEZ!",
+       "de": "b_saci",
+       "em": "Bruxas"
+      }
+     ],
+     "em": "Bem",
+     "sons": [
+      {
+       "em": "Bruxas",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E na sua casa, o que o Saci já escondeu?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.0,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      },
+      {
+       "quem": "b_saci",
+       "x": 0.5,
+       "z": -0.6,
+       "faz": "b_ri",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
