@@ -1,0 +1,1060 @@
+{
+ "titulo": "Madeira-Mamoré, a ferrovia do diabo",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1903": "mil novecentos e três",
+  "1907": "mil novecentos e sete",
+  "1910": "mil novecentos e dez",
+  "1912": "mil novecentos e doze",
+  "1972": "mil novecentos e setenta e dois"
+ },
+ "falas": [
+  {
+   "texto": "Essa é a ferrovia do diabo! Dizem que cada dormente custou uma vida.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_trilhos_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true,
+      "treme": 0.7
+     },
+     "gente": [
+      {
+       "quem": "b_operario",
+       "x": -0.42,
+       "z": -0.3,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": -0.25,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": -0.36,
+         "z": 0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_locomotiva",
+       "x": 0.22,
+       "y": 0,
+       "z": -5,
+       "olho": "#ff6a3a",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.9,
+         "jeito": "reto",
+         "z": -1.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FERROVIA DO DIABO",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "ferrovia",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_trilhos_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 5,
+      "livre": true,
+      "giro": 0,
+      "altura": 0.9
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É VERDADE?",
+       "em": "vida",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Dizem"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f01"
+  },
+  {
+   "texto": "Dormente é a madeira que fica embaixo do trilho. Ali, foram milhares.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.55,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_dormente",
+       "x": 0,
+       "y": 0.3,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DORMENTE",
+       "em": "Dormente",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "b_trilhos",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.35,
+       "z": 0.2,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.3,
+        0.8,
+        -2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "ali"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Em 1903, o Acre passou da Bolívia para o Brasil. Em troca, ela ganhou dinheiro, e a promessa de uma ferrovia.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_boliviano",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.5
+      },
+      {
+       "quem": "ministro",
+       "x": 0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1903",
+       "em": "1903",
+       "cor": "branco",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_acordo",
+       "x": 0,
+       "y": 0.2,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O ACORDO",
+       "em": "troca",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "troca",
+     "sons": [
+      {
+       "em": "promessa",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "O trem levaria a borracha para longe das cachoeiras do rio Madeira. Só que outros já tinham tentado, e desistido.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_corredeira",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_boliviano",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BARCO NÃO PASSA",
+       "em": "cachoeiras",
+       "cor": "branco",
+       "tam": 86
+      }
+     ]
+    },
+    {
+     "lugar": "b_obra_trilho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "sucata",
+       "x": 0.75,
+       "y": 0,
+       "z": -0.8,
+       "esc": 0.6,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DESISTIRAM",
+       "em": "desistido",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "outros"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Em 1907, a obra recomeçou. Vieram cerca de trinta mil trabalhadores, de muitos países.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_obra_trilho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_operario3",
+       "x": -0.45,
+       "z": 0,
+       "faz": "b_cava",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_operario",
+       "x": 0.45,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_picareta",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "b_operario3"
+      },
+      {
+       "tipo": "martelo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "b_operario"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1907",
+       "em": "1907",
+       "cor": "branco",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": "obra",
+       "som": "toc"
+      },
+      {
+       "em": "recomeçou",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "b_trilhos",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_operario",
+       "x": -0.58,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "b_operario2",
+       "x": 0,
+       "z": 0.2,
+       "faz": "marcha",
+       "cara": "feliz"
+      },
+      {
+       "quem": "b_operario3",
+       "x": 0.58,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "30 MIL",
+       "em": "trinta",
+       "cor": "amarelo",
+       "tam": 124
+      }
+     ],
+     "em": "Vieram",
+     "sons": [
+      {
+       "em": "Vieram",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Aí apareceu o pior inimigo. Ele era pequeno. E voava.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_enfermaria",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_operario2",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pernilongo",
+       "x": 0,
+       "y": 1.0,
+       "z": 0,
+       "esc": 1.2,
+       "treme": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MOSQUITO",
+       "em": "voava",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "era",
+     "sons": [
+      {
+       "em": "voava",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f06"
+  },
+  {
+   "texto": "Em 1910, o médico Oswaldo Cruz foi até lá. Ele escreveu que a malária atingia oito ou nove em cada dez pessoas.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_enfermaria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_sanitarista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OSWALDO CRUZ",
+       "em": "Oswaldo",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "b_enfermaria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_operario",
+       "x": -0.6,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      },
+      {
+       "quem": "b_operario3",
+       "x": 0,
+       "z": -0.2,
+       "faz": "desespero",
+       "cara": "triste"
+      },
+      {
+       "quem": "b_operario2",
+       "x": 0.6,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "triste",
+       "y": -0.1
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_caixote",
+       "x": 0.6,
+       "y": 0,
+       "z": -0.15,
+       "esc": 0.7,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "8 OU 9 EM CADA 10",
+       "em": "oito",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "malária"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Era obrigatório tomar remédio, e dormir no mosquiteiro desde o pôr do sol.",
+   "tom": "serio",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_enfermaria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_mosquiteiro",
+       "x": 0,
+       "y": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TODA NOITE",
+       "em": "mosquiteiro",
+       "cor": "azul",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Quantos morreram? Um registro soma mais de mil e seiscentos. Outras contas chegam a seis mil, ou mais. O número certo, ninguém sabe.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_operario",
+       "x": -0.38,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "b_operario2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "b_trilhos_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true,
+      "giro": 0,
+      "altura": 0.9
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM SABE",
+       "em": "ninguém",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "Outras"
+    }
+   ],
+   "musica": "nenhuma",
+   "respira": 0.4,
+   "id": "f09"
+  },
+  {
+   "texto": "Então, um morto por dormente é exagero. Mas a dor foi real.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_trilhos",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É EXAGERO",
+       "em": "exagero",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Em 1912, a ferrovia ficou pronta. E, bem nessa época, a borracha da Amazônia perdeu o valor.",
+   "tom": [
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_trilhos",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_locomotiva",
+       "x": 0,
+       "y": 0,
+       "z": -5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "z": -1.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRONTA!",
+       "em": "pronta",
+       "cor": "verde",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": "ferrovia",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_patrao",
+       "x": -0.3,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_bola_borracha",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TARDE DEMAIS",
+       "em": "valor",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "borracha",
+     "sons": [
+      {
+       "em": "valor",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "O trem parou de vez em 1972. Hoje, há locomotivas enferrujando no mato. Mas a cidade que nasceu ali ficou: Porto Velho.",
+   "tom": [
+    "serio",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_trilhos",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_locomotiva",
+       "x": 0.1,
+       "y": 0,
+       "z": -1.4,
+       "vira": -0.3,
+       "ferrugem": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1972",
+       "em": "1972",
+       "cor": "branco",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "b_margem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "pescador",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PORTO VELHO",
+       "em": "Porto",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "cidade"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Você já conhecia essa história?",
+   "tom": "normal",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_trilhos",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0.3,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_locomotiva",
+       "x": 0.55,
+       "y": 0,
+       "z": -2.6,
+       "ferrugem": 1,
+       "vira": -0.3,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
