@@ -204,5 +204,11 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "meteorito-bendego"
+ },
+ {
+  "nome": "Jogo do bicho",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "jogo-do-bicho"
  }
 ]
