@@ -164,7 +164,7 @@ jobs:
           ffmpeg -y -loglevel error -f concat -safe 0 -i lista.txt -i "episodios/$EP/mix.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart video.mp4
           ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames,duration -of csv video.mp4
       - uses: actions/upload-artifact@v4
-        with: { name: "video-${{ inputs.episodio }}", path: video.mp4, retention-days: 30 }
+        with: { name: "video-${{ inputs.episodio }}", path: video.mp4, retention-days: 90 }
       - name: Mandar para a tela de aprovação do app
         continue-on-error: true
         env:

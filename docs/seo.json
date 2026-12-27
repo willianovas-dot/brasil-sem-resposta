@@ -48,5 +48,33 @@
   "titulo": "Como roubar a taça da Copa em 6 etapas (história real)",
   "tipo": "longo",
   "titulo_melhor": "O roubo da taça Jules Rimet em 6 etapas (história real)"
+ },
+ "loira-do-banheiro": {
+  "nota": 100,
+  "chave": "Loira do Banheiro",
+  "falta": [],
+  "titulo": "Loira do Banheiro: a moça por trás da lenda #shorts",
+  "tipo": "curto"
+ },
+ "mapinguari": {
+  "nota": 100,
+  "chave": "Mapinguari",
+  "falta": [],
+  "titulo": "Mapinguari: o monstro que a ciência foi procurar #shorts",
+  "tipo": "curto"
+ },
+ "ilha-das-cobras": {
+  "nota": 100,
+  "chave": "Ilha das Cobras",
+  "falta": [],
+  "titulo": "Ilha das Cobras: por que ninguém pode entrar #shorts",
+  "tipo": "curto"
+ },
+ "padre-dos-baloes": {
+  "nota": 100,
+  "chave": "Padre dos balões",
+  "falta": [],
+  "titulo": "Padre dos balões: o voo que o Brasil não esqueceu #shorts",
+  "tipo": "curto"
  }
 }

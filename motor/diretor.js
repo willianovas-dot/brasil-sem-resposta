@@ -3,6 +3,7 @@ import { T, uni, g, rng, lerp, clamp, ease, pop } from '/motor/motor.js';
 import { objetos, lugares, placa } from '/motor/cenario.js';
 import { ator, acoes, caras, zera } from '/motor/elenco.js';
 import { LARG2 } from '/motor/extra.js';
+import '/motor/extra2.js';
 const S = Math.sin, Q = new URLSearchParams(location.search), longo = Q.get('formato') === 'longo';
 const W = longo ? 1920 : 1080, H = longo ? 1080 : 1920, U = longo ? .78 : 1;
 const [R, tempos] = await Promise.all(['roteiro.json', 'tempos.json'].map(u => fetch(u).then(r => r.json())));

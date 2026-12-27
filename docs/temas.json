@@ -24,27 +24,30 @@
   "nome": "O padre dos balões",
   "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com a vítima",
-  "curto": "na fila",
+  "curto": "em produção",
   "longo": "na fila",
   "nota": 57,
-  "escolhido": 3
+  "escolhido": 3,
+  "pasta": "padre-dos-baloes"
  },
  {
   "nome": "Mapinguari",
   "resumo": "O monstro da Amazônia que cientista foi procurar",
-  "curto": "na fila",
+  "curto": "em produção",
   "longo": "na fila",
   "cuidado": "É lenda: deixar isso bem claro",
   "nota": 47,
-  "escolhido": 2
+  "escolhido": 2,
+  "pasta": "mapinguari"
  },
  {
   "nome": "Ilha das Cobras",
   "resumo": "A ilha de São Paulo onde ninguém pode morar",
-  "curto": "na fila",
+  "curto": "em produção",
   "longo": "na fila",
   "nota": 46,
-  "escolhido": 1
+  "escolhido": 1,
+  "pasta": "ilha-das-cobras"
  },
  {
   "nome": "Césio 137",
@@ -98,5 +101,13 @@
   "curto": "na fila",
   "longo": "na fila",
   "nota": 19
+ },
+ {
+  "nome": "Loira do Banheiro",
+  "resumo": "A lenda que assustou todas as escolas do Brasil",
+  "cuidado": "É lenda: deixar isso bem claro",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "loira-do-banheiro"
  }
 ]

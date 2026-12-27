@@ -1,7 +1,8 @@
 // Elenco: personagens prontos (inventados, nunca pessoas reais), ações e caras.
 import { T, malha, plano, g, caps, torno, bola, caixa, pessoa, clamp, lerp, ease } from '/motor/motor.js';
 const S = Math.sin, C = Math.cos, PI = Math.PI;
-const FIG = {
+export const extras = {}; // enfeites criados em outros arquivos: extras.nome(p, o)
+export const FIG = {
   narrador: { pele: '#c98a5e', camisa: '#ffc93a', calca: '#2f4a6d', sapato: '#fffaf0', cabelo: '#241a17', topete: 1, oculos: 1, nariz: 1.05, mangaCurta: 1 },
   chefe: { pele: '#eab08a', camisa: '#4b5f8a', calca: '#3b4a6e', manga: '#4b5f8a', sapato: '#2a1c18', cabelo: '#8b8078', bigode: '#6d635c', sobrancelha: '#5f564f', nariz: 1.3, gordo: 1, ex: ['gravata'] },
   ladrao: { pele: '#e3a67c', camisa: '#3a3f4d', manga: '#3a3f4d', calca: '#2a2d38', sapato: '#17120f', cabelo: '#17120f', nariz: 1.25, ex: ['listras', 'gorro', 'mascara'] },
@@ -33,6 +34,7 @@ const FIG = {
 export function ator(nome) {
   const o = FIG[nome]; if (!o) throw Error('personagem desconhecido: ' + nome); const p = pessoa({ cabecao: 1.42, ...o }); const L = o.gordo ? 1.3 : 1;
   for (const e of o.ex ?? []) {
+    extras[e]?.(p, o);
     if (e === 'gravata') { const c = malha(new T.ConeGeometry(.075, .2, 3), '#fffaf0'); c.position.set(0, .43, .1); c.rotation.x = PI + .12; c.scale.z = .4; p.tronco.add(c); const n = malha(caixa(.045, .04, .03), '#d0453a'); n.position.set(0, .485, .128); const q = malha(caixa(.06, .25, .015), '#d0453a'); q.position.set(0, .34, .137 + (L - 1) * .02); q.rotation.x = -.06; p.tronco.add(n, q); }
     if (e === 'faixa') { const q = malha(torno([[.204, .335], [.217, .34], [.217, .385], [.208, .39]], 18), '#2f9e55'); q.scale.set(1.08, 1, .7); p.tronco.add(q); }
     if (e === 'listras') for (const [y, r] of [[.1, .168 * L], [.21, lerp(.172 * L, .18, .3)], [.32, .198]]) { const q = malha(torno([[r, y], [r + .008, y + .004], [r + .008, y + .044], [r, y + .048]], 18), '#fffaf0', { semTraco: true }); q.scale.set(1.09, 1, .7); p.tronco.add(q); }

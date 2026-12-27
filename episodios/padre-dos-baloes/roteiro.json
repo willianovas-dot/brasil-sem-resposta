@@ -1,0 +1,1189 @@
+{
+ "titulo": "Padre dos balões",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "GPS": "gê pê ésse"
+ },
+ "falas": [
+  {
+   "texto": "Um padre voou preso a mil balões! Foi em 2008, no Paraná. E essa história não teve final feliz.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 8.2
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0.02,
+       "faz": "sentado",
+       "cara": "festa",
+       "y": -0.2,
+       "esc": 0.8,
+       "acena": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "baloes",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.78
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MIL BALÕES!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "casarao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARANÁ, 2008",
+       "em": 0.05,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "Foi"
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "passaro",
+       "x": -0.8,
+       "y": 2.2,
+       "z": 0,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "E"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Adelir de Carli era padre em Paranaguá. Ele cuidava dos caminhoneiros que passavam por lá.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "casarao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PADRE ADELIR",
+       "em": "Adelir",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": -0.5,
+       "z": 0.9,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "caminhoneiro",
+       "x": 0.5,
+       "z": 0.9,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caminhao",
+       "x": 0.3,
+       "y": 0,
+       "z": -0.8,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "Ele"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "E tinha um sonho: criar um lugar de descanso para eles, na estrada.",
+   "tom": "normal",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "caminhoneiro",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CANSADO",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": -0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "para": [
+        1,
+        1.7,
+        -0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.65,
+       "y": 1.1,
+       "z": -0.4,
+       "texto": "DESCANSO"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O SONHO",
+       "em": 0.05,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "criar"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Para chamar atenção, ele resolveu voar numa cadeira, presa a balões de festa cheios de gás.",
+   "tom": "surpresa",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 8
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": -0.95,
+       "z": 0.5,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.3,
+        2.4,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "baloes",
+       "x": 0.3,
+       "y": 0,
+       "z": -0.4,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADEIRA VOADORA",
+       "em": "cadeira",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ],
+     "em": "voar"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Eram mil balões coloridos. E ele não era nenhum novato: já saltava de paraquedas.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "baloes",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1.000",
+       "em": "mil",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARAQUEDISTA",
+       "em": "paraquedas",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Não era a primeira vez. Meses antes, ele tinha voado do Paraná até a Argentina.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 8.2
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0.02,
+       "faz": "sentado",
+       "cara": "festa",
+       "y": -0.2,
+       "esc": 0.8,
+       "acena": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "baloes",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.78
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1º VOO",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "campista",
+       "x": 0.5,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHEGOU!",
+       "em": "Argentina",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "Meses",
+     "sons": [
+      {
+       "em": "Argentina",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Agora, ele queria bater um recorde: passar de dezenove horas no ar.",
+   "tom": "animado",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": -0.45,
+       "z": 0,
+       "faz": "entrevista",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "padre",
+       "x": 0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "secretaria",
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "19 HORAS",
+       "em": "dezenove",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "No dia 20 de abril, ele subiu. E passou de cinco mil metros de altura.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.1,
+       0
+      ],
+      "dist": 8.2
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0.02,
+       "faz": "sentado",
+       "cara": "feliz",
+       "y": -0.2,
+       "esc": 0.8,
+       "acena": true,
+       "mov": [
+        {
+         "em": "subiu",
+         "dur": 2,
+         "jeito": "suave",
+         "y": 2.3
+        }
+       ]
+      },
+      {
+       "quem": "caminhoneiro",
+       "x": -1.0,
+       "z": 0.7,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "baloes",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.78,
+       "mov": [
+        {
+         "em": "subiu",
+         "dur": 2,
+         "jeito": "suave",
+         "y": 2.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 DE ABRIL",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "subiu",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 8.2
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0.02,
+       "faz": "sentado",
+       "cara": "assustado",
+       "y": -0.2,
+       "esc": 0.8
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "baloes",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.78
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5 MIL METROS",
+       "em": "cinco",
+       "cor": "azul",
+       "tam": 96
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Só que o tempo mudou. E o vento levou os balões para o lado errado: o mar.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu_chuva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 8.2,
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0.02,
+       "faz": "sentado",
+       "cara": "assustado",
+       "y": -0.2,
+       "esc": 0.8
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "baloes",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.78
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "chuva"
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 8
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": -0.8,
+       "z": -1.08,
+       "faz": "sentado",
+       "cara": "assustado",
+       "y": 1.02,
+       "esc": 0.5,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.7
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "baloes",
+       "x": -0.8,
+       "y": 1.15,
+       "z": -1.1,
+       "esc": 0.5,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.7
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARA O MAR",
+       "em": "mar",
+       "cor": "azul",
+       "tam": 100
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f09"
+  },
+  {
+   "texto": "Por telefone, ele pediu ajuda para usar o GPS. A bateria estava acabando.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu_chuva",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "padre",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AJUDA COM O GPS",
+       "em": "GPS",
+       "cor": "branco",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "ceu_chuva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "gps",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM BATERIA",
+       "em": "bateria",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "A",
+     "sons": [
+      {
+       "em": "bateria",
+       "som": "toc"
+      },
+      {
+       "em": "acabando",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f10"
+  },
+  {
+   "texto": "À noite, o contato parou. Marinha, Força Aérea e bombeiros procuraram por dias. Acharam só balões.",
+   "tom": [
+    "serio",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SILÊNCIO",
+       "em": "contato",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.45,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio",
+       "y": 0.12
+      },
+      {
+       "quem": "bombeiro",
+       "x": 0.4,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio",
+       "y": 0.12
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AS BUSCAS",
+       "em": "bombeiros",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "Marinha"
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "baloes",
+       "x": 0,
+       "y": -2.5,
+       "z": 0,
+       "esc": 0.75,
+       "solto": true,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "Acharam"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f11"
+  },
+  {
+   "texto": "Em julho, ele foi encontrado sem vida, no litoral do Rio de Janeiro.",
+   "tom": "serio",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 2.6,
+       "z": -3,
+       "esc": 0.7,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JULHO DE 2008",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f12"
+  },
+  {
+   "texto": "Em Paranaguá, ele é lembrado até hoje, pelo cuidado com quem vive na estrada.",
+   "tom": "serio",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "casarao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "caminhoneiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      },
+      {
+       "quem": "professora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LEMBRADO ATÉ HOJE",
+       "em": "lembrado",
+       "cor": "branco",
+       "tam": 74
+      }
+     ]
+    },
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [
+      {
+       "quem": "caminhoneiro",
+       "x": -0.6,
+       "z": 0.9,
+       "faz": "acena",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caminhao",
+       "x": 0.3,
+       "y": 0,
+       "z": -0.7,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "quem"
+    }
+   ],
+   "id": "f13"
+  },
+  {
+   "texto": "E você: até onde iria por um sonho?",
+   "tom": "normal",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E VOCÊ?",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    }
+   ],
+   "id": "f14"
+  }
+ ]
+}
