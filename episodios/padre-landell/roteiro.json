@@ -1,0 +1,1395 @@
+{
+ "titulo": "Padre Landell",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1900": "mil e novecentos",
+  "1904": "mil novecentos e quatro",
+  "1928": "mil novecentos e vinte e oito",
+  "Landell": "Landél",
+  "Reginald": "Réginald",
+  "Fessenden": "Féssenden"
+ },
+ "falas": [
+  {
+   "texto": "Quebraram o rádio do padre! Achavam que aquilo era coisa do diabo.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": -0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "fazendeiro",
+       "x": 0.55,
+       "z": -0.2,
+       "faz": "martela",
+       "cara": "bravo",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": 0.1,
+       "y": 0,
+       "z": 0.35,
+       "quebrado": 1,
+       "esc": 0.8
+      },
+      {
+       "tipo": "martelo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "fazendeiro"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEBRARAM TUDO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "padre",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_beata",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        0.6,
+        1.3,
+        0.1
+       ]
+      },
+      {
+       "quem": "idoso",
+       "x": 0.42,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É BRUXO!",
+       "de": "c_beata",
+       "em": 0.1
+      }
+     ],
+     "em": "Achavam"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "O nome dele era Roberto Landell de Moura. Gaúcho, padre, e doido por ciência.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.3
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PADRE LANDELL",
+       "em": "Landell",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "para": [
+        0.5,
+        1.2,
+        0.1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": 0.45,
+       "y": 0,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INVENTOR!",
+       "em": "ciência",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "Gaúcho"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Três de junho de 1900, em São Paulo. No alto de um morro, ele liga uma máquina esquisita. Até o cônsul inglês foi ver.",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_colina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.25
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÃO PAULO, 1900",
+       "em": "1900",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "a_colina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": -0.45,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": 0.35,
+       "y": 0,
+       "z": 0,
+       "ondas": 1
+      }
+     ],
+     "textos": [],
+     "em": "alto",
+     "sons": [
+      {
+       "em": "liga",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "a_colina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_ingles",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OH, MY!",
+       "em": "inglês",
+       "cor": "branco",
+       "tam": 110
+      }
+     ],
+     "em": "Até"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "O padre fala de um lado. E a voz sai do outro, longe dali. Sem fio nenhum!",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_colina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": -0.45,
+       "z": 0,
+       "faz": "a_assobia",
+       "cara": "grito",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "ondas": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ALÔ!",
+       "de": "a_padre",
+       "em": 0.2
+      }
+     ]
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_voz",
+       "x": -0.45,
+       "y": 0.6,
+       "z": 0,
+       "esc": 0.72,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "suave",
+         "x": 0.15,
+         "y": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "voz"
+    },
+    {
+     "lugar": "a_avenida",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_dama1",
+       "x": -0.6,
+       "z": -0.3,
+       "faz": "susto",
+       "cara": "assustado"
+      },
+      {
+       "quem": "a_casaca",
+       "x": 0.6,
+       "z": -0.3,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "ondas": 1,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM FIO!",
+       "em": "fio",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "longe",
+     "sons": [
+      {
+       "em": "fio",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f04"
+  },
+  {
+   "texto": "Naquele tempo, telefone tinha fio. O telégrafo sem fio só fazia pi, pi, pi. Voz pelo ar parecia assombração!",
+   "tom": [
+    "normal",
+    "ironico",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_burocrata",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_fone_antigo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_burocrata"
+      },
+      {
+       "tipo": "a_telefone_parede",
+       "x": -0.55,
+       "y": 1.0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COM FIO",
+       "em": "fio",
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "telegrafista",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.4,
+        1.0,
+        0.1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_telegrafo",
+       "x": 0.35,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PI, PI, PI",
+       "em": "pi",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "telégrafo",
+     "sons": [
+      {
+       "em": "pi",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_pijama",
+       "x": -0.4,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_voz",
+       "x": 0.42,
+       "y": 1.3,
+       "z": 0,
+       "esc": 0.62,
+       "texto": "BUUU!"
+      }
+     ],
+     "textos": [],
+     "em": "Voz",
+     "sons": [
+      {
+       "em": "assombração",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Historiadores contam que a voz voou uns oito quilômetros, até a Avenida Paulista. Hoje, o celular perde o sinal no elevador!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_colina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_voz",
+       "x": -0.9,
+       "y": 1.1,
+       "z": -1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.7,
+         "y": 1.7,
+         "esc": 0.7
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "8 KM!",
+       "em": "oito",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "a_avenida",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "dama",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_voz",
+       "x": 0.9,
+       "y": 1.9,
+       "z": 0,
+       "esc": 0.6,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.9,
+         "jeito": "suave",
+         "x": 0.42,
+         "y": 1.15
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PAULISTA",
+       "em": "Paulista",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "até"
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "aluno",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "celular",
+       "x": 0,
+       "y": -0.02,
+       "z": 0,
+       "com": "aluno",
+       "esc": 0.3,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM SINAL",
+       "em": "sinal",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "Hoje",
+     "sons": [
+      {
+       "em": "elevador",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "O americano Reginald Fessenden, bem mais famoso, só mandou a voz dele seis meses depois.",
+   "tom": [
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_americano",
+       "x": -0.35,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_voz",
+       "x": 0.5,
+       "y": 1.0,
+       "z": 0,
+       "esc": 0.6,
+       "texto": "HELLO"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEZEMBRO DE 1900",
+       "em": "seis",
+       "cor": "branco",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": -0.4,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "maroto"
+      },
+      {
+       "quem": "a_americano",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ATRASADO!",
+       "em": "meses",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "mandou",
+     "sons": [
+      {
+       "em": "depois",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Mas muita gente se assustou. Uma multidão invadiu o laboratório, e destruiu os aparelhos.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "fazendeiro",
+       "x": -0.6,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "bravo",
+       "vira": 0.3
+      },
+      {
+       "quem": "c_beata",
+       "x": 0,
+       "z": -0.3,
+       "faz": "aponta",
+       "cara": "grito",
+       "para": [
+        0,
+        1.6,
+        2
+       ]
+      },
+      {
+       "quem": "nordestino",
+       "x": 0.6,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "bravo",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRUXARIA!",
+       "em": "assustou",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": -0.62,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "triste",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.4,
+       "quebrado": 1,
+       "esc": 0.85
+      }
+     ],
+     "textos": [],
+     "em": "invadiu",
+     "sons": [
+      {
+       "em": "invadiu",
+       "som": "porta"
+      },
+      {
+       "em": "destruiu",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f08"
+  },
+  {
+   "texto": "Ele não desistiu. Patenteou o invento no Brasil e, em 1904, ganhou três patentes nos Estados Unidos.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": -0.3,
+       "z": 0,
+       "faz": "martela",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      },
+      {
+       "tipo": "martelo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_padre"
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "desistiu",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_patente",
+       "x": 0,
+       "y": -0.2,
+       "z": 0,
+       "com": "a_padre",
+       "esc": 0.62,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 PATENTES!",
+       "em": "três",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "1904",
+     "sons": [
+      {
+       "em": "três",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Pediu ao governo dois navios da Marinha, para testar no mar. Contam que acharam o padre maluco. E a resposta foi não!",
+   "tom": [
+    "normal",
+    "ironico",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "navio_guerra",
+       "x": -0.45,
+       "y": 0.1,
+       "z": -1.6,
+       "esc": 0.55,
+       "fora": true
+      },
+      {
+       "tipo": "navio_guerra",
+       "x": 0.5,
+       "y": 0.1,
+       "z": -0.2,
+       "esc": 0.5,
+       "id": "n2",
+       "vira": 3.14,
+       "fora": true
+      },
+      {
+       "tipo": "a_voz",
+       "x": -0.4,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.6,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0.5,
+         "dur": 2,
+         "jeito": "suave",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2 NAVIOS?",
+       "em": "dois",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": -0.42,
+       "z": 0,
+       "faz": "calma",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "a_burocrata",
+       "x": 0.42,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "Contam"
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_burocrata",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NÃO!",
+       "em": "não",
+       "y": 0.13,
+       "cor": "vermelho",
+       "tam": 150
+      }
+     ],
+     "em": "resposta",
+     "sons": [
+      {
+       "em": "não",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Landell morreu em 1928, longe da fama. Então foi ele quem inventou o rádio? Aí tem briga. Cada inventor fez um pedaço.",
+   "tom": [
+    "serio",
+    "suspense",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": -0.0,
+       "y": 0,
+       "z": 0,
+       "ondas": 1
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.7,
+       "y": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1928",
+       "em": "1928",
+       "cor": "branco",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_padre",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.6,
+        1.4,
+        0.3
+       ]
+      },
+      {
+       "quem": "a_ingles",
+       "x": 0,
+       "z": -0.35,
+       "faz": "nega",
+       "cara": "bravo"
+      },
+      {
+       "quem": "a_americano",
+       "x": 0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        -0.6,
+        1.4,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FUI EU!",
+       "em": "briga",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "em": "foi",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Pra você, quem é o pai do rádio?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_colina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      },
+      {
+       "quem": "a_padre",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
