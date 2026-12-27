@@ -1,0 +1,1224 @@
+{
+ "titulo": "Cabeça de Cuia",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1884": "mil oitocentos e oitenta e quatro",
+  "2023": "dois mil e vinte e três"
+ },
+ "falas": [
+  {
+   "texto": "Esse rapaz virou monstro por causa de uma sopa! É a lenda do Cabeça de Cuia, do Piauí.",
+   "tom": [
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.8,
+      "livre": true,
+      "treme": 0.5
+     },
+     "gente": [
+      {
+       "quem": "c_monstro_cuia",
+       "x": 0.32,
+       "z": -0.1,
+       "faz": "desespero",
+       "cara": "grito",
+       "y": -0.3
+      },
+      {
+       "quem": "c_ribeirinha",
+       "x": -0.42,
+       "z": 0.5,
+       "faz": "desespero",
+       "cara": "grito",
+       "y": -0.4,
+       "vira": 0.25,
+       "esc": 0.85,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": -0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIROU MONSTRO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "sopa",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "c_monstro_cuia",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CABEÇA DE CUIA",
+       "em": "Cabeça",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "É",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Dizem que o nome dele era Crispim. Era pescador, e morava com a mãe, na beira do rio Parnaíba.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_crispim",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "y": -0.38
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_canoa",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CRISPIM",
+       "em": "Crispim",
+       "cor": "azul",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_mae_pobre",
+       "x": -0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.3
+      },
+      {
+       "quem": "c_crispim",
+       "x": 0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELE E A MÃE",
+       "em": "mãe",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "morava"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Um dia, ele não pescou nada. Voltou com fome, e de mau humor. E na mesa só tinha sopa rala, com um osso de boi.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_crispim",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste",
+       "y": -0.38
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_canoa",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ZERO PEIXE",
+       "em": "nada",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "nada",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_crispim",
+       "x": -0.3,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "bravo",
+       "vira": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 0.35
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "GRRR!",
+       "de": "c_crispim",
+       "em": "fome"
+      }
+     ],
+     "em": "Voltou",
+     "sons": [
+      {
+       "em": "Voltou",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "c_casa_taipa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.2,
+      "livre": true,
+      "altura": 0.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_sopa",
+       "x": 0,
+       "y": 0.75,
+       "z": 0,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SOPA DE OSSO",
+       "em": "sopa",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "na"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Aí o Crispim perdeu a cabeça. E ainda ia ganhar outra, bem pior.",
+   "tom": [
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_casa_taipa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "c_crispim",
+       "x": 0,
+       "z": -0.3,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_mesa_sopa",
+       "x": 0,
+       "y": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DE NOVO?!",
+       "de": "c_crispim",
+       "em": 0.15
+      }
+     ],
+     "sons": [
+      {
+       "em": "perdeu",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "casarao_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CALMA...",
+       "em": 0.2,
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "ainda"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f04"
+  },
+  {
+   "texto": "Ele atirou o osso, e acertou a própria mãe. Antes de morrer, ela lançou uma maldição.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_casa_taipa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_crispim",
+       "x": -0.2,
+       "z": 0,
+       "faz": "b_joga",
+       "cara": "bravo",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "osso",
+       "x": 0.15,
+       "y": 1.6,
+       "z": 0.3,
+       "esc": 0.6,
+       "gira": 6,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0.4,
+         "dur": 0.7,
+         "jeito": "reto",
+         "x": 1.6,
+         "y": 1.9
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO FAÇA ISSO!",
+       "em": "atirou",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "acertou",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.4,
+      "treme": 0.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A MALDIÇÃO",
+       "em": "maldição",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "Antes"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f05"
+  },
+  {
+   "texto": "A cabeça dele cresceu, e ficou no formato de uma cuia. Sabe aquela tigela, feita da casca de um fruto? Então.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [
+      {
+       "quem": "c_monstro_cuia",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado",
+       "esc": 0.7,
+       "y": -0.1,
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 1.2,
+         "jeito": "pula",
+         "esc": 1.05,
+         "y": -0.35
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CRESCEU!",
+       "em": "cresceu",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "cresceu",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 2.6,
+      "livre": true,
+      "altura": 1.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cuia",
+       "x": 0,
+       "y": 0.82,
+       "z": 0,
+       "esc": 2.2,
+       "dentro": "#e9d0a0"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ISTO É UMA CUIA",
+       "em": "tigela",
+       "cor": "branco",
+       "tam": 84
+      }
+     ],
+     "em": "Sabe",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "c_monstro_cuia",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E ISTO TAMBÉM",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "fruto",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Desde então, ele vaga pelo rio. E só fica livre se devorar sete moças chamadas Maria.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_monstro_cuia",
+       "x": -0.35,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "serio",
+       "y": -0.75,
+       "vira": 0.6,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM DESCANSO",
+       "em": "vaga",
+       "cor": "branco",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_maria1",
+       "x": -0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "y": -0.5
+      },
+      {
+       "quem": "c_maria2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "y": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "7 MARIAS",
+       "em": "sete",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "só",
+     "sons": [
+      {
+       "em": "Maria",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Uma a cada sete anos. Faz a conta: quarenta e nove anos de castigo! E agora imagina ele perguntando: tem alguma Maria aí?",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "professora",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1.8,
+        -0.3
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "7 x 7 = 49",
+       "em": "conta",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_monstro_cuia",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa",
+       "y": -0.6
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OI! ALGUMA MARIA?",
+       "de": "c_monstro_cuia",
+       "em": "perguntando"
+      }
+     ],
+     "em": "agora"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Pronto. Todo mundo virou Joana.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_maria1",
+       "x": -0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "maroto",
+       "y": -0.5
+      },
+      {
+       "quem": "c_maria2",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "assustado",
+       "y": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SOU JOANA!",
+       "de": "c_maria1",
+       "em": 0.15
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "TODO MUNDO!",
+       "em": "virou",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "Joana",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Contam que ele aparece mais nas enchentes. Alto, magro, com o cabelo comprido caindo na cara.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_cheia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_monstro_cuia",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "bravo",
+       "y": -1.5,
+       "mov": [
+        {
+         "em": 0.2,
+         "dur": 1.8,
+         "jeito": "suave",
+         "y": -0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NA ENCHENTE",
+       "em": "enchentes",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "c_cheia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "c_monstro_cuia",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE VISUAL!",
+       "em": "cabelo",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Alto"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f10"
+  },
+  {
+   "texto": "Mas o monstro tinha uma utilidade. As mães usavam o nome dele para tirar as crianças do rio perigoso. Vai ver, ele salvou muita gente!",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_mae_pobre",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SAI DA ÁGUA!",
+       "de": "c_mae_pobre",
+       "em": "mães"
+      }
+     ]
+    },
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_monstro_cuia",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa",
+       "y": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "colete",
+       "x": 0.62,
+       "y": 0.5,
+       "z": 0.2,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SALVA-VIDAS?!",
+       "em": "salvou",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "Vai",
+     "sons": [
+      {
+       "em": "salvou",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f11"
+  },
+  {
+   "texto": "A lenda já estava num livro de 1884. E em 2023, um projeto de lei pediu: que o monstro vire patrimônio do Piauí!",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "folclorista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1884",
+       "em": "1884",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_monstro_cuia",
+       "x": -0.38,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso",
+       "esc": 0.95
+      },
+      {
+       "quem": "moradora",
+       "x": 0.45,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PATRIMÔNIO!",
+       "em": "patrimônio",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "patrimônio",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E a sua mãe, usava qual monstro para te assustar?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "c_casa_taipa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      },
+      {
+       "quem": "c_monstro_cuia",
+       "x": 0.42,
+       "z": -0.3,
+       "faz": "acena",
+       "cara": "maroto",
+       "esc": 0.95
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
