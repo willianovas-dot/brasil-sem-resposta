@@ -1,12 +1,17 @@
 """Grava a narração de um episódio e calcula o tempo de cada palavra.
 Uso: python estudio/voz.py episodios/NOME   (cria voz.wav e tempos.json)
-Vozes: faber, cadu, jeff (Piper, treinadas com brasileiros, dados CC0) ou pm_alex (Kokoro)."""
+Vozes: faber, cadu, jeff (Piper, treinadas com brasileiros, dados CC0), pm_alex (Kokoro) ou orion (voz oficial do Grok, paga por letra; precisa do segredo XAI_API_KEY).
+No ensaio (RAPIDO=1) a orion é trocada pela faber, para não gastar."""
 import difflib
+import io
 import json
 import os
 import re
 import sys
+import time
 import unicodedata
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 import numpy as np
@@ -19,6 +24,7 @@ dados = json.loads((arq if arq.exists() else ep / "falas.json").read_text(encodi
 tem = any(f["id"] == "vinheta" for f in dados["falas"])
 if ep.name != "vinheta" and not ep.name.startswith("capa-") and tem != (os.environ.get("FORMATO", "longo" if tem else "curto") == "longo"):
     raise SystemExit("Vídeo longo precisa da vinheta (estudio/poe_vinheta.py) e Short não pode ter.")
+GROK, letras = ("orion",), 0
 certa, marca = ep / "voz-aprovada.flac", ep / "tempos-aprovados.json"
 if certa.exists() and marca.exists():  # voz que o dono do canal já ouviu e aprovou: não grava outra
     t = json.loads(marca.read_text(encoding="utf-8"))
@@ -30,7 +36,13 @@ if certa.exists() and marca.exists():  # voz que o dono do canal já ouviu e apr
     print("Usando a voz aprovada")
     raise SystemExit(0)
 pronuncia, voz, vel = dados.get("pronuncia", {}), dados["voz"], dados.get("velocidade", 1)
-if voz.startswith("pm_"):
+if voz in GROK and os.environ.get("RAPIDO"):
+    voz = "faber"
+if voz in GROK:
+    chave_grok, SR = os.environ.get("XAI_API_KEY", "").strip(), 24000
+    if not chave_grok:
+        raise SystemExit("Falta o segredo XAI_API_KEY no GitHub para usar a voz " + voz + ".")
+elif voz.startswith("pm_"):
     from kokoro_onnx import Kokoro
     SR, motor = 24000, Kokoro("modelos/kokoro-v1.0.onnx", "modelos/voices-v1.0.bin")
     diz = lambda s: motor.create(s, voice=voz, speed=vel, lang="pt-br")[0]
@@ -43,7 +55,7 @@ else:
 TONS = {"normal": (1.04, .75, .85, 0), "animado": (.98, .9, .95, 4), "ironico": (1.1, .85, .95, 1), "suspense": (1.18, .6, .8, -4), "serio": (1.12, .6, .8, -2), "surpresa": (1.02, .95, .95, 5)}
 OUVIDO = Path("modelos/sherpa-onnx-whisper-small")
 ouvinte = None
-if not voz.startswith("pm_") and OUVIDO.exists() and not os.environ.get("RAPIDO"):  # um programa que transcreve escolhe a gravação mais clara
+if voz not in GROK and not voz.startswith("pm_") and OUVIDO.exists() and not os.environ.get("RAPIDO"):  # um programa que transcreve escolhe a gravação mais clara
     import sherpa_onnx as so
     ouvinte = so.OfflineRecognizer.from_whisper(encoder=f"{OUVIDO}/small-encoder.int8.onnx", decoder=f"{OUVIDO}/small-decoder.int8.onnx", tokens=f"{OUVIDO}/small-tokens.txt", language="pt", num_threads=2)
 notas = []
@@ -57,6 +69,30 @@ def clareza(som, frase):
     return difflib.SequenceMatcher(None, limpa(frase), limpa(st.result.text), autojunk=False).ratio()
 
 
+def grok(fala, tom):
+    """Pede uma frase à voz do Grok e devolve o som. Cada letra custa, então só repete se o serviço falhar."""
+    global letras
+    ritmo = {"suspense": .94, "serio": .96, "animado": 1.06, "surpresa": 1.04}.get(tom, 1) * vel
+    corpo = json.dumps({"text": fala, "voice_id": voz, "language": "pt-BR", "speed": round(min(1.5, max(.7, ritmo)), 2), "output_format": {"codec": "wav", "sample_rate": SR}}).encode()
+    for n in range(5):
+        try:
+            r = urllib.request.Request(os.environ.get("XAI_URL", "https://api.x.ai/v1/tts"), corpo, {"Authorization": "Bearer " + chave_grok, "Content-Type": "application/json", "User-Agent": "BrasilSemResposta/1.0"})
+            with urllib.request.urlopen(r, timeout=90) as x:
+                som, sr = sf.read(io.BytesIO(x.read()), dtype="float32")
+            letras += len(fala)
+            som = som if som.ndim == 1 else som[:, 0]
+            return som if sr == SR else resample_poly(som, SR, sr).astype("float32")
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 402, 403):
+                raise SystemExit("O Grok recusou a chave ou acabou o crédito. Confira em console.x.ai.")
+            if e.code not in (429, 500, 502, 503) or n == 4:
+                raise SystemExit(f"O Grok deu erro {e.code} na voz.")
+        except (OSError, RuntimeError):
+            if n == 4:
+                raise SystemExit("O serviço de voz do Grok não respondeu.")
+        time.sleep(2 ** n)
+
+
 def brilho(x, f=3000, ganho=4.5, q=.9):  # realça as consoantes
     A, w = 10 ** (ganho / 40), 2 * np.pi * f / SR
     al = np.sin(w) / (2 * q)
@@ -68,7 +104,10 @@ def grava(frase, tom):
     fala = frase
     for nome, som in pronuncia.items():
         fala = re.sub(rf"\b{re.escape(nome)}\b", lambda _: som, fala)
-    if voz.startswith("pm_"):
+    if voz in GROK:
+        som = grok(fala, tom)
+        som = som * min(.09 / np.sqrt(np.mean(som[np.abs(som) > .01] ** 2)), .95 / np.abs(som).max())
+    elif voz.startswith("pm_"):
         som = diz(fala)
     else:
         dur, ns, nw, alt = TONS[tom]
@@ -116,6 +155,8 @@ if len(sys.argv) > 3:  # python estudio/voz.py EP PARTE TOTAL: grava só uma par
     pasta.mkdir(exist_ok=True)
     for f in [f for f in falas if "silencio" not in f][int(sys.argv[2])::int(sys.argv[3])]:
         som, lista = grava_fala(f)
+        if letras:
+            print(f"{f['id']}: {letras} letras pagas até aqui")
         np.savez(pasta / f"{f['id']}.npz", som=som, lista=json.dumps(lista), texto=f["texto"])
     for n, frase in sorted(notas)[:5]:
         print(f"  clareza {n:.2f}  {frase}")
