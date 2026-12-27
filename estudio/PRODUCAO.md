@@ -21,7 +21,7 @@ Leia antes: `APRENDIZADO.md` (manda em tudo) e, como modelo de escrita, `episodi
 
 ## Regras do desenho
 - Tudo desenho próprio, pessoa inventada: nada de rosto parecido com o real, marca, logotipo, bandeira de time ou personagem conhecido (nem versões famosas de folclore da TV: crie a sua).
-- `python3 estudio/nomes.py` lista tudo que já existe. Falta algo importante para a história? Crie no arquivo da sua equipe (`motor/leva-?.js`), no jeito de `motor/extra3.js`, com nome novo. Um ou dois desenhos próprios por episódio deixam cada vídeo único. Varie lugares e gente: não repita sempre os mesmos.
+- `python3 estudio/nomes.py` lista tudo que já existe. Falta algo importante para a história? Crie no arquivo da sua equipe (`motor/leva-?.js`), no jeito de `motor/extra3.js`, com nome novo e começando pela letra da equipe (`a_`, `b_`, `c_`): nome repetido entre arquivos troca o desenho dos outros vídeos. Um ou dois desenhos próprios por episódio deixam cada vídeo único. Varie lugares e gente: não repita sempre os mesmos.
 - Tela em pé: com `dist` 5 cabe só de -0,8 a 0,8 em `x`. A pessoa tem 1,75 de altura. Textos ocupam o topo, a legenda fica na altura do joelho. Rosto não pode ficar atrás de texto nem cortado.
 - `cam("geral", y)` e `med()` se ajustam sozinhas às pessoas; `fora=True` tira alguém da conta; `livre=True` desliga o ajuste.
 - `em` usa a **primeira** vez que a palavra aparece na fala. Planos em ordem. No máximo 2 fundos `liso` seguidos. Plano com mais de 4,3 segundos ganha close automático nas pessoas.
@@ -29,3 +29,9 @@ Leia antes: `APRENDIZADO.md` (manda em tudo) e, como modelo de escrita, `episodi
 
 ## O que olhar nas fotos
 Rosto coberto, gente ou objeto cortado, texto em cima de texto, cena que não combina com a fala, plano vazio, plano curto demais (menos de 0,8 s), duração fora de 65 a 90 segundos, nota de SEO menor que 85, linha com ERRO.
+
+## Lições da leva 1
+- Modelos novos que ficaram ótimos: `episodios/chupacabra/escreve.py` e `episodios/jogo-do-bicho/escreve.py` (cenário próprio, bicho com personalidade, piada que nasce da história).
+- Só envie quando o desenho estiver final: regravar gasta máquina.
+- Fato com uma fonte só: corte, ou ponha na boca de alguém. Não deixe para o relatório.
+- Siglas soam mal na voz: escreva o nome por extenso ou use `pronuncia`.
