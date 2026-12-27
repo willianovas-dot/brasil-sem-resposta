@@ -1,0 +1,1137 @@
+{
+ "titulo": "Santos Dumont e o relógio",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1901": "mil novecentos e um",
+  "1904": "mil novecentos e quatro",
+  "1911": "mil novecentos e onze",
+  "Eiffel": "Eifel",
+  "Dumont": "Dumôn"
+ },
+ "falas": [
+  {
+   "texto": "Ver a hora voando era um sufoco! Que o diga Santos Dumont.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_ceu_paris",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.4,
+      "treme": 0.7
+     },
+     "gente": [
+      {
+       "quem": "a_aeronauta",
+       "x": 0,
+       "z": 0,
+       "faz": "a_revira",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cesta",
+       "x": 0,
+       "y": 0,
+       "z": 0.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE HORAS SÃO?!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "voando",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_ceu_paris",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_dirigivel",
+       "x": -0.5,
+       "y": 0.8,
+       "z": -1,
+       "esc": 0.52,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SANTOS DUMONT",
+       "em": "Santos",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Que"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Paris, começo do século vinte. O brasileiro passeava num dirigível, um balão comprido, com motor.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_dama1",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_casaca",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARIS",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "a_ceu_paris",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_aeronauta",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cesta",
+       "x": 0,
+       "y": 0,
+       "z": 0.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM DIRIGÍVEL",
+       "em": "dirigível",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "O"
+    },
+    {
+     "lugar": "a_ceu_paris",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_dirigivel",
+       "x": 0.3,
+       "y": 0.8,
+       "z": -0.5,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": -0.1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "balão"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Só que homem, naquele tempo, usava relógio de bolso. Com corrente e tampa.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "casarao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_doutor",
+       "x": -0.42,
+       "z": 0,
+       "faz": "segura",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "a_casaca",
+       "x": 0.42,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_relogio_bolso",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_doutor",
+       "esc": 0.3
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_relogio_bolso",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 1.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE BOLSO",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "Com",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Agora imagina: duas mãos no comando, vento na cara, e o relógio no fundo do colete. É igual procurar a chave do carro, com o carro voando!",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_ceu_paris",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.4,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "a_aeronauta",
+       "x": 0,
+       "z": 0,
+       "faz": "b_rende",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cesta",
+       "x": 0,
+       "y": 0,
+       "z": 0.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DUAS MÃOS!",
+       "em": "duas",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "a_ceu_paris",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2,
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "a_aeronauta",
+       "x": 0,
+       "z": 0,
+       "faz": "a_revira",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cesta",
+       "x": 0,
+       "y": 0,
+       "z": 0.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ?!",
+       "em": "fundo",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "vento"
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6,
+      "livre": true,
+      "treme": 0.5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "carro_antigo",
+       "x": 0,
+       "y": 0.75,
+       "z": 0,
+       "esc": 0.6,
+       "boia": 1,
+       "deita": 0.12
+      },
+      {
+       "tipo": "passaro",
+       "x": -0.55,
+       "y": 1.75,
+       "z": -0.5,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ A CHAVE?",
+       "em": "chave",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "igual",
+     "sons": [
+      {
+       "em": "carro",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Cada minuto contava. Em 1901, ele disputou um prêmio: dar a volta na Torre Eiffel, em meia hora.",
+   "tom": [
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_doutor",
+       "x": -0.45,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "serio"
+      },
+      {
+       "quem": "a_dama2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1901",
+       "em": "1901",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "a_ceu_paris",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_dirigivel",
+       "x": -0.9,
+       "y": 1.0,
+       "z": -2,
+       "esc": 0.6,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.4,
+         "jeito": "reto",
+         "x": 0.7
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "30 MINUTOS",
+       "em": "meia",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "dar",
+     "sons": [
+      {
+       "em": "meia",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Conseguiu! Mas os juízes brigaram por causa de segundos. Ele levou o prêmio, e deu boa parte aos pobres.",
+   "tom": [
+    "animado",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_doutor",
+       "x": -0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.6,
+        1.5,
+        0.3
+       ]
+      },
+      {
+       "quem": "a_casaca",
+       "x": 0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POR SEGUNDOS!",
+       "em": "segundos",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "Conseguiu",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_aeronauta",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      },
+      {
+       "quem": "a_lavadeira",
+       "x": 0.45,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "saco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_aeronauta",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARA OS POBRES",
+       "em": "pobres",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "em": "Ele"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Ele reclamou com um amigo joalheiro. Em 1904, veio a solução: um relógio quadrado, preso no pulso por uma tira de couro.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_joalheria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_aeronauta",
+       "x": -0.42,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "bravo"
+      },
+      {
+       "quem": "a_joalheiro",
+       "x": 0.45,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO DÁ|MAIS!",
+       "de": "a_aeronauta",
+       "em": 0.2
+      }
+     ]
+    },
+    {
+     "lugar": "a_joalheria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_relogio_pulso",
+       "x": 0,
+       "y": 0.15,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1904",
+       "em": "1904",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "em": "Em",
+     "sons": [
+      {
+       "em": "solução",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Pronto. Era só virar o braço.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_ceu_paris",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "a_aeronauta",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cesta",
+       "x": 0,
+       "y": 0,
+       "z": 0.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MOLEZA!",
+       "em": "virar",
+       "cor": "verde",
+       "tam": 116
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f08"
+  },
+  {
+   "texto": "Só que a história cresceu demais. Tem quem diga que ele inventou o relógio de pulso. Não inventou!",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "professora",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INVENTOU?",
+       "em": "diga",
+       "cor": "branco",
+       "tam": 104
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO!",
+       "em": "Não",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Uma rainha de Nápoles usou um, quase cem anos antes! E soldados amarravam relógio no braço.",
+   "tom": [
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_rainha_relogio",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EU JÁ TINHA",
+       "em": "Nápoles",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "ingles",
+       "x": -0.4,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_soldado",
+       "x": 0.45,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SOLDADOS TAMBÉM",
+       "em": "soldados",
+       "cor": "branco",
+       "tam": 84
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "soldados",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Mas muita gente achava aquilo enfeite de mulher. Aí, o homem mais famoso do céu apareceu com um. Virou moda!",
+   "tom": [
+    "ironico",
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "casarao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_casaca",
+       "x": -0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      },
+      {
+       "quem": "a_dama2",
+       "x": 0.42,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ DE MULHER?",
+       "em": "enfeite",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_doutor",
+       "x": -0.7,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_aeronauta",
+       "x": 0,
+       "z": 0.2,
+       "faz": "olha_relogio",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "a_casaca",
+       "x": 0.7,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MODA!",
+       "em": "moda",
+       "cor": "verde",
+       "tam": 124
+      }
+     ],
+     "em": "Aí",
+     "sons": [
+      {
+       "em": "moda",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Em 1911, chegou às lojas. E é vendido até hoje.",
+   "tom": "normal",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_joalheria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_joalheiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.6,
+        1.2,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_relogio_pulso",
+       "x": 0.45,
+       "y": 0.55,
+       "z": 0.1,
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NAS LOJAS",
+       "em": "lojas",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E você, usa relógio, ou só olha no celular?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_ceu_paris",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cesta",
+       "x": 0,
+       "y": 0,
+       "z": 0.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
