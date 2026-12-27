@@ -60,6 +60,8 @@ Object.assign(FIG, {
   mapinguari: { pele: '#8a4a28', camisa: '#a8572a', manga: '#a8572a', calca: '#a8572a', cinto: '#8a4a28', sapato: '#5b3018', cabelo: '#a8572a', sobrancelha: '#5b3018', nariz: 1.1, gordo: 1, escala: 1.32, cabecao: 1.5, ex: ['peludo', 'umolho', 'bocarra'] },
 });
 Object.assign(extras, {
+  fone(p) { const a = malha(new T.TorusGeometry(.165, .018, 8, 20, PI), '#22242c'); a.position.set(0, .16, 0); p.cabeca.add(a); for (const s of [-1, 1]) p.cabeca.add((() => { const c = malha(bola(.055, .6, 1.1, 1, 12), '#3a3f4d'); c.position.set(.155 * s, .13, 0); return c; })()); },
+  capuz(p) { const q = malha(new T.SphereGeometry(.195, 20, 14, 0, PI * 2, 0, PI * .62), '#fffaf0', { dupla: true }); q.position.set(0, .14, -.045); q.rotation.x = -.5; p.cabeca.add(q); const m = malha(bola(.075, 1.2, .8, .7, 14), '#d8dde2'); m.position.set(0, .055, .13); p.cabeca.add(m); },
   cabelao(p, o) { for (const [x, z, r, h] of [[-.125, .02, .06, .52], [.125, .02, .06, .52], [-.07, -.1, .09, .6], [.07, -.1, .09, .6]]) { const m = malha(caps(r, r * .6, h, 10), o.cabelo); m.position.set(x, .2, z); m.rotation.z = x * .5; p.cabeca.add(m); } },
   saia(p, o) { const m = malha(torno([[.15, .06], [.2, -.1], [.27, -.42], [.33, -.72], [.3, -.72], [.12, 0]], 22), o.calca, { dupla: true }); p.quadril.add(m); },
   colarinho(p) { const m = malha(torno([[.066, .5], [.078, .505], [.078, .545], [.066, .55]], 16), '#2b2f38'); p.tronco.add(m); p.tronco.add(cx(.05, .04, .02, '#fffaf0', 0, .525, .078)); },

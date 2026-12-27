@@ -1,0 +1,1161 @@
+{
+ "titulo": "Césio 137",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1987": "mil novecentos e oitenta e sete"
+ },
+ "falas": [
+  {
+   "texto": "Esse pó azul brilhava no escuro. E ninguém sabia que ele podia matar.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.55,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.5
+      },
+      {
+       "quem": "senhora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.75,
+       "z": 0.2,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CÉSIO 137",
+       "em": 0,
+       "cor": "azul",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PERIGO",
+       "em": "matar",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f01"
+  },
+  {
+   "texto": "Foi em setembro de 1987, em Goiânia. O maior acidente radioativo do mundo, fora de uma usina.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GOIÂNIA, 1987",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "tambor",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O MAIOR",
+       "em": "maior",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "maior"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Numa clínica abandonada, ficou para trás um aparelho de tratar câncer. Dentro dele, havia uma cápsula com césio, um material radioativo.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ABANDONADO",
+       "em": "abandonada",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.55,
+       "z": 0,
+       "aberta": false,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RADIOATIVO",
+       "em": "radioativo",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "Dentro"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Dois catadores acharam que era sucata. Eles não tinham como saber do perigo.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1.4,
+        -0.3
+       ]
+      },
+      {
+       "quem": "catador2",
+       "x": -0.05,
+       "z": 0.3,
+       "faz": "ombros",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0.75,
+       "y": 0,
+       "z": -0.4,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SUCATA?",
+       "em": "sucata",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz"
+      },
+      {
+       "quem": "catador2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "catador2",
+       "aberta": false,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "em": "Eles"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "A peça foi parar num ferro-velho. E a cápsula foi aberta.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "catador2",
+       "x": -0.75,
+       "z": 0,
+       "faz": "segura",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "sucata",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.3
+      },
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "catador2",
+       "aberta": false,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FERRO-VELHO",
+       "em": "ferro-velho",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ABERTA",
+       "em": "aberta",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "aberta",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f05"
+  },
+  {
+   "texto": "À noite, o pó brilhava, azul. Era bonito. E foi dividido entre parentes, amigos e vizinhos.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.55,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "catador",
+       "x": 0.55,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.2,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.7,
+       "z": 0.2
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.7,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      },
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0.15,
+       "faz": "segura",
+       "cara": "feliz"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.7,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "com": "catador",
+       "esc": 0.35
+      },
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "com": "moradora",
+       "esc": 0.35,
+       "id": "c2"
+      },
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "com": "idoso",
+       "esc": 0.35,
+       "id": "c3"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE MÃO EM MÃO",
+       "em": "vizinhos",
+       "cor": "azul",
+       "tam": 80
+      }
+     ],
+     "em": "dividido"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f06"
+  },
+  {
+   "texto": "Poucos dias depois, as pessoas começaram a passar mal.",
+   "tom": "serio",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.45,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAL-ESTAR",
+       "em": "mal",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Foi a mulher do dono do ferro-velho quem desconfiou. Ela levou a peça até a Vigilância Sanitária. E o segredo apareceu.",
+   "tom": [
+    "normal",
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELA DESCONFIOU",
+       "em": "desconfiou",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORAGEM",
+       "em": "Vigilância",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "Ela",
+     "sons": [
+      {
+       "em": "levou",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "É RADIAÇÃO!",
+       "em": "segredo",
+       "y": 0.13,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Mais de cento e doze mil pessoas foram examinadas. Muitas, num estádio de futebol.",
+   "tom": [
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.5,
+        1.2,
+        0.2
+       ]
+      },
+      {
+       "quem": "moradora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "112 MIL",
+       "em": "doze",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.65,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.05,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "catador2",
+       "x": 0.7,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO ESTÁDIO",
+       "em": "estádio",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "Muitas"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Duzentas e quarenta e nove estavam contaminadas. Quatro pessoas morreram.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.45,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "senhora",
+       "x": 0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "249",
+       "em": "Duzentas",
+       "cor": "amarelo",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": -0.6,
+       "y": 1.6,
+       "z": -1,
+       "esc": 0.35,
+       "cor": "#ffe9b0"
+      },
+      {
+       "tipo": "luz",
+       "x": -0.2,
+       "y": 1.9,
+       "z": -1,
+       "esc": 0.35,
+       "cor": "#ffe9b0",
+       "id": "b"
+      },
+      {
+       "tipo": "luz",
+       "x": 0.2,
+       "y": 1.9,
+       "z": -1,
+       "esc": 0.35,
+       "cor": "#ffe9b0",
+       "id": "c"
+      },
+      {
+       "tipo": "luz",
+       "x": 0.6,
+       "y": 1.6,
+       "z": -1,
+       "esc": 0.35,
+       "cor": "#ffe9b0",
+       "id": "d"
+      }
+     ],
+     "textos": [],
+     "em": "Quatro"
+    }
+   ],
+   "musica": "nenhuma",
+   "respira": 0.5,
+   "id": "f10"
+  },
+  {
+   "texto": "Tudo que foi contaminado virou lixo radioativo. Está guardado até hoje, em Abadia de Goiás, dentro de concreto.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.5,
+        0.8,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tambor",
+       "x": 0.2,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "tambor",
+       "x": 0.8,
+       "y": 0,
+       "z": -0.1,
+       "id": "t2"
+      },
+      {
+       "tipo": "tambor",
+       "x": 0.5,
+       "y": 0.85,
+       "z": -0.05,
+       "id": "t3"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIXO RADIOATIVO",
+       "em": "lixo",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "tambor",
+       "x": -0.65,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "tambor",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "id": "t2"
+      },
+      {
+       "tipo": "tambor",
+       "x": 0.65,
+       "y": 0,
+       "z": 0,
+       "id": "t3"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ATÉ HOJE",
+       "em": "hoje",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "Está"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E mais de mil pessoas ainda são acompanhadas pelos médicos.",
+   "tom": "serio",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "professora",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": 0.3
+      },
+      {
+       "quem": "idoso",
+       "x": 0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS DE MIL",
+       "em": "mil",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Você já conhecia essa história?",
+   "tom": "normal",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0.55,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI",
+       "em": 0,
+       "cor": "azul",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}

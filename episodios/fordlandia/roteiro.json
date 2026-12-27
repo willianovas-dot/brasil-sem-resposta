@@ -1,0 +1,1183 @@
+{
+ "titulo": "Fordlândia",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1928": "mil novecentos e vinte e oito",
+  "1930": "mil novecentos e trinta",
+  "1945": "mil novecentos e quarenta e cinco"
+ },
+ "falas": [
+  {
+   "texto": "O dono da Ford fez uma cidade na Amazônia! E perdeu para um fungo, para a formiga, e para um prato de aveia.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "gerente",
+       "x": -0.6,
+       "z": 0.6,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "empresario",
+       "x": 0.1,
+       "z": 0.4,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "carro_antigo",
+       "x": 0.5,
+       "y": 0,
+       "z": -1.0,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FORDLÂNDIA",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "formiga",
+       "x": 0,
+       "y": 0.7,
+       "z": 0,
+       "esc": 1.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PERDEU!",
+       "em": "perdeu",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "E",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "prato_aveia",
+       "x": 0,
+       "y": 0.85,
+       "z": -0.6,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AVEIA?",
+       "em": "aveia",
+       "cor": "branco",
+       "tam": 120
+      }
+     ],
+     "em": "prato"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Em 1928, Henry Ford fabricava carro. Carro precisa de pneu. E pneu precisa de borracha.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [
+      {
+       "quem": "empresario",
+       "x": -1.0,
+       "z": 0.7,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        0.6,
+        1,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "carro_antigo",
+       "x": 0.4,
+       "y": 0,
+       "z": -0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1928",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pneu",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PNEU",
+       "em": "pneu",
+       "cor": "branco",
+       "tam": 120
+      }
+     ],
+     "em": "Carro",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        1,
+        1.4,
+        -0.5
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BORRACHA",
+       "em": "borracha",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Aí ele pensou: vou plantar a minha! E ganhou um pedaço do Pará do tamanho de meio Sergipe.",
+   "tom": [
+    "ironico",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "empresario",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": "vou",
+         "faz": "aponta_cima",
+         "cara": "festa"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BOA IDEIA!",
+       "de": "empresario",
+       "em": "plantar"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "empresario",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TUDO MEU!",
+       "em": "pedaço",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Assim nasceu Fordlândia. Casa americana, hospital e uma caixa d'água gigante, no meio da mata.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [
+      {
+       "quem": "gerente",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CIDADE NOVA!",
+       "em": "nasceu",
+       "cor": "verde",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 8
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.9,
+       "z": 0.4,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caixa_dagua",
+       "x": 0.4,
+       "y": 0,
+       "z": -0.4
+      }
+     ],
+     "textos": [],
+     "em": "caixa"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "E regra americana também. Bebida? Proibida, até dentro de casa.",
+   "tom": [
+    "normal",
+    "ironico",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "gerente",
+       "x": -0.45,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      },
+      {
+       "quem": "seringueiro2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROIBIDO!",
+       "em": "Proibida",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "Proibida",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "O povo deu um jeito: escondia a garrafa dentro da melancia.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "seringueiro2",
+       "x": -0.5,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mesa",
+       "x": 0.65,
+       "y": 0,
+       "z": 0,
+       "esc": 0.7
+      },
+      {
+       "tipo": "melancia",
+       "x": 0.6,
+       "y": 0.56,
+       "z": 0.05,
+       "garrafa": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É SÓ FRUTA!",
+       "de": "seringueiro2",
+       "em": "melancia"
+      }
+     ],
+     "sons": [
+      {
+       "em": "melancia",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f06"
+  },
+  {
+   "texto": "Mas o pior era o cardápio. Aveia, pêssego em lata e arroz integral. No calor da Amazônia.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O CARDÁPIO",
+       "em": "cardápio",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "gerente",
+       "x": -0.55,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        0.5,
+        0.9,
+        0
+       ]
+      },
+      {
+       "quem": "seringueiro2",
+       "x": 0.6,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "prato_aveia",
+       "x": 0.05,
+       "y": 0.85,
+       "z": 0.1,
+       "cor": "#e3cfa0"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CADÊ O FEIJÃO?",
+       "de": "seringueiro2",
+       "em": "arroz"
+      }
+     ],
+     "em": "Aveia"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Em 1930, o refeitório explodiu. De raiva. Foi a revolta das panelas.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "treme": 0.7
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "bravo"
+      },
+      {
+       "quem": "seringueiro2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "bravo",
+       "fase": 1
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "panela",
+       "x": 0,
+       "y": 1.6,
+       "z": 0.2,
+       "fora": true,
+       "gira": 4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "suave",
+         "x": 0.7,
+         "y": 0.9,
+         "arco": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "CHEGA!",
+       "em": "explodiu",
+       "y": 0.13,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "explodiu",
+       "som": "batida"
+      },
+      {
+       "em": "raiva",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "treme": 1
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "panela",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "seringueiro",
+       "esc": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEBRA-PANELAS",
+       "em": "revolta",
+       "cor": "vermelho",
+       "tam": 80
+      }
+     ],
+     "em": "Foi",
+     "sons": [
+      {
+       "em": "panelas",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Os chefes fugiram. E o Exército teve que ir lá, para acalmar todo mundo.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "gerente",
+       "x": -0.9,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1.2,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "FUI!",
+       "de": "gerente",
+       "em": 0.2
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.45,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      },
+      {
+       "quem": "seringueiro",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CALMA, GENTE",
+       "em": "acalmar",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "E a borracha? Plantaram as árvores bem juntinhas. Virou um banquete, para fungo e formiga.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "gerente",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        1.2,
+        1.6,
+        -0.4
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BEM JUNTINHAS",
+       "em": "juntinhas",
+       "cor": "verde",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "formiga",
+       "x": -0.5,
+       "y": 0.1,
+       "z": 0.2
+      },
+      {
+       "tipo": "formiga",
+       "x": 0.5,
+       "y": 0.1,
+       "z": -0.1,
+       "id": "f2"
+      },
+      {
+       "tipo": "formiga",
+       "x": 0,
+       "y": 0.9,
+       "z": -0.5,
+       "id": "f3"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RODÍZIO!",
+       "em": "banquete",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "Virou",
+     "sons": [
+      {
+       "em": "formiga",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Quase tudo morreu. Em 1945, a terra voltou para o Brasil. Prejuízo: mais de vinte milhões de dólares.",
+   "tom": [
+    "serio",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "terreno_chuva",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "gerente",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUASE TUDO",
+       "em": "tudo",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "chuva"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "empresario",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "US$ 20 MILHÕES",
+       "em": "vinte",
+       "cor": "vermelho",
+       "tam": 84
+      }
+     ],
+     "em": "Prejuízo",
+     "sons": [
+      {
+       "em": "vinte",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E sabe quantas vezes Henry Ford foi lá? Dizem que nenhuma.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.45,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      },
+      {
+       "quem": "seringueiro2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ZERO!",
+       "em": "nenhuma",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": "nenhuma",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f12"
+  },
+  {
+   "texto": "Hoje, umas três mil pessoas moram entre as ruínas. E você: moraria numa cidade com cardápio obrigatório?",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.8,
+       "z": 0.6,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "ruina",
+       "x": 0.4,
+       "y": 0,
+       "z": -0.6,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 MIL PESSOAS",
+       "em": "três",
+       "cor": "branco",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.3,
+       "z": 0,
+       "faz": "nega",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "prato_aveia",
+       "x": 0.5,
+       "y": 0.85,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}

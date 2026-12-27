@@ -52,10 +52,11 @@
  {
   "nome": "Césio 137",
   "resumo": "O pó azul que brilhava em Goiânia, em 1987",
-  "curto": "na fila",
+  "curto": "em produção",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 70
+  "nota": 70,
+  "pasta": "cesio-137"
  },
  {
   "nome": "Bateau Mouche",
@@ -84,23 +85,26 @@
  {
   "nome": "Fordlândia",
   "resumo": "A cidade que o dono da Ford criou na Amazônia",
-  "curto": "na fila",
+  "curto": "em produção",
   "longo": "na fila",
-  "nota": 48
+  "nota": 48,
+  "pasta": "fordlandia"
  },
  {
   "nome": "Coronel Fawcett",
   "resumo": "O explorador que sumiu procurando uma cidade perdida",
-  "curto": "na fila",
+  "curto": "em produção",
   "longo": "na fila",
-  "nota": 25
+  "nota": 25,
+  "pasta": "coronel-fawcett"
  },
  {
   "nome": "Noite dos Discos Voadores",
   "resumo": "Caças atrás de luzes no céu, em 1986",
-  "curto": "na fila",
+  "curto": "em produção",
   "longo": "na fila",
-  "nota": 19
+  "nota": 19,
+  "pasta": "noite-dos-ovnis"
  },
  {
   "nome": "Loira do Banheiro",

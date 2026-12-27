@@ -1,0 +1,1089 @@
+{
+ "titulo": "Noite dos OVNIs",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1986": "mil novecentos e oitenta e seis"
+ },
+ "falas": [
+  {
+   "texto": "Caças do Brasil perseguiram luzes no céu! E nem o ministro soube explicar.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6,
+      "treme": 0.5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "caca",
+       "x": -0.8,
+       "y": 0.9,
+       "z": 0,
+       "esc": 0.75,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 0.2,
+         "y": 1.2
+        }
+       ]
+      },
+      {
+       "tipo": "luzes",
+       "x": 0.9,
+       "y": 2.3,
+       "z": -0.5,
+       "fora": true,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PERSEGUIÇÃO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": 0.3,
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ministro",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO SEI!",
+       "de": "ministro",
+       "em": "explicar"
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Foi na noite de 19 de maio de 1986. Em São José dos Campos, um controlador de voo viu luzes paradas no céu.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      },
+      {
+       "quem": "moca3",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luzes",
+       "x": 0.2,
+       "y": 3.1,
+       "z": -2,
+       "fora": true,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "19 DE MAIO DE 1986",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 74
+      }
+     ]
+    },
+    {
+     "lugar": "torre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "controlador",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": "luzes",
+         "faz": "susto",
+         "cara": "assustado"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUE É ISSO?",
+       "de": "controlador",
+       "em": "luzes"
+      }
+     ],
+     "em": "Em"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f02"
+  },
+  {
+   "texto": "Os radares também mostraram sinais estranhos. Em quatro estados!",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "torre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "controlador",
+       "x": -0.75,
+       "z": 0.3,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        0.4,
+        1.1,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "radar",
+       "x": 0.45,
+       "y": 0,
+       "z": -0.4,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO RADAR",
+       "em": "radares",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "radares",
+       "som": "toc"
+      },
+      {
+       "em": "sinais",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "torre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "radar",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "pontos": 16
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SP, RJ, MG E GO",
+       "em": "quatro",
+       "cor": "branco",
+       "tam": 84
+      }
+     ],
+     "em": "Em"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Bem nessa hora, vinha um aviãozinho. No comando, Ozires Silva, fundador da Embraer. Ele também viu.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "aviaozinho",
+       "x": -1.4,
+       "y": 1.2,
+       "z": 0,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "aviaozinho",
+       "x": -0.3,
+       "y": 0.8,
+       "z": 0
+      },
+      {
+       "tipo": "luzes",
+       "x": 0.4,
+       "y": 2.4,
+       "z": -0.8,
+       "fora": true,
+       "esc": 0.6,
+       "n": 4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OZIRES SILVA",
+       "em": "Ozires",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "No"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "A Força Aérea não ficou esperando. Cinco caças decolaram.",
+   "tom": [
+    "serio",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "piloto",
+       "x": -0.4,
+       "z": 0,
+       "faz": "corre",
+       "cara": "serio",
+       "vira": 0.7
+      },
+      {
+       "quem": "militar",
+       "x": 0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        1.6,
+        1.6,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "VAI, VAI!",
+       "em": "esperando",
+       "y": 0.13,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "esperando",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "caca",
+       "x": -2.2,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.6,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": 0.5,
+         "y": 1.7
+        }
+       ]
+      },
+      {
+       "tipo": "caca",
+       "x": -2.6,
+       "y": 0,
+       "z": 0.3,
+       "id": "c2",
+       "esc": 0.6,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "reto",
+         "x": -0.2,
+         "y": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5 CAÇAS",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "Cinco",
+     "sons": [
+      {
+       "em": "Cinco",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "E começou o pega-pega. Um piloto via a luz, mas o radar não. Aí o radar mostrava, e ele não via nada.",
+   "tom": [
+    "animado",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "caca",
+       "x": -0.6,
+       "y": 0.8,
+       "z": 0,
+       "esc": 0.7,
+       "fora": true
+      },
+      {
+       "tipo": "luz",
+       "x": 1.0,
+       "y": 2.0,
+       "z": -0.3,
+       "esc": 0.45,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.6,
+         "jeito": "suave",
+         "x": 0.2,
+         "y": 2.5
+        },
+        {
+         "em": 0.9,
+         "dur": 0.5,
+         "jeito": "suave",
+         "x": 1.0,
+         "y": 1.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEGA-PEGA",
+       "em": "pega-pega",
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "piloto",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CADÊ?!",
+       "de": "piloto",
+       "em": 0.2
+      }
+     ],
+     "em": "Um"
+    },
+    {
+     "lugar": "torre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "radar",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "pontos": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AGORA APARECEU",
+       "em": "mostrava",
+       "cor": "verde",
+       "tam": 80
+      }
+     ],
+     "em": "Aí"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Um dos sinais parecia ir a quinze vezes a velocidade do som. Meu carro mal passa da lombada.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": -2.5,
+       "y": 0.6,
+       "z": 0,
+       "esc": 0.7,
+       "fora": true,
+       "mov": [
+        {
+         "em": "quinze",
+         "dur": 1.0,
+         "jeito": "reto",
+         "x": 2.6,
+         "y": 2.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "15x O SOM",
+       "em": "quinze",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": "quinze",
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.0,
+       "z": 0.7,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "carro_antigo",
+       "x": 0.4,
+       "y": 0,
+       "z": -0.2
+      }
+     ],
+     "textos": [],
+     "em": "Meu",
+     "sons": [
+      {
+       "em": "lombada",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "No total, falaram em vinte e um objetos. Contra cinco caças. Placar injusto.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luzes",
+       "x": 0,
+       "y": 1.4,
+       "z": 0,
+       "fora": true,
+       "n": 21,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "21 x 5",
+       "em": "vinte",
+       "cor": "vermelho",
+       "tam": 150
+      }
+     ],
+     "sons": [
+      {
+       "em": "vinte",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Quatro dias depois, o ministro da Aeronáutica falou aos jornalistas: não temos explicação.",
+   "tom": "serio",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "ministro",
+       "x": 0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": -0.2
+      },
+      {
+       "quem": "secretaria",
+       "x": -0.45,
+       "z": 0,
+       "faz": "entrevista",
+       "cara": "assustado",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "secretaria",
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM EXPLICAÇÃO",
+       "em": "não",
+       "cor": "vermelho",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "O relatório ficou guardado por mais de vinte anos. Ele diz que os sinais pareciam ter inteligência. Mas não diz que eram ETs.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.5,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SECRETO",
+       "em": "guardado",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "guardado",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "narrador",
+       "texto": "1986"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INTELIGÊNCIA?",
+       "em": "inteligência",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "Ele"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "et",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NEM ERA EU!",
+       "de": "et",
+       "em": 0.2
+      }
+     ],
+     "em": "Mas",
+     "sons": [
+      {
+       "em": "Mas",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Hoje, os papéis estão no Arquivo Nacional. E a pergunta continua no ar.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1.2,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PODE CONSULTAR",
+       "em": "papéis",
+       "cor": "verde",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E você: era defeito no radar, avião secreto, ou visita?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luzes",
+       "x": 0.2,
+       "y": 3.0,
+       "z": -1.5,
+       "fora": true,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": 0,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "visita",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}

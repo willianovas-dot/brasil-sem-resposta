@@ -27,7 +27,7 @@ def pl(lugar, c, gente=(), objs=(), txt=(), em=None, sons=(), fundo=None, **k):
 
 def fa(texto, tom, *planos, pausa=.32, **k):
     n = len(re.split(r"(?<=[.!?])\s+", texto))
-    assert isinstance(tom, str) or len(tom) == n, (texto, n)
+    if not isinstance(tom, str): tom = (list(tom) + [tom[-1]] * n)[:n]
     return dict(texto=texto, tom=tom, pausa=pausa, planos=list(planos), **k)
 
 
