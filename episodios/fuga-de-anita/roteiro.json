@@ -1,0 +1,1451 @@
+{
+ "titulo": "A fuga de Anita Garibaldi",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1840": "mil oitocentos e quarenta",
+  "Giuseppe": "Djuzépe",
+  "Menotti": "Menóti",
+  "Garibaldi": "Garibáldi"
+ },
+ "falas": [
+  {
+   "texto": "Anita fugiu da prisão a cavalo! Foi procurar um homem que diziam estar morto.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "livre": true,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": -0.3932,
+       "z": 0,
+       "faz": "a_cavalga",
+       "cara": "grito",
+       "vira": 1.57,
+       "esc": 0.72,
+       "y": 0.288,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.15680000000000002
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cavalo",
+       "x": -0.35,
+       "y": 0,
+       "z": 0,
+       "esc": 0.72,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELA FUGIU!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "prisão",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MORTO?",
+       "em": "morto",
+       "cor": "branco",
+       "tam": 116
+      }
+     ],
+     "em": "Foi"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Santa Catarina, janeiro de 1840. No sul, os farrapos lutavam contra o império.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "a_farrapo",
+       "x": -0.42,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      },
+      {
+       "quem": "a_italiano_g",
+       "x": 0.42,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SANTA CATARINA",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 88
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "1840",
+       "em": "1840",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "a_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_farrapo",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.4,
+        1.5,
+        0.2
+       ]
+      },
+      {
+       "quem": "a_imperial",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        -0.4,
+        1.5,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FARRAPOS X IMPÉRIO",
+       "em": "império",
+       "cor": "branco",
+       "tam": 76
+      }
+     ],
+     "em": "farrapos"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Anita tinha dezoito anos. Ela se apaixonou por um italiano que lutava com os farrapos: Giuseppe Garibaldi. E foi junto para a guerra!",
+   "tom": [
+    "normal",
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANITA, 18 ANOS",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": -0.42,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa",
+       "vira": 0.5
+      },
+      {
+       "quem": "a_italiano_g",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GARIBALDI",
+       "em": "Garibaldi",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "apaixonou",
+     "sons": [
+      {
+       "em": "apaixonou",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "a_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_italiano_g",
+       "x": -0.45,
+       "z": 0,
+       "faz": "corre",
+       "cara": "bravo",
+       "vira": 0.8
+      },
+      {
+       "quem": "a_anita",
+       "x": 0.42,
+       "z": 0,
+       "faz": "corre",
+       "cara": "bravo",
+       "vira": 0.8
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUA DE MEL?",
+       "em": "guerra",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "junto",
+     "sons": [
+      {
+       "em": "junto",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Em Curitibanos, deu tudo errado. Anita foi cercada, e presa. E veio a notícia: Garibaldi morreu.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "a_imperial",
+       "x": -0.68,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0,
+        1.4,
+        0.3
+       ]
+      },
+      {
+       "quem": "a_anita",
+       "x": 0,
+       "z": 0.2,
+       "faz": "b_rende",
+       "cara": "bravo"
+      },
+      {
+       "quem": "a_imperial2",
+       "x": 0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0,
+        1.4,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CERCADA!",
+       "em": "cercada",
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "cercada",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_imperial",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "a_anita",
+       "x": 0.42,
+       "z": 0,
+       "faz": "susto",
+       "cara": "triste",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ELE|MORREU.",
+       "de": "a_imperial",
+       "em": "morreu"
+      }
+     ],
+     "em": "notícia"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "Anita desconfiou. E pediu para procurar por ele no campo de batalha. Procurou, procurou, e nada.",
+   "tom": [
+    "ironico",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEI...",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4.4,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "lanterna",
+       "x": 0,
+       "y": -0.1,
+       "z": 0,
+       "com": "a_anita",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ ELE?",
+       "em": "nada",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "pediu",
+     "sons": [
+      {
+       "em": "Procurou",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f05"
+  },
+  {
+   "texto": "Se não estava entre os mortos, estava vivo! Só faltava um detalhe: ela continuava presa.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESTÁ VIVO!",
+       "em": "vivo",
+       "cor": "verde",
+       "tam": 108
+      }
+     ]
+    },
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": -0.1,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      },
+      {
+       "quem": "a_imperial2",
+       "x": 0.62,
+       "z": -0.4,
+       "faz": "parado",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "grade",
+       "x": 0,
+       "y": 0,
+       "z": 0.45,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DETALHE...",
+       "em": "detalhe",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "faltava",
+     "sons": [
+      {
+       "em": "presa",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Ela esperou escurecer, e os guardas se distraíram. Quando olharam, cadê a moça? E cadê o cavalo?!",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_imperial",
+       "x": -0.5,
+       "z": 0,
+       "faz": "b_ri",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_imperial2",
+       "x": 0.05,
+       "z": -0.2,
+       "faz": "sentado",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_anita",
+       "x": 0.7,
+       "z": -1.0,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": -0.2,
+       "y": 0,
+       "z": 0.5,
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SHHH...",
+       "em": "distraíram",
+       "cor": "branco",
+       "tam": 108
+      }
+     ]
+    },
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "a_imperial",
+       "x": -0.42,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "a_imperial2",
+       "x": 0.42,
+       "z": 0,
+       "faz": "a_revira",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ?!",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "Quando",
+     "sons": [
+      {
+       "em": "cavalo",
+       "som": "disco"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Anita já galopava pela serra. Até dar de cara com um rio: o Canoas.",
+   "tom": [
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": -0.44320000000000004,
+       "z": 0,
+       "faz": "a_cavalga",
+       "cara": "serio",
+       "vira": 1.57,
+       "esc": 0.72,
+       "y": 0.288,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.3568
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cavalo",
+       "x": -0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 0.72,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOANDO!",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_rio_canoas",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO CANOAS",
+       "em": "Canoas",
+       "cor": "azul",
+       "tam": 108
+      }
+     ],
+     "em": "cara"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Voltar? Nem pensar. Entrou na água, com cavalo e tudo, e atravessou a nado!",
+   "tom": [
+    "ironico",
+    "ironico",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NEM PENSAR!",
+       "em": "Nem",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "a_rio_canoas",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.0,
+      "livre": true,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": -0.44320000000000004,
+       "z": 0,
+       "faz": "a_cavalga",
+       "cara": "bravo",
+       "vira": 1.57,
+       "esc": 0.72,
+       "y": 0.408,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.2068
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cavalo",
+       "x": -0.4,
+       "y": 0.12,
+       "z": 0,
+       "esc": 0.72,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.25
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A NADO!",
+       "em": "nado",
+       "cor": "azul",
+       "tam": 116
+      }
+     ],
+     "em": "Entrou",
+     "sons": [
+      {
+       "em": "água",
+       "som": "chuva"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Dias depois, ela achou Garibaldi. Vivinho! Imagina ele perguntando: demorou, hein?",
+   "tom": [
+    "animado",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": -0.5,
+       "z": 0,
+       "faz": "corre",
+       "cara": "festa",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "suave",
+         "x": -0.36
+        }
+       ]
+      },
+      {
+       "quem": "a_italiano_g",
+       "x": 0.42,
+       "z": 0,
+       "faz": "susto",
+       "cara": "festa",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIVINHO!",
+       "em": "Vivinho",
+       "cor": "verde",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "Vivinho",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.4,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "a_italiano_g",
+       "x": -0.42,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "maroto"
+      },
+      {
+       "quem": "a_anita",
+       "x": 0.42,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DEMOROU,|HEIN?",
+       "de": "a_italiano_g",
+       "em": "demorou"
+      }
+     ],
+     "em": "Imagina",
+     "sons": [
+      {
+       "em": "hein",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f10"
+  },
+  {
+   "texto": "Meses depois, nasceu o filho, Menotti. Ele tinha só dias de vida, e os inimigos cercaram a casa.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_quarto22",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_anita_cam",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bebe",
+       "x": -0.05,
+       "y": 0.05,
+       "z": 0,
+       "com": "a_anita_cam",
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MENOTTI",
+       "em": "Menotti",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ]
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_imperial",
+       "x": -0.45,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "bravo"
+      },
+      {
+       "quem": "a_imperial2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE NOVO?!",
+       "em": "cercaram",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "inimigos",
+     "sons": [
+      {
+       "em": "cercaram",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f11"
+  },
+  {
+   "texto": "Lá foi Anita outra vez: a cavalo, com roupa de dormir, e o bebê no colo! Os dois escaparam.",
+   "tom": [
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_serra_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5,
+      "livre": true,
+      "treme": 0.3
+     },
+     "gente": [
+      {
+       "quem": "a_anita_cam",
+       "x": -0.3932,
+       "z": 0,
+       "faz": "a_cavalga",
+       "cara": "assustado",
+       "vira": 1.57,
+       "esc": 0.72,
+       "y": 0.288,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.2068
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cavalo",
+       "x": -0.35,
+       "y": 0,
+       "z": 0,
+       "esc": 0.72,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.25
+        }
+       ]
+      },
+      {
+       "tipo": "a_bebe",
+       "x": 0.02,
+       "y": 0.32,
+       "z": 0.06,
+       "com": "a_anita_cam",
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE PIJAMA!",
+       "em": "roupa",
+       "cor": "vermelho",
+       "tam": 108
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "E COM O BEBÊ!",
+       "em": "bebê",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_anita_cam",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bebe",
+       "x": -0.05,
+       "y": 0.05,
+       "z": 0,
+       "com": "a_anita_cam",
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESCAPARAM!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "em": "Os",
+     "sons": [
+      {
+       "em": "escaparam",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Anita virou heroína no Brasil e na Itália. E você, atravessaria um rio por amor?",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "a_anita",
+       "x": -0.04,
+       "z": 0,
+       "faz": "a_cavalga",
+       "cara": "orgulhoso",
+       "vira": 1.1,
+       "esc": 0.72,
+       "y": 0.29,
+       "calmo": 1
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_cavalo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.72,
+       "vira": -0.47,
+       "parado": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DOIS PAÍSES",
+       "em": "Itália",
+       "cor": "verde",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "a_serra",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      },
+      {
+       "quem": "a_anita",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "você"
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}

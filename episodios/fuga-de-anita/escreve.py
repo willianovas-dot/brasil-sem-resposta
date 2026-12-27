@@ -1,0 +1,55 @@
+from atalhos import *
+D, N, R = "a_serra", "a_serra_noite", "a_rio_canoas"
+def CAV(q="a_anita", x0=-.3, x1=.3, y=0, e=.72, dur=3, cara="serio", **k):
+    m = lambda: [mv(0, dur, "reto", x=x1)]
+    return [ge(q, x0 - .06 * e, "a_cavalga", cara, vira=1.57, esc=e, y=y + .4 * e, mov=[mv(0, dur, "reto", x=x1 - .06 * e)], **k)], ob("a_cavalo", x0, y, 0, esc=e, mov=m())
+G1, O1 = CAV(x0=-.35, x1=.2, cara="grito"); G2, O2 = CAV(x0=-.4, x1=.4); G3, O3 = CAV(x0=-.4, x1=.25, y=.12, cara="bravo")
+G4, O4 = CAV("a_anita_cam", x0=-.35, x1=.25, cara="assustado")
+F = [
+fa("Anita fugiu da prisão a cavalo! Foi procurar um homem que diziam estar morto.", ["surpresa", "suspense"],
+  pl(N, cam(y=1.2, dist=4.7, livre=True, treme=.4), G1, [O1], [et("ELA FUGIU!", 0, "vermelho", 116)], sons=[so(0, "batida"), so("prisão", "passos")]),
+  pl(N, med(dist=3.4), [ge("a_anita", 0, "desconfia", "serio")], [], [et("MORTO?", "morto", "branco", 116)], em="Foi")),
+fa("Santa Catarina, janeiro de 1840. No sul, os farrapos lutavam contra o império.", ["normal", "normal"],
+  pl(D, cam(y=1.4, dist=5.2, fixo=True), [ge("a_farrapo", -.42, "marcha", "serio"), ge("a_italiano_g", .42, "marcha", "serio")], [], [et("SANTA CATARINA", .1, "amarelo", 88), et("1840", "1840", "amarelo", 116)]),
+  pl(D, cam(y=1.35, dist=4.8), [ge("a_farrapo", -.45, "aponta", "bravo", para=[.4, 1.5, .2]), ge("a_imperial", .45, "aponta", "bravo", para=[-.4, 1.5, .3])], [], [et("FARRAPOS X IMPÉRIO", "império", "branco", 76)], em="farrapos")),
+fa("Anita tinha dezoito anos. Ela se apaixonou por um italiano que lutava com os farrapos: Giuseppe Garibaldi. E foi junto para a guerra!", ["normal", "animado", "surpresa"],
+  pl(D, med(dist=3.6), [ge("a_anita", 0, "acena", "feliz")], [], [et("ANITA, 18 ANOS", .1, "amarelo", 92)]),
+  pl("praia", cam(y=1.35, dist=4.6, fixo=True), [ge("a_anita", -.42, "bate_palma", "festa", vira=.5), ge("a_italiano_g", .42, "acena", "festa", vira=-.4)], [], [et("GARIBALDI", "Garibaldi", "amarelo", 104)], em="apaixonou", sons=[so("apaixonou", "boing")]),
+  pl(D, cam(y=1.35, dist=4.8), [ge("a_italiano_g", -.45, "corre", "bravo", vira=.8), ge("a_anita", .42, "corre", "bravo", vira=.8)], [], [et("LUA DE MEL?", "guerra", "vermelho", 100)], em="junto", sons=[so("junto", "passos")])),
+fa("Em Curitibanos, deu tudo errado. Anita foi cercada, e presa. E veio a notícia: Garibaldi morreu.", ["suspense", "suspense", "serio"],
+  pl(D, cam(y=1.35, dist=5, fixo=True), [ge("a_imperial", -.68, "aponta", "bravo", para=[0, 1.4, .3]), ge("a_anita", 0, "b_rende", "bravo", z=.2), ge("a_imperial2", .7, "aponta", "bravo", para=[0, 1.4, .3])], [], [et("CERCADA!", "cercada", "vermelho", 112)], sons=[so("cercada", "batida")]),
+  pl(N, cam(y=1.35, dist=4.6), [ge("a_imperial", -.42, "fala", "serio", vira=.4), ge("a_anita", .42, "susto", "triste", vira=-.3)], [], [ba("ELE|MORREU.", "a_imperial", "morreu")], em="notícia"), musica="suspense"),
+fa("Anita desconfiou. E pediu para procurar por ele no campo de batalha. Procurou, procurou, e nada.", ["ironico", "normal", "suspense"],
+  pl(N, med(dist=3.2), [ge("a_anita", 0, "desconfia", "maroto")], [], [et("SEI...", .1, "branco", 116)]),
+  pl(N, cam(y=1.3, dist=4.8, fixo=True), [ge("a_anita", -.4, "anda", "serio", vira=.9, mov=[mv(0, 4.4, "reto", x=.3)])], [ob("lanterna", 0, -.1, com="a_anita", esc=.6)], [et("CADÊ ELE?", "nada", "amarelo", 108)], em="pediu", sons=[so("Procurou", "passos")]), musica="suspense"),
+fa("Se não estava entre os mortos, estava vivo! Só faltava um detalhe: ela continuava presa.", ["animado", "ironico"],
+  pl(N, med(dist=3.4), [ge("a_anita", 0, "comemora", "festa")], [], [et("ESTÁ VIVO!", "vivo", "verde", 108)]),
+  pl(N, cam(y=1.3, dist=4.8), [ge("a_anita", -.1, "ombros", "triste"), ge("a_imperial2", .62, "parado", "bravo", z=-.4)], [ob("grade", 0, 0, .45, fora=True)], [et("DETALHE...", "detalhe", "vermelho", 104)], em="faltava", sons=[so("presa", "porta")])),
+fa("Ela esperou escurecer, e os guardas se distraíram. Quando olharam, cadê a moça? E cadê o cavalo?!", ["suspense", "surpresa", "surpresa"],
+  pl(N, cam(y=1.3, dist=4.8), [ge("a_imperial", -.5, "b_ri", "festa"), ge("a_imperial2", .05, "sentado", "festa", z=-.2), ge("a_anita", .7, "espreita", "maroto", z=-1.0)], [ob("fogueira", -.2, 0, .5, esc=.55)], [et("SHHH...", "distraíram", "branco", 108)]),
+  pl(N, cam(y=1.35, dist=4.8, fixo=True), [ge("a_imperial", -.42, "desespero", "grito"), ge("a_imperial2", .42, "a_revira", "assustado")], [], [et("CADÊ?!", .1, "vermelho", 124)], em="Quando", sons=[so("cavalo", "disco")]), musica="nenhuma"),
+fa("Anita já galopava pela serra. Até dar de cara com um rio: o Canoas.", ["animado", "suspense"],
+  pl(N, cam(y=1.3, dist=5.4, livre=True), G2, [O2], [et("VOANDO!", .1, "amarelo", 112)], sons=[so(0, "passos")]),
+  pl(R, cam(y=1.4, dist=5.4, livre=True), [], [], [et("RIO CANOAS", "Canoas", "azul", 108)], em="cara")),
+fa("Voltar? Nem pensar. Entrou na água, com cavalo e tudo, e atravessou a nado!", ["ironico", "ironico", "surpresa"],
+  pl(N, med(dist=3.2), [ge("a_anita", 0, "nega", "bravo")], [], [et("NEM PENSAR!", "Nem", "branco", 100)]),
+  pl(R, cam(y=1.35, dist=5.0, livre=True, treme=.4), G3, [O3], [et("A NADO!", "nado", "azul", 116)], em="Entrou", sons=[so("água", "chuva")])),
+fa("Dias depois, ela achou Garibaldi. Vivinho! Imagina ele perguntando: demorou, hein?", ["animado", "surpresa", "ironico"],
+  pl(D, cam(y=1.35, dist=4.8, fixo=True), [ge("a_anita", -.5, "corre", "festa", vira=.9, mov=[mv(0, 1.4, x=-.36)]), ge("a_italiano_g", .42, "susto", "festa", vira=-.4)], [], [et("VIVINHO!", "Vivinho", "verde", 112)], sons=[so("Vivinho", "torcida")]),
+  pl(D, cam(y=1.35, dist=4.4, fixo=True), [ge("a_italiano_g", -.42, "olha_relogio", "maroto"), ge("a_anita", .42, "desconfia", "bravo", vira=-.4)], [], [ba("DEMOROU,|HEIN?", "a_italiano_g", "demorou")], em="Imagina", sons=[so("hein", "boing")]), musica="nenhuma"),
+fa("Meses depois, nasceu o filho, Menotti. Ele tinha só dias de vida, e os inimigos cercaram a casa.", ["normal", "suspense"],
+  pl("a_quarto22", cam(y=1.3, dist=4.4), [ge("a_anita_cam", 0, "segura", "feliz")], [ob("a_bebe", -.05, .05, com="a_anita_cam", esc=.9)], [et("MENOTTI", "Menotti", "amarelo", 112)]),
+  pl("vila_noite", cam(y=1.35, dist=4.8), [ge("a_imperial", -.45, "espreita", "bravo"), ge("a_imperial2", .45, "espreita", "bravo")], [], [et("DE NOVO?!", "cercaram", "vermelho", 108)], em="inimigos", sons=[so("cercaram", "batida")]), musica="suspense"),
+fa("Lá foi Anita outra vez: a cavalo, com roupa de dormir, e o bebê no colo! Os dois escaparam.", ["surpresa", "animado"],
+  pl(N, cam(y=1.3, dist=5, livre=True, treme=.3), G4, [O4, ob("a_bebe", .02, .32, .06, com="a_anita_cam", esc=.75)], [et("DE PIJAMA!", "roupa", "vermelho", 108), et("E COM O BEBÊ!", "bebê", "amarelo", 92)], sons=[so(0, "passos")]),
+  pl(D, cam(y=1.35, dist=4.4), [ge("a_anita_cam", 0, "segura", "festa")], [ob("a_bebe", -.05, .05, com="a_anita_cam", esc=.9)], [et("ESCAPARAM!", .1, "verde", 108)], em="Os", sons=[so("escaparam", "torcida")])),
+fa("Anita virou heroína no Brasil e na Itália. E você, atravessaria um rio por amor?", ["normal", "animado"],
+  pl(D, cam(y=1.3, dist=5.2, livre=True), [ge("a_anita", -.04, "a_cavalga", "orgulhoso", vira=1.1, esc=.72, y=.29, calmo=1)], [ob("a_cavalo", 0, 0, 0, esc=.72, vira=-.47, parado=1)], [et("DOIS PAÍSES", "Itália", "verde", 104)]),
+  pl(D, cam(y=1.35, dist=4.6), [ge("narrador", -.42, "fala", "feliz"), ge("a_anita", .42, "acena", "feliz")], [], [et("CONTA AQUI!", .1, "verde", 104)], em="você")),
+]
+salva("fuga-de-anita", "A fuga de Anita Garibaldi", F, dict(titulo="Anita Garibaldi: a fuga a cavalo que virou lenda", chave="Anita Garibaldi",
+ resumo="Anita Garibaldi foi presa na batalha de Curitibanos, em 1840, e ouviu que Garibaldi tinha morrido. Ela não acreditou, fugiu a cavalo e atravessou o rio Canoas a nado.",
+ pergunta="Você atravessaria um rio por amor?",
+ fontes=[("Caderno de Anita, Governo do RS", "https://cultura.rs.gov.br/upload/arquivos/carga20210420/23092012-caderno-de-anita.pdf"), ("NSC Total", "https://www.nsctotal.com.br/noticias/200-anos-anita-garibaldi-linha-tempo"), ("Revista do Exército", "https://ebrevistas.eb.mil.br/VO/article/download/774/822"), ("Wikipedia", "https://en.wikipedia.org/wiki/Anita_Garibaldi")],
+ hashtags="#anitagaribaldi #farrapos #santacatarina #historia #mulheres", tags=["anita garibaldi", "garibaldi", "curitibanos", "guerra dos farrapos", "rio canoas", "santa catarina", "menotti", "heroína"]),
+ pronuncia={"1840": "mil oitocentos e quarenta", "Giuseppe": "Djuzépe", "Menotti": "Menóti", "Garibaldi": "Garibáldi"})
