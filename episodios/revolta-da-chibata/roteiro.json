@@ -23,41 +23,35 @@
       "plano": "geral",
       "mira": [
        0,
-       1.25,
+       1.35,
        0
       ],
-      "dist": 5.8,
+      "dist": 6.0,
       "livre": true,
       "treme": 0.4
      },
      "gente": [
       {
        "quem": "b_mar1",
-       "x": -0.6,
-       "z": 0.6,
+       "x": -0.62,
+       "z": 0.5,
        "faz": "aponta",
        "cara": "bravo",
        "para": [
         1.0,
-        1.8,
+        2.0,
         0.2
        ]
-      },
-      {
-       "quem": "b_mar2",
-       "x": 0.55,
-       "z": -0.9,
-       "faz": "comemora",
-       "cara": "bravo"
       }
      ],
      "objetos": [
       {
        "tipo": "b_torreta",
-       "x": -0.15,
+       "x": 0.0,
        "y": 0,
-       "z": -0.5,
-       "esc": 0.72
+       "z": -1.4,
+       "esc": 0.66,
+       "base": 1.0
       }
      ],
      "textos": [
@@ -115,7 +109,7 @@
    "id": "f01"
   },
   {
-   "texto": "Era novembro de 1910, no Rio de Janeiro. A Marinha ainda castigava marinheiro com chibata, um tipo de chicote.",
+   "texto": "Era novembro de 1910, no Rio de Janeiro. A Marinha ainda castigava marinheiro com chibata, um chicote.",
    "tom": [
     "normal",
     "serio"
@@ -204,7 +198,7 @@
    "id": "f02"
   },
   {
-   "texto": "A escravidão tinha acabado havia vinte e dois anos. Mas, a bordo, parecia que não. E a maioria dos marinheiros era negra.",
+   "texto": "A escravidão tinha acabado havia vinte e dois anos. Mas, ali, parecia que não. E a maioria dos marinheiros era negra.",
    "tom": [
     "normal",
     "serio",
@@ -259,16 +253,9 @@
        "quem": "b_mar2",
        "x": -0.4,
        "z": 0,
-       "faz": "b_carrega",
+       "faz": "anda",
        "cara": "triste",
-       "mov": [
-        {
-         "em": 0,
-         "dur": 3,
-         "jeito": "reto",
-         "x": -0.2
-        }
-       ]
+       "vira": 0.4
       },
       {
        "quem": "b_mar4",
@@ -448,37 +435,47 @@
       "plano": "geral",
       "mira": [
        0,
-       1.5,
+       1.0,
        0
       ],
       "dist": 7.0,
-      "livre": true
+      "livre": true,
+      "altura": 1.7
      },
      "gente": [],
      "objetos": [
       {
        "tipo": "b_encouracado",
-       "x": -0.25,
-       "y": 0.1,
-       "z": -4.5,
-       "esc": 0.75,
+       "x": -1.0,
+       "y": 0,
+       "z": -5,
+       "esc": 0.52,
        "id": "n1"
       },
       {
        "tipo": "b_encouracado",
-       "x": 0.3,
-       "y": 1.0,
-       "z": -9,
-       "esc": 0.8,
+       "x": 1.1,
+       "y": 0,
+       "z": -5.4,
+       "esc": 0.52,
        "id": "n2"
       },
       {
        "tipo": "b_encouracado",
-       "x": 0.1,
+       "x": -0.68,
        "y": 0,
-       "z": -1,
-       "esc": 0.62,
+       "z": 0.3,
+       "esc": 0.36,
        "id": "n3",
+       "mira": 1.0
+      },
+      {
+       "tipo": "b_encouracado",
+       "x": 0.66,
+       "y": 0,
+       "z": -0.4,
+       "esc": 0.36,
+       "id": "n4",
        "mira": 1.0
       }
      ],
@@ -534,7 +531,7 @@
    "id": "f05"
   },
   {
-   "texto": "No comando, um marinheiro de trinta anos, filho de gente que foi escravizada: João Cândido.",
+   "texto": "No comando, estava um marinheiro negro: João Cândido.",
    "tom": [
     "animado"
    ],
@@ -835,7 +832,7 @@
        "tam": 108
       }
      ],
-     "em": "O",
+     "em": "governo",
      "sons": [
       {
        "em": "expulsar",
