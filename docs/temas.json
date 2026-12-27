@@ -431,5 +431,11 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "soldados-da-borracha"
+ },
+ {
+  "nome": "Canudos embaixo d'água",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "canudos-submersa"
  }
 ]
