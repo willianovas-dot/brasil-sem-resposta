@@ -1,0 +1,1081 @@
+{
+ "titulo": "Tesouro da Ilha da Trindade",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1821": "mil oitocentos e vinte e um",
+  "1889": "mil oitocentos e oitenta e nove",
+  "Edward": "Éduard",
+  "Knight": "Náit"
+ },
+ "falas": [
+  {
+   "texto": "Tem tesouro pirata numa ilha do Brasil! Quem jura é a lenda. E quem protege é um exército, de caranguejos.",
+   "tom": [
+    "surpresa",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "pirata",
+       "x": -0.45,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "aberto": true,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TESOURO PIRATA!",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "caranguejo",
+       "x": -0.5,
+       "y": 0,
+       "z": 0.1,
+       "id": "c"
+      },
+      {
+       "tipo": "caranguejo",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.2,
+       "id": "c2",
+       "fase": 2
+      },
+      {
+       "tipo": "caranguejo",
+       "x": 0,
+       "y": 0,
+       "z": -0.8,
+       "id": "c3",
+       "fase": 4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PAROU AÍ!",
+       "em": "caranguejos",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "protege",
+     "sons": [
+      {
+       "em": "caranguejos",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "É a Ilha da Trindade. Ela fica a mais de mil quilômetros do Espírito Santo, no meio do oceano.",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        1.4,
+        2.0,
+        -0.5
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ILHA DA TRINDADE",
+       "em": "Trindade",
+       "cor": "branco",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": 0,
+       "y": 0.05,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS DE 1.000 KM",
+       "em": "mil",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "Ela"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Dizem que, por volta de 1821, piratas roubaram o ouro das igrejas de Lima, no Peru. E enterraram tudo na ilha.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "navio_antigo",
+       "x": -0.3,
+       "y": 0.05,
+       "z": 0,
+       "preta": true,
+       "casco": "#5b3a28",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.4,
+         "jeito": "reto",
+         "x": 0.35
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1821",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pirata",
+       "x": -0.45,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "maroto"
+      },
+      {
+       "quem": "pirata2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "saco",
+       "x": 0,
+       "y": -0.1,
+       "z": 0,
+       "com": "pirata",
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É NOSSO!",
+       "de": "pirata2",
+       "em": "Lima"
+      }
+     ],
+     "em": "ouro"
+    },
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "pirata2",
+       "x": -0.6,
+       "z": 0,
+       "faz": "cava",
+       "cara": "serio",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": 0.55,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ENTERRADO",
+       "em": "enterraram",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "enterraram",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f03"
+  },
+  {
+   "texto": "Em 1889, um inglês chamado Edward Knight acreditou. Ele juntou uma turma de aventureiros. E cada um ainda pagou, para ir cavar.",
+   "tom": [
+    "normal",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "aventureiro",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mapa",
+       "x": 0,
+       "y": -0.1,
+       "z": 0,
+       "com": "aventureiro",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1889",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "aventureiro2",
+       "x": -0.7,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa"
+      },
+      {
+       "quem": "aventureiro",
+       "x": 0,
+       "z": 0.1,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "ingles",
+       "x": 0.7,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BORA!",
+       "de": "aventureiro",
+       "em": 0.1
+      }
+     ],
+     "em": "Ele"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "moedas",
+       "x": 0,
+       "y": 0.5,
+       "z": 0
+      },
+      {
+       "tipo": "pa",
+       "x": 0.75,
+       "y": 0.3,
+       "z": -0.2,
+       "deita": -0.3,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PACOTE: PÁ INCLUSA",
+       "em": "pagou",
+       "cor": "verde",
+       "tam": 80
+      }
+     ],
+     "em": "cada",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Foram uns três meses de sol e pá. Tiraram toneladas de terra e pedra.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "aventureiro",
+       "x": -0.55,
+       "z": 0,
+       "faz": "cava",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "aventureiro2",
+       "x": 0.55,
+       "z": 0,
+       "faz": "cava",
+       "cara": "bravo",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "buraco",
+       "x": 0,
+       "y": 0,
+       "z": 0.5,
+       "esc": 0.7,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 MESES CAVANDO",
+       "em": "três",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "pá",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "E quem aparecia, o tempo todo? Caranguejo. Aos montes. Amarelo, e sem medo de gente.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "aventureiro2",
+       "x": 0,
+       "z": -0.2,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caranguejo",
+       "x": -0.65,
+       "y": 0,
+       "z": 0.4,
+       "id": "c",
+       "esc": 0.8
+      },
+      {
+       "tipo": "caranguejo",
+       "x": 0.65,
+       "y": 0,
+       "z": 0.4,
+       "id": "c2",
+       "fase": 2,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DE NOVO?!",
+       "de": "aventureiro2",
+       "em": "Caranguejo"
+      }
+     ]
+    },
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "caranguejo",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "id": "c",
+       "esc": 1.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OI, SUMIDO",
+       "em": "medo",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "Amarelo",
+     "sons": [
+      {
+       "em": "medo",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f06"
+  },
+  {
+   "texto": "E o tesouro? Nada. Nem uma moedinha. Outros já tinham tentado antes, e também voltaram de mão vazia.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "aberto": true,
+       "vazio": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA!",
+       "em": "Nada",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": "Nada",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "aventureiro",
+       "x": -0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      },
+      {
+       "quem": "aventureiro2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "Outros"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Aí a história vai parar em Curitiba. Longe do mar. Um pesquisador diz que um dos piratas se escondeu lá.",
+   "tom": [
+    "surpresa",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pirata_disfarcado",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CURITIBA?!",
+       "em": "Curitiba",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": "Curitiba",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "arqueologo",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "carta",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "arqueologo",
+       "esc": 0.7
+      }
+     ],
+     "textos": [],
+     "em": "Um"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Com nome falso, e plantando milho. É o famoso pirata Zulmiro.",
+   "tom": [
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "camping",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "pirata_disfarcado",
+       "x": -0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "milho",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PIRATA? EU?",
+       "em": "falso",
+       "cor": "branco",
+       "tam": 104
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "ZULMIRO",
+       "em": "Zulmiro",
+       "cor": "verde",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Existem papéis de um inglês, que viveu na cidade. Mas que ele era pirata, e que o tesouro existe, ninguém provou.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "carta",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ISTO EXISTE",
+       "em": "papéis",
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FALTA PROVA",
+       "em": "pirata",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "Mas"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Hoje, a ilha é cuidada pela Marinha. Turista não entra. E o pesquisador quer procurar de novo, se tiver autorização.",
+   "tom": [
+    "normal",
+    "serio",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TURISTA, NÃO!",
+       "em": "Turista",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "arqueologo",
+       "x": -0.45,
+       "z": 0,
+       "faz": "calma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tartaruga",
+       "x": 0.45,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POSSO, MARINHA?",
+       "em": "autorização",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "pesquisador"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E você: se achasse o mapa, ia atrás do ouro, ou fugia do caranguejo?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "ilha_vulcao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mapa",
+       "x": 0,
+       "y": -0.1,
+       "z": 0,
+       "com": "narrador",
+       "esc": 0.6
+      },
+      {
+       "tipo": "caranguejo",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.1,
+       "id": "c"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
