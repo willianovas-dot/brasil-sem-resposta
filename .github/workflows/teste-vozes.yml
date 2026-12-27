@@ -1,0 +1,20 @@
+name: Teste de vozes
+on: { push: { branches: [teste-vozes] } }
+permissions: { contents: read }
+jobs:
+  corte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          pip install -q -r requirements.txt faster-whisper; mkdir -p modelos; cd modelos
+          curl -fsSL https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-pt_BR-faber-medium.tar.bz2 | tar xj
+      - run: |
+          python teste/falso.py & sleep 6
+          GEMINI_API_KEY=teste GEMINI_URL=http://127.0.0.1:8123/ python teste/confere.py bateau-mouche cacareco silvio-madrugada roubo-do-banco-central aviao-varig
+      - name: A chave já foi guardada?
+        env: { K: "${{ secrets.GEMINI_API_KEY }}" }
+        run: '[ -n "$K" ] && echo "CHAVE sim" || echo "CHAVE ainda nao"'
