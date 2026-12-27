@@ -1,0 +1,1379 @@
+{
+ "titulo": "Silvio Santos na madrugada",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "2024": "dois mil e vinte e quatro",
+  "2025": "dois mil e vinte e cinco",
+  "2026": "dois mil e vinte e seis",
+  "93": "noventa e três",
+  "TV": "tevê",
+  "creepypasta": "cripipásta"
+ },
+ "falas": [
+  {
+   "texto": "O Silvio Santos voltou, de madrugada, na TV? Esse vídeo assustou a internet inteira.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0,
+      "livre": true,
+      "treme": 0.35
+     },
+     "gente": [
+      {
+       "quem": "aluno",
+       "x": -0.55,
+       "z": 0.3,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": 0.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "e_tv_chiado",
+       "x": 0.4,
+       "y": 0.3,
+       "z": -0.6,
+       "vulto": 1,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELE VOLTOU?!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 122
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "disco"
+      },
+      {
+       "em": 0.05,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "c_quarto_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca2",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "celular",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "moca2",
+       "esc": 0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOCÊ VIU ISSO?",
+       "em": "assustou",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "Esse",
+     "sons": [
+      {
+       "em": "assustou",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "A história é assim: no meio da noite, o canal sai do ar. Vem o chiado. E ele aparece, ao vivo.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.55,
+       "z": 0.3,
+       "faz": "desconfia",
+       "cara": "confuso",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "e_tv_chiado",
+       "x": 0.42,
+       "y": 0.1,
+       "z": -0.3,
+       "esc": 0.72
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SAIU DO AR!",
+       "em": "sai",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": "sai",
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0,
+      "livre": true,
+      "zoom": 0.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "e_tv_chiado",
+       "x": 0.12,
+       "y": 0.3,
+       "z": -0.3,
+       "abre": "ele"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AO VIVO?",
+       "em": "vivo",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "Vem",
+     "sons": [
+      {
+       "em": "aparece",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f02"
+  },
+  {
+   "texto": "Só que Silvio Santos morreu em agosto de 2024, aos 93 anos.",
+   "tom": [
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "e_palco",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 3.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1930 a 2024",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "e_palco",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moca1",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "aos"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f03"
+  },
+  {
+   "texto": "E ficou mais estranho. Circulou uma notícia dizendo que ele estava contido, e não ia mais entrar ao vivo. Contido? Como assim?!",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.1,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "e_noticia",
+       "x": 0,
+       "y": 0.08,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTIDO?!",
+       "em": "contido",
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "contido",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "e_tv_chiado",
+       "x": 0.12,
+       "y": 0.3,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FORA DO AR",
+       "em": "entrar",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "não",
+     "sons": [
+      {
+       "em": "não",
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMO ASSIM?!",
+       "em": "assim",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "assim",
+     "sons": [
+      {
+       "em": "assim",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "Bora investigar. Pista um: a data. A mesma notícia tem três! 2024, 2025, 2026. Nem a mentira foi bem combinada.",
+   "tom": [
+    "animado",
+    "normal",
+    "surpresa",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PISTA 1: A DATA",
+       "em": "um",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.1,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "e_noticia",
+       "x": 0,
+       "y": 0.08,
+       "z": 0,
+       "datas": [
+        "17/12/2024"
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUAL DELAS?",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "mesma",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.1,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "e_noticia",
+       "x": 0,
+       "y": 0.08,
+       "z": 0,
+       "datas": [
+        "19/12/2025"
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESTA?",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "2025",
+     "sons": [
+      {
+       "em": "2025",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.1,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "e_noticia",
+       "x": 0,
+       "y": 0.08,
+       "z": 0,
+       "datas": [
+        "17/02/2026"
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OU ESTA?!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "2026",
+     "sons": [
+      {
+       "em": "2026",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AÍ NÃO, NÉ?",
+       "em": "mentira",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "Nem",
+     "sons": [
+      {
+       "em": "mentira",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Pista dois: nenhum jornal registrou a TV saindo do ar. E a tal frase não está nos canais oficiais da emissora.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      },
+      {
+       "quem": "reporter",
+       "x": 0.5,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PISTA 2: NINGUÉM VIU",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA AQUI",
+       "em": "frase",
+       "cor": "branco",
+       "tam": 108
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Pista três: quem checou diz que são imagens antigas, com chiado colocado por cima. É montagem!",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "d_estudio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.55,
+       "z": 0.3,
+       "faz": "escreve",
+       "cara": "maroto",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "e_tv_chiado",
+       "x": 0.4,
+       "y": 0.1,
+       "z": -0.3,
+       "vulto": 1,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PISTA 3: O CHIADO",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 86
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.1,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "e_noticia",
+       "x": 0,
+       "y": 0.08,
+       "z": 0,
+       "falso": 1,
+       "abre": "montagem"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É MONTAGEM!",
+       "em": "montagem",
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "em": "É",
+     "sons": [
+      {
+       "em": "montagem",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Isso tem até nome: creepypasta. É uma história de terror inventada, com cara de verdade.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_quarto_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "aluna",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "lanterna",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "aluna",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CREEPYPASTA",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.48,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "confuso",
+       "para": [
+        0.45,
+        0.8,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_macarrao",
+       "x": 0.45,
+       "y": 0.75,
+       "z": 0.1,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO É DE COMER",
+       "em": "terror",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "É",
+     "sons": [
+      {
+       "em": "terror",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f08"
+  },
+  {
+   "texto": "Mas tem uma parte que é real! Em dezembro de 2025, a própria emissora recriou o Silvio, com inteligência artificial.",
+   "tom": [
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ISSO É REAL!",
+       "em": "real",
+       "cor": "verde",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "real",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.65,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "feliz",
+       "vira": 0.6
+      },
+      {
+       "quem": "e_holo",
+       "x": 0.35,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "e_projetor",
+       "x": 0.35,
+       "y": 0,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FEITO POR IA",
+       "em": "inteligência",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Em"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Ele apareceu como holograma, na festa de um canal de notícias. Com a voz, e até a risada.",
+   "tom": [
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "e_palco",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "e_holo",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "e_projetor",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HOLOGRAMA",
+       "em": "holograma",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "holograma",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "e_palco",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "e_holo",
+       "x": 0.4,
+       "z": 0,
+       "faz": "b_ri",
+       "cara": "festa"
+      },
+      {
+       "quem": "moca1",
+       "x": -0.55,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "e_projetor",
+       "x": 0.4,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ATÉ A RISADA!",
+       "em": "risada",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "voz"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Então, numa festa, com tecnologia, sim. Ao vivo, de madrugada, não. E quem fez esse vídeo? Não encontramos resposta.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "e_palco",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "e_holo",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "e_projetor",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SIM",
+       "em": "festa",
+       "cor": "verde",
+       "tam": 150
+      }
+     ]
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "e_tv_chiado",
+       "x": 0.12,
+       "y": 0.3,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO",
+       "em": "madrugada",
+       "cor": "vermelho",
+       "tam": 150
+      }
+     ],
+     "em": "Ao",
+     "sons": [
+      {
+       "em": "madrugada",
+       "som": "disco"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "homem_capa",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM FOI?",
+       "em": "quem",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "quem",
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Antes de compartilhar, pergunte: quem publicou? Qual é a data? Mais alguém noticiou?",
+   "tom": [
+    "animado",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM PUBLICOU?",
+       "em": "quem",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "moca3",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "celular",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "moca3",
+       "esc": 0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUAL A DATA?",
+       "em": "data",
+       "cor": "branco",
+       "tam": 104
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS ALGUÉM?",
+       "em": "alguém",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "Qual"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E o holograma: foi homenagem, ou passou do ponto? Comenta!",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "e_palco",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": 0.3
+      },
+      {
+       "quem": "e_holo",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "e_projetor",
+       "x": 0.42,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O QUE VOCÊ ACHA?",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 88
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}

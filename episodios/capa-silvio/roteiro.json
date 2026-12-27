@@ -1,0 +1,57 @@
+{
+ "estilo": 2,
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0.1,
+       1.95,
+       0
+      ],
+      "dist": 6.0,
+      "giro": 0,
+      "zoom": 0
+     },
+     "gente": [
+      {
+       "quem": "aluno",
+       "x": 0.62,
+       "z": 0.9,
+       "vira": -0.6,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "e_tv_chiado",
+       "x": -0.2,
+       "y": 0.15,
+       "z": -0.6,
+       "esc": 1.0,
+       "vulto": 1,
+       "capa": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "capa",
+       "texto": "ELE|VOLTOU|MESMO?!",
+       "em": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
