@@ -1,0 +1,1278 @@
+{
+ "titulo": "Voo Varig 254",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1989": "mil novecentos e oitenta e nove",
+  "254": "duzentos e cinquenta e quatro",
+  "Varig": "Várig"
+ },
+ "falas": [
+  {
+   "texto": "Um zero mandou este avião para o lado errado! E cinquenta e quatro pessoas foram junto.",
+   "tom": [
+    "surpresa",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_piloto",
+       "x": -0.42,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      },
+      {
+       "quem": "a_piloto2",
+       "x": 0.42,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "grito",
+       "para": [
+        1.3,
+        1.9,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LADO ERRADO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_aviao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_viajante",
+       "x": -0.72,
+       "z": 0,
+       "faz": "sentado_cinema",
+       "cara": "normal"
+      },
+      {
+       "quem": "a_viajante2",
+       "x": 0,
+       "z": 0,
+       "faz": "sentado_cinema",
+       "cara": "normal"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.72,
+       "z": 0,
+       "faz": "sentado_cinema",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "54 PESSOAS",
+       "em": "cinquenta",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f01"
+  },
+  {
+   "texto": "Três de setembro de 1989. O voo Varig 254 sai de Marabá, para Belém. Menos de uma hora de viagem.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": 0,
+       "y": 1.3,
+       "z": 0,
+       "deita": 0.12
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1989",
+       "em": "1989",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_mapa_voo",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "abre": "Marabá"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MARABÁ A BELÉM",
+       "em": "Marabá",
+       "cor": "branco",
+       "tam": 80
+      }
+     ],
+     "em": "sai",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "O papel do voo trazia o rumo: zero, dois, sete, zero. Queria dizer vinte e sete graus. Quase norte.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_piloto2",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_folha_rumo",
+       "x": 0,
+       "y": 0.25,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "em": "zero",
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_bussola",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "de": 0,
+       "ate": 27
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "27° É NORTE",
+       "em": "sete",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "em": "Queria",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Mas a cabine leu duzentos e setenta. Isso é oeste. Belém ficava para um lado, e o avião foi para o outro.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_folha_rumo",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "le": "errado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "270?",
+       "em": "duzentos",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_bussola",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "de": 27,
+       "ate": -90
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "270° É OESTE",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "Isso",
+     "sons": [
+      {
+       "em": "oeste",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_mapa_voo",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "rota": "errada"
+      }
+     ],
+     "textos": [],
+     "em": "Belém",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "Anoitece. Já era hora de aparecer a cidade. Só que lá embaixo, tudo é floresta.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_aviao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_viajante2",
+       "x": -0.36,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "confuso"
+      },
+      {
+       "quem": "a_viajante",
+       "x": 0.36,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CADÊ BELÉM?",
+       "de": "a_viajante2",
+       "em": "aparecer"
+      }
+     ]
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_copas",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "fora": true
+      },
+      {
+       "tipo": "b_jato",
+       "x": -0.3,
+       "y": 1.5,
+       "z": -0.6,
+       "esc": 0.6,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ FLORESTA",
+       "em": "floresta",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Só"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Pelo rádio, não conseguem falar direto com Belém. E o combustível vai acabando.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_piloto",
+       "x": -0.3,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "assustado"
+      },
+      {
+       "quem": "a_piloto2",
+       "x": 0.42,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BELÉM?",
+       "de": "a_piloto",
+       "em": 0.2
+      }
+     ]
+    },
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_medidor",
+       "x": 0,
+       "y": 0.1,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACABANDO",
+       "em": "acabando",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f06"
+  },
+  {
+   "texto": "O comandante avisa os passageiros. Depois de mais de três horas no ar, os motores param. E o avião desce no escuro, sobre as árvores.",
+   "tom": [
+    "serio",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_aviao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.36,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "assustado"
+      },
+      {
+       "quem": "a_viajante",
+       "x": 0.36,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": 0,
+       "y": 1.3,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS DE 3 HORAS",
+       "em": "três",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "Depois"
+    },
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_copas",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "fora": true
+      },
+      {
+       "tipo": "b_jato",
+       "x": -0.8,
+       "y": 2.1,
+       "z": -0.8,
+       "esc": 0.6,
+       "deita": -0.14,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 0.3,
+         "y": 1.15
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "E"
+    }
+   ],
+   "musica": "nenhuma",
+   "respira": 0.4,
+   "id": "f07"
+  },
+  {
+   "texto": "Era o norte de Mato Grosso, longe de Belém. Doze pessoas morreram.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_clareira",
+       "x": 0,
+       "y": 0.1,
+       "z": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MATO GROSSO",
+       "em": "Mato",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 1.9,
+       "z": -1,
+       "esc": 0.45,
+       "cor": "#ffe9b0"
+      }
+     ],
+     "textos": [],
+     "em": "Doze"
+    }
+   ],
+   "musica": "nenhuma",
+   "respira": 0.4,
+   "id": "f08"
+  },
+  {
+   "texto": "Quarenta e duas estavam vivas, no meio da mata. E ninguém sabia onde.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_viajante2",
+       "x": -0.62,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      },
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": -0.2,
+       "faz": "abraca",
+       "cara": "triste"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.62,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "42 VIVAS",
+       "em": "Quarenta",
+       "cor": "verde",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 6
+     },
+     "gente": [
+      {
+       "quem": "a_viajante",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_clareira",
+       "x": 0,
+       "y": 0,
+       "z": -0.7,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "ninguém"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Quatro sobreviventes saíram andando em busca de ajuda. Dois dias depois da queda, acharam uma fazenda. E o socorro veio.",
+   "tom": [
+    "normal",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_viajante",
+       "x": -0.66,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.7
+      },
+      {
+       "quem": "seringueiro",
+       "x": -0.2,
+       "z": -0.4,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.7
+      },
+      {
+       "quem": "seringueiro2",
+       "x": 0.26,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.7
+      },
+      {
+       "quem": "aventureiro",
+       "x": 0.7,
+       "z": -0.4,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.7
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 CORAJOSOS",
+       "em": "Quatro",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "fazenda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_viajante",
+       "x": -0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa"
+      },
+      {
+       "quem": "fazendeira",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SOCORRO!",
+       "de": "a_viajante",
+       "em": 0.3
+      }
+     ],
+     "em": "Dois"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "a_viajante2",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_helicoptero",
+       "x": 0,
+       "y": 2.35,
+       "z": -1.0,
+       "esc": 0.65,
+       "cor": "#e0a53a",
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "E",
+     "sons": [
+      {
+       "em": "socorro",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "A investigação apontou erro humano. Mas depois, mostraram a mesma folha a vinte e um pilotos. Pelo menos quinze leram errado também.",
+   "tom": [
+    "serio",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ERRO HUMANO",
+       "em": "erro",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_piloto",
+       "x": -0.5,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      },
+      {
+       "quem": "b_copiloto",
+       "x": 0.5,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O TESTE",
+       "em": "folha",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "Mas"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_folha_rumo",
+       "x": 0,
+       "y": 0.25,
+       "z": 0,
+       "le": "errado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "15 DE 21 ERRARAM",
+       "em": "quinze",
+       "cor": "vermelho",
+       "tam": 82
+      }
+     ],
+     "em": "Pelo",
+     "sons": [
+      {
+       "em": "quinze",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f11"
+  },
+  {
+   "texto": "A folha era confusa. Depois do acidente, a empresa pôs outro sistema de navegação nos aviões.",
+   "tom": [
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_folha_rumo",
+       "x": 0,
+       "y": 0.25,
+       "z": 0,
+       "le": "certo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O CERTO ERA 027",
+       "em": 0.2,
+       "cor": "verde",
+       "tam": 84
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "pedreiro",
+       "x": -0.45,
+       "z": 0,
+       "faz": "arranca",
+       "cara": "serio"
+      },
+      {
+       "quem": "a_piloto",
+       "x": 0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SISTEMA NOVO",
+       "em": "sistema",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "Depois"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Você já conhecia a história do voo 254?",
+   "tom": "normal",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_bussola",
+       "x": 0.55,
+       "y": 0.35,
+       "z": 0,
+       "esc": 0.6,
+       "de": 27
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI",
+       "em": 0,
+       "cor": "azul",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
