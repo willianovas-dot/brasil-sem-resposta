@@ -32,7 +32,7 @@ fa("Cachorro solto, com fome, e às vezes com sarna. A sarna derruba o pelo, e e
   pl("rua", cam(y=.8, dist=3.8), [], [ob("cachorro", -.3, 0, 0, esc=1.2, mov=[mv(0, 2.4, "reto", x=.3)])], [et("COM FOME", "fome", "branco", 100)], sons=[so(0, "passos")]),
   pl("laboratorio", cam(y=1.3, dist=4.4), [ge("veterinaria", 0, "fala", "serio")], [], [et("SARNA", "sarna", "amarelo", 120)], em="A"),
   pl("fazenda_noite", cam(y=.75, dist=3.6, treme=.5), [], [ob("cachorro_sarna", 0, 0, 0, esc=1.4)], [et("PRONTO!", .1, "vermelho", 110)], em="No", sons=[so("monstro", "batida")])),
-fa("E o sangue? Nos Estados Unidos, um pesquisador foi conferir. Estava todo lá. Ninguém tinha chupado nada.", ["suspense", "normal", "surpresa", "ironico"],
+fa("E cadê o sangue? Nos Estados Unidos, um pesquisador foi conferir. Estava todo lá. Ninguém tinha chupado nada.", ["suspense", "normal", "surpresa", "ironico"],
   pl("laboratorio", cam(y=1.3), [ge("cientista", -.1, "le", "serio")], [], [et("CADÊ O SANGUE?", "sangue", "vermelho", 84)]),
   pl("laboratorio", med(), [ge("cientista", -.4, "ombros", "feliz"), ge("chupacabra", .45, "nega", "triste")], [], [ba("NÃO FUI EU!", "chupacabra", .5)], em="Estava")),
 fa("Até hoje, ninguém capturou um chupa-cabra. É lenda. Mas que deu medo, deu.", ["normal", "normal", "ironico"],
