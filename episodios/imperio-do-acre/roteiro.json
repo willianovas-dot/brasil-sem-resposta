@@ -1,0 +1,1091 @@
+{
+ "titulo": "Império do Acre",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1899": "mil oitocentos e noventa e nove",
+  "1900": "mil e novecentos",
+  "1903": "mil novecentos e três",
+  "14": "quatorze",
+  "Gálvez": "Galves"
+ },
+ "falas": [
+  {
+   "texto": "Um espanhol inventou um país no Acre! Tinha bandeira, presidente, e até selo de carta.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_galvez_rei",
+       "x": -0.25,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_bandeira",
+       "x": 0.62,
+       "y": 0,
+       "z": -0.5,
+       "esc": 0.95,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INVENTOU UM PAÍS!",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_selo",
+       "x": 0,
+       "y": 0.35,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ATÉ SELO!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "em": "até",
+     "sons": [
+      {
+       "em": "selo",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "É a história do Império do Acre. Só que, de império, não tinha nada. Era uma república, e o apelido pegou.",
+   "tom": [
+    "animado",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_galvez_rei",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "IMPÉRIO DO ACRE",
+       "em": "Império",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "IMPÉRIO? NÃO!",
+       "em": 0.2,
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "Só",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Em 1899, o Acre era da Bolívia. Mas estava cheio de brasileiros, tirando borracha da floresta.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_mapa_acre",
+       "x": 0,
+       "y": 0.2,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1899",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 120
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio",
+       "vira": -0.5
+      },
+      {
+       "quem": "seringueiro2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BORRACHA",
+       "em": "borracha",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "Mas"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Luis Gálvez era jornalista, e trabalhava de tradutor. Um dia, caiu na mão dele um contrato.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_galvez",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUIS GÁLVEZ",
+       "em": 0.2,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_galvez",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_papel_assinado",
+       "x": 0,
+       "y": -0.35,
+       "z": 0.05,
+       "com": "b_galvez",
+       "esc": 0.55
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ÔXE...",
+       "em": 0.5,
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "Um",
+     "sons": [
+      {
+       "em": "contrato",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "A Bolívia ia alugar o Acre para uma empresa estrangeira!",
+   "tom": "surpresa",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_boliviano",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": 0.3
+      },
+      {
+       "quem": "empresario",
+       "x": 0.42,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ALUGA-SE O ACRE",
+       "em": "alugar",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ],
+     "sons": [
+      {
+       "em": "alugar",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "O governador do Amazonas não gostou. Deu a Gálvez dinheiro, um navio e um canhão. Tudo escondido, claro.",
+   "tom": [
+    "normal",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_politico",
+       "x": -0.42,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_galvez",
+       "x": 0.45,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa",
+       "vira": -0.2
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PSIU!",
+       "de": "b_politico",
+       "em": 0.5
+      }
+     ]
+    },
+    {
+     "lugar": "b_rio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_vapor",
+       "x": 0,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRESENTINHO",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "navio",
+     "sons": [
+      {
+       "em": "navio",
+       "som": "chuva"
+      },
+      {
+       "em": "canhão",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f06"
+  },
+  {
+   "texto": "Em 14 de julho, ele chegou lá e anunciou: agora isto aqui é um país! O presidente? Ele mesmo.",
+   "tom": [
+    "animado",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_galvez",
+       "x": -0.1,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "grito"
+      },
+      {
+       "quem": "seringueiro",
+       "x": -0.72,
+       "z": -0.5,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_bandeira",
+       "x": 0.7,
+       "y": 0,
+       "z": -0.4,
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É UM PAÍS!",
+       "em": "país",
+       "cor": "amarelo",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "país",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_galvez_pres",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        -0.1,
+        1.3,
+        0.5
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EU!",
+       "em": "Ele",
+       "cor": "verde",
+       "tam": 140
+      }
+     ],
+     "em": "presidente",
+     "sons": [
+      {
+       "em": "Ele",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "É igual criar um grupo no celular, e já entrar como administrador.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "celular",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "narrador",
+       "esc": 0.22
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ADMIN: EU",
+       "em": "administrador",
+       "cor": "verde",
+       "tam": 112
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Meses depois, um dono de seringal tomou o lugar dele. Durou um mês. E o homem devolveu o cargo!",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_patrao_pres",
+       "x": 0,
+       "z": 0.25,
+       "faz": "ergue",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "b_galvez",
+       "x": -0.7,
+       "z": -0.4,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_poltrona",
+       "x": 0.55,
+       "y": 0,
+       "z": -0.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TOMOU!",
+       "em": "tomou",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "sons": [
+      {
+       "em": "tomou",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_patrao",
+       "x": -0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste",
+       "vira": 0.3
+      },
+      {
+       "quem": "b_galvez_pres",
+       "x": 0.42,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TOMA, É SEU",
+       "de": "b_patrao",
+       "em": 0.2
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "devolveu",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Aí o Brasil mandou navios de guerra. Para defender o Acre? Não. Para devolver à Bolívia!",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_rio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_vapor",
+       "x": -0.1,
+       "y": 0,
+       "z": 0.2,
+       "guerra": 1
+      },
+      {
+       "tipo": "b_vapor",
+       "x": 0.5,
+       "y": 0,
+       "z": -2.6,
+       "guerra": 1,
+       "id": "v2",
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LÁ VEM ELES",
+       "em": "navios",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "guerra",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_galvez_pres",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEVOLVER?!",
+       "em": "devolver",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "Para"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Em março de 1900, Gálvez se entregou, e foi mandado de volta para a Europa.",
+   "tom": [
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_margem",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio",
+       "vira": 0.6
+      },
+      {
+       "quem": "b_galvez",
+       "x": 0.35,
+       "z": 0,
+       "faz": "anda",
+       "cara": "triste",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FIM DO PAÍS",
+       "em": "entregou",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": 0,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TCHAU!",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "Europa"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "A briga continuou sem ele. Em 1903, o Brasil pagou dois milhões de libras, e ficou com o Acre.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_boliviano",
+       "x": 0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É MEU! É MEU!",
+       "em": 0.2,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "ministro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.3,
+        0.8,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_libras",
+       "x": 0.35,
+       "y": 0.0,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VENDIDO!",
+       "em": "libras",
+       "cor": "verde",
+       "tam": 116
+      }
+     ],
+     "em": "Em",
+     "sons": [
+      {
+       "em": "pagou",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E se você criasse um país, qual seria a primeira lei?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_seringal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "maroto",
+       "vira": 0.2
+      },
+      {
+       "quem": "b_galvez_rei",
+       "x": 0.45,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
