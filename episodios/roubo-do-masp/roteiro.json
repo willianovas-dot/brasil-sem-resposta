@@ -1,0 +1,1164 @@
+{
+ "titulo": "O roubo do Masp",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "2007": "dois mil e sete",
+  "Masp": "máspi",
+  "Picasso": "Picásso"
+ },
+ "falas": [
+  {
+   "texto": "Levaram cem milhões em três minutos! E nem era banco. Era um museu!",
+   "tom": [
+    "surpresa",
+    "ironico",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_museu_sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_gatuno",
+       "x": -0.35,
+       "z": 0,
+       "faz": "corre",
+       "cara": "maroto",
+       "vira": 0.6,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": -0.1
+        }
+       ]
+      },
+      {
+       "quem": "a_gatuno2",
+       "x": 0.6,
+       "z": -0.4,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_quadro",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "pintura": "dama",
+       "com": "a_gatuno",
+       "esc": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "100 MILHÕES!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "cem",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_museu_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0.6,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ERA UM MUSEU",
+       "em": "museu",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "nem"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Vinte de dezembro de 2007, São Paulo. No Masp, na Avenida Paulista, os vigias trocavam de turno.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_museu_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 6.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEZEMBRO DE 2007",
+       "em": "2007",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "a_museu_sala",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": -0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "policial",
+       "x": 0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "dormindo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TCHAU!",
+       "de": "vigia",
+       "em": "vigias"
+      }
+     ],
+     "em": "vigias"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Cinco e nove da manhã. Três homens entram em ação.",
+   "tom": "suspense",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_hora",
+       "x": 0,
+       "y": 0.55,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "a_museu_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_gatuno2",
+       "x": -0.65,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto"
+      },
+      {
+       "quem": "a_gatuno",
+       "x": 0,
+       "z": 0.25,
+       "faz": "espreita",
+       "cara": "serio"
+      },
+      {
+       "quem": "a_gatuno3",
+       "x": 0.65,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OS TRÊS",
+       "em": "homens",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "Três",
+     "sons": [
+      {
+       "em": "entram",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f03"
+  },
+  {
+   "texto": "O equipamento secreto? Um pé de cabra, e um macaco, daqueles de trocar pneu! Nada de corda no teto, igual no cinema. Saiu tudo do porta-malas!",
+   "tom": [
+    "suspense",
+    "ironico",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_museu_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_gatuno",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        0.7,
+        1.3,
+        0.4
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ALTA TECNOLOGIA",
+       "em": "secreto",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "pe_de_cabra",
+       "x": -0.5,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.7
+      },
+      {
+       "tipo": "a_macaco_carro",
+       "x": 0.3,
+       "y": 0.35,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ ISSO?!",
+       "em": "macaco",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "Um",
+     "sons": [
+      {
+       "em": "macaco",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    },
+    {
+     "lugar": "cinema",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_gatuno3",
+       "x": 0,
+       "z": 0,
+       "faz": "sentado_cinema",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA DISSO",
+       "em": "Nada",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Nada"
+    },
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_gatuno2",
+       "x": -0.75,
+       "z": 0.2,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "carro_popular",
+       "x": 0.35,
+       "y": 0,
+       "z": -0.6,
+       "esc": 0.6
+      }
+     ],
+     "textos": [],
+     "em": "Saiu"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Eles ergueram o portão, quebraram o vidro, e pegaram dois quadros. Um Picasso, e um Portinari.",
+   "tom": [
+    "animado",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_museu_sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_gatuno2",
+       "x": -0.75,
+       "z": 0.5,
+       "faz": "agachado",
+       "cara": "bravo",
+       "vira": 0.7
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_portao_ergue",
+       "x": 0.2,
+       "y": 0,
+       "z": -0.6,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CREC, CREC!",
+       "em": "portão",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "portão",
+       "som": "porta"
+      },
+      {
+       "em": "vidro",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_museu_sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gatuno",
+       "x": -0.45,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "festa"
+      },
+      {
+       "quem": "a_gatuno3",
+       "x": 0.45,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_quadro",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "pintura": "dama",
+       "com": "a_gatuno",
+       "esc": 0.42
+      },
+      {
+       "tipo": "a_quadro",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "pintura": "roca",
+       "com": "a_gatuno3",
+       "esc": 0.42,
+       "id": "q2"
+      }
+     ],
+     "textos": [],
+     "em": "pegaram"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Cinco e doze: já estavam na rua. É o tempo de um macarrão instantâneo!",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_museu_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_gatuno",
+       "x": -0.3,
+       "z": 0,
+       "faz": "corre",
+       "cara": "maroto",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": 0.15
+        }
+       ]
+      },
+      {
+       "quem": "a_gatuno3",
+       "x": -0.95,
+       "z": -0.4,
+       "faz": "corre",
+       "cara": "maroto",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": -0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_embrulho",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "com": "a_gatuno",
+       "esc": 0.45
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "05:12",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "mesa",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "a_macarrao",
+       "x": 0,
+       "y": 0.78,
+       "z": 0.1,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 MINUTOS",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "tempo",
+     "sons": [
+      {
+       "em": "instantâneo",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "E o alarme? Não tocou! E olha que, dois meses antes, já tinham tentado invadir o museu.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_museu_sala",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": -0.55,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_quadro",
+       "x": 0.4,
+       "y": 0.75,
+       "z": -0.6,
+       "vazio": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ O ALARME?",
+       "em": "alarme",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "a_museu_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_curadora",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JÁ TINHA AVISO",
+       "em": "tentado",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "olha"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Só que aí veio o problema dos ladrões. Quem compra um quadro que o mundo inteiro está procurando?",
+   "tom": [
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gatuno",
+       "x": -0.5,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      },
+      {
+       "quem": "a_gatuno2",
+       "x": 0.55,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_quadro",
+       "x": 0.0,
+       "y": 0.55,
+       "z": -0.9,
+       "pintura": "roca",
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E AGORA?",
+       "em": "problema",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "grito"
+      },
+      {
+       "quem": "reporter",
+       "x": 0.45,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROCURADOS!",
+       "em": "mundo",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "mundo"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Não dá para botar anúncio: vende-se quadro famoso, pouco uso.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_anuncio",
+       "x": 0,
+       "y": 0.62,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "anúncio",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Dezenove dias depois, a polícia achou os dois. Numa casa, na Grande São Paulo, embrulhados em plástico, e encostados na parede!",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.55,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "para": [
+        0.5,
+        0.9,
+        -0.4
+       ]
+      },
+      {
+       "quem": "delegado",
+       "x": 0.7,
+       "z": -0.3,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "19 DIAS DEPOIS",
+       "em": "Dezenove",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "achou",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_embrulho",
+       "x": -0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 0.72,
+       "vira": 0.12
+      },
+      {
+       "tipo": "a_embrulho",
+       "x": 0.42,
+       "y": 0,
+       "z": -0.1,
+       "esc": 0.72,
+       "vira": -0.12,
+       "pintura": "roca",
+       "id": "e2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO PLÁSTICO!",
+       "em": "plástico",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "embrulhados"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "O museu disse que estavam perfeitos. Os quadros voltaram, suspeitos foram presos, e o Masp ganhou sensor e alarme. Agora sim!",
+   "tom": [
+    "animado",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_museu_sala",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_curadora",
+       "x": 0,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_quadro",
+       "x": -0.72,
+       "y": 1.25,
+       "z": -1.5,
+       "pintura": "dama",
+       "esc": 0.8
+      },
+      {
+       "tipo": "a_quadro",
+       "x": 0.72,
+       "y": 1.25,
+       "z": -1.5,
+       "pintura": "roca",
+       "esc": 0.8,
+       "id": "q2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE VOLTA!",
+       "em": "voltaram",
+       "cor": "verde",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "voltaram",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_museu_sala",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_luz_emergencia",
+       "x": 0.55,
+       "y": 1.7,
+       "z": -1.2,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COM ALARME!",
+       "em": "alarme",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Masp"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Me conta: que filme de assalto ganha dessa história?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_museu_sala",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
