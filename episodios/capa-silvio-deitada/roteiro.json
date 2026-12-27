@@ -8,39 +8,46 @@
    "silencio": 1.0,
    "planos": [
     {
-     "lugar": "sala_noite",
+     "lugar": "e_palco",
      "camera": {
       "plano": "geral",
       "livre": true,
       "fixo": true,
       "mira": [
-       0.7,
-       1.25,
+       0.46,
+       1.63,
        0
       ],
-      "dist": 3.9,
-      "giro": 0,
+      "dist": 1.85,
+      "giro": 0.12,
       "zoom": 0
      },
      "gente": [
       {
-       "quem": "aluno",
-       "x": -0.95,
-       "z": 0.75,
-       "vira": 0.7,
-       "faz": "susto",
-       "cara": "grito"
+       "quem": "e_animador",
+       "x": -0.02,
+       "z": 0.25,
+       "vira": 0.12,
+       "faz": "acena",
+       "cara": "festa"
       }
      ],
      "objetos": [
       {
-       "tipo": "e_tv_chiado",
-       "x": 0.05,
-       "y": 0.1,
-       "z": -0.5,
-       "esc": 1.15,
-       "vulto": 1,
-       "capa": 1
+       "tipo": "e_aviao_nota",
+       "x": 0.42,
+       "y": 1.72,
+       "z": -0.2,
+       "esc": 0.34
+      },
+      {
+       "tipo": "e_aviao_nota",
+       "x": -0.5,
+       "y": 1.05,
+       "z": 0.4,
+       "esc": 0.34,
+       "fase": 2,
+       "id": "b"
       }
      ],
      "textos": [
