@@ -1,0 +1,1282 @@
+{
+ "titulo": "Cobra Grande",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {},
+ "falas": [
+  {
+   "texto": "Tem uma cobra gigante dormindo debaixo de Belém! Pelo menos, é o que conta a lenda.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true,
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "c_ribeirinho",
+       "x": -0.4,
+       "z": 0.75,
+       "faz": "desespero",
+       "cara": "grito",
+       "y": -0.38,
+       "vira": 0.3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": -0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cobra_grande",
+       "x": 0.12,
+       "y": 0,
+       "z": -0.8,
+       "esc": 1.2
+      },
+      {
+       "tipo": "c_canoa",
+       "x": -0.4,
+       "y": 0,
+       "z": 0.8,
+       "esc": 0.62,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": -0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COBRA GIGANTE!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_ribeirinha",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TÁ DORMINDO...",
+       "de": "c_ribeirinha",
+       "em": 0.2
+      }
+     ],
+     "em": "Pelo"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "É a Cobra Grande, também chamada de Boiúna. Ela mora no fundo dos rios da Amazônia.",
+   "tom": [
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 3.4,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cobra_grande",
+       "x": -0.25,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BOIÚNA",
+       "em": "Boiúna",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cobra_grande",
+       "x": 0,
+       "y": -1.9,
+       "z": 0,
+       "esc": 0.85,
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 1.3,
+         "jeito": "suave",
+         "y": 0
+        }
+       ]
+      },
+      {
+       "tipo": "c_puf",
+       "x": 0.2,
+       "y": -0.6,
+       "z": 0.4,
+       "esc": 0.01
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOS RIOS DA AMAZÔNIA",
+       "em": "rios",
+       "cor": "branco",
+       "tam": 72
+      }
+     ],
+     "em": "Ela",
+     "sons": [
+      {
+       "em": "fundo",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f02"
+  },
+  {
+   "texto": "De noite, os olhos dela brilham, feito dois faróis. O pescador vê a luz, e pensa: oba, um barco!",
+   "tom": [
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 3.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cobra_grande",
+       "x": -0.25,
+       "y": 0,
+       "z": 0,
+       "cor": "#0f2a33",
+       "cor2": "#1a3a42",
+       "cor3": "#0c222a",
+       "farol": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DOIS FARÓIS?",
+       "em": "faróis",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "c_ribeirinho",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa",
+       "y": -0.38
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_canoa",
+       "x": 0,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OBA, CARONA!",
+       "de": "c_ribeirinho",
+       "em": "oba"
+      }
+     ],
+     "em": "O"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Só que não era barco. Era a própria Cobra Grande! É o pior serviço de carona do Brasil.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_barco_rio",
+       "x": 0,
+       "y": 0.1,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO ERA BARCO",
+       "em": "não",
+       "cor": "branco",
+       "tam": 90
+      }
+     ]
+    },
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 3.6,
+      "livre": true,
+      "treme": 0.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cobra_grande",
+       "x": -0.25,
+       "y": 0,
+       "z": 0,
+       "farol": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ERA ELA!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "própria",
+     "sons": [
+      {
+       "em": "própria",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.0,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "c_ribeirinho",
+       "x": -0.42,
+       "z": 0.7,
+       "faz": "nega",
+       "cara": "assustado",
+       "y": -0.38
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cobra_grande",
+       "x": 0.15,
+       "y": 0,
+       "z": -0.6
+      },
+      {
+       "tipo": "c_canoa",
+       "x": -0.42,
+       "y": 0,
+       "z": 0.75,
+       "esc": 0.62
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOTA ZERO",
+       "em": "carona",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "É",
+     "sons": [
+      {
+       "em": "carona",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f04"
+  },
+  {
+   "texto": "Na capital do Pará, a história cresce. A cabeça estaria debaixo da Catedral da Sé. E o corpo vai até a Basílica de Nazaré.",
+   "tom": [
+    "normal",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.6,
+        0.6,
+        0.4
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BELÉM DO PARÁ",
+       "em": "Pará",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       -0.55,
+       1.05,
+       0
+      ],
+      "dist": 3.3,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cobra_cidade",
+       "x": 0,
+       "y": 0.3,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CABEÇA NA SÉ",
+       "em": "cabeça",
+       "cor": "branco",
+       "tam": 90
+      }
+     ],
+     "em": "A",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cobra_cidade",
+       "x": 0,
+       "y": 0.3,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORPO ATÉ AQUI",
+       "em": "corpo",
+       "cor": "branco",
+       "tam": 84
+      }
+     ],
+     "em": "E",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "E se ela acordar? Dizem que a cidade inteira afunda no rio. Então, por favor: fale baixo em Belém.",
+   "tom": [
+    "suspense",
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8,
+      "treme": 1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cobra_cidade",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "acorda": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E SE ACORDAR?",
+       "em": "acordar",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "acordar",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cobra_cidade",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "acorda": 1,
+       "mov": [
+        {
+         "em": 0.1,
+         "dur": 2.4,
+         "jeito": "reto",
+         "y": -1.1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AFUNDA!",
+       "em": "afunda",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "Dizem"
+    },
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_ribeirinha",
+       "x": -0.35,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio",
+       "vira": 0.3
+      },
+      {
+       "quem": "c_ribeirinho",
+       "x": 0.4,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "assustado",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SHHHH!",
+       "de": "c_ribeirinha",
+       "em": "baixo"
+      }
+     ],
+     "em": "Então"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f06"
+  },
+  {
+   "texto": "Contam que, em mil novecentos e setenta, a terra tremeu por lá. E teve gente que logo achou a culpada: a cobra se mexeu!",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5,
+      "treme": 2.2
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.45,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "c_ribeirinha",
+       "x": 0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TREMEU!",
+       "em": "tremeu",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "sons": [
+      {
+       "em": "tremeu",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.1,
+        0.1,
+        1.2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "FOI ELA!",
+       "de": "idoso",
+       "em": "culpada"
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "E a cobra tem até família. Numa versão, ela teve dois filhos gêmeos. Maria era malvada, e afundava barcos. Honorato era do bem.",
+   "tom": [
+    "animado",
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -0.05,
+       "y": 0.95,
+       "z": -0.3,
+       "esc": 1.1,
+       "cor": "#c0485a",
+       "cor2": "#7a2438"
+      },
+      {
+       "tipo": "cobra",
+       "x": 0.0,
+       "y": 0.3,
+       "z": 0.1,
+       "esc": 1.1,
+       "cor": "#3f8fc0",
+       "cor2": "#2a5f8a",
+       "id": "h"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OS GÊMEOS",
+       "em": "gêmeos",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_barco_rio",
+       "x": -0.25,
+       "y": 0,
+       "z": -0.9,
+       "esc": 0.8,
+       "deita": 0,
+       "mov": [
+        {
+         "em": 0.2,
+         "dur": 1.8,
+         "jeito": "suave",
+         "deita": 0.5,
+         "y": -0.5
+        }
+       ]
+      },
+      {
+       "tipo": "c_cobra_grande",
+       "x": 0.25,
+       "y": 0,
+       "z": 0,
+       "esc": 0.7,
+       "cor": "#a83a50",
+       "cor2": "#ffd9a0",
+       "cor3": "#6b1f33"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MARIA",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "Maria"
+    },
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 3.8,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cobra_grande",
+       "x": -0.25,
+       "y": 0,
+       "z": 0,
+       "cor": "#3f8fc0",
+       "cor2": "#ffe9b0",
+       "cor3": "#2a5f8a"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HONORATO",
+       "em": 0.1,
+       "cor": "azul",
+       "tam": 110
+      }
+     ],
+     "em": "Honorato"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Em noite de lua, ele virava homem. Para quebrar o feitiço, só derramando leite na boca da cobra, e fazendo um cortezinho na cabeça.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_honorato",
+       "x": 0,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_puf",
+       "x": 0,
+       "y": 0.1,
+       "z": 0.6,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIROU GENTE",
+       "em": "homem",
+       "cor": "azul",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "virava",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.3,
+      "livre": true,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "c_soldado",
+       "x": -0.5,
+       "z": 0.5,
+       "faz": "ergue",
+       "cara": "assustado",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cobra_grande",
+       "x": 0.15,
+       "y": 0,
+       "z": -0.4,
+       "cor": "#3f8fc0",
+       "cor2": "#ffe9b0",
+       "cor3": "#2a5f8a"
+      },
+      {
+       "tipo": "c_cuia",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "c_soldado",
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LEITE NELA!",
+       "em": "leite",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "Para"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Um soldado de Cametá teve coragem. E Honorato virou gente para sempre.",
+   "tom": [
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "c_soldado",
+       "x": 0,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORAGEM!",
+       "em": "coragem",
+       "cor": "verde",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_honorato",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "c_soldado",
+       "x": 0.4,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIVRE!",
+       "em": "gente",
+       "cor": "azul",
+       "tam": 124
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "sempre",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f10"
+  },
+  {
+   "texto": "Cobra do tamanho de uma cidade é lenda. Mas, em Belém, tem gente que ainda pisa bem de leve.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cobra_cidade",
+       "x": 0,
+       "y": 0.3,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "É LENDA!",
+       "em": "lenda",
+       "cor": "verde",
+       "tam": 116
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_ribeirinho",
+       "x": -0.35,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.8,
+         "jeito": "reto",
+         "x": 0.35
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NA PONTA DO PÉ",
+       "em": "leve",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "Mas",
+     "sons": [
+      {
+       "em": "pisa",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E você, entraria nesse rio de noite?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "c_rio_lua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0.6,
+       "faz": "fala",
+       "cara": "confuso",
+       "y": -0.38,
+       "vira": 0.2
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cobra_grande",
+       "x": 0.15,
+       "y": 0,
+       "z": -0.8,
+       "esc": 1.05,
+       "farol": 1
+      },
+      {
+       "tipo": "c_canoa",
+       "x": -0.45,
+       "y": 0,
+       "z": 0.65,
+       "esc": 0.62
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RESPONDE AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
