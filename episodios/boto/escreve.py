@@ -9,7 +9,7 @@ fa("É noite de festa junina. Tem fogueira, sanfona e milho. De repente, chega u
   pl("b_arraial", cam(y=1.25, dist=5), [ge("b_sanfoneiro", -.45, "b_sanfona", "festa"), ge("b_caboclinha2", .45, "danca", "festa")], [ob("b_sanfona", 0, .2, .02, com="b_sanfoneiro")], [et("SÃO JOÃO!", "festa", "amarelo", 110)]),
   pl("b_arraial", cam(y=1.3, dist=4.4), [ge("b_ribeirinho", 0, "segura", "feliz")], [ob("b_espiga", 0, .18, .03, com="b_ribeirinho", esc=1.3)], [], em="milho"),
   pl("b_arraial", cam(y=1.3, dist=4.6), [ge("b_galante", 0, "anda", "maroto", z=-.8, mov=[mv(0, 2.2, "reto", z=.2)])], [], [et("QUEM É ESSE?", "ninguém", "branco", 100)], em="repente", sons=[so("chega", "passos")]), musica="nenhuma"),
-fa("Terno branco, sapato branco, chapéu na cabeça. Fala bonito, e dança melhor ainda.", ["normal", "ironico"],
+fa("Ele veio de terno branco, sapato branco, chapéu na cabeça. Fala bonito, e dança melhor ainda.", ["normal", "ironico"],
   pl("liso", cam("geral", 1.05, dist=4.9, sobe=.35), [ge("b_galante", 0, "acena", "maroto")], [], [et("TODO DE BRANCO", "branco", "branco", 88)], fundo=ROXO),
   pl("b_arraial", cam(y=1.25, dist=4.6), [ge("b_galante", .4, "danca", "festa", vira=-.4), ge("b_caboclinha", -.4, "danca", "feliz", vira=.4)], [], [et("PÉ DE VALSA", "dança", "amarelo", 100)], em="Fala")),
 fa("As moças suspiram. Os outros rapazes não acham graça nenhuma.", ["animado", "ironico"],
@@ -48,4 +48,4 @@ salva("boto", "Boto cor-de-rosa", F, dict(titulo="Boto cor-de-rosa: o galã que 
  resumo="Boto cor-de-rosa: a lenda amazônica do rapaz de branco que chega na festa junina, dança a noite toda e some no rio antes do amanhecer. E a história do bicho de verdade, o maior golfinho de rio do mundo.",
  pergunta="Você ia pedir para ele tirar o chapéu?",
  fontes=[("National Geographic Brasil, a lenda", "https://www.nationalgeographicbrasil.com/animais/2023/07/boto-cor-de-rosa-a-lenda-do-animal-que-se-transforma-em-humano-e-outras-curiosidades-0"), ("National Geographic Brasil, a espécie", "https://www.nationalgeographicbrasil.com/animais/2024/09/que-animal-e-o-boto-cor-de-rosa-veja-4-fatos-sobre-essa-especie-tipica-da-amazonia"), ("InfoEscola", "https://www.infoescola.com/folclore/a-lenda-do-boto/"), ("Toda Matéria", "https://www.todamateria.com.br/lenda-do-boto/"), ("Correio Braziliense", "https://www.correiobraziliense.com.br/cbradar/boto-cor-rosa-golfinho-amazonas-fica-rosado-idade/")],
- hashtags="#boto #botocorderosa #folclore #amazonia #festajunina", tags=["boto cor-de-rosa", "lenda do boto", "boto", "folclore brasileiro", "amazônia", "festa junina", "golfinho de rio", "lendas do norte"]))
+ hashtags="#boto #botocorderosa #folclore #amazonia #festajunina", tags=["boto cor-de-rosa", "lenda do boto", "boto", "folclore brasileiro", "amazônia", "festa junina", "golfinho de rio", "lendas do norte"]), pronuncia={"boto-cor-de-rosa": "boto, cor de rosa"})

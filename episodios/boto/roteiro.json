@@ -3,7 +3,9 @@
  "estilo": 2,
  "voz": "faber",
  "velocidade": 1.0,
- "pronuncia": {},
+ "pronuncia": {
+  "boto-cor-de-rosa": "boto, cor de rosa"
+ },
  "falas": [
   {
    "texto": "O galã da festa era um golfinho! Pelo menos, é o que se conta na beira do rio.",
@@ -286,7 +288,7 @@
    "id": "f03"
   },
   {
-   "texto": "Terno branco, sapato branco, chapéu na cabeça. Fala bonito, e dança melhor ainda.",
+   "texto": "Ele veio de terno branco, sapato branco, chapéu na cabeça. Fala bonito, e dança melhor ainda.",
    "tom": [
     "normal",
     "ironico"
