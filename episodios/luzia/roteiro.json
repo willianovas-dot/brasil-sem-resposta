@@ -1,0 +1,1185 @@
+{
+ "titulo": "Luzia, a brasileira mais antiga",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "2018": "dois mil e dezoito",
+  "2": "dois",
+  "DNA": "deeneá"
+ },
+ "falas": [
+  {
+   "texto": "A brasileira mais antiga quase virou cinza! E ela tem mais de onze mil anos.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_museu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4,
+      "livre": true,
+      "treme": 0.7
+     },
+     "gente": [
+      {
+       "quem": "c_resgate",
+       "x": -0.35,
+       "z": 0.3,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": -0.1
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_busto",
+       "x": 0.5,
+       "y": 0.35,
+       "z": 0,
+       "esc": 1.1
+      },
+      {
+       "tipo": "b_base_museu",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.1,
+       "esc": 0.6,
+       "fora": true
+      },
+      {
+       "tipo": "c_fogo",
+       "x": -0.75,
+       "y": 0,
+       "z": -0.9
+      },
+      {
+       "tipo": "c_fogo",
+       "x": 0.85,
+       "y": 0,
+       "z": -1.0,
+       "id": "f2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SALVEM A LUZIA!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "brasileira",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "c_gruta",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_luzia",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "11 MIL ANOS",
+       "em": "onze",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "anos",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "O nome dela é Luzia. Quer dizer, o apelido. O nome verdadeiro, ninguém nunca vai saber.",
+   "tom": [
+    "animado",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.7
+     },
+     "gente": [
+      {
+       "quem": "c_luzia",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUZIA",
+       "em": "Luzia",
+       "cor": "amarelo",
+       "tam": 140
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "b_museu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_busto",
+       "x": 0,
+       "y": 0.25,
+       "z": 0,
+       "misterio": 1,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM ERA ELA?",
+       "em": "ninguém",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "verdadeiro"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Nos anos setenta, uma equipe de franceses e brasileiros cavava uma gruta, em Minas Gerais, perto de Lagoa Santa.",
+   "tom": [
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_gruta",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "c_escavador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "cava",
+       "cara": "serio"
+      },
+      {
+       "quem": "c_francesa",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        -0.4,
+        0.3,
+        0.4
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANOS 70",
+       "em": "setenta",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "c_gruta",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_francesa",
+       "x": 0,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LAGOA SANTA, MG",
+       "em": "Minas",
+       "cor": "branco",
+       "tam": 84
+      }
+     ],
+     "em": "Minas"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Lá embaixo, a doze metros, estavam os ossos de uma moça. É um prédio de quatro andares, só que para baixo!",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_poco",
+       "x": 0,
+       "y": 0.15,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "12 METROS",
+       "em": "doze",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "c_gruta",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_escavador",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "assustado",
+       "muda": [
+        {
+         "em": "só",
+         "faz": "desespero",
+         "cara": "grito"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "E A ESCADA?",
+       "de": "c_escavador",
+       "em": "andares"
+      }
+     ],
+     "em": "prédio",
+     "sons": [
+      {
+       "em": "baixo",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "Ela tinha uns vinte anos, e era baixinha: um metro e meio. Ainda faltavam uns sete mil anos para as pirâmides do Egito!",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_luzia",
+       "x": -0.3,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.2,
+         "jeito": "reto",
+         "x": 0.25
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1 METRO E MEIO",
+       "em": "metro",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "deserto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "c_luzia",
+       "x": -0.6,
+       "z": 0.6,
+       "faz": "olha_relogio",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_piramide",
+       "x": 0.25,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AINDA NÃO!",
+       "em": "pirâmides",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "faltavam"
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Luzia é uma das pessoas mais antigas já achadas nas Américas. Foi morar no Museu Nacional, no Rio, e ganhou até um rosto de barro.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RECORDISTA!",
+       "em": "antigas",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "antigas",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_museu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "arqueologa",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.4,
+        1.2,
+        0.1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_busto",
+       "x": 0.45,
+       "y": 0.55,
+       "z": 0
+      },
+      {
+       "tipo": "b_base_museu",
+       "x": 0.45,
+       "y": 0,
+       "z": -0.05,
+       "esc": 0.75,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ROSTO NOVO",
+       "em": "rosto",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Foi"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f06"
+  },
+  {
+   "texto": "Aí veio a noite de 2 de setembro de 2018. O museu pegou fogo. Milhões de peças se perderam.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "b_museu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_fogo",
+       "x": -0.6,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.1
+      },
+      {
+       "tipo": "c_fogo",
+       "x": 0.6,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.2,
+       "id": "f2"
+      },
+      {
+       "tipo": "c_fogo",
+       "x": 0,
+       "y": 0,
+       "z": -0.9,
+       "esc": 1.4,
+       "id": "f3"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2018",
+       "em": "2018",
+       "cor": "vermelho",
+       "tam": 140
+      }
+     ],
+     "sons": [
+      {
+       "em": "museu",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "c_escombros",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_resgate",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TANTA HISTÓRIA...",
+       "em": "Milhões",
+       "cor": "branco",
+       "tam": 84
+      }
+     ],
+     "em": "Milhões"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f07"
+  },
+  {
+   "texto": "E a Luzia? Por semanas, ninguém sabia. Até que, no meio dos escombros, acharam uma caixa de metal.",
+   "tom": [
+    "suspense",
+    "serio",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_escombros",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_resgate",
+       "x": -0.4,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "serio"
+      },
+      {
+       "quem": "arqueologa",
+       "x": 0.45,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ ELA?",
+       "em": "Luzia",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "c_escombros",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_caixa_metal",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A CAIXA!",
+       "em": "caixa",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "Até",
+     "sons": [
+      {
+       "em": "caixa",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Dentro, estavam os pedaços dela. A cola tinha derretido, mas o osso aguentou. Salvaram uns oitenta por cento do crânio!",
+   "tom": [
+    "suspense",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_escombros",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "c_resgate",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É ELA!",
+       "de": "c_resgate",
+       "em": "pedaços"
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_resgate",
+       "x": -0.42,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "arqueologa",
+       "x": 0.42,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "80% SALVO!",
+       "em": "oitenta",
+       "cor": "verde",
+       "tam": 112
+      }
+     ],
+     "em": "Salvaram",
+     "sons": [
+      {
+       "em": "cento",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Onze mil anos debaixo da terra, um incêndio, e ela continua firme. Tem celular que não aguenta uma queda do sofá.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.7
+     },
+     "gente": [
+      {
+       "quem": "c_luzia",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INQUEBRÁVEL",
+       "em": "firme",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CRAC!",
+       "em": "queda",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "em": "celular",
+     "sons": [
+      {
+       "em": "queda",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "E veio outra surpresa. No mesmo ano, estudaram o DNA de gente antiga daquela região. Eram parentes dos indígenas de hoje.",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_dna",
+       "x": 0.45,
+       "y": 0,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O DNA FALOU",
+       "em": "DNA",
+       "cor": "azul",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "indigena2",
+       "x": -0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "c_luzia",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARENTES!",
+       "em": "parentes",
+       "cor": "verde",
+       "tam": 112
+      }
+     ],
+     "em": "Eram"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Até o rosto de barro entrou em discussão. Ou seja: a Luzia ainda dá trabalho para os cientistas!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_museu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_busto",
+       "x": -0.38,
+       "y": 0.3,
+       "z": 0
+      },
+      {
+       "tipo": "c_busto",
+       "x": 0.38,
+       "y": 0.3,
+       "z": 0,
+       "id": "b2",
+       "cor": "#b87a50",
+       "cabelo": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUAL É O CERTO?",
+       "em": "rosto",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.42,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "confuso"
+      },
+      {
+       "quem": "c_luzia",
+       "x": 0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DESCULPA AÍ!",
+       "de": "c_luzia",
+       "em": "trabalho"
+      }
+     ],
+     "em": "Ou",
+     "sons": [
+      {
+       "em": "trabalho",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Se você pudesse, o que perguntaria para ela?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "c_gruta",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": 0.2
+      },
+      {
+       "quem": "c_luzia",
+       "x": 0.4,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "maroto",
+       "vira": -0.2
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PERGUNTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
