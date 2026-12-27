@@ -198,5 +198,11 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "roubo-do-banco-central"
+ },
+ {
+  "nome": "Meteorito do Bendegó",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "meteorito-bendego"
  }
 ]
