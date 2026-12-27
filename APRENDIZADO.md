@@ -16,6 +16,7 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 
 ## Imagem
 - Desenho animado, nunca fotos.
+- Mão que acena fica aberta e para cima, na direção do braço. Olhe a mão de perto nas fotos. (26/12/2026: "a mão está torta")
 - Corte a cada 2 ou 3 segundos. Balões curtos. Legenda em blocos de 3 ou 4 palavras.
 
 ## Vinheta e capa
