@@ -1,0 +1,1077 @@
+{
+ "titulo": "O Titanic brasileiro",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1916": "mil novecentos e dezesseis",
+  "Titanic": "Titânic"
+ },
+ "falas": [
+  {
+   "texto": "Um navio gigante afundou em cinco minutos! E foi aqui, no litoral de São Paulo.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 7.4,
+      "treme": 0.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "mar": 5
+      },
+      {
+       "tipo": "laje",
+       "x": 1.6,
+       "y": -0.1,
+       "z": 1.0,
+       "esc": 0.6,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EM 5 MINUTOS!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EM SÃO PAULO",
+       "em": "São",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f01"
+  },
+  {
+   "texto": "Era o Príncipe de Astúrias, um navio espanhol de luxo. Muita gente chama de Titanic brasileiro.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": -0.3,
+       "y": 0.05,
+       "z": 0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.4,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRÍNCIPE DE ASTÚRIAS",
+       "em": "Príncipe",
+       "cor": "amarelo",
+       "tam": 76
+      }
+     ]
+    },
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "viajante",
+       "x": -0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "ingles",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TITANIC BRASILEIRO",
+       "em": "Titanic",
+       "cor": "branco",
+       "tam": 80
+      }
+     ],
+     "em": "Muita"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Em março de 1916, ele vinha de Barcelona, para Buenos Aires. Com parada em Santos.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "rota",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1916",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 130
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "BARCELONA",
+       "em": "Barcelona",
+       "cor": "branco",
+       "tam": 76
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "BUENOS AIRES",
+       "em": "Buenos",
+       "cor": "azul",
+       "tam": 76
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "A bordo, pela conta oficial, quinhentas e oitenta e oito pessoas. Muitas eram imigrantes, saindo de uma Europa em guerra.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "imigrante",
+       "x": -0.7,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      },
+      {
+       "quem": "viajante",
+       "x": 0,
+       "z": 0.1,
+       "faz": "parado",
+       "cara": "normal"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.7,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "saco",
+       "x": 0,
+       "y": -0.15,
+       "z": 0,
+       "com": "imigrante",
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "588 PESSOAS",
+       "em": "quinhentas",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "imigrante",
+       "x": 0,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "saco",
+       "x": 0,
+       "y": -0.1,
+       "z": 0,
+       "com": "imigrante",
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIDA NOVA",
+       "em": "imigrantes",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "Muitas"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Era Carnaval. Naquela noite, teve baile no salão.",
+   "tom": [
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "viajante",
+       "x": -0.45,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      },
+      {
+       "quem": "ingles",
+       "x": 0.5,
+       "z": 0,
+       "faz": "danca",
+       "cara": "feliz",
+       "fase": 1
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BAILE A BORDO",
+       "em": "baile",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Lá fora, chuva forte. Quase não dava para enxergar o caminho.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 7.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": -0.2,
+       "y": 0.1,
+       "z": 0,
+       "mar": 3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEMPESTADE",
+       "em": "chuva",
+       "cor": "azul",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "chuva",
+       "som": "chuva"
+      }
+     ]
+    },
+    {
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO VEJO NADA",
+       "de": "capitao",
+       "em": "enxergar"
+      }
+     ],
+     "em": "Quase"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f06"
+  },
+  {
+   "texto": "Às quatro e quinze da madrugada, perto de Ilhabela, ele bateu numa pedra escondida debaixo da água.",
+   "tom": "suspense",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": -0.5,
+       "y": 0.1,
+       "z": 0,
+       "mar": 3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": -0.1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4H15",
+       "em": "quatro",
+       "cor": "amarelo",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "lugar": "fundo_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5,
+      "treme": 1.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "laje",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ILHABELA",
+       "em": "Ilhabela",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Ilhabela",
+     "sons": [
+      {
+       "em": "bateu",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "A água invadiu os porões. A luz acabou. Não deu tempo nem de pedir socorro pelo rádio.",
+   "tom": [
+    "serio",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 7,
+      "treme": 0.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "mar": 2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "suave",
+         "deita": -0.12
+        }
+       ]
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": 0,
+       "y": 0.0,
+       "z": 0,
+       "apagado": true,
+       "mar": 2,
+       "deita": -0.12
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM LUZ",
+       "em": 0.05,
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "luz"
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "telegrafista",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM RÁDIO",
+       "em": "rádio",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "Não"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Cinco minutos depois, só havia mar.",
+   "tom": "serio",
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "boia",
+       "x": 0.3,
+       "y": -0.12,
+       "z": 0,
+       "boia": true
+      }
+     ],
+     "textos": []
+    }
+   ],
+   "musica": "nenhuma",
+   "respira": 0.4,
+   "id": "f09"
+  },
+  {
+   "texto": "Quatrocentas e quarenta e cinco pessoas morreram. Cento e quarenta e três foram resgatadas, por um navio francês.",
+   "tom": [
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -0.6,
+       "y": 0.02,
+       "z": 0,
+       "boia": true
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.1,
+       "y": 0.02,
+       "z": -0.8,
+       "id": "b",
+       "boia": true
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.7,
+       "y": 0.02,
+       "z": 0.1,
+       "id": "c",
+       "boia": true
+      },
+      {
+       "tipo": "vela_flor",
+       "x": -0.3,
+       "y": 0.02,
+       "z": -2,
+       "id": "d",
+       "boia": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "445 VIDAS",
+       "em": "Quatrocentas",
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "143 SALVOS",
+       "em": "Cento",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "Cento"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f10"
+  },
+  {
+   "texto": "Alguns pesquisadores acham que havia mais gente a bordo, sem registro. Mas isso nunca foi provado.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "arqueologo",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "arqueologo",
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HAVIA MAIS GENTE?",
+       "em": "mais",
+       "cor": "branco",
+       "tam": 80
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "E no porão, viajavam doze estátuas, para um monumento de Buenos Aires. Uma delas saiu do fundo do mar. Hoje, está no Rio.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "fundo_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "estatua",
+       "x": -0.4,
+       "y": -0.1,
+       "z": -0.4,
+       "deita": 0.2
+      },
+      {
+       "tipo": "estatua",
+       "x": 0.7,
+       "y": -0.2,
+       "z": -1.6,
+       "id": "e2",
+       "vira": 0.6,
+       "deita": -0.35,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "12 ESTÁTUAS",
+       "em": "doze",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "fundo_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "estatua",
+       "x": 0,
+       "y": -0.6,
+       "z": 0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "suave",
+         "y": 0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RESGATADA!",
+       "em": "saiu",
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "em": "Uma"
+    },
+    {
+     "lugar": "casarao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0.55,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        -0.5,
+        1.7,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "estatua",
+       "x": -0.5,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO RIO",
+       "em": "Rio",
+       "cor": "branco",
+       "tam": 116
+      }
+     ],
+     "em": "Hoje"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Também falam em toneladas de ouro. Ninguém nunca achou nada.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "fundo_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "aberto": true,
+       "vazio": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ O OURO?",
+       "em": "ouro",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  },
+  {
+   "texto": "Você já conhecia o Titanic brasileiro?",
+   "tom": "normal",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI",
+       "em": 0,
+       "cor": "azul",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f14"
+  }
+ ]
+}
