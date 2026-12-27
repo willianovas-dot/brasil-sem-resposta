@@ -11,11 +11,10 @@
  },
  "falas": [
   {
-   "texto": "Uma rinoceronte ganhou a eleição em São Paulo! E não foi por pouco. Foram uns cem mil votos.",
+   "texto": "Cem mil votos para uma rinoceronte! E era eleição de verdade, em São Paulo.",
    "tom": [
     "surpresa",
-    "ironico",
-    "animado"
+    "ironico"
    ],
    "pausa": 0.32,
    "planos": [
@@ -25,10 +24,10 @@
       "plano": "geral",
       "mira": [
        0,
-       1.1,
+       0.95,
        0
       ],
-      "dist": 5.4
+      "dist": 5.6
      },
      "gente": [
       {
@@ -62,17 +61,10 @@
      "textos": [
       {
        "tipo": "etiqueta",
-       "texto": "RINOCERONTE",
+       "texto": "CEM MIL VOTOS!",
        "em": 0,
        "cor": "vermelho",
-       "tam": 100
-      },
-      {
-       "tipo": "etiqueta",
-       "texto": "ELEITA!",
-       "em": 0,
-       "cor": "vermelho",
-       "tam": 100
+       "tam": 108
       }
      ],
      "sons": [
@@ -106,16 +98,16 @@
      "textos": [
       {
        "tipo": "etiqueta",
-       "texto": "100 MIL VOTOS",
+       "texto": "É SÉRIO!",
        "em": 0.1,
        "cor": "amarelo",
-       "tam": 92
+       "tam": 120
       }
      ],
-     "em": "Foram",
+     "em": "E",
      "sons": [
       {
-       "em": "cem",
+       "em": "verdade",
        "som": "toc"
       }
      ],

@@ -11,7 +11,7 @@
  },
  "falas": [
   {
-   "texto": "Um boi voou no Recife! E teve gente pagando para ver.",
+   "texto": "Um boi voou no Recife! E foi o conde que prometeu.",
    "tom": [
     "surpresa",
     "ironico"
@@ -93,35 +93,36 @@
     {
      "lugar": "e_ponte",
      "camera": {
-      "plano": "geral",
+      "plano": "medio",
       "mira": [
        0,
-       1.3,
+       1.5,
        0
       ]
      },
      "gente": [
       {
-       "quem": "e_moca2",
-       "x": -0.45,
+       "quem": "e_conde",
+       "x": 0,
        "z": 0,
        "faz": "aponta_cima",
-       "cara": "festa"
-      },
-      {
-       "quem": "e_marujo",
-       "x": 0.5,
-       "z": 0,
-       "faz": "bate_palma",
-       "cara": "festa"
+       "cara": "maroto"
       }
      ],
      "objetos": [],
-     "textos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELE PROMETEU!",
+       "em": "prometeu",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
      "em": "E",
      "sons": [
       {
-       "em": "pagando",
+       "em": "prometeu",
        "som": "torcida"
       }
      ]

@@ -1,9 +1,9 @@
 from atalhos import *
 B = lambda x=0, y=0, **k: ob("barco_festa", x, y, k.pop("z", 0), **k)
 F = [
-fa("O barco afundou a dez minutos do Ano-Novo. E tinha sido parado pela fiscalização, menos de duas horas antes.", ["surpresa", "suspense"],
+fa("O barco afundou a dez minutos do Ano-Novo. E já tinham mandado ele voltar.", ["surpresa", "suspense"],
   pl("baia_noite", cam(y=1.35, dist=6.4, treme=.6), [], [B(0, .1, cheio=True, balanco=.16)], [et("ÚLTIMO PASSEIO", 0, "vermelho", 96)], sons=[so(0, "batida")]),
-  pl("baia_noite", cam(y=1.3), [ge("marinheiro", 0, "calma", "serio")], [], [et("PARE!", "parado", "vermelho", 130)], em="E"), musica="suspense"),
+  pl("baia_noite", cam(y=1.3), [ge("marinheiro", 0, "calma", "serio")], [], [et("VOLTE!", "voltar", "vermelho", 130)], em="E"), musica="suspense"),
 fa("Era 31 de dezembro de 1988, no Rio de Janeiro. O Bateau Mouche levava gente para ver os fogos, em Copacabana.", ["normal", "animado"],
   pl("baia_noite", cam(y=1.3), [ge("convidada", -.5, "comemora", "festa"), ge("convidado", .5, "ergue", "feliz", fase=1)], [ob("fogos", 0, 3.3, -3, esc=1.3, fora=True)], [et("RIO, 1988", .1)]),
   pl("baia_noite", cam(y=1.5, dist=6.6), [], [B(0, .1, cheio=True, mov=[mv(0, 3.2, "reto", x=.35)])], [et("BATEAU MOUCHE", "Bateau", "branco", 90)], em="O")),
@@ -39,7 +39,7 @@ fa("Hoje, barco que vai ver os fogos passa por vistoria antes. E você: confere 
   pl("porto_antigo", cam(y=1.3), [ge("marinheiro", -.45, "escreve", "serio"), ge("pescador", .5, "parado", "feliz")], [], [et("VISTORIA", "vistoria", "verde", 110)]),
   pl("porto_antigo", cam(y=1.2, dist=4.8), [ge("narrador", -.4, "aponta", "serio", para=[.6, .9, .1])], [ob("colete", .5, .45, .1, esc=1.0)], [et("COMENTA AQUI", .1, "azul", 92)], em="E")),
 ]
-salva("bateau-mouche", "Bateau Mouche", F, dict(titulo="Bateau Mouche: o barco que não chegou ao Ano-Novo", chave="Bateau Mouche",
+salva("bateau-mouche", "Bateau Mouche", F, dict(titulo="Bateau Mouche: o barco que mandaram voltar", chave="Bateau Mouche",
  resumo="Bateau Mouche: na noite de 31 de dezembro de 1988, um barco de passeio afundou no Rio de Janeiro, a dez minutos do Ano-Novo. Nosso respeito às vítimas, aos sobreviventes e às famílias.",
  pergunta="Você confere o colete quando sobe num barco?",
  fontes=[("Migalhas Marítimas", "https://www.migalhas.com.br/coluna/migalhas-maritimas/357249/o-caso-bateau-mouche-iv-e-seus-multiplos-processos"), ("Diário do Nordeste", "https://diariodonordeste.verdesmares.com.br/ceara/historia-de-bateau-mouche-barco-feito-no-ce-e-que-naufragou-causando-55-mortes-vai-virar-serie-1.3508234"), ("InfoMoney", "https://www.infomoney.com.br/?p=2801979"), ("Jornal do Brasil", "https://www.jb.com.br/pais-2/noticias/2010/12/31/amp/pag-7-iate-superlotado-naufraga-na-baia-de-guanabara.html")],

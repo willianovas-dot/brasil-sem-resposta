@@ -9,7 +9,7 @@
  },
  "falas": [
   {
-   "texto": "Um monstro chupava o sangue das ovelhas! Pelo menos, era o que muita gente jurava.",
+   "texto": "Um monstro chupava o sangue das ovelhas! E o maior suspeito, você conhece bem.",
    "tom": [
     "surpresa",
     "ironico"
@@ -85,7 +85,7 @@
      ]
     },
     {
-     "lugar": "fazenda",
+     "lugar": "fazenda_noite",
      "camera": {
       "plano": "geral",
       "mira": [
@@ -93,39 +93,38 @@
        1.3,
        0
       ],
-      "dist": 4.6
+      "dist": 4.8
      },
      "gente": [
       {
        "quem": "fazendeiro",
        "x": -0.4,
        "z": 0,
-       "faz": "aponta",
+       "faz": "espreita",
        "cara": "assustado",
-       "para": [
-        0.6,
-        1.5,
-        0.5
-       ]
-      },
-      {
-       "quem": "fazendeira",
-       "x": 0.45,
-       "z": 0,
-       "faz": "susto",
-       "cara": "assustado"
+       "vira": 0.4
       }
      ],
-     "objetos": [],
+     "objetos": [
+      {
+       "tipo": "ovelha",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.1,
+       "medo": 1,
+       "esc": 0.9
+      }
+     ],
      "textos": [
       {
-       "tipo": "balao",
-       "texto": "EU VI!",
-       "de": "fazendeiro",
-       "em": 0.1
+       "tipo": "etiqueta",
+       "texto": "QUEM FOI?",
+       "em": "suspeito",
+       "cor": "amarelo",
+       "tam": 120
       }
      ],
-     "em": "Pelo"
+     "em": "E"
     }
    ],
    "id": "f01"

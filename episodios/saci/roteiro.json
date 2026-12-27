@@ -9,7 +9,7 @@
  },
  "falas": [
   {
-   "texto": "Tem alguém dentro desse redemoinho! É o que diz a lenda do Saci.",
+   "texto": "Tem alguém dentro desse redemoinho! E dá para prender ele numa garrafa.",
    "tom": [
     "surpresa",
     "ironico"
@@ -76,40 +76,40 @@
      ]
     },
     {
-     "lugar": "b_bambuzal",
+     "lugar": "cozinha",
      "camera": {
       "plano": "geral",
       "mira": [
        0,
-       1.5,
+       1.15,
        0
       ],
-      "dist": 4.8,
+      "dist": 5.0,
       "livre": true
      },
-     "gente": [
+     "gente": [],
+     "objetos": [
       {
-       "quem": "b_saci",
+       "tipo": "b_garrafa_saci",
        "x": 0,
+       "y": 0.3,
        "z": 0,
-       "faz": "b_ri",
-       "cara": "festa"
+       "esc": 1.05
       }
      ],
-     "objetos": [],
      "textos": [
       {
        "tipo": "etiqueta",
-       "texto": "SACI",
-       "em": "Saci",
-       "cor": "verde",
-       "tam": 160
+       "texto": "NA GARRAFA?!",
+       "em": "prender",
+       "cor": "amarelo",
+       "tam": 112
       }
      ],
-     "em": "É",
+     "em": "E",
      "sons": [
       {
-       "em": "Saci",
+       "em": "garrafa",
        "som": "boing"
       }
      ]
@@ -118,9 +118,10 @@
    "id": "f01"
   },
   {
-   "texto": "Uma perna só, gorro vermelho, e um único trabalho: bagunçar o seu dia.",
+   "texto": "É o Saci! Uma perna só, gorro vermelho, e um único trabalho: bagunçar o seu dia.",
    "tom": [
-    "normal"
+    "surpresa",
+    "ironico"
    ],
    "pausa": 0.32,
    "planos": [
@@ -149,10 +150,10 @@
      "textos": [
       {
        "tipo": "etiqueta",
-       "texto": "UMA PERNA SÓ",
+       "texto": "O SACI",
        "em": 0.1,
-       "cor": "amarelo",
-       "tam": 104
+       "cor": "verde",
+       "tam": 130
       }
      ],
      "fundo": {

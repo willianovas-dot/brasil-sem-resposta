@@ -1,8 +1,8 @@
 from atalhos import *
 F = [
-fa("Um monstro chupava o sangue das ovelhas! Pelo menos, era o que muita gente jurava.", ["surpresa", "ironico"],
+fa("Um monstro chupava o sangue das ovelhas! E o maior suspeito, você conhece bem.", ["surpresa", "ironico"],
   pl("fazenda_noite", cam(y=1.15, dist=6.0, livre=True), [ge("chupacabra", -.45, "corre", "grito", vira=1.1, mov=[mv(0, 1.8, "reto", x=-.1)])], [ob("ovelha", .55, 0, .1, medo=1, esc=.85, mov=[mv(.4, 1.6, x=.62)])], [et("CHUPA-CABRA!", 0, "vermelho", 104)], sons=[so(0, "batida"), so("sangue", "passos")]),
-  pl("fazenda", cam(y=1.3, dist=4.6), [ge("fazendeiro", -.4, "aponta", "assustado", para=[.6, 1.5, .5]), ge("fazendeira", .45, "susto", "assustado")], [], [ba("EU VI!", "fazendeiro", .1)], em="Pelo")),
+  pl("fazenda_noite", cam(y=1.3, dist=4.8), [ge("fazendeiro", -.4, "espreita", "assustado", vira=.4)], [ob("ovelha", .5, 0, .1, medo=1, esc=.9)], [et("QUEM FOI?", "suspeito", "amarelo", 120)], em="E")),
 fa("A lenda nasceu em Porto Rico, em 1995. Cabras apareciam mortas, e diziam que sem uma gota de sangue.", ["normal", "suspense"],
   pl("vila", cam(y=1.3, dist=5), [ge("nordestino", 0, "fala", "assustado")], [], [et("PORTO RICO, 1995", "Porto", "amarelo", 80)]),
   pl("vila_noite", cam(y=1.2, dist=4.8), [ge("chupacabra", 0, "espreita", "maroto")], [], [et("SEM SANGUE?", "sem", "vermelho", 92)], em="Cabras"), musica="suspense"),
@@ -40,7 +40,7 @@ fa("Até hoje, ninguém capturou um chupa-cabra. É lenda. Mas que deu medo, deu
 fa("E na sua cidade, também teve história de chupa-cabra?", "animado",
   pl("fazenda", cam(y=1.2, dist=4.8), [ge("narrador", -.4, "fala", "feliz")], [ob("ovelha", .5, 0, 0, esc=.85)], [et("CONTA AQUI!", .1, "verde", 100)])),
 ]
-salva("chupacabra", "Chupacabra", F, dict(titulo="Chupacabra: quem era o monstro que assustou o Brasil", chave="Chupacabra",
+salva("chupacabra", "Chupacabra", F, dict(titulo="Chupacabra: o suspeito você conhece MUITO bem", chave="Chupacabra",
  resumo="Chupacabra: a lenda nasceu em Porto Rico, em 1995, e chegou ao Brasil em 1997. Ovelhas feridas, TV ao vivo e muito medo. A explicação mais aceita tem quatro patas e late.",
  pergunta="Na sua cidade também teve história de chupa-cabra?",
  fontes=[("Diário do Nordeste", "https://diariodonordeste.verdesmares.com.br/opiniao/colunistas/xico-sa/do-arquivo-x-ao-cariri-o-estrago-do-chupa-cabra-no-brasil-1.3500213"), ("National Geographic Brasil", "https://www.nationalgeographicbrasil.com/animais/2025/11/o-chupacabra-existe-descubra-como-a-evolucao-de-um-acaro-criou-um-monstro-mitico"), ("Christian Science Monitor", "https://www.csmonitor.com/Science/2011/0322/El-Chupacabra-mystery-origins-traced-to-1995-sci-fi-film"), ("Correio Braziliense", "https://www.correiobraziliense.com.br/aqui/?p=5405"), ("Canaltech", "https://canaltech.com.br/entretenimento/o-chupa-cabra-existiu-de-verdade-246124/")],

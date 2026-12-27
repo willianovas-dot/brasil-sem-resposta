@@ -1,8 +1,8 @@
 from atalhos import *
 F = [
-fa("Um boi voou no Recife! E teve gente pagando para ver.", ["surpresa", "ironico"],
+fa("Um boi voou no Recife! E foi o conde que prometeu.", ["surpresa", "ironico"],
   pl("e_deck", cam(y=1.75, dist=7.2, livre=True), [ge("e_moca", -.62, "corre", "grito", z=.5, vira=-.4, mov=[mv(0, 2.4, "reto", x=-.75)]), ge("e_povo", .72, "aponta_cima", "grito", z=.2)], [ob("e_boi", -.45, 1.6, -.6, esc=.9, voa=1, mov=[mv(0, 2.6, "reto", x=.1, y=1.75)])], [et("O BOI VOOU!", 0, "vermelho", 118)], sons=[so(0, "batida")]),
-  pl("e_ponte", cam(y=1.3), [ge("e_moca2", -.45, "aponta_cima", "festa"), ge("e_marujo", .5, "bate_palma", "festa")], [], [], em="E", sons=[so("pagando", "torcida")])),
+  pl("e_ponte", med(1.5), [ge("e_conde", 0, "aponta_cima", "maroto")], [], [et("ELE PROMETEU!", "prometeu", "amarelo", 104)], em="E", sons=[so("prometeu", "torcida")])),
 fa("Foi em 1644. Os holandeses mandavam na região, e o chefe era o conde Maurício de Nassau.", ["normal", "animado"],
   pl("e_ponte", cam(y=1.35, dist=5.4), [ge("e_marujo2", -.5, "anda", "feliz", vira=.7, mov=[mv(0, 3, "reto", x=-.2)]), ge("e_moca", .6, "acena", "feliz")], [], [et("RECIFE, 1644", .1, tam=108)]),
   pl("e_gabinete", med(1.5), [ge("e_conde", 0, "acena", "orgulhoso")], [], [et("O CONDE", "conde", "branco", 116)], em="chefe")),
@@ -52,7 +52,7 @@ fa("Moral da história: o conde prometeu um boi voador. Só não contou que era 
 fa("E você, pagaria para ver um boi voar?", "animado",
   pl("e_ponte", cam(y=1.35, dist=5.4), [ge("narrador", -.55, "fala", "feliz", vira=.2)], [ob("e_boi", .42, 0, -.1, esc=.72)], [et("COMENTA AÍ!", .1, "verde", 108)])),
 ]
-salva("boi-voador", "O boi voador do Recife", F, dict(titulo="Boi voador: o dia em que o Recife pagou para ver", chave="boi voador",
+salva("boi-voador", "O boi voador do Recife", F, dict(titulo="Boi voador: ele prometeu, e o boi VOOU", chave="boi voador",
  resumo="Boi voador do Recife: em 28 de fevereiro de 1644, o conde Maurício de Nassau inaugurou a primeira grande ponte do Brasil prometendo que um boi ia voar. A multidão foi, pagou pedágio e o boi voou. O truque: couro, palha, cordas e roldanas.",
  pergunta="Você pagaria para ver um boi voar?",
  fontes=[("Ensinar História", "https://ensinarhistoria.com.br/o-boi-voador-do-recife-existiu/"), ("Diario de Pernambuco", "https://www.diariodepernambuco.com.br/noticia/vidaurbana/2019/03/entenda-a-historia-do-boi-voador-espetaculo-que-sera-encenado-hoje-no.html"), ("Diario de Pernambuco: herança holandesa", "https://www.diariodepernambuco.com.br/noticia/vidaurbana/2017/06/heranca-holandesa-o-recife-de-mauricio-de-nassau.html"), ("O Poder: Ponte Maurício de Nassau", "https://www.opoder.com.br/noticias/23956/e-findi-ponte-mauricio-de-nassau-por-carlos-bezerra-cavalcanti"), ("Sombras do Recife", "https://sombrasdorecife.com.br/mauricio-de-nassau-e-o-boi-voador/")],

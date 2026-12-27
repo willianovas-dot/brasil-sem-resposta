@@ -3,11 +3,11 @@ B, C = "b_bambuzal", "b_curral"
 S = lambda x=0, faz="b_pula", cara="maroto", z=0, **k: ge("b_saci", x, faz, cara, z, **k)
 R = lambda x=0, z=-.1, **k: ob("b_redemoinho", x, 0, z, **k)
 F = [
-fa("Tem alguém dentro desse redemoinho! É o que diz a lenda do Saci.", ["surpresa", "ironico"],
+fa("Tem alguém dentro desse redemoinho! E dá para prender ele numa garrafa.", ["surpresa", "ironico"],
   pl(B, cam(y=1.35, dist=5.8, livre=True), [S(.35, "b_gira", "festa"), ge("fazendeiro", -.55, "susto", "grito", z=.3, vira=.6)], [R(.35, r=.55, h=1.5)], [et("TEM ALGUÉM AÍ!", 0, "vermelho", 108)], sons=[so(0, "chuva"), so(0.1, "batida")]),
-  pl(B, cam(y=1.5, dist=4.8, livre=True), [S(0, "b_ri", "festa")], [], [et("SACI", "Saci", "verde", 160)], em="É", sons=[so("Saci", "boing")])),
-fa("Uma perna só, gorro vermelho, e um único trabalho: bagunçar o seu dia.", ["normal", "ironico"],
-  pl("liso", cam(y=1.55, dist=5.2, livre=True), [S(0)], [], [et("UMA PERNA SÓ", .1, "amarelo", 104)], fundo=VERDE),
+  pl("cozinha", cam(y=1.15, dist=5.0, livre=True), [], [ob("b_garrafa_saci", 0, .3, 0, esc=1.05)], [et("NA GARRAFA?!", "prender", "amarelo", 112)], em="E", sons=[so("garrafa", "boing")])),
+fa("É o Saci! Uma perna só, gorro vermelho, e um único trabalho: bagunçar o seu dia.", ["surpresa", "ironico"],
+  pl("liso", cam(y=1.55, dist=5.2, livre=True), [S(0)], [], [et("O SACI", .1, "verde", 130)], fundo=VERDE),
   pl("cozinha", cam(y=1.2, dist=4.6), [S(.42, "b_ri", "festa", z=-.2), ge("fazendeira", -.45, "desespero", "bravo")], [], [et("BAGUNÇA!", "bagunçar", "amarelo", 112)], em="bagunçar", sons=[so("bagunçar", "boing")])),
 fa("O leite azedou? Saci. A crina do cavalo amanheceu cheia de nó? Saci. A tesoura sumiu? Você já sabe.", ["normal", "ironico", "normal", "ironico", "normal", "ironico"],
   pl("cozinha", cam(y=1.1, dist=4.0), [ge("fazendeira", -.4, "susto", "assustado", vira=.5)], [ob("b_leite", .42, .2, .1)], [et("ECA!", "azedou", "verde", 124)]),
@@ -39,7 +39,7 @@ fa("Hoje, ele tem até dia próprio: 31 de outubro. Bem no Dia das Bruxas. E nã
 fa("E na sua casa, o que o Saci já escondeu?", "animado",
   pl("sala_casa", cam(y=1.35, dist=5.0, livre=True), [ge("narrador", -.4, "ombros", "confuso"), S(.5, "b_ri", "festa", z=-.6)], [], [et("CONTA AQUI!", .1, "verde", 100)])),
 ]
-salva("saci", "Saci", F, dict(titulo="Saci: a lenda que mora dentro do redemoinho", chave="Saci",
+salva("saci", "Saci", F, dict(titulo="Saci: a lenda ensina a prender um na GARRAFA", chave="Saci",
  resumo="Saci: a lenda brasileira que nasceu com os povos guaranis, ganhou a força da cultura africana e um gorro vindo da Europa. Veja como pegar um, e por que ele tem dia próprio.",
  pergunta="O que o Saci já escondeu na sua casa?",
  fontes=[("Sesc São Paulo", "https://portal.sescsp.org.br/online/artigo/compartilhar/5107_CONTRA+AS+BRUXAS+A+IRREVERENCIA+DO+SACI"), ("InfoEscola", "https://www.infoescola.com/folclore/a-lenda-do-saci-perere/"), ("Politize", "https://www.politize.com.br/saci-perere/"), ("Wikipedia", "https://en.wikipedia.org/wiki/Saci_(folklore)")],

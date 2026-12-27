@@ -46,3 +46,8 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Etiqueta grande com o absurdo desde o quadro zero, sem esperar a voz.
 - Voz da primeira frase em tom de surpresa ou animado, não em suspense lento. Som forte logo no início.
 - Meta: passar de 40,8% para mais de 55% que continuam assistindo.
+
+## Abertura e título (pedido do William, 27/12/2026)
+- A segunda frase não pode entregar a resposta ("é lenda", "não o fantasma"): ela aumenta a curiosidade. O aviso de que é lenda vem logo depois, até a terceira fala.
+- Título com curiosidade e sem mentira, com no máximo uma palavra em maiúscula. Caso com mortes: sem maiúscula e com respeito.
+- Teste em andamento: cacareco, saci, chupacabra, bateau-mouche e boi-voador. Comparar quantos ficam com os Shorts antigos.

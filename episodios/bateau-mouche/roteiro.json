@@ -11,7 +11,7 @@
  },
  "falas": [
   {
-   "texto": "O barco afundou a dez minutos do Ano-Novo. E tinha sido parado pela fiscalização, menos de duas horas antes.",
+   "texto": "O barco afundou a dez minutos do Ano-Novo. E já tinham mandado ele voltar.",
    "tom": [
     "surpresa",
     "suspense"
@@ -80,8 +80,8 @@
      "textos": [
       {
        "tipo": "etiqueta",
-       "texto": "PARE!",
-       "em": "parado",
+       "texto": "VOLTE!",
+       "em": "voltar",
        "cor": "vermelho",
        "tam": 130
       }

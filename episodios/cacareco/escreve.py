@@ -1,9 +1,9 @@
 from atalhos import *
 CA = lambda x=0, y=0, z=0, **k: ob("rinoceronte", x, y, z, **k)
 F = [
-fa("Uma rinoceronte ganhou a eleição em São Paulo! E não foi por pouco. Foram uns cem mil votos.", ["surpresa", "ironico", "animado"],
-  pl("povo", cam(y=1.1, dist=5.4), [ge("eleitora", -.62, "comemora", "festa", z=-.5, fora=True), ge("torcedor", .62, "comemora", "festa", z=-.5, fora=True, fase=1)], [CA(0, 0, .3, esc=.9, faixa="VOTE!")], [et("RINOCERONTE", 0, "vermelho", 100), et("ELEITA!", 0, "vermelho", 100)], sons=[so(0, "torcida")]),
-  pl("liso", cam(y=1.0, dist=4.2), [], [ob("urna", 0, .2, 0, esc=1.35)], [et("100 MIL VOTOS", .1, "amarelo", 92)], em="Foram", fundo=AZUL, sons=[so("cem", "toc")])),
+fa("Cem mil votos para uma rinoceronte! E era eleição de verdade, em São Paulo.", ["surpresa", "ironico"],
+  pl("povo", cam(y=.95, dist=5.6), [ge("eleitora", -.62, "comemora", "festa", z=-.5, fora=True), ge("torcedor", .62, "comemora", "festa", z=-.5, fora=True, fase=1)], [CA(0, 0, .3, esc=.9, faixa="VOTE!")], [et("CEM MIL VOTOS!", 0, "vermelho", 108)], sons=[so(0, "torcida")]),
+  pl("liso", cam(y=1.0, dist=4.2), [], [ob("urna", 0, .2, 0, esc=1.35)], [et("É SÉRIO!", .1, "amarelo", 120)], em="E", fundo=AZUL, sons=[so("verdade", "toc")])),
 fa("O nome dela era Cacareco. Nasceu no zoológico do Rio, filha da Terezinha com o Britador.", ["animado", "ironico"],
   pl("zoologico", cam(y=1.1, dist=5.2), [], [CA(0, 0, 0, flor=1)], [et("CACARECO", "Cacareco", "amarelo", 110)]),
   pl("zoologico", cam(y=1.2, dist=6.0), [], [CA(.1, 0, -.6, esc=1.05, flor=1, id="mae"), CA(-.15, 0, .95, esc=.5, id="filha")], [et("FAMÍLIA", "filha", "branco", 104)], em="filha", sons=[so("Britador", "boing")])),
@@ -37,7 +37,7 @@ fa("A história saiu em jornal de Nova York. E inspirou um partido de verdade, n
 fa("Qual bicho você acha que ganharia uma eleição hoje?", "animado",
   pl("zoologico", cam(y=1.15, dist=5.4), [ge("narrador", -.55, "fala", "feliz", z=.5)], [CA(.3, 0, -.4, esc=.85)], [et("COMENTA AÍ!", .1, "verde", 100)])),
 ]
-salva("cacareco", "Cacareco", F, dict(titulo="Cacareco: a rinoceronte que ganhou a eleição", chave="Cacareco",
+salva("cacareco", "Cacareco", F, dict(titulo="Cacareco: 100 mil votos para uma RINOCERONTE", chave="Cacareco",
  resumo="Cacareco era uma rinoceronte emprestada ao zoológico de São Paulo. Em 1959, como protesto, ela recebeu uns cem mil votos para vereadora, mais que qualquer partido. E a história não parou aí.",
  pergunta="Qual bicho você acha que ganharia uma eleição?",
  fontes=[("História Mundi, no Rhino Resource Center", "https://rhinoresourcecenter.com/wp-content/uploads/2026/05/2018-Historia-M-undia-Cacareco.pdf"), ("Wikipédia em inglês: Cacareco", "https://en.wikipedia.org/wiki/Cacareco"), ("Wikipédia em inglês: Rhinoceros Party", "https://en.wikipedia.org/wiki/Rhinoceros_Party")],
