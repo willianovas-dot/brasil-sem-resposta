@@ -1,0 +1,1165 @@
+{
+ "titulo": "Café contrabandeado",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1727": "mil setecentos e vinte e sete"
+ },
+ "falas": [
+  {
+   "texto": "O café chegou ao Brasil escondido! E, segundo a lenda, no meio de um buquê.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_caiena",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "c_palheta",
+       "x": -0.1,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": 0.15
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cafe_pe",
+       "x": 0.0,
+       "y": -0.25,
+       "z": 0.1,
+       "com": "c_palheta",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAFÉ PROIBIDO!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 98
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "Brasil",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.72,
+       0
+      ],
+      "dist": 3.7,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_buque",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "segredo": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEM CAFÉ AÍ?",
+       "em": "buquê",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "E",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "O ano era 1727. Os franceses plantavam café na Guiana, bem ao lado. No Pará, nada!",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_caiena",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "c_gov_frances",
+       "x": -0.35,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cafe_pe",
+       "x": 0.5,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1727",
+       "em": "1727",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "c_caiena",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_cafe_pe",
+       "x": -0.2,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "c_xicara",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.25,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUIANA FRANCESA",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 80
+      }
+     ],
+     "em": "Guiana"
+    },
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_mascate",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "E O MEU CAFÉ?",
+       "de": "b_mascate",
+       "em": 0.1
+      }
+     ],
+     "em": "No"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "E ninguém queria dividir. Vender semente boa de plantar para um português era proibido.",
+   "tom": [
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_caiena",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_gov_frances",
+       "x": 0,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cafe_pe",
+       "x": 0,
+       "y": -0.45,
+       "z": 0.05,
+       "com": "c_gov_frances",
+       "esc": 0.65
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É MEU!",
+       "de": "c_gov_frances",
+       "em": 0.1
+      }
+     ]
+    },
+    {
+     "lugar": "c_alfandega",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_gov_frances",
+       "x": -0.35,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cesto",
+       "x": 0.45,
+       "y": 0,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROIBIDO!",
+       "em": "proibido",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "Vender",
+     "sons": [
+      {
+       "em": "proibido",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Aí entra Francisco de Melo Palheta, um oficial. No papel, ele foi conferir um marco da fronteira.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "c_palheta",
+       "x": 0,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PALHETA",
+       "em": "Palheta",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_palheta",
+       "x": -0.4,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_marco",
+       "x": 0.45,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ TRABALHO...",
+       "em": "marco",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "No"
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Só que o governador do Pará fez um pedido por fora: traga café! Missão secreta, por um cafezinho.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_governador",
+       "x": -0.38,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto",
+       "vira": 0.6
+      },
+      {
+       "quem": "c_palheta",
+       "x": 0.4,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TRAZ CAFÉ!",
+       "de": "b_governador",
+       "em": "traga"
+      }
+     ]
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 2.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_xicara",
+       "x": -0.05,
+       "y": 0.15,
+       "z": 0,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MISSÃO SECRETA",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "Missão",
+     "sons": [
+      {
+       "em": "cafezinho",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f05"
+  },
+  {
+   "texto": "Agora vem a novela. Diz a lenda que Palheta encantou a esposa do governador francês.",
+   "tom": [
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_palheta",
+       "x": -0.38,
+       "z": 0,
+       "faz": "a_valsa",
+       "cara": "maroto",
+       "vira": 0.6
+      },
+      {
+       "quem": "c_governadora",
+       "x": 0.38,
+       "z": 0,
+       "faz": "a_valsa",
+       "cara": "feliz",
+       "vira": -0.6
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DIZ A LENDA...",
+       "em": "lenda",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "a_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_gov_frances",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "HUMMM...",
+       "de": "c_gov_frances",
+       "em": 0.1
+      }
+     ],
+     "em": "governador"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Na despedida, ela deu flores para ele. E entre as flores, café!",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_caiena",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_governadora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz",
+       "vira": 0.5
+      },
+      {
+       "quem": "c_palheta",
+       "x": 0.42,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_buque",
+       "x": 0,
+       "y": -0.2,
+       "z": 0,
+       "com": "c_governadora",
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRESENTINHO",
+       "em": "flores",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.72,
+       0
+      ],
+      "dist": 3.5,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_buque",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "segredo": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SURPRESA!",
+       "em": "café",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "café",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Bonito, né? Só falta a prova. Em outra versão, os grãos foram parar no bolso dele. Um pesquisador achou difícil de acreditar.",
+   "tom": [
+    "ironico",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ A PROVA?",
+       "em": "prova",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "casarao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_palheta",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_graos",
+       "x": 0,
+       "y": -0.1,
+       "z": 0.02,
+       "com": "c_palheta",
+       "n": 22,
+       "esc": 0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO BOLSO?",
+       "em": "bolso",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "Em"
+    },
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DIFÍCIL, HEIN?",
+       "de": "cientista",
+       "em": 0.15
+      }
+     ],
+     "em": "Um"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "O que ele mesmo contou ao rei foi outra coisa. Ele trouxe mais de mil sementes, e algumas mudas.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_palheta",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CARTA AO REI",
+       "em": "rei",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "c_oficina_santo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 3.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_graos",
+       "x": -0.25,
+       "y": 0,
+       "z": 0,
+       "esc": 0.95
+      },
+      {
+       "tipo": "c_cafe_pe",
+       "x": 0.55,
+       "y": 0,
+       "z": -0.25,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS DE MIL!",
+       "em": "mil",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "trouxe",
+     "sons": [
+      {
+       "em": "mil",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Mais de mil! Haja buquê!",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true,
+      "treme": 0.5
+     },
+     "gente": [
+      {
+       "quem": "c_palheta",
+       "x": 0,
+       "z": 0,
+       "faz": "b_carrega",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_buque",
+       "x": 0,
+       "y": 1.82,
+       "z": -0.05,
+       "segredo": 1,
+       "esc": 1.15,
+       "treme": 1,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "Haja",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Em Belém, as sementes foram divididas entre os agricultores. Depois, o café desceu para o Rio, São Paulo e Minas.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "fazenda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "c_palheta",
+       "x": -0.45,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "fazendeiro",
+       "x": 0.45,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cesto",
+       "x": 0,
+       "y": -0.35,
+       "z": 0.05,
+       "com": "c_palheta",
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BELÉM, PARÁ",
+       "em": "Belém",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "c_estrada_real",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "c_tropeiro",
+       "x": -0.3,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cafe_pe",
+       "x": 0,
+       "y": -0.3,
+       "z": 0.1,
+       "com": "c_tropeiro",
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PÉ NA ESTRADA",
+       "em": "desceu",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "Depois",
+     "sons": [
+      {
+       "em": "desceu",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Hoje, ninguém no planeta produz mais café que o Brasil.",
+   "tom": "animado",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_cafezal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "fazendeira",
+       "x": -0.35,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_xicara",
+       "x": 0.42,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O MAIOR DO MUNDO",
+       "em": "planeta",
+       "cor": "verde",
+       "tam": 80
+      }
+     ],
+     "sons": [
+      {
+       "em": "Brasil",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E você, toma o seu puro ou com açúcar?",
+   "tom": "ironico",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_xicara",
+       "x": 0,
+       "y": -0.12,
+       "z": 0.06,
+       "com": "narrador",
+       "esc": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PURO OU DOCE?",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 98
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
