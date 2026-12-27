@@ -1,0 +1,1225 @@
+{
+ "titulo": "Caso Villas Boas",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1957": "mil novecentos e cinquenta e sete",
+  "1991": "mil novecentos e noventa e um"
+ },
+ "falas": [
+  {
+   "texto": "O trator pifou na frente de uma nave! Foi o que jurou Antônio Villas Boas.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.2,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": 0.5,
+       "z": 0.9,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": -0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": -0.1
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_trator",
+       "x": -0.1,
+       "y": 0,
+       "z": 0,
+       "morre": 0.8
+      },
+      {
+       "tipo": "a_ovo",
+       "x": 0.1,
+       "y": 1.35,
+       "z": -2.2,
+       "voa": 1,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O TRATOR PIFOU!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      },
+      {
+       "quem": "jornalista",
+       "x": 0.45,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "confuso",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU JURO!",
+       "de": "a_antonio",
+       "em": "jurou"
+      }
+     ],
+     "em": "Foi"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Outubro de 1957, em São Francisco de Sales, Minas Gerais. O rapaz tem vinte e três anos, e ara a terra sozinho, de noite.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MINAS GERAIS, 1957",
+       "em": "1957",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "b_cabana",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "23 ANOS",
+       "em": "vinte",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "rapaz"
+    },
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": -0.5,
+       "z": 0,
+       "faz": "a_dirige",
+       "cara": "feliz",
+       "y": 0.45,
+       "vira": 1.25
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_trator",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "anda": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE NOITE, SOZINHO",
+       "em": "sozinho",
+       "cor": "branco",
+       "tam": 80
+      }
+     ],
+     "em": "ara"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Dias antes, a família já tinha visto uma luz forte no céu. Nessa noite, vem outra. Vermelha, e cada vez maior.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "fazenda_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      },
+      {
+       "quem": "fazendeiro",
+       "x": 0,
+       "z": -0.2,
+       "faz": "susto",
+       "cara": "assustado"
+      },
+      {
+       "quem": "fazendeira",
+       "x": 0.6,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0.3,
+       "y": 2.35,
+       "z": -1.5,
+       "esc": 0.5,
+       "cor": "#ffffff",
+       "fora": true
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 1.6,
+       "z": -2,
+       "esc": 0.25,
+       "cor": "#ff5a4a",
+       "mov": [
+        {
+         "em": 0.2,
+         "dur": 2.6,
+         "jeito": "reto",
+         "esc": 1.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADA VEZ MAIOR",
+       "em": "maior",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "vem"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f03"
+  },
+  {
+   "texto": "Segundo ele, era uma nave em forma de ovo. Três pernas saíram de baixo, e ela pousou na plantação.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_ovo",
+       "x": 0,
+       "y": 0.55,
+       "z": 0,
+       "voa": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM OVO?",
+       "em": "ovo",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ]
+    },
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_ovo",
+       "x": 0,
+       "y": 0.9,
+       "z": 0,
+       "pousa": 1,
+       "abre": 0.1,
+       "mov": [
+        {
+         "em": 0.7,
+         "dur": 1.4,
+         "jeito": "suave",
+         "x": 0,
+         "y": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 PERNAS",
+       "em": "Três",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Três",
+     "sons": [
+      {
+       "em": "pousou",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f04"
+  },
+  {
+   "texto": "Antônio acelera o trator. E o motor morre. Bela hora para enguiçar!",
+   "tom": [
+    "animado",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": -0.5,
+       "z": 0,
+       "faz": "a_dirige",
+       "cara": "grito",
+       "y": 0.45,
+       "vira": 1.25
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_trator",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "morre": "morre",
+       "anda": 3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACELERA!",
+       "em": "acelera",
+       "cor": "verde",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_trator",
+       "x": 0,
+       "y": 0,
+       "z": -1.0,
+       "parado": 1,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AGORA NÃO!",
+       "de": "a_antonio",
+       "em": 0.15
+      }
+     ],
+     "em": "Bela",
+     "sons": [
+      {
+       "em": "enguiçar",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f05"
+  },
+  {
+   "texto": "Ele pula e corre a pé. Mas uns seres baixinhos, de roupa cinza e capacete, agarram o rapaz.",
+   "tom": [
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": -0.4,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_trator",
+       "x": -0.9,
+       "y": 0,
+       "z": -1.6,
+       "parado": 1,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_tripulante",
+       "x": -0.6,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio",
+       "vira": 1.1
+      },
+      {
+       "quem": "a_antonio",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      },
+      {
+       "quem": "a_tripulante2",
+       "x": 0.6,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio",
+       "vira": -1.1
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEGARAM!",
+       "em": "agarram",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "Mas"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Lá dentro, tudo de metal, e muita luz. E eles conversavam com sons de bicho. Parecia reunião de cachorro!",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_nave_dentro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": 0,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DENTRO DA NAVE",
+       "em": "dentro",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "a_nave_dentro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_tripulante",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.5
+      },
+      {
+       "quem": "a_tripulante2",
+       "x": 0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "RRR! AU!",
+       "de": "a_tripulante",
+       "em": "sons"
+      }
+     ],
+     "em": "E"
+    },
+    {
+     "lugar": "a_nave_dentro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "a_tripulante",
+       "x": -0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cachorro",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AU?",
+       "de": "a_tripulante",
+       "em": "cachorro"
+      }
+     ],
+     "em": "Parecia",
+     "sons": [
+      {
+       "em": "cachorro",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Ele contou que tiraram sangue do queixo dele. Depois, mandaram o Antônio embora. A nave subiu, e sumiu.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_nave_dentro",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": -0.35,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "triste"
+      },
+      {
+       "quem": "a_tripulante",
+       "x": 0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        -0.2,
+        1.45,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO QUEIXO!",
+       "em": "queixo",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": 0,
+       "z": 0.4,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_ovo",
+       "x": 0.1,
+       "y": 0.8,
+       "z": -1.6,
+       "voa": 1,
+       "esc": 0.9,
+       "fora": true,
+       "mov": [
+        {
+         "em": "subiu",
+         "dur": 1.6,
+         "jeito": "reto",
+         "y": 4.5,
+         "x": 0.5,
+         "esc": 0.3
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "Depois"
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Em casa, ele fez a conta. Passaram umas quatro horas.",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_cabana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": -0.35,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_relogio",
+       "x": 0.5,
+       "y": 1.3,
+       "z": -0.6,
+       "h": 5,
+       "m": 30,
+       "esc": 0.42
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 HORAS!",
+       "em": "quatro",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ]
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Um médico achou marcas na pele dele, e falou em radiação.",
+   "tom": [
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": -0.42,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.35
+      },
+      {
+       "quem": "a_antonio",
+       "x": 0.42,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RADIAÇÃO?",
+       "em": "radiação",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "E a prova? Nunca apareceu. Um pesquisador notou que uma revista da época tinha uma história parecida. Outros falam em cansaço, ou sonho.",
+   "tom": [
+    "ironico",
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ A PROVA?",
+       "em": "prova",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HISTÓRIA PARECIDA",
+       "em": "história",
+       "cor": "amarelo",
+       "tam": 80
+      }
+     ],
+     "em": "Um"
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_antonio",
+       "x": 0.8,
+       "z": 0.1,
+       "faz": "parado",
+       "cara": "dormindo",
+       "y": 0.72,
+       "tomba": 1.57,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cama",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "a_ovo",
+       "x": 0.1,
+       "y": 1.5,
+       "z": -0.6,
+       "voa": 1,
+       "esc": 0.45,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SONHO?",
+       "em": "sonho",
+       "cor": "azul",
+       "tam": 116
+      }
+     ],
+     "em": "Outros"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f11"
+  },
+  {
+   "texto": "Só que o rapaz do trator estudou, virou advogado, e repetiu a mesma versão até morrer, em 1991.",
+   "tom": [
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_antonio_adv",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIROU ADVOGADO",
+       "em": "advogado",
+       "cor": "verde",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "a_antonio_adv",
+       "x": -0.4,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      },
+      {
+       "quem": "reporter",
+       "x": 0.42,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "FOI ASSIM!",
+       "de": "a_antonio_adv",
+       "em": "mesma"
+      }
+     ],
+     "em": "repetiu"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "E você? Acredita no Antônio, ou acha que foi sonho?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_lavoura_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_ovo",
+       "x": 0.55,
+       "y": 0.9,
+       "z": -1.6,
+       "voa": 1,
+       "esc": 0.7,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0,
+       "cor": "azul",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
