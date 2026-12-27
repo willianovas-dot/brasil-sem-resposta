@@ -1,0 +1,1132 @@
+{
+ "titulo": "O roubo do Banco Central",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "2005": "dois mil e cinco"
+ },
+ "falas": [
+  {
+   "texto": "Roubaram o Banco Central, e deram boné de brinde!",
+   "tom": "surpresa",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "tunel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 4.0,
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "tatu",
+       "x": 0,
+       "z": -0.4,
+       "faz": "engatinha",
+       "cara": "festa",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "reto",
+         "z": 0.1
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ROUBARAM O",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 96
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "BANCO CENTRAL",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "bone",
+       "x": 0,
+       "y": 0.35,
+       "z": 0,
+       "esc": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRINDE?",
+       "em": "brinde",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "em": "deram",
+     "sons": [
+      {
+       "em": "brinde",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Fortaleza, 2005. Pertinho do banco, abriu uma loja de grama sintética. Tinha placa na porta, e um dono simpático.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "loja_grama",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 6.6
+     },
+     "gente": [
+      {
+       "quem": "dono_grama",
+       "x": -0.55,
+       "z": 0.3,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "rolo_grama",
+       "x": 0.65,
+       "y": 0,
+       "z": -0.2,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FORTALEZA, 2005",
+       "em": "Fortaleza",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "loja_grama",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "dono_grama",
+       "x": -0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.45,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BOM DIA!",
+       "de": "dono_grama",
+       "em": "dono"
+      }
+     ],
+     "em": "Tinha"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Ele até distribuía boné da firma. Só que o negócio dele não era grama. Era buraco.",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "dono_grama",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "festa",
+       "vira": 0.3
+      },
+      {
+       "quem": "idoso",
+       "x": 0.45,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "bone",
+       "x": 0,
+       "y": 0.05,
+       "z": 0,
+       "com": "dono_grama",
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BONÉ GRÁTIS!",
+       "em": "boné",
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "tatu2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "maroto",
+       "vira": -0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "buraco_chao",
+       "x": -0.25,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BURACO!",
+       "em": "buraco",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "Era",
+     "sons": [
+      {
+       "em": "buraco",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f03"
+  },
+  {
+   "texto": "De dentro da casa, o bando cavou por uns três meses. Um túnel de 80 metros, quatro metros abaixo da rua.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "tunel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "tatu2",
+       "x": 0,
+       "z": -0.2,
+       "faz": "escava",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 MESES",
+       "em": "três",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "cavou",
+       "som": "toc"
+      },
+      {
+       "em": "meses",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "corte_tunel",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "dur": 2.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "80 METROS",
+       "em": "metros",
+       "cor": "branco",
+       "tam": 110
+      }
+     ],
+     "em": "Um",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "E era um túnel caprichado! Escora de madeira, luz elétrica, e até ar-condicionado. Tem escritório que não tem.",
+   "tom": [
+    "animado",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "tunel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MADEIRA",
+       "em": "madeira",
+       "cor": "branco",
+       "tam": 92
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "LUZ",
+       "em": "luz",
+       "cor": "amarelo",
+       "tam": 92
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "AR-CONDICIONADO!",
+       "em": "arcondicionado",
+       "cor": "azul",
+       "tam": 80
+      }
+     ]
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      },
+      {
+       "quem": "bancaria",
+       "x": 0.45,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUE CALOR!",
+       "de": "bancaria",
+       "em": 0.2
+      }
+     ],
+     "em": "Tem",
+     "sons": [
+      {
+       "em": "escritório",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f05"
+  },
+  {
+   "texto": "E ninguém estranhou a terra saindo da casa. Era uma loja de grama!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "loja_grama",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "dono_grama",
+       "x": -0.5,
+       "z": 0,
+       "faz": "segura",
+       "cara": "maroto",
+       "vira": 0.3
+      },
+      {
+       "quem": "policial",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "saco",
+       "x": 0,
+       "y": -0.25,
+       "z": 0,
+       "com": "dono_grama",
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É ADUBO!",
+       "de": "dono_grama",
+       "em": "terra"
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Na madrugada de 6 de agosto, eles furaram o chão do cofre. Nenhum alarme tocou. E as câmeras não gravavam nada.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "caixa_forte",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.8,
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "tatu",
+       "x": 0,
+       "z": -0.05,
+       "faz": "comemora",
+       "cara": "festa",
+       "y": -1.0,
+       "mov": [
+        {
+         "em": "cofre",
+         "dur": 0.7,
+         "jeito": "pula",
+         "y": -0.35
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "buraco_chao",
+       "x": 0,
+       "y": 0,
+       "z": 0.15,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DENTRO DO COFRE",
+       "em": "cofre",
+       "cor": "vermelho",
+       "tam": 80
+      }
+     ],
+     "sons": [
+      {
+       "em": "furaram",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "caixa_forte",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "tatu2",
+       "x": -0.35,
+       "z": 0,
+       "faz": "acena",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "camera_tv",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.2,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM GRAVAR",
+       "em": "gravavam",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "Nenhum"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f07"
+  },
+  {
+   "texto": "Levaram quase 165 milhões de reais, tudo em nota de cinquenta. Pesava três toneladas e meia. O peso de um elefante!",
+   "tom": [
+    "surpresa",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "caixa_forte",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "tatu",
+       "x": -0.55,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "dinheiro",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "andares": 6,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "R$ 165 MILHÕES",
+       "em": "milhões",
+       "cor": "verde",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "balanca",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3,5 TONELADAS",
+       "em": "toneladas",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "Pesava",
+     "sons": [
+      {
+       "em": "elefante",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "id": "f08"
+  },
+  {
+   "texto": "Era fim de semana. O banco só descobriu na segunda-feira. Imagina a cara de quem abriu a porta!",
+   "tom": [
+    "normal",
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "predio_calmo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TUDO CALMO...",
+       "em": "semana",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "caixa_forte",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "treme": 0.5
+     },
+     "gente": [
+      {
+       "quem": "bancaria",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "CADÊ?!",
+       "em": "cara",
+       "y": 0.13,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "Imagina",
+     "sons": [
+      {
+       "em": "cara",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Só que roubar era metade do trabalho. A outra metade era esconder. Dias depois, a polícia parou um caminhão cegonha, com dinheiro escondido nos carros.",
+   "tom": [
+    "normal",
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "tatu",
+       "x": -0.45,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "dinheiro",
+       "x": 0.45,
+       "y": 0,
+       "z": 0,
+       "andares": 5,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E AGORA?",
+       "em": "esconder",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARADO AÍ!",
+       "em": "parou",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "Dias",
+     "sons": [
+      {
+       "em": "parou",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "caminhao_cegonha",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "nota",
+       "x": -0.7,
+       "y": 1.8,
+       "z": 0.2,
+       "esc": 0.4
+      },
+      {
+       "tipo": "nota",
+       "x": 0,
+       "y": 2.0,
+       "z": 0.2,
+       "esc": 0.4,
+       "id": "n2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "R$ 2,5 MILHÕES",
+       "em": "dinheiro",
+       "cor": "verde",
+       "tam": 84
+      }
+     ],
+     "em": "caminhão"
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Mais de cem pessoas foram condenadas. Mas só voltaram uns 60 milhões. O resto sumiu.",
+   "tom": [
+    "serio",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "tatu",
+       "x": -0.4,
+       "z": -0.4,
+       "faz": "ombros",
+       "cara": "triste"
+      },
+      {
+       "quem": "tatu2",
+       "x": 0.4,
+       "z": -0.4,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "grade",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "fora": true,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "+ DE 100",
+       "em": "cem",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "condenadas",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "caixa_forte",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "bancaria",
+       "x": -0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "dinheiro",
+       "x": 0.45,
+       "y": 0,
+       "z": 0,
+       "andares": 2,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E O RESTO?",
+       "em": "resto",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "Mas"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Para onde você acha que foram os outros cem milhões?",
+   "tom": "suspense",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.35,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "nota",
+       "x": 0.5,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  }
+ ]
+}
