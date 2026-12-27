@@ -3,7 +3,8 @@
   "nome": "Roubo da taça da Copa",
   "curto": "publicado",
   "longo": "agendado",
-  "pasta": "roubo-da-taca, taca-da-copa"
+  "pasta": "roubo-da-taca, taca-da-copa",
+  "nota": 28
  },
  {
   "nome": "ET de Varginha",
@@ -18,7 +19,7 @@
   "curto": "agendado",
   "longo": "esperando aprovação",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 58
+  "nota": 60
  },
  {
   "nome": "O padre dos balões",
@@ -36,7 +37,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "É lenda: deixar isso bem claro",
-  "nota": 47,
+  "nota": 46,
   "escolhido": 2,
   "pasta": "mapinguari"
  },
@@ -45,7 +46,7 @@
   "resumo": "A ilha de São Paulo onde ninguém pode morar",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 46,
+  "nota": 47,
   "escolhido": 1,
   "pasta": "ilha-das-cobras"
  },
@@ -55,7 +56,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 70,
+  "nota": 72,
   "pasta": "cesio-137"
  },
  {
@@ -64,7 +65,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 67,
+  "nota": 69,
   "pasta": "bateau-mouche"
  },
  {
@@ -82,7 +83,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 62,
+  "nota": 63,
   "pasta": "edificio-joelma"
  },
  {
@@ -90,7 +91,7 @@
   "resumo": "A cidade que o dono da Ford criou na Amazônia",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "nota": 48,
+  "nota": 49,
   "pasta": "fordlandia"
  },
  {
@@ -106,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 19,
+  "nota": 21,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -115,21 +116,24 @@
   "cuidado": "É lenda: deixar isso bem claro",
   "curto": "agendado",
   "longo": "na fila",
-  "pasta": "loira-do-banheiro"
+  "pasta": "loira-do-banheiro",
+  "nota": 55
  },
  {
   "nome": "Manuscrito 512",
   "resumo": "O papel que fala de uma cidade perdida na Bahia",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "manuscrito-512"
+  "pasta": "manuscrito-512",
+  "nota": 28
  },
  {
   "nome": "Pedra da Gávea",
   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "pedra-da-gavea"
+  "pasta": "pedra-da-gavea",
+  "nota": 23
  },
  {
   "nome": "Serra Pelada",
@@ -137,7 +141,8 @@
   "cuidado": "Houve mortes de garimpeiros: sem piada com elas",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "serra-pelada"
+  "pasta": "serra-pelada",
+  "nota": 49
  },
  {
   "nome": "O Titanic brasileiro",
@@ -145,7 +150,8 @@
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "titanic-brasileiro"
+  "pasta": "titanic-brasileiro",
+  "nota": 26
  },
  {
   "nome": "Chupacabra",
@@ -153,7 +159,8 @@
   "cuidado": "É lenda: deixar isso bem claro",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "chupacabra"
+  "pasta": "chupacabra",
+  "nota": 37
  },
  {
   "nome": "O avião da Varig que sumiu",
@@ -161,7 +168,8 @@
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "aviao-varig"
+  "pasta": "aviao-varig",
+  "nota": 23
  },
  {
   "nome": "Ratanabá",
@@ -169,14 +177,16 @@
   "cuidado": "É boato: explicar por que é falso",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "ratanaba"
+  "pasta": "ratanaba",
+  "nota": 42
  },
  {
   "nome": "Pedra do Ingá",
   "resumo": "Os desenhos que ninguém consegue ler, na Paraíba",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "pedra-do-inga"
+  "pasta": "pedra-do-inga",
+  "nota": 33
  },
  {
   "nome": "Macaco Tião",
@@ -189,7 +199,8 @@
   "resumo": "O bicho de 6 metros que andava pelo Brasil",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "preguica-gigante"
+  "pasta": "preguica-gigante",
+  "nota": 11
  },
  {
   "nome": "O roubo do Banco Central",
@@ -197,7 +208,8 @@
   "cuidado": "Não citar nem acusar pessoa viva",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "roubo-do-banco-central"
+  "pasta": "roubo-do-banco-central",
+  "nota": 42
  },
  {
   "nome": "Meteorito do Bendegó",
@@ -252,7 +264,8 @@
   "resumo": "A foto tirada de um navio da Marinha, em 1958",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "disco-da-trindade"
+  "pasta": "disco-da-trindade",
+  "nota": 34
  },
  {
   "nome": "A guerra da lagosta",
@@ -296,7 +309,8 @@
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "voo-varig-254"
+  "pasta": "voo-varig-254",
+  "nota": 46
  },
  {
   "nome": "Lampião e o filme",
@@ -328,7 +342,8 @@
   "cuidado": "Só a parte da nave, sem detalhe sexual",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "pasta": "villas-boas"
+  "pasta": "villas-boas",
+  "nota": 37
  },
  {
   "nome": "Império do Acre",

@@ -1,29 +1,29 @@
 {
- "quando": "2026-12-26T19:45-03:00",
+ "quando": "2026-12-27T12:22-03:00",
  "temas": [
   {
    "nome": "ET de Varginha",
    "nota": 75,
    "motivos": [
-    "1.499 leituras no mês",
+    "1.508 leituras no mês",
     "muito buscado no YouTube",
-    "aniversário em 25 dias"
+    "aniversário em 24 dias"
    ],
    "buscas": [
     "et de varginha",
     "et de varginha video",
     "et de varginha musica",
-    "et de varginha video original",
     "et de varginha the noite",
-    "et de varginha podcast"
+    "et de varginha podcast",
+    "et de varginha globo"
    ],
    "resumo": "Três jovens e uma criatura em Minas, em 1996"
   },
   {
    "nome": "Césio 137",
-   "nota": 70,
+   "nota": 72,
    "motivos": [
-    "6.024 leituras no mês",
+    "6.050 leituras no mês",
     "muito buscado no YouTube"
    ],
    "buscas": [
@@ -39,11 +39,11 @@
   },
   {
    "nome": "Bateau Mouche",
-   "nota": 67,
+   "nota": 69,
    "motivos": [
-    "1.642 leituras no mês",
-    "subiu 39% nesta semana",
-    "aniversário em 5 dias"
+    "1.709 leituras no mês",
+    "subiu 47% nesta semana",
+    "aniversário em 4 dias"
    ],
    "buscas": [
     "bateau mouche",
@@ -60,8 +60,8 @@
    "nome": "Máscaras de Chumbo",
    "nota": 65,
    "motivos": [
-    "2.955 leituras no mês",
-    "subiu 153% nesta semana"
+    "2.990 leituras no mês",
+    "subiu 147% nesta semana"
    ],
    "buscas": [
     "máscaras de chumbo",
@@ -76,9 +76,9 @@
   },
   {
    "nome": "Edifício Joelma",
-   "nota": 62,
+   "nota": 63,
    "motivos": [
-    "4.854 leituras no mês"
+    "4.901 leituras no mês"
    ],
    "buscas": [
     "edifício joelma",
@@ -93,9 +93,9 @@
   },
   {
    "nome": "Operação Prato",
-   "nota": 58,
+   "nota": 60,
    "motivos": [
-    "1.855 leituras no mês",
+    "1.858 leituras no mês",
     "muito buscado no YouTube"
    ],
    "buscas": [
@@ -112,7 +112,7 @@
    "nome": "O padre dos balões",
    "nota": 57,
    "motivos": [
-    "5.540 leituras no mês",
+    "5.531 leituras no mês",
     "muito buscado no YouTube"
    ],
    "buscas": [
@@ -126,9 +126,9 @@
   },
   {
    "nome": "Loira do Banheiro",
-   "nota": 56,
+   "nota": 55,
    "motivos": [
-    "783 leituras no mês",
+    "777 leituras no mês",
     "muito buscado no YouTube"
    ],
    "buscas": [],
@@ -136,8 +136,19 @@
    "cuidado": "É lenda: deixar isso bem claro"
   },
   {
+   "nome": "Serra Pelada",
+   "nota": 49,
+   "motivos": [
+    "992 leituras no mês",
+    "muito buscado no YouTube"
+   ],
+   "buscas": [],
+   "resumo": "O formigueiro humano atrás de ouro, no Pará",
+   "cuidado": "Houve mortes de garimpeiros: sem piada com elas"
+  },
+  {
    "nome": "Fordlândia",
-   "nota": 48,
+   "nota": 49,
    "motivos": [
     "1.443 leituras no mês"
    ],
@@ -152,38 +163,10 @@
    "resumo": "A cidade que o dono da Ford criou na Amazônia"
   },
   {
-   "nome": "Mapinguari",
+   "nome": "Ilha das Cobras",
    "nota": 47,
    "motivos": [
-    "1.690 leituras no mês"
-   ],
-   "buscas": [
-    "mapinguari",
-    "mapinguari filmado",
-    "mapinguari musica",
-    "mapinguari a lenda",
-    "mapinguari da amazônia",
-    "mapinguari catalendas"
-   ],
-   "resumo": "O monstro da Amazônia que cientista foi procurar",
-   "cuidado": "É lenda: deixar isso bem claro"
-  },
-  {
-   "nome": "Serra Pelada",
-   "nota": 46,
-   "motivos": [
-    "963 leituras no mês",
-    "muito buscado no YouTube"
-   ],
-   "buscas": [],
-   "resumo": "O formigueiro humano atrás de ouro, no Pará",
-   "cuidado": "Houve mortes de garimpeiros: sem piada com elas"
-  },
-  {
-   "nome": "Ilha das Cobras",
-   "nota": 46,
-   "motivos": [
-    "2.371 leituras no mês"
+    "2.362 leituras no mês"
    ],
    "buscas": [
     "ilha da queimada grande",
@@ -197,9 +180,10 @@
   },
   {
    "nome": "Voo Varig 254",
-   "nota": 45,
+   "nota": 46,
    "motivos": [
-    "1.142 leituras no mês"
+    "1.150 leituras no mês",
+    "subiu 27% nesta semana"
    ],
    "buscas": [
     "voo varig 254",
@@ -213,26 +197,27 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
-   "nome": "O roubo do Banco Central",
-   "nota": 42,
+   "nome": "Mapinguari",
+   "nota": 46,
    "motivos": [
-    "3.872 leituras no mês"
+    "1.723 leituras no mês"
    ],
    "buscas": [
-    "roubo banco central fortaleza",
-    "roubo banco central fortaleza reportagem",
-    "roubo ao banco central de fortaleza documentário",
-    "roubo do banco central em fortaleza 2005 filme completo",
-    "alemao roubo ao banco central em fortaleza"
+    "mapinguari",
+    "mapinguari filmado",
+    "mapinguari musica",
+    "mapinguari a lenda",
+    "mapinguari da amazônia",
+    "mapinguari catalendas"
    ],
-   "resumo": "O túnel de 80 metros e os milhões que sumiram, em 2005",
-   "cuidado": "Não citar nem acusar pessoa viva"
+   "resumo": "O monstro da Amazônia que cientista foi procurar",
+   "cuidado": "É lenda: deixar isso bem claro"
   },
   {
    "nome": "Ratanabá",
-   "nota": 41,
+   "nota": 42,
    "motivos": [
-    "1.009 leituras no mês"
+    "1.024 leituras no mês"
    ],
    "buscas": [
     "ratanabá cidade perdida na amazônia",
@@ -246,11 +231,38 @@
    "cuidado": "É boato: explicar por que é falso"
   },
   {
-   "nome": "Caso Villas Boas",
-   "nota": 39,
+   "nome": "O roubo do Banco Central",
+   "nota": 42,
    "motivos": [
-    "488 leituras no mês",
-    "subiu 57% nesta semana"
+    "3.918 leituras no mês"
+   ],
+   "buscas": [
+    "roubo banco central fortaleza",
+    "roubo banco central fortaleza reportagem",
+    "roubo ao banco central de fortaleza documentário",
+    "roubo do banco central em fortaleza 2005 filme completo",
+    "alemao roubo ao banco central em fortaleza"
+   ],
+   "resumo": "O túnel de 80 metros e os milhões que sumiram, em 2005",
+   "cuidado": "Não citar nem acusar pessoa viva"
+  },
+  {
+   "nome": "Chupacabra",
+   "nota": 37,
+   "motivos": [
+    "960 leituras no mês",
+    "muito buscado no YouTube"
+   ],
+   "buscas": [],
+   "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
+   "cuidado": "É lenda: deixar isso bem claro"
+  },
+  {
+   "nome": "Caso Villas Boas",
+   "nota": 37,
+   "motivos": [
+    "490 leituras no mês",
+    "subiu 48% nesta semana"
    ],
    "buscas": [
     "caso villas boas",
@@ -262,21 +274,11 @@
    "cuidado": "Só a parte da nave, sem detalhe sexual"
   },
   {
-   "nome": "Chupacabra",
-   "nota": 37,
-   "motivos": [
-    "962 leituras no mês",
-    "muito buscado no YouTube"
-   ],
-   "buscas": [],
-   "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
-   "cuidado": "É lenda: deixar isso bem claro"
-  },
-  {
    "nome": "O disco voador da Ilha da Trindade",
-   "nota": 33,
+   "nota": 34,
    "motivos": [
-    "aniversário em 21 dias"
+    "162 leituras no mês",
+    "aniversário em 20 dias"
    ],
    "buscas": [
     "ovni ilha da trindade",
@@ -287,9 +289,9 @@
   },
   {
    "nome": "Pedra do Ingá",
-   "nota": 29,
+   "nota": 33,
    "motivos": [
-    "940 leituras no mês"
+    "954 leituras no mês"
    ],
    "buscas": [
     "pedra do ingá",
@@ -302,7 +304,7 @@
    "nome": "Manuscrito 512",
    "nota": 28,
    "motivos": [
-    "659 leituras no mês"
+    "665 leituras no mês"
    ],
    "buscas": [
     "manuscrito 512",
@@ -315,10 +317,39 @@
    "resumo": "O papel que fala de uma cidade perdida na Bahia"
   },
   {
+   "nome": "Roubo da taça da Copa",
+   "nota": 28,
+   "motivos": [
+    "292 leituras no mês"
+   ],
+   "buscas": [
+    "jules rimet",
+    "jules rimet trophy",
+    "jules rimet trophy replica",
+    "jules rimet cup",
+    "jules rimet quem foi",
+    "jules rimet trophy history"
+   ],
+   "resumo": "A taça que sumiu do Rio, em 1983"
+  },
+  {
+   "nome": "O Titanic brasileiro",
+   "nota": 26,
+   "motivos": [
+    "354 leituras no mês"
+   ],
+   "buscas": [
+    "navio principe de asturias",
+    "príncipe de astúrias naufrágio"
+   ],
+   "resumo": "O navio de luxo que afundou em Ilhabela, em 1916",
+   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
    "nome": "Coronel Fawcett",
    "nota": 25,
    "motivos": [
-    "864 leituras no mês"
+    "868 leituras no mês"
    ],
    "buscas": [
     "percy fawcett documentario",
@@ -331,10 +362,22 @@
    "resumo": "O explorador que sumiu procurando uma cidade perdida"
   },
   {
-   "nome": "Pedra da Gávea",
-   "nota": 24,
+   "nome": "O avião da Varig que sumiu",
+   "nota": 23,
    "motivos": [
-    "617 leituras no mês"
+    "615 leituras no mês"
+   ],
+   "buscas": [
+    "voo varig 967"
+   ],
+   "resumo": "Um cargueiro cheio de quadros sumiu no Pacífico, em 1979",
+   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
+   "nome": "Pedra da Gávea",
+   "nota": 23,
+   "motivos": [
+    "602 leituras no mês"
    ],
    "buscas": [
     "mistério da pedra da gávea",
@@ -344,33 +387,8 @@
    "resumo": "O rosto e as letras na pedra do Rio de Janeiro"
   },
   {
-   "nome": "O avião da Varig que sumiu",
-   "nota": 23,
-   "motivos": [
-    "606 leituras no mês"
-   ],
-   "buscas": [
-    "voo varig 967"
-   ],
-   "resumo": "Um cargueiro cheio de quadros sumiu no Pacífico, em 1979",
-   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
-  },
-  {
-   "nome": "O Titanic brasileiro",
-   "nota": 23,
-   "motivos": [
-    "342 leituras no mês"
-   ],
-   "buscas": [
-    "navio principe de asturias",
-    "príncipe de astúrias naufrágio"
-   ],
-   "resumo": "O navio de luxo que afundou em Ilhabela, em 1916",
-   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
-  },
-  {
    "nome": "Noite dos Discos Voadores",
-   "nota": 19,
+   "nota": 21,
    "motivos": [
     "351 leituras no mês"
    ],
@@ -383,7 +401,7 @@
    "nome": "A preguiça gigante",
    "nota": 11,
    "motivos": [
-    "161 leituras no mês"
+    "167 leituras no mês"
    ],
    "buscas": [
     "preguiça gigante encontrada no brasil",
@@ -393,15 +411,15 @@
   }
  ],
  "alta": [
-  "nets x pelicans",
-  "são gonçalo",
-  "cuba",
-  "lucas guimarães",
-  "michael saylor",
-  "rafael nadal",
-  "previsão do tempo foz do iguaçu",
-  "atlanta hawks",
-  "mariana xavier",
-  "jazz x pacers"
+  "tempo rj",
+  "estêvão willian",
+  "deborah secco",
+  "rafa kalimann",
+  "terra",
+  "alexandre de moraes",
+  "dj leon",
+  "rodovia dos imigrantes",
+  "brawl stars",
+  "previsão do tempo sorocaba"
  ]
 }
