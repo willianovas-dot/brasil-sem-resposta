@@ -1,0 +1,1189 @@
+{
+ "titulo": "A cobra que fumou",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1944": "mil novecentos e quarenta e quatro",
+  "1945": "mil novecentos e quarenta e cinco"
+ },
+ "falas": [
+  {
+   "texto": "Uma cobra fumando foi parar na guerra! E tudo começou com uma piada.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true,
+      "treme": 0.5
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha",
+       "x": -0.62,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": -0.45
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cobra",
+       "x": 0.32,
+       "y": 0,
+       "z": 0,
+       "esc": 1.05
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COBRA NA GUERRA?!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "guerra",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "brava": false
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OI?",
+       "em": "piada",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "piada",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Era a Segunda Guerra Mundial. O Brasil dizia que mandaria soldados para a Europa. E nada.",
+   "tom": [
+    "serio",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.3
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2ª GUERRA",
+       "em": "Segunda",
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ]
+    },
+    {
+     "lugar": "b_porto_tropa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.4,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "confuso"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "E AÍ?",
+       "de": "idoso",
+       "em": "nada"
+      }
+     ],
+     "em": "Brasil"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Então o povo brincava: é mais fácil uma cobra fumar, do que o Brasil ir para a guerra!",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.36,
+       "z": 0,
+       "faz": "fala",
+       "cara": "maroto",
+       "vira": 0.3
+      },
+      {
+       "quem": "italiano",
+       "x": 0.42,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "festa",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "fuma": false,
+       "brava": false
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EU? FUMAR?",
+       "em": 0.15,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "fácil",
+     "sons": [
+      {
+       "em": "fumar",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Pois em julho de 1944, o primeiro navio saiu do Rio. Uns vinte e cinco mil brasileiros foram lutar na Itália.",
+   "tom": [
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_navio_tropa",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JULHO DE 1944",
+       "em": "julho",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "navio",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_italia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha",
+       "x": -0.55,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_pracinha2",
+       "x": 0.02,
+       "z": 0.15,
+       "faz": "marcha",
+       "cara": "orgulhoso"
+      },
+      {
+       "quem": "b_pracinha3",
+       "x": 0.6,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "25 MIL",
+       "em": "cinco",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "em": "Uns",
+     "sons": [
+      {
+       "em": "cinco",
+       "som": "passos"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f04"
+  },
+  {
+   "texto": "E qual foi o símbolo da tropa? Uma cobra. Fumando.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_italia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O SÍMBOLO?",
+       "em": "símbolo",
+       "cor": "branco",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_italia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha2",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "para": [
+        0.4,
+        1.3,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cobra",
+       "x": 0.4,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FUMOU!",
+       "em": "Fumando",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "Uma",
+     "sons": [
+      {
+       "em": "Fumando",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Quando o combate chegava perto, alguém avisava: a cobra vai fumar!",
+   "tom": "animado",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha3",
+       "x": -0.38,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_pracinha",
+       "x": 0.42,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "assustado",
+       "vira": -0.6
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha2",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VAI FUMAR!",
+       "de": "b_pracinha2",
+       "em": 0.1
+      }
+     ],
+     "em": "alguém",
+     "sons": [
+      {
+       "em": "fumar",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Esquentar que era bom, nada. No inverno, fez vinte graus abaixo de zero. E eles vinham do calor!",
+   "tom": [
+    "ironico",
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha",
+       "x": -0.4,
+       "z": 0,
+       "faz": "b_treme",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cobra",
+       "x": 0.42,
+       "y": 0,
+       "z": 0,
+       "cachecol": 1,
+       "fuma": false,
+       "brava": false
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_termometro_frio",
+       "x": 0,
+       "y": 0.15,
+       "z": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 ABAIXO DE ZERO",
+       "em": "vinte",
+       "cor": "azul",
+       "tam": 88
+      }
+     ],
+     "em": "inverno"
+    },
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha2",
+       "x": -0.36,
+       "z": 0,
+       "faz": "b_treme",
+       "cara": "grito"
+      },
+      {
+       "quem": "b_pracinha3",
+       "x": 0.4,
+       "z": 0,
+       "faz": "b_treme",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SAUDADE DA PRAIA!",
+       "de": "b_pracinha2",
+       "em": 0.2
+      }
+     ],
+     "em": "E"
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "No alto de um morro, o Monte Castelo, estavam os alemães. Os brasileiros atacaram quatro vezes. Não deu.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.85,
+       0
+      ],
+      "dist": 8,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha",
+       "x": -0.35,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.4,
+        2.4,
+        -1
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MONTE CASTELO",
+       "em": "Monte",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5,
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha",
+       "x": -0.5,
+       "z": 0,
+       "faz": "corre",
+       "cara": "bravo",
+       "vira": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": -0.2
+        }
+       ]
+      },
+      {
+       "quem": "b_pracinha2",
+       "x": 0.3,
+       "z": -0.5,
+       "faz": "corre",
+       "cara": "bravo",
+       "vira": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": 0.6
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 TENTATIVAS",
+       "em": "quatro",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "brasileiros",
+     "sons": [
+      {
+       "em": "atacaram",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha3",
+       "x": 0,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_caixote",
+       "x": 0,
+       "y": 0,
+       "z": -0.12,
+       "esc": 0.8,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "Não"
+    }
+   ],
+   "musica": "suspense",
+   "id": "f08"
+  },
+  {
+   "texto": "Em fevereiro de 1945, eles voltaram. E, dessa vez, o morro foi tomado!",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha2",
+       "x": -0.42,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "bravo"
+      },
+      {
+       "quem": "b_pracinha",
+       "x": 0.42,
+       "z": -0.2,
+       "faz": "marcha",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5ª TENTATIVA",
+       "em": "voltaram",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_monte_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_pracinha",
+       "x": -0.55,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "b_pracinha3",
+       "x": 0,
+       "z": 0.2,
+       "faz": "ergue",
+       "cara": "festa"
+      },
+      {
+       "quem": "b_pracinha2",
+       "x": 0.55,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa",
+       "fase": 1.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONSEGUIRAM!",
+       "em": "tomado",
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "em": "dessa",
+     "sons": [
+      {
+       "em": "tomado",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Dois meses depois, milhares de inimigos se renderam.",
+   "tom": "normal",
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_italia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_inimigo",
+       "x": -0.5,
+       "z": 0,
+       "faz": "b_rende",
+       "cara": "triste"
+      },
+      {
+       "quem": "b_inimigo2",
+       "x": 0.05,
+       "z": -0.3,
+       "faz": "b_rende",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_pracinha2",
+       "x": 0.62,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio",
+       "vira": -0.6
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RENDIÇÃO",
+       "em": "renderam",
+       "cor": "branco",
+       "tam": 112
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Mas a guerra custou caro. Mais de quatrocentos brasileiros não voltaram para casa.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "b_monte_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.3,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_capacete_flor",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": []
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f11"
+  },
+  {
+   "texto": "E quem voltou teve uma surpresa ruim. O governo acabou com a tropa antes de ela chegar ao Brasil. Muitos ficaram sem emprego.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "ministro",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TROPA ENCERRADA",
+       "em": "acabou",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_veterano",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM EMPREGO",
+       "em": "emprego",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "Muitos"
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Só da cobra ninguém esqueceu. Até hoje, a cobra vai fumar quer dizer: lá vem confusão!",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "tia",
+       "x": -0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cobra",
+       "x": 0.42,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VAI FUMAR, HEIN!",
+       "de": "tia",
+       "em": "fumar"
+      }
+     ],
+     "sons": [
+      {
+       "em": "confusão",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  },
+  {
+   "texto": "Alguém da sua família fala isso?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "b_italia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.42,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_cobra",
+       "x": 0.44,
+       "y": 0,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 96
+      }
+     ]
+    }
+   ],
+   "id": "f14"
+  }
+ ]
+}
