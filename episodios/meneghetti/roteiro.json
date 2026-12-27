@@ -1,0 +1,1256 @@
+{
+ "titulo": "Gato dos telhados",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1913": "mil novecentos e treze",
+  "1926": "mil novecentos e vinte e seis",
+  "1970": "mil novecentos e setenta",
+  "1976": "mil novecentos e setenta e seis",
+  "Meneghetti": "Menegueti"
+ },
+ "falas": [
+  {
+   "texto": "Preso aos noventa e dois anos, arrombando porta! Era Gino Meneghetti, o gato dos telhados.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gino_velho",
+       "x": -0.45,
+       "z": 0,
+       "faz": "a_forca",
+       "cara": "assustado",
+       "vira": 0.6
+      },
+      {
+       "quem": "a_guarda20b",
+       "x": 0.75,
+       "z": 0.2,
+       "faz": "aponta",
+       "cara": "bravo",
+       "vira": -0.3,
+       "para": [
+        -0.4,
+        1.5,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_porta",
+       "x": 0.1,
+       "y": 0,
+       "z": -0.7,
+       "forca": 1,
+       "fora": true
+      },
+      {
+       "tipo": "pe_de_cabra",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_gino_velho",
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "92 ANOS!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "porta"
+      },
+      {
+       "em": "noventa",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "a_telhado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gino",
+       "x": 0,
+       "z": 0,
+       "faz": "a_equilibra",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GATO DOS TELHADOS",
+       "em": "gato",
+       "cor": "amarelo",
+       "tam": 82
+      }
+     ],
+     "em": "Era"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Ele nasceu perto de Pisa, na Itália. Chegou ao Brasil em 1913, já com ficha na polícia.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_gino",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": 0,
+       "y": 0.1,
+       "z": -5,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DA ITÁLIA",
+       "em": "Itália",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_guarda20",
+       "x": -0.42,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      },
+      {
+       "quem": "a_gino",
+       "x": 0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1913",
+       "em": "1913",
+       "cor": "amarelo",
+       "tam": 124
+      }
+     ],
+     "em": "Brasil"
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "No ano seguinte, foi preso em São Paulo. Pena: oito anos. Mas ele fugiu da solitária, sem roupa nenhuma!",
+   "tom": [
+    "normal",
+    "serio",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_cela",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_gino_preso",
+       "x": 0,
+       "z": -0.4,
+       "faz": "abraca",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "grade",
+       "x": 0,
+       "y": 0,
+       "z": 0.35,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "8 ANOS",
+       "em": "oito",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ]
+    },
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_guarda20",
+       "x": -0.62,
+       "z": -0.3,
+       "faz": "susto",
+       "cara": "grito"
+      },
+      {
+       "quem": "a_gino_nu",
+       "x": 0.35,
+       "z": -0.1,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_barril",
+       "x": 0.35,
+       "y": 0.12,
+       "z": 0.05,
+       "esc": 1.05,
+       "liso": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PELADO?!",
+       "em": 0.15,
+       "cor": "vermelho",
+       "tam": 118
+      }
+     ],
+     "em": "fugiu",
+     "sons": [
+      {
+       "em": "roupa",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Na rua, ele invadia casa de rico, atrás de joias. Agia sozinho, e usava disfarce, até bigode falso.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_gino",
+       "x": -0.45,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_joias",
+       "x": 0.45,
+       "y": 0,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ATRÁS DE JOIAS",
+       "em": "joias",
+       "cor": "branco",
+       "tam": 88
+      }
+     ]
+    },
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_gino_disf",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM, EU?",
+       "em": "disfarce",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "em": "usava",
+     "sons": [
+      {
+       "em": "bigode",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "Quando a polícia vinha, ele subia no telhado. E o dono da casa perdia duas vezes: a joia, e as telhas!",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_gino",
+       "x": 0.15,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": 0.45
+        }
+       ]
+      },
+      {
+       "quem": "a_guarda20b",
+       "x": -0.65,
+       "z": -0.1,
+       "faz": "a_equilibra",
+       "cara": "grito",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_telhas",
+       "x": 0.1,
+       "y": 0,
+       "z": 0.3,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEGA!",
+       "em": "polícia",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "barao",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_telhas",
+       "x": 0,
+       "y": 1.9,
+       "z": -0.4,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "MINHAS TELHAS!",
+       "de": "barao",
+       "em": "joia"
+      }
+     ],
+     "em": "dono",
+     "sons": [
+      {
+       "em": "telhas",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "id": "f05"
+  },
+  {
+   "texto": "Teve jornal chamando de bom ladrão. Mas quem foi roubado não achou graça.",
+   "tom": [
+    "ironico",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BOM LADRÃO?",
+       "em": "bom",
+       "cor": "branco",
+       "tam": 98
+      }
+     ]
+    },
+    {
+     "lugar": "casarao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "dama",
+       "x": -0.42,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      },
+      {
+       "quem": "visconde",
+       "x": 0.45,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA DE BOM",
+       "em": "graça",
+       "cor": "vermelho",
+       "tam": 98
+      }
+     ],
+     "em": "Mas"
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Em 1926, a polícia fechou o cerco. A perseguição pelos telhados entrou pela noite. E, dessa vez, o gato não escapou.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_guarda20",
+       "x": -0.7,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      },
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0.2,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0.9,
+        2.3,
+        0.5
+       ]
+      },
+      {
+       "quem": "a_guarda20b",
+       "x": 0.7,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1926: O CERCO",
+       "em": "1926",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "a_telhado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_gino",
+       "x": 0.5,
+       "z": 0,
+       "faz": "a_equilibra",
+       "cara": "assustado",
+       "vira": 0.5
+      },
+      {
+       "quem": "a_guarda20b",
+       "x": -0.6,
+       "z": 0,
+       "faz": "a_equilibra",
+       "cara": "bravo",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_telhas",
+       "x": 0.3,
+       "y": 0,
+       "z": 0.4,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "perseguição",
+     "sons": [
+      {
+       "em": "telhados",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "a_telhado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_guarda20",
+       "x": -0.62,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0,
+        1.4,
+        0.3
+       ]
+      },
+      {
+       "quem": "a_gino",
+       "x": 0.05,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      },
+      {
+       "quem": "a_guarda20b",
+       "x": 0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0,
+        1.4,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CERCADO",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "em": "gato",
+     "sons": [
+      {
+       "em": "gato",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f07"
+  },
+  {
+   "texto": "Ele também foi acusado pela morte de um delegado. Negou até o fim.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_cela",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gino_preso",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELE NEGOU",
+       "em": "Negou",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f08"
+  },
+  {
+   "texto": "Ficou preso quase vinte anos. Somando a vida toda, foram uns quarenta. Quinze deles, na solitária.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_cela",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_gino_preso",
+       "x": 0,
+       "z": -0.5,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "grade",
+       "x": 0,
+       "y": 0,
+       "z": 0.35,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUASE 20 ANOS",
+       "em": "vinte",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "40 ANOS PRESO",
+       "em": "quarenta",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "Somando",
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    },
+    {
+     "lugar": "a_cela",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gino_preso",
+       "x": -0.1,
+       "z": -0.3,
+       "faz": "agachado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "15 SOZINHO",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Quinze"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f09"
+  },
+  {
+   "texto": "Já idoso, cuidou de uma banca de jornal. Parecia que ia sossegar. Só que não.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "a_gino_velho",
+       "x": -0.62,
+       "z": 0.3,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_banca",
+       "x": 0.35,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOVA VIDA?",
+       "em": "banca",
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_gino_velho",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "maroto",
+       "muda": [
+        {
+         "em": 0.5,
+         "faz": "aponta_cima"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ QUE NÃO",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 108
+      }
+     ],
+     "em": "Só",
+     "sons": [
+      {
+       "em": "não",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "Em 1970, lá estava ele em Pinheiros, com um pé de cabra na mão. Acabou solto, por causa da idade.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_gino_velho",
+       "x": -0.3,
+       "z": 0,
+       "faz": "a_forca",
+       "cara": "maroto",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_porta",
+       "x": 0.4,
+       "y": 0,
+       "z": -0.6,
+       "forca": 1
+      },
+      {
+       "tipo": "pe_de_cabra",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "a_gino_velho",
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1970, DE NOVO!",
+       "em": "1970",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "cabra",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.42,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      },
+      {
+       "quem": "a_gino_velho",
+       "x": 0.45,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VAI PRA CASA,|VOVÔ!",
+       "de": "policial",
+       "em": 0.15
+      }
+     ],
+     "em": "Acabou"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Morreu em 1976. A fama de gato ficou. Mas a conta foi alta: quase metade da vida atrás das grades.",
+   "tom": [
+    "serio",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "a_telhado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.55,
+       0
+      ],
+      "dist": 4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "a_gato",
+       "x": 0,
+       "y": 0.02,
+       "z": 0,
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1976",
+       "em": "1976",
+       "cor": "branco",
+       "tam": 124
+      }
+     ]
+    },
+    {
+     "lugar": "a_cela",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "grade",
+       "x": 0,
+       "y": 0,
+       "z": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "METADE DA VIDA",
+       "em": "metade",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "Mas"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f12"
+  },
+  {
+   "texto": "E aí? Era esperteza, ou pura teimosia?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "a_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "a_equilibra",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI!",
+       "em": 0,
+       "cor": "azul",
+       "tam": 92
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
