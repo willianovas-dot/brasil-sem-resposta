@@ -1,0 +1,1157 @@
+{
+ "titulo": "Corpo-seco",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1918": "mil novecentos e dezoito"
+ },
+ "falas": [
+  {
+   "texto": "Nem a terra quis esse homem! Essa é a lenda do corpo-seco.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_seca_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true,
+      "treme": 0.6
+     },
+     "gente": [
+      {
+       "quem": "c_corposeco",
+       "x": 0,
+       "z": -0.1,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 0.35,
+       "y": -0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.7,
+         "jeito": "pula",
+         "y": 0.12
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cova",
+       "x": 0,
+       "y": 0,
+       "z": 0.15,
+       "cospe": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NEM A TERRA QUIS!",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "c_seca_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "c_corposeco",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CORPO-SECO",
+       "em": "lenda",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "Essa"
+    }
+   ],
+   "id": "f01"
+  },
+  {
+   "texto": "Contam que ele foi ruim demais em vida. Morreu, e Deus não quis. O diabo também não!",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_nuvens",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "c_corposeco",
+       "x": 0,
+       "z": 0.5,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_portao",
+       "x": 0,
+       "y": 0,
+       "z": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FECHADO",
+       "em": "Deus",
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_diabinho",
+       "x": -0.36,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": 0.3
+      },
+      {
+       "quem": "c_corposeco",
+       "x": 0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AQUI NÃO!",
+       "de": "b_diabinho",
+       "em": 0.1
+      }
+     ],
+     "em": "diabo",
+     "sons": [
+      {
+       "em": "diabo",
+       "som": "boing"
+      }
+     ],
+     "fundo": {
+      "cor": "#a8322a",
+      "cor2": "#c0443a"
+     }
+    }
+   ],
+   "id": "f02"
+  },
+  {
+   "texto": "Enterraram, e a terra devolveu. Sem troco e sem nota fiscal!",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_seca_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_cova",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "cospe": 1,
+       "treme": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEVOLVIDO!",
+       "em": "devolveu",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "devolveu",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "c_seca_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_corposeco",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "E AGORA?",
+       "de": "c_corposeco",
+       "em": 0.3
+      }
+     ],
+     "em": "Sem"
+    }
+   ],
+   "id": "f03"
+  },
+  {
+   "texto": "Aí ele seca, só pele e osso, e vaga de noite. E as unhas não param de crescer. Tem lugar que chama de Unhudo.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_encruzilhada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_corposeco",
+       "x": -0.25,
+       "z": 0,
+       "faz": "anda",
+       "cara": "triste",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ PELE E OSSO",
+       "em": "pele",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "vaga",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 3.6,
+      "livre": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_unhas",
+       "x": 0,
+       "y": -0.1,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ O CORTADOR?",
+       "em": "crescer",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ],
+     "em": "unhas",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "c_povoado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_corposeco",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UNHUDO",
+       "em": "Unhudo",
+       "cor": "vermelho",
+       "tam": 124
+      }
+     ],
+     "em": "Tem",
+     "sons": [
+      {
+       "em": "Unhudo",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f04"
+  },
+  {
+   "texto": "O que ele fez de tão grave? Depende de quem conta. Em muitas versões, maltratava a própria mãe.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_casa_taipa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_vovo",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PSIU...",
+       "de": "c_vovo",
+       "em": 0.2
+      }
+     ]
+    },
+    {
+     "lugar": "c_casa_taipa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "c_mae_velha",
+       "x": 0,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COM A MÃE, NÃO!",
+       "em": "mãe",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "em": "muitas"
+    }
+   ],
+   "musica": "nenhuma",
+   "id": "f05"
+  },
+  {
+   "texto": "No Paraná, foi promessa quebrada. Um homem jurou ir a pé até Aparecida, se ficasse rico.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "fazenda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "fazendeiro",
+       "x": -0.35,
+       "z": 0,
+       "faz": "b_reza",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "placa_madeira",
+       "x": 0.45,
+       "y": 0,
+       "z": -0.2,
+       "texto": "APARECIDA",
+       "w": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROMESSA",
+       "em": "promessa",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ]
+    },
+    {
+     "lugar": "c_cafezal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_rico",
+       "x": -0.35,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "moedas",
+       "x": 0.45,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "FIQUEI RICO!",
+       "de": "c_rico",
+       "em": 0.1
+      }
+     ],
+     "em": "Aparecida",
+     "sons": [
+      {
+       "em": "rico",
+       "som": "torcida"
+      }
+     ]
+    }
+   ],
+   "id": "f06"
+  },
+  {
+   "texto": "Ficou rico. E foi de avião!",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.65,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "c_rico",
+       "x": 0,
+       "z": -0.05,
+       "faz": "acena",
+       "cara": "maroto",
+       "y": 1.05,
+       "esc": 0.8
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "aviaozinho",
+       "x": 0,
+       "y": 1.0,
+       "z": 0,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E A PÉ, NADA!",
+       "em": "avião",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "avião",
+       "som": "boing"
+      }
+     ]
+    }
+   ],
+   "id": "f07"
+  },
+  {
+   "texto": "Dizem que hoje ele pede carona na estrada. O caminhoneiro olha para o lado, e cadê? Sumiu!",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_encruzilhada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_corposeco",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ME LEVA?",
+       "em": "carona",
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "c_boleia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.8,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "caminhoneiro",
+       "x": -0.52,
+       "z": 0,
+       "faz": "a_dirige",
+       "cara": "normal",
+       "muda": [
+        {
+         "em": "lado",
+         "cara": "assustado"
+        }
+       ]
+      },
+      {
+       "quem": "c_corposeco",
+       "x": 0.52,
+       "z": -0.3,
+       "faz": "sentado",
+       "cara": "maroto",
+       "y": -0.05
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_volante",
+       "x": -0.52,
+       "y": 0.92,
+       "z": 0.45,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "em": "caminhoneiro"
+    },
+    {
+     "lugar": "c_boleia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2,
+      "livre": true,
+      "treme": 0.7
+     },
+     "gente": [
+      {
+       "quem": "caminhoneiro",
+       "x": -0.3,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SUMIU!",
+       "em": "Sumiu",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "em": "cadê",
+     "sons": [
+      {
+       "em": "Sumiu",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense",
+   "id": "f08"
+  },
+  {
+   "texto": "Em Monteiro Lobato, no interior de São Paulo, contam que ele fica num espinheiro. Boa sorte para colher flor!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_seca_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_moca_vila",
+       "x": -0.45,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_espinheiro",
+       "x": 0.42,
+       "y": 0,
+       "z": 0,
+       "olhos": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEM ALGUÉM AÍ?",
+       "em": "espinheiro",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "espinheiro",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "c_seca_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_espinheiro",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "olhos": 1,
+       "treme": 0.6
+      }
+     ],
+     "textos": [],
+     "em": "Boa"
+    }
+   ],
+   "id": "f09"
+  },
+  {
+   "texto": "Ninguém sabe quando a lenda nasceu. Estudiosos citam um livro de 1918, com desenho e tudo.",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "folclorista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "folclorista",
+       "esc": 0.6
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0,
+       "y": 0.35,
+       "z": 0,
+       "esc": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1918",
+       "em": "1918",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "em": "Estudiosos",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ],
+   "id": "f10"
+  },
+  {
+   "texto": "E o medo tinha serventia. Era o recado dos mais velhos: respeite sua mãe, e cumpra o que prometeu.",
+   "tom": [
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "c_povoado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "aluno",
+       "x": 0.42,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O RECADO",
+       "em": "recado",
+       "cor": "branco",
+       "tam": 104
+      }
+     ]
+    },
+    {
+     "lugar": "c_casa_taipa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "c_mae_velha",
+       "x": 0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.3
+      },
+      {
+       "quem": "c_moca_vila",
+       "x": -0.4,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RESPEITO",
+       "em": "mãe",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "respeite"
+    }
+   ],
+   "id": "f11"
+  },
+  {
+   "texto": "Corpo-seco é lenda. Mas, por via das dúvidas, liga para a sua mãe!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "celular",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "narrador",
+       "esc": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OI, MÃE!",
+       "de": "narrador",
+       "em": "liga"
+      }
+     ],
+     "sons": [
+      {
+       "em": "liga",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "id": "f12"
+  },
+  {
+   "texto": "Na sua família, alguém já contou essa história?",
+   "tom": "suspense",
+   "pausa": 1.0,
+   "planos": [
+    {
+     "lugar": "c_seca_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.38,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado"
+      },
+      {
+       "quem": "c_corposeco",
+       "x": 0.42,
+       "z": -0.6,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA AQUI!",
+       "em": 0.1,
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    }
+   ],
+   "id": "f13"
+  }
+ ]
+}
