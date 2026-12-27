@@ -234,5 +234,11 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "cacareco"
+ },
+ {
+  "nome": "Tesouro da Ilha da Trindade",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "ilha-da-trindade-tesouro"
  }
 ]
