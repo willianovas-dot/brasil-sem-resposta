@@ -539,5 +539,12 @@
   "curto": "em produção",
   "longo": "na fila",
   "pasta": "comadre-fulozinha"
+ },
+ {
+  "nome": "O boi voador do Recife",
+  "curto": "em produção",
+  "longo": "na fila",
+  "pasta": "boi-voador",
+  "resumo": "O conde Maurício de Nassau prometeu e fez um boi voar, em 1644"
  }
 ]
