@@ -183,5 +183,16 @@
   "pedido": 109,
   "aprovado": "2026-12-28T19:50:13-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "maria-quiteria",
+  "gravacao": 52094144928,
+  "lacre": "6d5970989b6e920099bed3fe7b2d031c",
+  "video": "",
+  "titulo": "Maria Quitéria: a mulher que virou soldado escondida #shorts",
+  "horario": "2027-01-03T07:00",
+  "pedido": 110,
+  "aprovado": "2026-12-28T19:50:18-03:00",
+  "estado": "valida"
  }
 ]
