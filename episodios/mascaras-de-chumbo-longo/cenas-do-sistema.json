@@ -1,0 +1,6830 @@
+{
+ "titulo": "O caso das Máscaras de Chumbo",
+ "estilo": 2,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1966": "mil novecentos e sessenta e seis",
+  "1962": "mil novecentos e sessenta e dois"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Quatro e meia, estar no local marcado. Seis e meia, tomar as cápsulas. Depois, proteger metais e esperar o sinal da máscara.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.3,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "assustado",
+       "vira": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "16H30 LOCAL MARCADO",
+       "em": 0.05,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Seis",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.9
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "18H30 CÁPSULAS",
+       "em": "cápsulas",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Depois",
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "eletronico2",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0.8,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "texto": "Esse bilhete estava no alto de um morro, em Niterói. Ao lado de dois homens de terno. Os dois sem vida. E, com eles, duas máscaras de chumbo.",
+   "tom": [
+    "serio",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caderno",
+       "x": -0.6,
+       "y": 0.4,
+       "z": 0.2,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NITERÓI",
+       "em": "Niterói",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "terno",
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.7,
+       "z": 0,
+       "faz": "a_senta_chao",
+       "cara": "serio"
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.7,
+       "z": 0,
+       "faz": "a_senta_chao",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "máscaras",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.3
+     },
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": -0.3,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.1
+      },
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0.3,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.1,
+       "id": "m2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MÁSCARAS DE CHUMBO",
+       "em": "chumbo",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#3b4856",
+      "cor2": "#4e5c6d"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "texto": "Não havia ferimento. Não havia sinal de luta. Sessenta anos depois, o caso continua aberto. E a pista mais importante se perdeu por causa de um atraso.",
+   "tom": [
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio",
+       "vira": 0.3
+      },
+      {
+       "quem": "delegado",
+       "x": 0.4,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio",
+       "vira": -0.3
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Sessenta",
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "60 ANOS DEPOIS",
+       "em": "depois",
+       "cor": "amarelo",
+       "tam": 96
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "CASO ABERTO",
+       "em": "aberto",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.3,
+       "z": 0,
+       "faz": "escava",
+       "cara": "confuso",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "atraso",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 3.7
+     },
+     "objetos": [
+      {
+       "tipo": "relogio",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ATRASO!",
+       "em": "atraso",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#8c3b3b",
+      "cor2": "#a24b4b"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Hoje a gente vai abrir a pasta das Máscaras de Chumbo. São quatro perguntas. Para que serviam as máscaras? O que o bilhete queria dizer? O que era a luz em cima do morro? E do que eles morreram?",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.8,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_pastas",
+       "x": 0,
+       "y": 0.62,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MÁSCARAS DE CHUMBO",
+       "em": "Máscaras",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "quatro",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "le",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": "quatro"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "serviam",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.3
+     },
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1. PARA QUE SERVIAM?",
+       "em": "máscaras#2",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "luz",
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 6.5
+     },
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 2.5,
+       "z": -1,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3. O QUE ERA A LUZ?",
+       "em": "morro",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "texto": "Eram duas pessoas de verdade, com família. Então aqui não tem brincadeira com eles. Cada resposta ganha um carimbo: verdade, lenda ou sem resposta.",
+   "tom": [
+    "serio",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.3
+      },
+      {
+       "quem": "senhora",
+       "x": -0.2,
+       "z": -0.2,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0.3
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Então",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RESPEITO ÀS VÍTIMAS",
+       "em": "brincadeira",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "carimbo",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": -1.3,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "VERDADE",
+       "cor": "#2f8a4e",
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "LENDA",
+       "cor": "#d0453a",
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 1.3,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "SEM RESPOSTA",
+       "cor": "#5a4a9a",
+       "esc": 0.8
+      }
+     ],
+     "sons": [
+      {
+       "em": "carimbo",
+       "som": "batida"
+      }
+     ],
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "texto": "Campos, no norte do Rio de Janeiro. Dezessete de agosto de 1966.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    1,
+    "A VIAGEM"
+   ],
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.3,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 0.8
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.3,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A VIAGEM",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Miguel José Viana e Manoel Pereira da Cruz eram amigos e trabalhavam com eletrônica. Mexiam com televisão, uma novidade cara naquele tempo. Os dois eram casados.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "sala_trofeus",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "amigos",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.35,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.05
+        }
+       ]
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.35,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.75
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TÉCNICOS DE CAMPOS",
+       "em": "eletrônica",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "televisão",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.6,
+        0.8,
+        0.2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TELEVISÃO EM 1966",
+       "em": "novidade",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "texto": "Naquela manhã, eles avisaram em casa que iam comprar material de trabalho. Levaram dinheiro para isso. E pegaram o ônibus para Niterói.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.5
+      },
+      {
+       "quem": "senhora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "normal",
+       "vira": -0.5
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "dinheiro",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "dinheiro",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LEVARAM DINHEIRO",
+       "em": "dinheiro",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#4b8c5a",
+      "cor2": "#5ea36e"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "ônibus",
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.4
+     },
+     "objetos": [
+      {
+       "tipo": "onibus_antigo",
+       "x": -0.3,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b02b",
+   "texto": "Para uns parentes, a viagem era para Niterói. Para outros, eles falaram em São Paulo, e até na compra de um carro. As versões não batem. E, quando a história muda de casa para casa, é porque alguém está escondendo alguma coisa.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "confuso",
+       "vira": 0.4
+      },
+      {
+       "quem": "senhora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "confuso",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NITERÓI?",
+       "em": "Niterói",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Paulo",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "eletronico2",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "carro_antigo",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "versões",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VERSÕES NÃO BATEM",
+       "em": "batem",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#8c4a4a",
+      "cor2": "#a35c5c"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "é#3",
+     "lugar": "casarao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "texto": "Chegaram por volta de duas e meia da tarde. Numa loja, compraram duas capas de chuva. Num bar, uma garrafa de água mineral. E guardaram o recibo da garrafa.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.3,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 0.6
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.3,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "14H30",
+       "em": "duas",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "capas",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "capa_chuva",
+       "x": -0.4,
+       "y": 0.2,
+       "z": 0,
+       "esc": 0.9
+      },
+      {
+       "tipo": "capa_chuva",
+       "x": 0.4,
+       "y": 0.2,
+       "z": 0,
+       "esc": 0.9,
+       "id": "c2"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "recibo",
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "garconete",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "normal",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "garrafa_agua",
+       "x": 0.4,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUARDARAM O RECIBO",
+       "em": "recibo",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b03b",
+   "texto": "Capa de chuva é fácil de entender. O tempo andava ruim. Mas os dois já estavam de terno, no meio do mato, no fim do dia. Ninguém se arruma assim para consertar televisão.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "terreno_chuva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "O",
+     "lugar": "ceu_chuva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.5
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEMPO RUIM",
+       "em": "ruim",
+       "cor": "azul",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "terno",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.35,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.5
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.35,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.5
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "televisão",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.5,
+       "z": 0,
+       "faz": "martela",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DE TERNO?!",
+       "de": "eletronico",
+       "em": "televisão"
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "texto": "Pense nesse detalhe. Quem guarda o recibo de uma garrafa parece pensar em voltar. A moça do bar lembrou de outra coisa. Miguel parecia nervoso, e olhava o relógio toda hora.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 3.6
+     },
+     "objetos": [
+      {
+       "tipo": "garrafa_agua",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RECIBO GUARDADO",
+       "em": "recibo",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "A",
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "garconete",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "nervoso",
+     "lugar": "refeitorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NERVOSO",
+       "em": "nervoso",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "relógio",
+       "som": "toc"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "texto": "Eles tinham hora marcada. E começaram a subir o Morro do Vintém.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ]
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.3,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "texto": "Um rapaz da região contou que viu os dois lá em cima, no fim da tarde.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    2,
+    "O MORRO"
+   ],
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "menino_pipa",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "normal",
+       "para": [
+        0.4,
+        1.3,
+        0
+       ],
+       "vira": 0.5
+      },
+      {
+       "quem": "eletronico",
+       "x": 0.3,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O MORRO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "No dia seguinte, ele voltou, e os homens estavam deitados no mato. Achou que estavam dormindo. Dois dias depois, soltando pipa, ele percebeu que não era sono.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "menino_pipa",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 0.5
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "dormindo",
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "a_senta_chao",
+       "cara": "dormindo"
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "a_senta_chao",
+       "cara": "dormindo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARECIAM DORMINDO",
+       "em": "dormindo",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "pipa",
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "menino_pipa",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pipa",
+       "x": 0.6,
+       "y": 1.5,
+       "z": -0.2,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "percebeu",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "texto": "A polícia só conseguiu chegar no outro dia. O caminho era difícil, com mato alto. E o que encontraram não parecia com caso nenhum.",
+   "tom": [
+    "serio",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.6,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ]
+      },
+      {
+       "quem": "delegado",
+       "x": 0.3,
+       "z": -0.2,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "O",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.2,
+       "z": 0,
+       "faz": "escava",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MATO ALTO",
+       "em": "mato",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "encontraram",
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": -0.3,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.3
+      },
+      {
+       "quem": "policial",
+       "x": 0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "confuso",
+       "para": [
+        -0.3,
+        0.4,
+        0
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "texto": "Os dois estavam lado a lado. De terno, com as capas de chuva por cima. A garrafa vazia, duas toalhas e um caderninho. E as máscaras: dois pedaços de chumbo, cortados à mão, só do tamanho dos olhos.",
+   "tom": [
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.5,
+       "z": 0,
+       "faz": "a_senta_chao",
+       "cara": "serio"
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "a_senta_chao",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LADO A LADO",
+       "em": "lado#2",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "garrafa",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "garrafa_agua",
+       "x": -0.5,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.0
+      },
+      {
+       "tipo": "caderno",
+       "x": 0.5,
+       "y": 0.2,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "máscaras",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0,
+       "y": 0.6,
+       "z": 0,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MÁSCARAS DE CHUMBO",
+       "em": "chumbo",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "texto": "Roubo não parecia. Ainda havia bastante dinheiro com eles. Briga também não. E aí a polícia abriu o caderninho.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": -0.3,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "dinheiro",
+       "x": 0.3,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.3,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": -0.3,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "Briga"
+    },
+    {
+     "em": "abriu",
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O CADERNINHO",
+       "em": "caderninho",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c04b",
+   "texto": "E nenhuma cápsula foi encontrada. Nem frasco, nem embalagem. O papel falava delas, mas o morro não tinha nenhuma. Então ou eles tomaram todas, ou alguém levou o que sobrou.",
+   "tom": [
+    "normal",
+    "serio",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Nem#2",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM EMBALAGEM",
+       "em": "embalagem",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "morro",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "caderno",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.1,
+       "linhas": [
+        "cápsulas...",
+        "esperar o sinal..."
+       ]
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "alguém",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "homem_capa",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "maroto",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ALGUÉM LEVOU?",
+       "em": "sobrou",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "texto": "Estava lá a lista de horários. Quatro e meia. Seis e meia. Cápsulas. Sinal. E uma análise apontou que aquela letra talvez não fosse de nenhum dos dois. Alguém passou as instruções?",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal",
+    "normal",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "caderno",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.15,
+       "linhas": [
+        "16h30  lugar combinado",
+        "18h30  cápsulas",
+        "esperar o sinal..."
+       ]
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Seis",
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "18H30",
+       "em": "meia#2",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "análise",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Alguém",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "mistico",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUEM ESCREVEU?",
+       "de": "mistico",
+       "em": "instruções"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c05b",
+   "texto": "O caderninho tinha também uma lista de códigos. Durante anos, muita gente tentou decifrar aquilo como se fosse mensagem secreta. A explicação mais simples é outra: eram números de peças de eletrônica. O trabalho deles.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "caderno",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.1,
+       "linhas": [
+        "4.000, 4.500...",
+        "peças..."
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CÓDIGOS?",
+       "em": "códigos",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "tentou",
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "visconde",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "explicação",
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.4,
+        1.0,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "eram",
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.4,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.4,
+        1.0,
+        0
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEÇAS DE ELETRÔNICA",
+       "em": "eletrônica",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "texto": "Para entender as máscaras, a polícia foi até Campos. E entrou na oficina.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    3,
+    "A OFICINA"
+   ],
+   "planos": [
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.4
+     },
+     "objetos": [
+      {
+       "tipo": "carro_antigo",
+       "x": -0.25,
+       "y": 0,
+       "z": 0,
+       "esc": 0.85,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A OFICINA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "entrou",
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": -0.3,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "policial",
+       "x": 0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        -0.3,
+        1.3,
+        0
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Lá estavam as ferramentas e as sobras do chumbo. Eles mesmos tinham feito as máscaras. E tinha um livro, com trechos marcados que falavam de uma luz muito forte.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "confuso",
+       "para": [
+        0.4,
+        0.6,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0.4,
+       "y": 0.6,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SOBRAS DE CHUMBO",
+       "em": "chumbo",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    },
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.4,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "confuso",
+       "para": [
+        0.4,
+        0.6,
+        0
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "Eles"
+    },
+    {
+     "em": "livro",
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUZ MUITO FORTE",
+       "em": "forte",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "texto": "Quem trabalha com radiação cobre o rosto e o corpo. Aquelas tampavam só os olhos. Então não era equipamento de trabalho. Era para não olhar direto para alguma coisa que ia brilhar.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Aquelas",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ OS OLHOS",
+       "em": "olhos",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "olhar",
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "texto": "Feitas por eles, para proteger a vista? Verdade. Mas que luz eles esperavam ver num morro, no escuro?",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.8,
+       "z": 0.9,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ],
+     "textos": []
+    },
+    {
+     "em": "Mas",
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "confuso"
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE LUZ?",
+       "em": "luz",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "texto": "Quem abriu essa porta foi um amigo dos dois. E o que ele contou deixou o caso muito mais estranho.",
+   "tom": [
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "mistico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "delegado",
+       "x": 0.4,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso",
+       "vira": -0.4
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "deixou",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MUITO ESTRANHO",
+       "em": "estranho",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "texto": "Ele disse que os dois faziam parte de um grupo. Gente que entendia de eletrônica, e que acreditava em espíritos e em vida fora da Terra.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    4,
+    "O GRUPO"
+   ],
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "mistico",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "eletronico",
+       "x": 0,
+       "z": -0.2,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O GRUPO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Gente",
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio"
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "espíritos",
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "mistico",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIDA FORA DA TERRA",
+       "em": "Terra",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "A ideia era juntar as duas coisas. Usar aparelhos para conversar com outros mundos. Uns dois meses antes, eles tinham montado uma máquina no quintal do Manoel. E a máquina explodiu.",
+   "tom": [
+    "normal",
+    "suspense",
+    "surpresa",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.4,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "Uns"
+    },
+    {
+     "em": "quintal",
+     "lugar": "q_quintal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "eletronico2",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        0.4,
+        0.8,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_radio_padre",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO QUINTAL",
+       "em": "Manoel",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e01b",
+   "texto": "Hoje isso soa estranho. Mas pense na época. O homem estava indo para o espaço, e a televisão ainda parecia mágica. Se uma caixa podia trazer a imagem de alguém do outro lado do país, por que não de mais longe?",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANOS 60",
+       "em": "época",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "homem",
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.9,
+       0
+      ],
+      "dist": 7.0
+     },
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "televisão",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1.4,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.1,
+       "esc": 0.9,
+       "tela": "MAGIA"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOVIDADE",
+       "em": "mágica",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Se",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": -0.5,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.8,
+       "tela": "BRASIL"
+      },
+      {
+       "tipo": "tv",
+       "x": 0.5,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.8,
+       "tela": "LONGE"
+      }
+     ],
+     "fundo": {
+      "cor": "#e06d53",
+      "cor2": "#f0846b"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "por",
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.5
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE TÃO LONGE?",
+       "em": "longe",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "texto": "O pai do Manoel confirmou essa explosão. E, em junho daquele ano, moradores do litoral relataram outra, muito maior, na praia. Falaram em clarão, e em casas tremendo.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "fazenda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_pai_q",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0.5,
+       "y": 1.5,
+       "z": -0.5,
+       "esc": 1.2,
+       "cor": "#ff9a3a"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JUNHO DE 1966",
+       "em": "junho",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "em": "E",
+     "sons": []
+    },
+    {
+     "lugar": "praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "TREMEU TUDO!",
+       "em": "tremendo",
+       "y": 0.16,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "Falaram",
+     "sons": [
+      {
+       "em": "tremendo",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "texto": "Então a polícia tinha um grupo secreto, experiências perigosas, e um bilhete com hora para tomar uma cápsula. A teoria mais forte nasceu daí.",
+   "tom": [
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": -0.4,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.3
+      },
+      {
+       "quem": "policial",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GRUPO SECRETO",
+       "em": "secreto",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "caderno",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [],
+     "em": "bilhete",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "texto": "Eles teriam subido para uma tentativa de contato. Tomariam alguma coisa, esperariam a luz, e cobririam os olhos. Algo deu errado. É a explicação que mais combina com as pistas. Mas ninguém conseguiu provar.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "morro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "serio",
+       "para": [
+        0,
+        2.5,
+        -1
+       ]
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "serio",
+       "para": [
+        0,
+        2.5,
+        -1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TENTATIVA DE CONTATO",
+       "em": "contato",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0,
+       "y": 0.5,
+       "z": 0.2,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "em": "esperariam",
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "ALGO DEU ERRADO!",
+       "em": "errado",
+       "y": 0.16,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "Algo",
+     "sons": [
+      {
+       "em": "errado",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     },
+     "objetos": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NIGUÉM PROVOU",
+       "em": "provar",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "ninguém",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e04b",
+   "texto": "Repare na frase do bilhete: proteger metais. Ninguém sabe explicar essa parte. Pode ser um erro de quem escreveu com pressa. Pode ser um código do grupo. São duas palavras, e sessenta anos de discussão.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Ninguém",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "pressa",
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "mistico",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "São",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "60 ANOS DE DÚVIDA",
+       "em": "sessenta",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "texto": "O bilhete era um roteiro para falar com outro mundo? Provável. Quem escreveu? Sem resposta.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "serio"
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 2.2,
+       "z": -1,
+       "esc": 1.0,
+       "cor": "#ff9a3a"
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true,
+      "livre": true,
+      "giro": 0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.65,
+       "z": 0.9,
+       "texto": "SEM RESPOSTA",
+       "abre": "resposta",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "em": "escreveu",
+     "sons": [
+      {
+       "em": "resposta",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "texto": "E aí apareceu uma testemunha que ninguém esperava. Ela disse que o sinal veio.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    5,
+    "A LUZ"
+   ],
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A LUZ",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 2.0,
+       "z": -1,
+       "esc": 1.2,
+       "cor": "#ff9a3a"
+      }
+     ],
+     "textos": [],
+     "em": "sinal",
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "f01",
+   "texto": "Era uma senhora conhecida na cidade. Naquela mesma noite, ela passava de carro com os filhos. E viu um objeto redondo, cor de laranja, parado em cima do Morro do Vintém.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "aluna",
+       "x": 0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.4,
+        1.5,
+        0
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "ela",
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.15,
+       "z": 0,
+       "faz": "a_dirige",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "carro_antigo",
+       "x": 0.3,
+       "y": 0,
+       "z": -0.35,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "viu",
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        0.5,
+        2.2,
+        -1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": 0.5,
+       "y": 2.2,
+       "z": -1,
+       "esc": 0.9,
+       "cor": "#ff9a3a"
+      }
+     ],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "texto": "Ela disse que ele tinha uma borda de fogo, e que subia e descia devagar. Por três ou quatro minutos. Depois da notícia, contam que outras pessoas também disseram ter visto.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 5.6
+     },
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": 0,
+       "y": 2.2,
+       "z": -1.2,
+       "esc": 1.0,
+       "cor": "#ff9a3a",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "suave",
+         "y": 1.6
+        },
+        {
+         "em": 2.5,
+         "dur": 2.5,
+         "jeito": "suave",
+         "y": 2.2
+        }
+       ],
+       "fora": true
+      }
+     ],
+     "sons": [
+      {
+       "em": "fogo",
+       "som": "disco"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "em": "Por",
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.0
+     },
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 2.0,
+       "z": -1.5,
+       "esc": 0.8,
+       "cor": "#ff9a3a"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 A 4 MINUTOS",
+       "em": "minutos",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Depois",
+     "lugar": "povo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": 0.5
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "texto": "Foi disco voador? Calma. Quase todos esses relatos apareceram depois que o caso saiu nos jornais. Memória é assim. Ela muda quando a gente já sabe o final.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "jornal_a",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "em": "Quase",
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "em": "Memória",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "texto": "Também não dá para chamar a mulher de mentirosa. Podia ser um balão, um reflexo, uma luz da cidade. Ninguém fotografou.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "baloes",
+       "x": -0.5,
+       "y": 2.0,
+       "z": -1,
+       "esc": 0.8
+      },
+      {
+       "tipo": "luz",
+       "x": 0.5,
+       "y": 2.0,
+       "z": -1,
+       "esc": 0.8,
+       "cor": "#ff9a3a"
+      }
+     ],
+     "textos": [],
+     "em": "Podia",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "fotografo",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NINGUÉM FOTOGRAFOU!",
+       "em": "fotografou",
+       "y": 0.16,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "Ninguém",
+     "sons": [
+      {
+       "em": "fotografou",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     },
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "f04b",
+   "texto": "E tem um detalhe que pouca gente nota. As máscaras deveriam ser usadas na hora do sinal. Uma delas, segundo um dos relatos, estava na mão, e não no rosto. Será que o sinal nunca chegou?",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "em": "máscaras",
+     "sons": []
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": 0.25
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "segundo",
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "em": "Será",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "texto": "Alguém viu uma luz naquela noite? Sem resposta. Prova de que era nave de outro mundo? Lenda.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ],
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.9,
+       "texto": "SEM RESPOSTA",
+       "abre": "resposta",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "resposta",
+       "som": "batida"
+      }
+     ],
+     "textos": []
+    },
+    {
+     "em": "Prova",
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Lenda",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true,
+      "livre": true,
+      "giro": 0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.65,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#e06d53",
+      "cor2": "#f0846b"
+     },
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "texto": "Só que existia um jeito de resolver o caso sem disco voador nenhum. Bastava um exame.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "em": "bastava",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "texto": "Se os dois tomaram alguma coisa, o corpo guardava a resposta.",
+   "tom": [
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    6,
+    "O EXAME"
+   ],
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.4,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O EXAME",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "O exame mostrou que não havia tiro, nem faca, nem pancada. O papel falou em parada do coração. Mas isso só diz que o coração parou. Não diz por quê.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "clinica",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "papel",
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PARADA CARDÍACA",
+       "de": "delegado",
+       "em": "coração"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "coração#2",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "texto": "Faltava procurar veneno. E esse teste nunca foi feito. Quando foram atrás, o tempo já tinha estragado o que precisava ser examinado.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "serio"
+      },
+      {
+       "quem": "policial",
+       "x": 0.45,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "nunca",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0.1,
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "atrás",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "relogio",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h02b",
+   "texto": "Isso aconteceu por descuido, por falta de estrutura, ou por excesso de trabalho. Os relatos não concordam. O resultado foi o mesmo. A pergunta mais importante do caso ficou numa gaveta, até não dar mais tempo.",
+   "tom": [
+    "serio",
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": -0.5,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      },
+      {
+       "quem": "policial",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "relatos",
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "resultado",
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0,
+       "faz": "tranca",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "até",
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "texto": "Três dias no morro. Mais a demora depois. E o caso perdeu a única testemunha que não podia mentir.",
+   "tom": [
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 4.4
+     },
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 DIAS NO MATO",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "demora",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "texto": "Sem o exame, sobrou espaço para tudo. Falaram em crime encomendado. Falaram em contrabando de peças de televisão. Anos depois, um preso disse que sabia de tudo, mas a história dele não se sustentou.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      },
+      {
+       "quem": "policial",
+       "x": 0.45,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "contrabando",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.2
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "preso",
+     "lugar": "a_cela",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "maroto"
+      },
+      {
+       "quem": "delegado",
+       "x": 0.45,
+       "z": 0,
+       "faz": "le",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU SEI DE TUDO!",
+       "de": "ladrao",
+       "em": "sabia"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h04b",
+   "texto": "Cada teoria explica uma parte e esquece outra. O contrabando não explica as máscaras. O crime não explica o bilhete. A cápsula explica quase tudo, mas ninguém sabe o que tinha dentro dela.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "O",
+     "lugar": "a_oficina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "crime",
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": -0.15,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "caderno",
+       "x": 0.3,
+       "y": 0,
+       "z": -0.35,
+       "com": "delegado"
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "cápsula",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.15
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "texto": "Do que eles morreram? Sem resposta. E esse carimbo dói, porque dava para ter respondido.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.9,
+       "texto": "SEM RESPOSTA",
+       "abre": "resposta",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "resposta",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "em": "dói",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "E tem uma última folha nesta pasta. Talvez eles não tenham sido os primeiros.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    7,
+    "O OUTRO CASO"
+   ],
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "k_abre",
+       "x": 0,
+       "y": 0.62,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "7",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O OUTRO CASO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Contam que, em 1962, quatro anos antes, outro técnico de televisão foi encontrado sem vida. Em outro morro do estado do Rio. E que havia uma máscara de chumbo perto dele.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.4,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1962",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "outro",
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Em#2",
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "delegado",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "máscara",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "texto": "Se for verdade, tudo muda. Seria um grupo repetindo a mesma experiência. Só que os relatos são poucos, e um copia o outro. A gente não achou um documento que confirme.",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      },
+      {
+       "quem": "eletronico2",
+       "x": 0.45,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "relatos",
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "documento",
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "texto": "O primeiro homem da máscara existiu? Sem resposta.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.9,
+       "texto": "SEM RESPOSTA",
+       "abre": "resposta",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "resposta",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "texto": "No fim, sobraram duas famílias. Duas casas em Campos onde alguém disse até logo, e ficou esperando. Para elas, isso nunca foi um mistério de internet.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "esperando",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": 0,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "mistério",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z01",
+   "texto": "Vamos fechar a pasta. As máscaras, feitas por eles para proteger os olhos: verdade. A nave em cima do morro: lenda, até alguém provar. Quem escreveu o bilhete, a luz, o outro caso e a causa das mortes: sem resposta.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "k_abre",
+       "x": 0,
+       "y": 0.62,
+       "z": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": "fechar",
+       "som": "porta"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "em": "feitas",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "objetos": [
+      {
+       "tipo": "mascara_chumbo",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 0.9
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.8,
+       "z": 0.5,
+       "texto": "VERDADE",
+       "abre": "verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "sons": [
+      {
+       "em": "verdade",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "gente": [],
+     "textos": []
+    },
+    {
+     "em": "nave",
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0
+     },
+     "objetos": [
+      {
+       "tipo": "nave",
+       "x": 0,
+       "y": 1.2,
+       "z": 0,
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.8,
+       "z": 0.5,
+       "texto": "LENDA",
+       "abre": "lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "sons": [
+      {
+       "em": "lenda",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "em": "bilhete",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "SEM RESPOSTA",
+       "abre": "sem",
+       "cor": "#5a4a9a",
+       "esc": 0.9
+      }
+     ],
+     "sons": [
+      {
+       "em": "resposta",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "z02",
+   "texto": "É o maior número de carimbos sem resposta que a gente já deu. E tudo por causa de um exame que não foi feito a tempo.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "tudo",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "tempo",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "z03",
+   "texto": "Agora é com você. Que sinal você acha que eles esperavam? Conta aqui embaixo, com respeito a quem ficou. Eu leio os comentários.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "morro_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 1.8,
+       "z": -1,
+       "esc": 0.5,
+       "cor": "#ff9900"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "QUE SINAL?",
+       "em": "sinal",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Conta",
+     "lugar": "liso",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "leio",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 2.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z04",
+   "texto": "No próximo caso, um avião enorme da Varig decola do Japão, com um tesouro a bordo. E some. Nunca acharam nem um parafuso. Se inscreve para não perder. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "animado",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "d_japao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.5,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": -1.2,
+       "y": 1.5,
+       "z": 0,
+       "esc": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "suave",
+         "x": 1.2,
+         "y": 2.2
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "tesouro",
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1
+      },
+      {
+       "tipo": "b_moeda_ouro",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.3,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "some",
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 8.0,
+      "livre": true
+     },
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "SUMIU!",
+       "em": "parafuso",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "some",
+       "som": "disco"
+      }
+     ],
+     "gente": [],
+     "objetos": []
+    },
+    {
+     "em": "inscreve",
+     "lugar": "liso",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.35
+      },
+      {
+       "quem": "jornalista",
+       "x": 2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    }
+   ]
+  }
+ ]
+}

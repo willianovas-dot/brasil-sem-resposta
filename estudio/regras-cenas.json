@@ -894,5 +894,191 @@
    ],
    "entra": "cortina"
   }
+ },
+ {
+  "id": 23,
+  "errado": "A testemunha falou de uma luz redonda e laranja, e a cena mostrou um disco voador pronto.",
+  "certo": "Desenhe só o que a testemunha disse. Se é dúvida, mostre a dúvida (uma luz, um vulto), nunca a resposta.",
+  "vezes": 1,
+  "de": "mascaras-de-chumbo-longo f01-3",
+  "dia": "2026-12-28",
+  "antes": {
+   "em": "viu",
+   "lugar": "morro_noite",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 5.2,
+    "fixo": true
+   },
+   "gente": [
+    {
+     "quem": "senhora",
+     "x": -0.6,
+     "z": 0,
+     "faz": "aponta",
+     "cara": "assustado",
+     "para": [
+      0.5,
+      2.2,
+      -1
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "disco",
+     "x": 0.5,
+     "y": 2.2,
+     "z": -1,
+     "esc": 0.9,
+     "cor": "#ff9a3a"
+    }
+   ]
+  },
+  "depois": {
+   "em": "viu",
+   "lugar": "morro_noite",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 5.2,
+    "fixo": true
+   },
+   "gente": [
+    {
+     "quem": "senhora",
+     "x": -0.6,
+     "z": 0,
+     "faz": "aponta",
+     "cara": "assustado",
+     "para": [
+      0.5,
+      2.2,
+      -1
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "luz",
+     "x": 0.5,
+     "y": 2.2,
+     "z": -1,
+     "esc": 0.9,
+     "cor": "#ff9a3a",
+     "raio": 0.4
+    }
+   ]
+  }
+ },
+ {
+  "id": 24,
+  "errado": "A tv apareceu com GOL! na tela, que não tem nada com a história.",
+  "certo": "Objeto que tem tela, placa ou papel leva o texto da cena: tela na tv, texto na placa, nomes nas pastas (k_pastas), texto em k_abre.",
+  "vezes": 1,
+  "de": "mascaras-de-chumbo-longo b01-3",
+  "dia": "2026-12-28",
+  "antes": {
+   "em": "televisão",
+   "lugar": "sala_casa",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 4.2,
+    "fixo": true
+   },
+   "gente": [
+    {
+     "quem": "eletronico",
+     "x": -0.6,
+     "z": 0,
+     "faz": "aponta",
+     "cara": "feliz",
+     "para": [
+      0.6,
+      0.8,
+      0.2
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "tv",
+     "x": 0.6,
+     "y": 0,
+     "z": 0.2,
+     "esc": 1.0
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "TELEVISÃO EM 1966",
+     "em": "novidade",
+     "cor": "branco",
+     "tam": 92
+    }
+   ]
+  },
+  "depois": {
+   "em": "televisão",
+   "lugar": "sala_casa",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 4.2,
+    "fixo": true
+   },
+   "gente": [
+    {
+     "quem": "eletronico",
+     "x": -0.6,
+     "z": 0,
+     "faz": "aponta",
+     "cara": "feliz",
+     "para": [
+      0.6,
+      0.8,
+      0.2
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "tv",
+     "x": 0.6,
+     "y": 0,
+     "z": 0.2,
+     "esc": 1.0,
+     "tela": "TV"
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "TELEVISÃO EM 1966",
+     "em": "novidade",
+     "cor": "branco",
+     "tam": 92
+    }
+   ]
+  }
  }
 ]

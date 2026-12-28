@@ -588,7 +588,13 @@
        "tipo": "k_pastas",
        "x": 0,
        "y": 0.62,
-       "z": 0
+       "z": 0,
+       "nomes": [
+        "QUANTAS?",
+        "COMO?",
+        "O VENENO",
+        "O FAROLEIRO"
+       ]
       }
      ],
      "textos": [],
@@ -854,7 +860,13 @@
        "tipo": "k_pastas",
        "x": 0,
        "y": 0.62,
-       "z": 0
+       "z": 0,
+       "nomes": [
+        "QUANTAS?",
+        "COMO?",
+        "O VENENO",
+        "O FAROLEIRO"
+       ]
       }
      ],
      "textos": [],
@@ -5642,7 +5654,13 @@
        "tipo": "k_pastas",
        "x": 0,
        "y": 0.62,
-       "z": 0
+       "z": 0,
+       "nomes": [
+        "QUANTAS?",
+        "COMO?",
+        "O VENENO",
+        "O FAROLEIRO"
+       ]
       }
      ],
      "textos": [
@@ -5679,7 +5697,8 @@
        "tipo": "k_abre",
        "x": 0.3,
        "y": 0.62,
-       "z": 0
+       "z": 0,
+       "texto": "O|FAROLEIRO"
       }
      ],
      "textos": [],
@@ -7622,7 +7641,8 @@
        "tipo": "k_abre",
        "x": 0.3,
        "y": 0.62,
-       "z": 0
+       "z": 0,
+       "texto": "O|FAROLEIRO"
       }
      ],
      "textos": [],

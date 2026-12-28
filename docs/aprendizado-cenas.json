@@ -16,5 +16,14 @@
   "falas_que_faltaram": 0,
   "certas": 48,
   "regras": 22
+ },
+ {
+  "ep": "mascaras-de-chumbo-longo",
+  "dia": "2026-12-28",
+  "cenas": 172,
+  "corrigidas": 17,
+  "falas_que_faltaram": 0,
+  "certas": 90,
+  "regras": 24
  }
 ]
