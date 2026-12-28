@@ -21,7 +21,7 @@ SR = 24000
 URL = os.environ.get("GEMINI_URL", "https://generativelanguage.googleapis.com/v1beta/interactions")
 MODELO = "gemini-3.8-flash-tts"
 JEITO = ("Narrador brasileiro, português do Brasil, sotaque neutro de São Paulo. Voz grave, natural e misteriosa, "
-         "como quem conta um segredo a um amigo. Ritmo fluido, com pausas curtas de suspense e leve ironia nas brincadeiras.")
+         "como quem conta um segredo a um amigo. Ritmo fluido e ágil, de vídeo curto, com pausas curtas de suspense e leve ironia nas brincadeiras.")
 limpa = lambda s: re.sub(r"[^a-z0-9]", "", "".join(c for c in unicodedata.normalize("NFD", s.lower()) if not unicodedata.combining(c)))
 frases_de = lambda t: re.split(r"(?<=[.!?])\s+", t)
 
@@ -135,28 +135,35 @@ def tudo(falas, voz):
         print("ouvi:", " ".join(w[0] for w in ouvidas))
         if nota < .7:
             raise SystemExit("A leitura saiu diferente do texto. Grave de novo.")
-        cheio = np.where(np.abs(som) > .012)[0]
+        cheio = np.where(np.abs(som) > .006)[0]
         ini = [cheio[0] / SR] + [p[1] for p in limites]
         fim = [p[0] for p in limites] + [cheio[-1] / SR]
+        vaos = [i - f for i, f in zip(ini[1:], fim)]
+        antes = [min(.16, ini[0])] + [min(.16, v / 2) for v in vaos]  # folga dentro da própria pausa: nunca corta o começo nem o fim da palavra
+        depois = [min(.3, v / 2) for v in vaos] + [min(.35, len(som) / SR - fim[-1])]
         ganho = min(.09 / np.sqrt(np.mean(som[np.abs(som) > .01] ** 2)), .95 / np.abs(som).max())
         for f in lote:
             meus = [i for i, d in enumerate(dono) if d[0] == f["id"]]
             partes, lista, c = [], [], 0.0
+            if f is falas[0]:  # um respiro antes da primeira palavra: o celular costuma comer o comecinho do som
+                partes.append(np.zeros(int(.25 * SR), "float32")); c = len(partes[0]) / SR
             for i in meus:
-                a, b = max(0, ini[i] - .02), fim[i] + .05
-                b = max(b, a + .15)
+                a, b = max(0, ini[i] - antes[i]), fim[i] + depois[i]
                 x = som[int(a * SR):int(b * SR)] * ganho
                 n = min(len(x) // 2, SR // 200)
                 x = x.copy(); x[:n] *= np.linspace(0, 1, n); x[-n:] *= np.linspace(1, 0, n)
                 dur, ps = len(x) / SR, [k for k, (q, _) in enumerate(pal) if q == i]
-                ant = 0.0
+                voz_ini, voz_fim = ini[i] - a, max(ini[i] - a + .1, dur - depois[i])
+                ant = voz_ini
                 for j, k in enumerate(ps):
-                    p0 = 0.0 if j == 0 else min(dur, max(ant, t[k][0] - a))
-                    p1 = dur if j == len(ps) - 1 else min(dur, max(p0 + .02, t[k + 1][0] - a))
+                    p0 = voz_ini if j == 0 else ant
+                    p1 = voz_fim if j == len(ps) - 1 else min(voz_fim, max(p0 + .02, t[k + 1][0] - a))
                     lista.append([c + p0, c + p1, pal[k][1]]); ant = p1
-                pausa = (ini[i + 1] - fim[i] - .07) if i + 1 < len(ini) else .3
-                pausa = min(.65, max(f.get("pausa", .25) if i == meus[-1] else .12, pausa))
-                partes += [x, np.zeros(int(pausa * SR), "float32")]
-                c += dur + int(pausa * SR) / SR
+                vao = vaos[i] if i < len(vaos) else .3
+                usado = depois[i] + (antes[i + 1] if i < len(vaos) else 0)
+                quer = max(f.get("pausa", .25) if i == meus[-1] else .12, min(.6, vao))
+                pausa = np.zeros(int(max(0, quer - usado) * SR), "float32")
+                partes += [x, pausa]
+                c += dur + len(pausa) / SR
             saida[f["id"]] = (np.concatenate(partes), lista)
     return saida
