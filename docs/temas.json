@@ -4,14 +4,14 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "roubo-da-taca, taca-da-copa",
-  "nota": 28
+  "nota": 27
  },
  {
   "nome": "ET de Varginha",
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "et-de-varginha",
-  "nota": 75
+  "nota": 74
  },
  {
   "nome": "Operação Prato",
@@ -19,7 +19,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 60
+  "nota": 59
  },
  {
   "nome": "O padre dos balões",
@@ -37,7 +37,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "É lenda: deixar isso bem claro",
-  "nota": 46,
+  "nota": 45,
   "escolhido": 2,
   "pasta": "mapinguari"
  },
@@ -56,7 +56,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 72,
+  "nota": 71,
   "pasta": "cesio-137"
  },
  {
@@ -65,7 +65,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 69,
+  "nota": 68,
   "pasta": "bateau-mouche"
  },
  {
@@ -83,7 +83,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 63,
+  "nota": 62,
   "pasta": "edificio-joelma"
  },
  {
@@ -151,7 +151,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "titanic-brasileiro",
-  "nota": 26
+  "nota": 25
  },
  {
   "nome": "Chupacabra",
@@ -178,7 +178,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "ratanaba",
-  "nota": 42
+  "nota": 41
  },
  {
   "nome": "Pedra do Ingá",
@@ -209,7 +209,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "roubo-do-banco-central",
-  "nota": 42
+  "nota": 41
  },
  {
   "nome": "Meteorito do Bendegó",
@@ -265,7 +265,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 34
+  "nota": 33
  },
  {
   "nome": "A guerra da lagosta",
@@ -310,7 +310,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "voo-varig-254",
-  "nota": 46
+  "nota": 47
  },
  {
   "nome": "Lampião e o filme",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 36
+  "nota": 37
  },
  {
   "nome": "Império do Acre",
@@ -645,7 +645,8 @@
   "resumo": "O paraíso já foi cadeia",
   "curto": "na fila",
   "longo": "na fila",
-  "escolhido": 11
+  "escolhido": 11,
+  "nota": 46
  },
  {
   "nome": "Furacão Catarina",
@@ -653,49 +654,56 @@
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
   "curto": "na fila",
   "longo": "na fila",
-  "escolhido": 10
+  "escolhido": 10,
+  "nota": 42
  },
  {
   "nome": "A noiva de Paranapiacaba",
   "resumo": "A vila inglesa que some na neblina",
   "curto": "na fila",
   "longo": "na fila",
-  "escolhido": 9
+  "escolhido": 9,
+  "nota": 40
  },
  {
   "nome": "Caipora",
   "resumo": "O dono da mata que engana o caçador",
   "curto": "na fila",
   "longo": "na fila",
-  "escolhido": 8
+  "escolhido": 8,
+  "nota": 40
  },
  {
   "nome": "Iara, a mãe d'água",
   "resumo": "A sereia que canta no fundo do rio",
   "curto": "na fila",
   "longo": "na fila",
-  "escolhido": 7
+  "escolhido": 7,
+  "nota": 39
  },
  {
   "nome": "Negrinho do Pastoreio",
   "resumo": "A lenda que ajuda a achar o que você perdeu",
   "curto": "na fila",
   "longo": "na fila",
-  "escolhido": 6
+  "escolhido": 6,
+  "nota": 38
  },
  {
   "nome": "Capelobo",
   "resumo": "Focinho de tamanduá e corpo de gente",
   "curto": "na fila",
   "longo": "na fila",
-  "escolhido": 5
+  "escolhido": 5,
+  "nota": 33
  },
  {
   "nome": "O bebê-diabo",
   "resumo": "O jornal que inventou um monstro no ABC, em 1975",
   "curto": "na fila",
   "longo": "na fila",
-  "escolhido": 4
+  "escolhido": 4,
+  "nota": 32
  },
  {
   "nome": "Monte Roraima",
@@ -720,14 +728,6 @@
   "nota": 54
  },
  {
-  "nome": "A fuga de helicóptero do Escadinha",
-  "resumo": "Saiu do presídio pelo ar, em 1985",
-  "curto": "na fila",
-  "longo": "na fila",
-  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 52
- },
- {
   "nome": "Revolta dos Malês",
   "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
   "curto": "na fila",
@@ -735,12 +735,20 @@
   "nota": 52
  },
  {
+  "nome": "A fuga de helicóptero do Escadinha",
+  "resumo": "Saiu do presídio pelo ar, em 1985",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 51
+ },
+ {
   "nome": "A tragédia do circo de Niterói",
   "resumo": "O incêndio que mudou a medicina no Brasil, em 1961",
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 51
+  "nota": 50
  },
  {
   "nome": "Tiradentes: a cabeça que sumiu",
