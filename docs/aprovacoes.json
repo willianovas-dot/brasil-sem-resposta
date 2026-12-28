@@ -139,5 +139,16 @@
   "pedido": 105,
   "aprovado": "2026-12-28T19:49:52-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "fuga-de-anita",
+  "gravacao": 52094386711,
+  "lacre": "2d0f4f397449239b03857881fd96178b",
+  "video": "",
+  "titulo": "Anita Garibaldi: a fuga a cavalo que virou lenda #shorts",
+  "horario": "2027-01-01T18:00",
+  "pedido": 106,
+  "aprovado": "2026-12-28T19:50:00-03:00",
+  "estado": "valida"
  }
 ]
