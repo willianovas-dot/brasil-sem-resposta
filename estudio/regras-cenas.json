@@ -1,0 +1,9 @@
+[
+ {"id": 1, "errado": "Abrir o vídeo com um objeto parado ou só com o cenário.", "certo": "A primeira cena já tem alguém correndo, gritando, caindo ou fugindo, com etiqueta grande em 0.05.", "vezes": 0},
+ {"id": 2, "errado": "Uma cena só para a fala inteira, com 6 segundos ou mais.", "certo": "Trocar de cena a cada 2 a 3 segundos, na palavra em que o assunto muda.", "vezes": 0},
+ {"id": 3, "errado": "Três cenas seguidas em fundo liso.", "certo": "No máximo duas; prefira um lugar que exista na história.", "vezes": 0},
+ {"id": 4, "errado": "Balão ou etiqueta que repete a frase falada.", "certo": "Balão curto, de 1 a 4 palavras, que acrescenta a piada ou a reação. Etiqueta só com o dado: ano, lugar, número.", "vezes": 0},
+ {"id": 5, "errado": "Personagem rindo ou fazendo piada em cena de morte ou tragédia.", "certo": "Cara séria ou triste, sem balão engraçado e sem estouro.", "vezes": 0},
+ {"id": 6, "errado": "Texto ou objeto na frente do rosto.", "certo": "Pessoas e objetos separados no x por 0.9 ou mais; estouro com y entre 0.11 e 0.18.", "vezes": 0},
+ {"id": 7, "errado": "Usar a mesma pessoa como dois personagens diferentes da história.", "certo": "Cada pessoa da história tem um personagem só, do começo ao fim, com roupa da época.", "vezes": 0}
+]

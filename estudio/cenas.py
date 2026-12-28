@@ -1,0 +1,161 @@
+"""Confere as cenas de um roteiro sem ninguém olhar: nome errado, palavra que não existe, cena curta demais, cena repetida ou vazia, rosto coberto, gente cortada.
+Uso: python3 estudio/cenas.py episodios/NOME [curto|longo]      (sai com erro se achar problema grave)
+Quem monta as cenas é o estudio/montador.py. As regras aprendidas ficam em estudio/regras-cenas.json."""
+import functools, http.server, json, re, sys, threading, unicodedata
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+norma = lambda s: re.sub(r"[^a-z0-9 ]", "", "".join(c for c in unicodedata.normalize("NFD", str(s).lower()) if not unicodedata.combining(c))).strip()
+SONS = {"porta", "toc", "boing", "passos", "torcida", "batida", "chuva", "disco", "jingle"}
+CARIMBO = {"k_selo", "b_selo", "c_selo", "carimbo"}  # feitos para cobrir a cara; em outro objeto, ponha "cobre": true
+MODULOS = re.findall(r"import '/motor/([\w-]+)\.js'", (RAIZ / "motor/diretor.js").read_text(encoding="utf-8"))
+
+
+def ensaio(falas):
+    """Tempos de mentira, pelo tamanho das palavras: servem para conferir antes de gastar a voz."""
+    t, saida = 0.0, []
+    for f in falas:
+        a, pal = t, []
+        for w in f.get("texto", "").split():
+            d = .2 + .034 * len(w); pal.append([round(t, 3), round(t + d, 3), w]); t += d
+            if w[-1] in ".!?:": t += .28
+        t += f["silencio"] if "silencio" in f else f.get("pausa", .3) * .6
+        saida.append({"id": f["id"], "ini": round(a, 3), "fim": round(t, 3), "pal": pal})
+    return saida
+
+
+class Tela:
+    """O navegador que desenha as cenas. Use com "with"."""
+    def __enter__(self):
+        from playwright.sync_api import sync_playwright
+        class Mudo(http.server.SimpleHTTPRequestHandler):
+            def log_message(self, *a): pass
+        self.sv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Mudo, directory=str(RAIZ)))
+        threading.Thread(target=self.sv.serve_forever, daemon=True).start()
+        self.pw = sync_playwright().start()
+        self.nav = self.pw.chromium.launch(args=["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"])
+        self.pag = self.nav.new_page(); self.url = f"http://127.0.0.1:{self.sv.server_port}"; self.erros = []
+        self.pag.on("pageerror", lambda e: self.erros.append(str(e)))
+        return self
+
+    def __exit__(self, *a):
+        self.nav.close(); self.pw.stop(); self.sv.shutdown()
+
+    def nomes(self):
+        self.pag.goto(self.url + "/README.md")
+        return self.pag.evaluate("""async m => { const c = await import('/motor/cenario.js'), e = await import('/motor/elenco.js'); for (const f of m) await import(`/motor/${f}.js`);
+          return { lugar: Object.keys(c.lugares), objeto: Object.keys(c.objetos), gente: Object.keys(e.FIG), faz: Object.keys(e.acoes), cara: Object.keys(e.caras) }; }""", MODULOS)
+
+    def abre(self, ep, formato):
+        self.erros.clear(); self.pag.goto(f"{self.url}/{Path(ep).resolve().relative_to(RAIZ).as_posix()}/index.html?formato={formato}")
+        try:
+            self.pag.wait_for_function("window.pronto", timeout=60000)
+        except Exception:
+            raise ValueError(self.erros[0] if self.erros else "a cena não abriu")
+        return self.pag.evaluate("planos")
+
+
+def quando(em, fala, base):
+    if not isinstance(em, str): return base + (em or 0)
+    pal, _, vez = em.partition("#")
+    l = [a for a, _, w in fala["pal"] if norma(w) == norma(pal)]
+    return l[int(vez or 1) - 1] if len(l) >= int(vez or 1) else None
+
+
+def papel(R, T, N, formato="curto"):
+    """O que dá para conferir só lendo. Devolve [(grave, fala, cena, texto)]."""
+    P = []; diz = lambda g, f, j, m: P.append((g, f["id"], j, m)); lisos = 0; antes = None
+    for f, t in zip(R["falas"], T):
+        pl = f.get("planos") or []
+        if not pl:
+            diz(1, f, 0, "a fala não tem cena"); continue
+        ini = [t["ini"]]
+        for j, p in enumerate(pl[1:], 1):
+            q = quando(p.get("em"), t, t["ini"]) if p.get("em") is not None else None
+            if q is None: diz(1, f, j, f'a cena começa na palavra "{p.get("em")}", que não está na fala'); q = ini[-1]
+            ini.append(q)
+        for j, p in enumerate(pl):
+            a, b = ini[j], ini[j + 1] if j + 1 < len(ini) else t["fim"]
+            if b - a < .7: diz(1, f, j, f"dura só {b - a:.1f} s ou está fora de ordem; junte com a cena vizinha ou mude a palavra de entrada")
+            if b - a > (7 if formato == "longo" else 6) and "silencio" not in f: diz(0, f, j, f"dura {b - a:.1f} s; divida em duas cenas")
+            if p.get("lugar") not in N["lugar"]: diz(1, f, j, f'lugar que não existe: "{p.get("lugar")}"')
+            ids = {g.get("id", g.get("quem")) for g in p.get("gente", [])}
+            if len(ids) < len(p.get("gente", [])): diz(1, f, j, "duas pessoas com o mesmo nome na cena; dê um id diferente para cada")
+            for g in p.get("gente", []):
+                if g.get("quem") not in N["gente"]: diz(1, f, j, f'personagem que não existe: "{g.get("quem")}"')
+                for q in [g, *g.get("muda", [])]:
+                    if q.get("faz") and q["faz"] not in N["faz"]: diz(1, f, j, f'ação que não existe: "{q["faz"]}"')
+                    if q.get("cara") and q["cara"] not in N["cara"]: diz(1, f, j, f'cara que não existe: "{q["cara"]}"')
+            for o in p.get("objetos", []):
+                if o.get("tipo") not in N["objeto"]: diz(1, f, j, f'objeto que não existe: "{o.get("tipo")}"')
+                if o.get("com") and o["com"] not in ids: diz(1, f, j, f'objeto na mão de quem não está na cena: "{o["com"]}"')
+            for x in p.get("textos", []):
+                if x.get("tipo") == "balao" and x.get("de") not in ids: diz(1, f, j, f'balão de quem não está na cena: "{x.get("de")}"')
+                if len(str(x.get("texto", "")).replace("|", " ")) > 34: diz(0, f, j, f'texto comprido na tela: "{x["texto"]}"')
+            for s in p.get("sons", []):
+                if s.get("som") not in SONS: diz(1, f, j, f'som que não existe: "{s.get("som")}"')
+            for o in [*p.get("textos", []), *p.get("sons", []), *[m for q in [*p.get("gente", []), *p.get("objetos", [])] for m in [*q.get("mov", []), *q.get("muda", [])]]]:
+                e = o.get("em")
+                if isinstance(e, str):
+                    q = quando(e, t, a)
+                    if q is None: diz(1, f, j, f'usa a palavra "{e}", que não está na fala')
+                    elif not a - .15 <= q <= b - .2: diz(1, f, j, f'"{o.get("texto") or o.get("som") or e}" entra na palavra "{e}", que é dita fora desta cena')
+            if not p.get("gente") and not p.get("objetos") and not p.get("textos") and p.get("lugar") == "liso": diz(1, f, j, "cena vazia: só o fundo liso")
+            lisos = lisos + 1 if p.get("lugar") == "liso" else 0
+            if lisos == 3: diz(0, f, j, "terceira cena seguida em fundo liso; use um lugar de verdade")
+            cara = json.dumps([p.get("lugar"), sorted(str(g.get("quem")) + str(g.get("faz")) for g in p.get("gente", [])), sorted(str(o.get("tipo")) for o in p.get("objetos", []))])
+            if cara == antes and (p.get("gente") or p.get("objetos")): diz(0, f, j, "igual à cena anterior; mude o lugar, a ação ou o objeto")
+            antes = cara
+    return P
+
+
+def olho(tela, ep, R, formato="curto", so=None):
+    """O que só dá para medir desenhando: usa a geometria da cena, não palpite."""
+    planos = tela.abre(ep, formato); P = []
+    onde = [(f["id"], j) for f in R["falas"] for j in range(len(f.get("planos", [])))]
+    for (fid, j), (a, b, _) in zip(onde, planos):
+        if so is not None and (fid, j) not in so: continue
+        cena = next(f for f in R["falas"] if f["id"] == fid)["planos"][j]
+        livre = {"objeto:" + str(o.get("id") or o["tipo"]) for o in cena.get("objetos", []) if o.get("cobre") or o["tipo"] in CARIMBO}
+        visto = {}; fotos = [.3, .6, .92]
+        for k in fotos:
+            e = tela.pag.evaluate("t => examina(t)", a + (b - a) * k); W, H = e["W"], e["H"]
+            for g in e["gente"]:
+                dentro = 0 < g["x"] < W and 0 < g["y"] < H and not g["atras"]
+                if g["fora"] and not dentro: continue
+                if g["r"] < H * .008: continue
+                if not dentro or g["x"] - g["r"] * .5 < 0 or g["x"] + g["r"] * .5 > W or g["y"] - g["r"] * .6 < 0:
+                    if not g["fora"]: visto.setdefault(("corte", g["id"], ""), []).append(k)
+                    continue
+                if g["olha"] > .25 and g["tapa"] >= 2 and max(g["quem"], key=g["quem"].get) not in livre:
+                    visto.setdefault(("tapa", g["id"], max(g["quem"], key=g["quem"].get)), []).append(k)
+                for tp, tx, x0, y0, x1, y1 in e["textos"]:
+                    r = g["r"] * .7; ax, ay = max(0, min(x1, g["x"] + r) - max(x0, g["x"] - r)), max(0, min(y1, g["y"] + r) - max(y0, g["y"] - r))
+                    if g["olha"] > .25 and ax * ay > (2 * r) ** 2 * .15: visto.setdefault(("texto", g["id"], tx), []).extend([k] * (2 if ax * ay > (2 * r) ** 2 * .25 else 1))  # texto fica parado: uma vez já é defeito
+        for (tipo, quem, por), ks in visto.items():
+            if len(ks) < 2: continue  # passou na frente por um instante: normal
+            P.append((1, fid, j, {"corte": f'"{quem}" está cortado na borda da tela; chegue mais perto do centro (x menor) ou afaste a câmera',
+                                  "tapa": f'o rosto de "{quem}" está coberto por {por}; separe os dois no x ou ponha {por} mais atrás (z menor)',
+                                  "texto": f'o texto "{por}" cobre o rosto de "{quem}"; suba ou encurte o texto, ou desça a mira da câmera'}[tipo]))
+    return P
+
+
+def confere(tela, ep, formato="curto", tempos=None):
+    ep = Path(ep); R = json.loads((ep / "roteiro.json").read_text(encoding="utf-8"))
+    T = tempos or ensaio(R["falas"]); P = papel(R, T, tela.nomes(), formato)
+    if any(g for g, *_ in P): return P  # nome ou palavra errada: nem adianta desenhar
+    (ep / "tempos.json").write_text(json.dumps(T, ensure_ascii=False), encoding="utf-8")
+    try:
+        return P + olho(tela, ep, R, formato)
+    except ValueError as e:
+        return P + [(1, R["falas"][0]["id"], 0, f"o desenho não abriu: {e}")]
+
+
+if __name__ == "__main__":
+    ep = Path(sys.argv[1]); formato = sys.argv[2] if len(sys.argv) > 2 else "curto"
+    ap = ep / "tempos-aprovados.json"
+    with Tela() as t:
+        P = confere(t, ep, formato, json.loads(ap.read_text(encoding="utf-8")) if ap.exists() else None)
+    for g, f, j, m in P: print("GRAVE" if g else "aviso", f, f"cena {j + 1}:", m)
+    print(f"{ep.name}: {sum(g for g, *_ in P)} graves, {sum(not g for g, *_ in P)} avisos")
+    raise SystemExit(1 if any(g for g, *_ in P) else 0)

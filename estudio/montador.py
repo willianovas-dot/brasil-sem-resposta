@@ -1,0 +1,239 @@
+"""O sistema monta as cenas sozinho: lê a narração, escolhe lugar, gente, objeto e texto, confere, conserta e tira fotos.
+Aprende de dois lugares: as cenas dos vídeos já feitos (exemplos) e as regras que o Claude escreve quando corrige (estudio/regras-cenas.json, por estudio/ensina.py).
+Uso: python3 estudio/montador.py NOME [curto|longo]   (roda na nuvem: montar.yml; usa a cota grátis do Gemini)
+Entra: episodios/NOME/roteiro.json só com as falas (id, texto, tom, pausa). Sai: o mesmo arquivo com as cenas, cenas-do-sistema.json e a pasta fotos-cenas/."""
+import base64, collections, copy, json, math, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+import cenas
+from cenas import norma
+
+MODELOS = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]  # todos na cota grátis; nunca ativar faturamento
+MAXIMO = int(os.environ.get("MAXIMO_PEDIDOS", "24"))  # pedidos ao Google por vídeo
+VAZIAS = set("a o as os e de do da dos das em no na nos nas um uma que se por para com mas foi era ele ela eles elas ao aos isso esse essa mais nao so ja sem como quem ate the seu sua".split())
+pedidos = 0
+
+
+def pergunta(partes, sistema, calor=.7):
+    """Pede uma resposta em JSON. Troca de modelo se um estiver ocupado ou sem cota."""
+    global pedidos
+    chave = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not chave: raise SystemExit("Falta o segredo GEMINI_API_KEY.")
+    corpo = json.dumps({"systemInstruction": {"parts": [{"text": sistema}]}, "contents": [{"role": "user", "parts": partes}],
+                        "generationConfig": {"responseMimeType": "application/json", "temperature": calor, "maxOutputTokens": 60000}}).encode()
+    for volta in range(3):
+        for m in list(MODELOS):
+            if pedidos >= MAXIMO: raise SystemExit(f"Parei no limite de {MAXIMO} pedidos ao Google por vídeo.")
+            pedidos += 1
+            try:
+                r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", corpo, {"x-goog-api-key": chave, "Content-Type": "application/json"})
+                with urllib.request.urlopen(r, timeout=400) as x: d = json.load(x)
+                t = "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
+                print(f"  {m}: {d.get('usageMetadata', {}).get('totalTokenCount')} tokens", flush=True)
+                return json.loads(re.sub(r"^```(json)?|```$", "", t.strip()))
+            except urllib.error.HTTPError as e:
+                msg = e.read().decode("utf-8", "replace"); print(f"  {m}: erro {e.code}: {msg[:200]!r}", flush=True)
+                if e.code in (401, 403): raise SystemExit("O Google recusou a chave.")
+                if e.code == 404 or (e.code == 429 and re.search("per ?day", msg, re.I)): MODELOS.remove(m)
+            except (OSError, ValueError, KeyError, IndexError) as e:
+                print(f"  {m}: resposta ruim ({type(e).__name__})", flush=True)
+        if not MODELOS: break
+        time.sleep(30 * (volta + 1))
+    raise SystemExit("O Google não respondeu: cota grátis de hoje acabou ou serviço ocupado. Tente mais tarde.")
+
+
+palavras = lambda t: {w for w in norma(t).split() if len(w) > 2 and w not in VAZIAS}
+
+
+def acervo(texto):
+    """Todas as falas já desenhadas, menos as do mesmo assunto (seria copiar)."""
+    meu, saida = palavras(texto), []
+    for a in sorted(Path("episodios").glob("*/roteiro.json")):
+        if a.parent.name.startswith(("capa-", "teste")) or a.parent.name in ("vinheta", "taca-etapa-3"): continue
+        F = [f for f in json.loads(a.read_text(encoding="utf-8"))["falas"] if f.get("planos") and f.get("texto")]
+        dele = palavras(" ".join(f["texto"] for f in F))
+        if len(meu & dele) > .55 * min(len(meu), len(dele) or 1): continue
+        saida += [(palavras(f["texto"]), f, a.parent.name) for f in F]
+    return saida
+
+
+def exemplos(fala, A, peso, n=2):
+    p = palavras(fala["texto"]); nota = lambda q: sum(peso[w] for w in p & q[0]) / (3 + len(q[0])) ** .5
+    return sorted(A, key=nota, reverse=True)[:n]
+
+
+def catalogo(N, A):
+    """Nome de cada peça e em que assunto ela já foi usada: é assim que o sistema sabe o que cada uma é."""
+    uso = {k: collections.defaultdict(collections.Counter) for k in ("lugar", "gente", "objeto")}; geral = collections.Counter()
+    for p, f, _ in A:
+        geral.update(p)
+        for c in f["planos"]:
+            uso["lugar"][c["lugar"]].update(p)
+            for g in c.get("gente", []): uso["gente"][g["quem"]].update(p)
+            for o in c.get("objetos", []): uso["objeto"][o["tipo"]].update(p)
+    linha = lambda k, n: n + (f" ({' '.join(w for w, _ in sorted(uso[k][n].items(), key=lambda x: -x[1] ** 1.5 / geral[x[0]])[:4])})" if uso[k][n] else "")
+    # peça nunca usada nos exemplos fica com o nome puro
+    return "\n".join(f"{t}: " + ", ".join(linha(k, n) for n in N[k] if n not in ("vinheta",)) for t, k in (("LUGARES", "lugar"), ("PERSONAGENS", "gente"), ("OBJETOS", "objeto"))) + f"\nAÇÕES (faz): {', '.join(N['faz'])}\nCARAS (cara): {', '.join(N['cara'])}\nSONS: {', '.join(sorted(cenas.SONS - {'jingle'}))}"
+
+
+def limpo(p):  # exemplo mais curto
+    return {k: v for k, v in p.items() if v not in ([], None)}
+
+
+def regras():
+    return "\n".join(f"- ERRADO: {r['errado']} CERTO: {r['certo']}" + (f" (já errou {r['vezes']} vezes: preste atenção)" if r["vezes"] > 1 else "") + (f"\n  antes: {json.dumps(r['antes'], ensure_ascii=False)[:500]}\n  depois: {json.dumps(r['depois'], ensure_ascii=False)[:500]}" if r.get("depois") else "")
+                     for r in json.loads(Path("estudio/regras-cenas.json").read_text(encoding="utf-8")))
+
+
+def manual(N, A, formato):
+    return f"""Você é o diretor de animação do canal "Brasil sem resposta": histórias reais do Brasil em desenho animado, com humor nas situações e respeito às vítimas.
+Você recebe a narração, fala por fala, e devolve as cenas que o programa vai desenhar. O vídeo é {'deitado (16:9), longo' if formato == 'longo' else 'em pé (9:16), curto'}.
+
+COMO É UMA CENA (JSON)
+{{"em": "palavra", "lugar": "...", "camera": {{"plano": "geral", "mira": [0, 1.2, 0]}}, "gente": [{{"quem": "...", "x": -0.5, "z": 0, "faz": "...", "cara": "...", "vira": 0.4, "muda": [{{"em": "palavra", "faz": "...", "cara": "..."}}], "mov": [{{"em": 0, "dur": 1.5, "x": 0.4, "jeito": "suave"}}]}}], "objetos": [{{"tipo": "...", "x": 0.6, "y": 0, "z": -0.3, "esc": 1}}], "textos": [{{"tipo": "etiqueta", "texto": "1962", "cor": "amarelo", "em": 0.1, "tam": 96}}, {{"tipo": "balao", "texto": "CADÊ?", "de": "quem", "em": "palavra"}}, {{"tipo": "estouro", "texto": "SUMIU!", "em": "palavra", "y": 0.13, "cor": "vermelho"}}], "sons": [{{"em": "palavra", "som": "batida"}}]}}
+- "em" da cena: a palavra da fala em que ela começa. A primeira cena da fala não tem "em". Dentro da cena, "em" é uma palavra dita DURANTE a cena ou os segundos desde o começo dela. Escreva a palavra igual à da fala, sem pontuação; "ilha#2" é a segunda vez que ela aparece.
+- x: esquerda negativo, direita positivo; {'cabe de -1.6 a 1.6' if formato == 'longo' else 'cabe de -0.7 a 0.7, com até 3 pessoas'}. z: positivo vem para a frente, negativo vai para o fundo. y: altura (0 é o chão; mesa e pedestal ficam em 0, coisa voando em 1.5 a 2.2).
+- câmera: "geral" (corpo inteiro) ou "medio" (cintura para cima, mira y 1.45) se ajustam sozinhas para caber todo mundo. Só objeto na cena: use "mira": [0, 1, 0] e "dist" de 3 a 6.
+- "vira": 0.5 olha para a direita, -0.5 para a esquerda. Quem conversa fica virado um para o outro.
+- cores de texto: amarelo, branco, vermelho, azul, verde. Texto na tela em MAIÚSCULAS e curto. Em "liso", ponha "fundo": {{"cor": "#4fb3a5", "cor2": "#6cc7b8"}}.
+- Use só nomes que estão nas listas. Os nomes entre parênteses dizem em que assunto a peça já apareceu.
+
+COMO ESCOLHER
+- Desenhe o que a frase conta, não uma pessoa falando. O espectador tem que entender a história com o som desligado.
+- Uma cena nova a cada 2 ou 3 segundos (umas 5 a 8 palavras). Varie lugar, plano e quem aparece.
+- Combine a peça com a época e o lugar da história. Na dúvida, prefira a peça mais simples.
+- Dê um personagem fixo para cada pessoa da história.
+
+REGRAS APRENDIDAS COM OS ERROS (obrigatórias)
+{regras()}
+
+PEÇAS QUE EXISTEM
+{catalogo(N, A)}"""
+
+
+def arruma(falas, novas):
+    """Encaixa as cenas que vieram na resposta e tira o que o programa sabe consertar sem perguntar."""
+    por = {n.get("id"): n.get("planos") for n in novas if isinstance(n, dict)}
+    for f in falas:
+        if not por.get(f["id"]): continue
+        f["planos"] = [p for p in por[f["id"]] if isinstance(p, dict) and p.get("lugar")]
+        for j, p in enumerate(f["planos"]):
+            if not j: p.pop("em", None)
+            for k in ("gente", "objetos", "textos", "sons"): p[k] = [o for o in p.get(k) or [] if isinstance(o, dict)]
+            p["camera"] = p.get("camera") if isinstance(p.get("camera"), dict) else {"plano": "geral", "mira": [0, 1.2, 0]}
+            for o in p["gente"] + p["objetos"]:
+                for e in ("x", "y", "z"):
+                    if o.get(e) is not None and not isinstance(o[e], (int, float)): o[e] = 0
+
+
+def conserta(R, P):
+    """Consertos de posição: contas simples, sem gastar pedido."""
+    F, n = {f["id"]: f for f in R["falas"]}, 0
+    for g, fid, j, m in P:
+        if not g or j >= len(F[fid].get("planos") or []): continue
+        p = F[fid]["planos"][j]; ache = lambda q: next((o for o in p["gente"] if o.get("id", o.get("quem")) == q), None)
+        if a := re.match(r'"(.+?)" está cortado', m):
+            if o := ache(a[1]):
+                o["x"] = round(o.get("x", 0) * .6, 2); n += 1
+                if p["camera"].get("plano") not in ("geral", "medio"): p["camera"] = {"plano": "geral", "mira": [0, 1.2, 0]}
+        elif a := re.match(r'o rosto de "(.+?)" está coberto por (gente|objeto):([^;]+);', m):
+            o = ache(a[1]); q = ache(a[3]) if a[2] == "gente" else next((c for c in p["objetos"] if (c.get("id") or c.get("tipo")) == a[3]), None)
+            if o and q:
+                lado = 1 if q.get("x", 0) >= o.get("x", 0) else -1; q["x"] = round(q.get("x", 0) + .3 * lado, 2); o["x"] = round(o.get("x", 0) - .15 * lado, 2)
+                q["z"] = round(min(q.get("z", 0), o.get("z", 0)) - .35, 2); n += 1
+        elif a := re.match(r'o texto "(.+?)" cobre', m):
+            for t in p["textos"]:
+                if t.get("texto", "").replace("|", " ") == a[1].replace("|", " "):
+                    if t["tipo"] == "estouro": t["y"] = .13; n += 1
+                    elif t["tipo"] == "etiqueta": t["tam"] = round(t.get("tam", 84) * .8); p["camera"]["mira"] = [0, round((p["camera"].get("mira") or [0, 1.2, 0])[1] + .15, 2), 0]; n += 1
+                    else: p["textos"].remove(t); n += 1; break
+    return n
+
+
+def fotos(tela, ep, formato, lado):
+    """Uma foto por cena, no momento em que tudo já entrou."""
+    return [base64.b64decode(tela.pag.evaluate("t => pega(t, .75)", a + (b - a) * .8)) for a, b, _ in tela.abre(ep, formato)]
+
+
+def olha(R, fs):
+    """O sistema olha as fotos e diz quais cenas não contam o que a frase diz."""
+    on = [(f, j) for f in R["falas"] for j in range(len(f["planos"]))]; ruins = []
+    for n in range(0, len(on), 40):
+        partes = [{"text": "Cada foto é uma cena. Antes dela vem o número e a frase narrada. Seja exigente."}]
+        for i, (f, j) in enumerate(on[n:n + 40], n):
+            pega = subprocess.run(["convert", "-", "-resize", "420x420", "-quality", "70", "jpg:-"], input=fs[i], capture_output=True).stdout
+            ini = f["planos"][j].get("em")
+            partes += [{"text": f'CENA {i}. Frase inteira: "{f["texto"]}"' + (f' Esta cena entra na palavra "{ini}".' if ini else " Esta é a primeira cena da frase.")}, {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(pega).decode()}}]
+        r = pergunta(partes, """Você confere um desenho animado. Para cada cena, dê "nota" de 0 a 10 para: quem vê a foto entende o trecho da frase? Desconte se o lugar, a época, a roupa ou o objeto não combinam com a história, se falta a coisa principal da frase, se algo está torto, cortado ou no lugar errado, ou se um texto cobre um rosto. Ignore a legenda embaixo.
+Responda JSON: [{"cena": 0, "nota": 8, "problema": "curto, diga o que está errado e o que deveria aparecer"}]. Uma linha por cena.""", .2)
+        ruins += [(on[int(q["cena"])], q) for q in r if isinstance(q, dict) and str(q.get("cena", "")).isdigit() and int(q["cena"]) < len(on)]
+    return ruins
+
+
+def principal(nome, formato):
+    ep = Path("episodios") / nome; R = json.loads((ep / "roteiro.json").read_text(encoding="utf-8")); falas = R["falas"]
+    alvo = [f for f in falas if f.get("texto") and not f.get("planos")]  # fala que já tem cena (vinheta, tela final) fica como está
+    if not alvo: raise SystemExit("Todas as falas já têm cena. Apague as cenas que quer refazer.")
+    if not (ep / "index.html").exists(): shutil.copy("episodios/roubo-da-taca/index.html", ep / "index.html")
+    R.setdefault("estilo", 2); A = acervo(" ".join(f.get("texto", "") for f in falas)); T = cenas.ensaio(falas)
+    c = collections.Counter(w for p, *_ in A for w in p); peso = collections.defaultdict(lambda: 0, {w: math.log(len(A) / n) for w, n in c.items()})
+    guarda = lambda: (ep / "roteiro.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8")
+    with cenas.Tela() as tela:
+        N = tela.nomes(); M = manual(N, A, formato); elenco = {}
+        historia = "HISTÓRIA INTEIRA\n" + "\n".join(f'{f["id"]}: {f.get("texto", "")}' for f in falas)
+
+        def pede(lote, extra=""):
+            ex = {id(q[1]): q for f in lote for q in exemplos(f, A, peso)}
+            t = historia + "\n\nEXEMPLOS DE CENAS BOAS DE OUTROS VÍDEOS (imite o jeito, não copie o assunto)\n" + "\n".join(f'fala: "{q[1]["texto"]}"\nplanos: {json.dumps([limpo(p) for p in q[1]["planos"]], ensure_ascii=False)}' for q in ex.values())
+            if elenco: t += "\n\nPERSONAGENS JÁ USADOS NESTE VÍDEO (mantenha): " + ", ".join(f"{k} em {v}" for k, v in elenco.items())
+            t += f'\n\n{extra}\nMonte as cenas SÓ destas falas:\n' + "\n".join(f'{f["id"]} ({T[falas.index(f)]["fim"] - T[falas.index(f)]["ini"]:.0f} s, tom {f.get("tom", "normal")}): {f["texto"]}' for f in lote) + '\n\nResponda JSON: [{"id": "...", "planos": [cenas]}]'
+            r = pergunta([{"text": t}], M); arruma(lote, r.get("falas", []) if isinstance(r, dict) else r)
+            for f in lote:
+                for p in f.get("planos", []):
+                    for g in p["gente"]: elenco.setdefault(str(g.get("quem")), f["id"])
+
+        for n in range(0, len(alvo), 14):
+            print(f"Montando falas {n + 1} a {min(n + 14, len(alvo))} de {len(alvo)}", flush=True); pede(alvo[n:n + 14])
+
+        def acerta(voltas=3):
+            """Confere, conserta sozinho o que é posição e devolve ao Gemini o resto."""
+            for v in range(voltas):
+                guarda(); P = cenas.confere(tela, ep, formato)
+                for _ in range(3):
+                    if not any(g for g, *_ in P) or not conserta(R, P): break
+                    guarda(); P = cenas.confere(tela, ep, formato)
+                pior = [q for q in P if q[0] or "divida" in q[3] or "igual" in q[3] or "terceira" in q[3]]
+                print(f"  conferência {v + 1}: {sum(q[0] for q in P)} graves, {sum(not q[0] for q in P)} avisos", flush=True)
+                if not pior or v == voltas - 1: return P
+                lote = [f for f in alvo if any(q[1] == f["id"] for q in pior)]
+                if not lote: return P
+                pede(lote[:20], "Estas falas foram feitas, mas a conferência achou problemas. Refaça as cenas delas corrigindo:\n" + "\n".join(f"- {q[1]}, cena {q[2] + 1}: {q[3]}" for q in pior) + "\nCOMO ESTAVAM:\n" + "\n".join(json.dumps({"id": f["id"], "planos": [limpo(p) for p in f.get("planos", [])]}, ensure_ascii=False) for f in lote[:20]) + "\n")
+
+        P = acerta(); notas = []
+        if not any(g for g, *_ in P):
+            print("Olhando as fotos", flush=True); notas = olha(R, fotos(tela, ep, formato, 420)); ruins = [(f, j, q) for (f, j), q in notas if float(q.get("nota") or 0) < 6 and f in alvo]
+            print(f"  {len(ruins)} cenas não contam a frase", flush=True)
+            if ruins:
+                antes = copy.deepcopy(falas); lote = [f for f in alvo if any(f is x for x, *_ in ruins)]
+                pede(lote[:20], "Olhei as fotos destas falas e estas cenas não contam bem a história. Refaça as cenas ruins e mantenha as boas:\n" + "\n".join(f'- {f["id"]}, cena {j + 1}: {q.get("problema")}' for f, j, q in ruins) + "\nCOMO ESTAVAM:\n" + "\n".join(json.dumps({"id": f["id"], "planos": [limpo(p) for p in f["planos"]]}, ensure_ascii=False) for f in lote[:20]) + "\n")
+                P = acerta()
+                if any(g for g, *_ in P):  # a correção piorou: fica a versão anterior nas falas com defeito
+                    for f, a in zip(falas, antes):
+                        if any(g and q == f["id"] for g, q, *_ in P): f["planos"] = a["planos"]
+                    guarda(); P = cenas.confere(tela, ep, formato)
+        guarda(); shutil.copy(ep / "roteiro.json", ep / "cenas-do-sistema.json")
+        pasta = ep / "fotos-cenas"; shutil.rmtree(pasta, ignore_errors=True); pasta.mkdir()
+        try:
+            on = [f'{f["id"]}-{j + 1}' for f in falas for j in range(len(f.get("planos", [])))]
+            for o, b in zip(on, fotos(tela, ep, formato, 0)): (pasta / f"{o}.jpg").write_bytes(b)
+            a = [x for o in on for x in ("-label", o, str(pasta / f"{o}.jpg"))]
+            subprocess.run(["montage", *a, "-tile", "4x4" if formato == "longo" else "8x3", "-geometry", "380x+4+4" if formato == "longo" else "230x+4+4", str(ep / "folha-cenas-%d.jpg")], check=True)
+        except (ValueError, subprocess.CalledProcessError) as e: print("sem fotos:", e)
+        shutil.rmtree(pasta, ignore_errors=True)
+    rel = {"cenas": len(on), "graves": [q[1:] for q in P if q[0]], "avisos": [q[1:] for q in P if not q[0]], "notas": [[f["id"], j + 1, q.get("nota"), q.get("problema")] for (f, j), q in notas], "pedidos": pedidos}
+    (ep / "relatorio-cenas.json").write_text(json.dumps(rel, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Pronto: {len(on)} cenas, {len(rel['graves'])} graves, {len(rel['avisos'])} avisos, {pedidos} pedidos ao Google")
+
+
+if __name__ == "__main__":
+    principal(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "curto")
