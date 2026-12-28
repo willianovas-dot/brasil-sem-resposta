@@ -351,7 +351,7 @@
   "id": 12,
   "errado": "Uma etiqueta em cada cena, repetindo palavras que a legenda já mostra.",
   "certo": "Etiqueta em no máximo um terço das cenas, só com ano, lugar, nome de pessoa ou número. No resto, deixe o desenho contar, ou use um balão com a reação do personagem.",
-  "vezes": 1,
+  "vezes": 2,
   "de": "teste-cenas-boi",
   "dia": "2026-12-28"
  },
@@ -361,6 +361,156 @@
   "certo": "As pessoas fazem algo que a frase conta (puxam, carregam, correm, escrevem, apontam para a coisa), viradas umas para as outras ou para o objeto.",
   "vezes": 1,
   "de": "teste-cenas-boi",
+  "dia": "2026-12-28"
+ },
+ {
+  "id": 14,
+  "errado": "A frase diz que destruíram os aparelhos, e a máquina apareceu inteira.",
+  "certo": "O objeto aparece no estado que a frase conta: quebrado, aberto, vazio, pegando fogo. Se não houver a versão quebrada, use sucata.",
+  "vezes": 1,
+  "de": "teste-cenas-landell f08-2",
+  "dia": "2026-12-28",
+  "antes": {
+   "em": "destruiu",
+   "lugar": "laboratorio",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.0,
+     0
+    ],
+    "dist": 4.5
+   },
+   "objetos": [
+    {
+     "tipo": "a_radio_padre",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "esc": 1.0
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "estouro",
+     "texto": "DESTRUÍDO!",
+     "em": "aparelhos",
+     "y": 0.15,
+     "cor": "vermelho"
+    }
+   ]
+  },
+  "depois": {
+   "em": "destruiu",
+   "lugar": "laboratorio",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     0.9,
+     0
+    ],
+    "dist": 4.4
+   },
+   "objetos": [
+    {
+     "tipo": "sucata",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "esc": 1.2
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "estouro",
+     "texto": "DESTRUÍDO!",
+     "em": "aparelhos",
+     "y": 0.15,
+     "cor": "vermelho"
+    }
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "errado": "Objeto pequeno ou de parede largado no chão, atrás da legenda.",
+  "certo": "Objeto sozinho na cena fica no meio da tela, com y perto de 1.1, e a câmera perto (dist 3 a 3.5).",
+  "vezes": 1,
+  "de": "teste-cenas-landell f05-1",
+  "dia": "2026-12-28",
+  "antes": {
+   "lugar": "sala_casa",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.1,
+     0
+    ],
+    "dist": 4.2
+   },
+   "objetos": [
+    {
+     "tipo": "a_telefone_parede",
+     "x": 0,
+     "y": 0.2,
+     "z": 0,
+     "esc": 0.9
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "TELEFONE COM FIO",
+     "em": "telefone",
+     "cor": "branco",
+     "tam": 92
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "liso",
+   "camera": {
+    "plano": "medio",
+    "mira": [
+     0,
+     1.35,
+     0
+    ],
+    "dist": 3.2
+   },
+   "objetos": [
+    {
+     "tipo": "a_telefone_parede",
+     "x": 0,
+     "y": 1.1,
+     "z": 0,
+     "esc": 0.9
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "TELEFONE COM FIO",
+     "em": "telefone",
+     "cor": "branco",
+     "tam": 92
+    }
+   ],
+   "fundo": {
+    "cor": "#ffc93a",
+    "cor2": "#ffdb70"
+   }
+  }
+ },
+ {
+  "id": 16,
+  "errado": "Nenhuma cena com movimento: todo mundo parado no lugar o vídeo inteiro.",
+  "certo": "Pelo menos uma cena a cada quatro tem \"mov\": alguém atravessa a tela correndo, um veículo passa, um objeto cai ou sobe.",
+  "vezes": 1,
+  "de": "teste-cenas-landell",
   "dia": "2026-12-28"
  }
 ]

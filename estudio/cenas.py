@@ -110,6 +110,10 @@ def papel(R, T, N, formato="curto"):
             if cara == antes and (p.get("gente") or p.get("objetos")): diz(0, f, j, "igual à cena anterior; mude o lugar, a ação ou o objeto")
             antes = cara
     total = sum(len(f.get("planos") or []) for f in R["falas"])
+    com = [(f, j, x["texto"]) for f in R["falas"] for j, p in enumerate(f.get("planos") or []) for x in p.get("textos", []) if x.get("tipo") == "etiqueta" and not re.search(r"\d", str(x.get("texto")))]
+    if total > 8 and len(com) > .4 * total:
+        for f, j, tx in com[int(.4 * total):]: diz(0, f, j, f'a etiqueta "{tx}" é demais: já há etiqueta em muitas cenas; deixe o desenho contar')
+    if total > 8 and not any(o.get("mov") for f in R["falas"] for p in f.get("planos") or [] for o in [*p.get("gente", []), *p.get("objetos", [])]): diz(0, R["falas"][0], 0, 'nada anda no vídeo inteiro; use "mov" em pelo menos uma cena a cada quatro')
     if len(rep) > max(3, .3 * total):  # legenda já mostra a fala: etiqueta igual em toda cena vira poluição
         for f, j, tx, _ in rep[3:]: diz(0, f, j, f'a etiqueta "{tx}" só repete a narração; tire, ou troque por um dado novo ou uma reação')
     return P
@@ -140,10 +144,17 @@ def olho(tela, ep, R, formato="curto", so=None):
                     if g["olha"] > .25 and ax * ay > (2 * r) ** 2 * .15: visto.setdefault(("texto", g["id"], tx), []).extend([k] * (2 if ax * ay > (2 * r) ** 2 * .25 else 1))  # texto fica parado: uma vez já é defeito
             for o in e["coisas"]:
                 if o["fora"] or o["com"] or o["some"]: continue
+                a0, b0, a1, b1 = o["caixa"]
+                if not e["gente"]:
+                    for tp, tx, x0, y0, x1, y1 in e["textos"]:
+                        if max(0, min(x1, a1) - max(x0, a0)) * max(0, min(y1, b1) - max(y0, b0)) > .07 * max(1, (a1 - a0) * (b1 - b0)): visto.setdefault(("tampa", o["id"], tx), []).extend([k, k])
+                if not e["gente"] and len(e["coisas"]) == 1 and b0 > H * .57: visto.setdefault(("baixo", o["id"], ""), []).append(k)
                 if o["visto"] < .35: visto.setdefault(("sumiu", o["id"], ""), []).append(k)
         for (tipo, quem, por), ks in visto.items():
             if len(ks) < 2: continue  # passou na frente por um instante: normal
-            P.append((int(tipo != "sumiu"), fid, j, {"sumiu": f'o objeto "{quem}" quase não aparece na tela; ponha "fixo": true na câmera e o objeto mais perto do centro',
+            P.append((int(tipo not in ("sumiu", "tampa", "baixo")), fid, j, {"baixo": f'o objeto "{quem}" ficou embaixo, atrás da legenda; levante o objeto (y maior) ou desça a mira da câmera',
+                                  "tampa": f'o texto "{por}" cobre o objeto "{quem}"; suba a mira da câmera ou afaste a câmera',
+                                  "sumiu": f'o objeto "{quem}" quase não aparece na tela; ponha "fixo": true na câmera e o objeto mais perto do centro',
                                   "corte": f'"{quem}" está cortado na borda da tela; chegue mais perto do centro (x menor) ou afaste a câmera',
                                   "tapa": f'o rosto de "{quem}" está coberto por {por}; separe os dois no x ou ponha {por} mais atrás (z menor)',
                                   "texto": f'o texto "{por}" cobre o rosto de "{quem}"; suba ou encurte o texto, ou desça a mira da câmera'}[tipo]))

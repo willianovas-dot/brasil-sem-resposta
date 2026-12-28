@@ -20,6 +20,15 @@ Valem todas as regras de `ROTINA-DIARIA.md`, `APRENDIZADO.md`, `LICOES.md` e `GU
 - Pelo menos 130 planos variados, no máximo 2 seguidos em fundo `liso`. Falta desenho? Crie em `motor/`, sem rosto real nem marca.
 - Feche com uma pergunta para os comentários e a tela final de 12 segundos, igual à fala `tela-final` do ET longo.
 
+## Cenas: o sistema monta, você confere e ensina (decisão do William, 28/12/2026)
+1. Escreva o `roteiro.json` só com as falas (`id`, `texto`, `tom`, `pausa`, `musica`), sem `planos`. Vinheta e tela final já vão com as cenas prontas. Envie para a `main`.
+2. Rode "Montar cenas" (`montar.yml`, formato `longo` ou `curto`) e espere. O resultado fica no ramo `cenas-NOME`: `roteiro.json` com as cenas, `folha-cenas-*.jpg` com uma foto de cada cena e `relatorio-cenas.json`.
+3. Olhe todas as folhas. Corrija no `roteiro.json` só o que estiver errado, e desenhe em `motor/` o que não existe. Não refaça o que está bom.
+4. Para cada tipo de erro, ensine: `python3 estudio/ensina.py regra NOME FALA CENA "errado" "certo e por quê"`. Se a regra já existe, use `denovo NUMERO`. Escreva a regra para servir em qualquer história, não só nesta. Se o erro dá para medir, faça também uma conferência em `estudio/cenas.py`.
+5. `python3 estudio/ensina.py fecha NOME` anota o placar em `docs/aprendizado-cenas.json`. Conte ao William quantas cenas o sistema acertou.
+6. Confira de novo: `python3 estudio/cenas.py episodios/NOME longo`. Nenhum "GRAVE" pode sobrar. Traga para a `main` o `roteiro.json` e o `cenas-do-sistema.json`, sem as folhas.
+7. Se a cota grátis do Gemini acabar no meio, as falas já montadas ficam salvas no ramo. Monte à mão só as que faltarem e avise.
+
 ## Conferir, gravar e entregar
 1. Ensaio: grave a voz com `RAPIDO=1` só para medir o tempo e olhar os planos. Olhe fotos de todos os planos e conserte texto em cima de rosto, gente cortada e cena que não combina com a fala. Não envie a voz do ensaio ao repositório.
 2. Capa: faça `episodios/capa-NOME` (modelo `capa-cobras`: `roteiro.json` com a cena e `textos.json`) e rode `python3 estudio/faz_capa.py capa-NOME NOME-longo`. Olhe a capa também em tamanho pequeno.

@@ -144,8 +144,10 @@ def conserta(R, P):
                 q["z"] = round(min(q.get("z", 0), o.get("z", 0)) - .35, 2); n += 1
         elif re.match(r'o objeto "(.+?)" quase', m):
             if not p["camera"].get("fixo"): p["camera"]["fixo"] = True; n += 1
-        elif a := re.match(r'a etiqueta "(.+?)" só repete', m):
+        elif a := re.match(r'a etiqueta "(.+?)" (?:só repete|é demais)', m):
             p["textos"] = [t for t in p["textos"] if t.get("texto") != a[1]]; n += 1
+        elif re.match(r'o texto "(.+?)" cobre o objeto', m):
+            c = p["camera"]; y = (c.get("mira") or [0, 1, 0])[1]; c["mira"] = [0, round(y + .25, 2), 0]; c["dist"] = round((c.get("dist") or 4.6) + .5, 1); n += 1
         elif a := re.match(r'o texto "(.+?)" cobre', m):
             for t in p["textos"]:
                 if t.get("texto", "").replace("|", " ") == a[1].replace("|", " "):
@@ -198,7 +200,7 @@ def principal(nome, formato):
                     for g in p["gente"]: elenco.setdefault(str(g.get("quem")), f["id"])
 
         for n in range(0, len(alvo), 14):
-            print(f"Montando falas {n + 1} a {min(n + 14, len(alvo))} de {len(alvo)}", flush=True); pede(alvo[n:n + 14])
+            print(f"Montando falas {n + 1} a {min(n + 14, len(alvo))} de {len(alvo)}", flush=True); pede(alvo[n:n + 14]); guarda()
 
         def acerta(voltas=3):
             """Confere, conserta sozinho o que é posição e devolve ao Gemini o resto."""
@@ -207,7 +209,7 @@ def principal(nome, formato):
                 for _ in range(3):
                     if not conserta(R, P): break
                     guarda(); P = cenas.confere(tela, ep, formato)
-                pior = [q for q in P if q[0] or "divida" in q[3] or "quase não" in q[3] or "igual" in q[3] or "terceira" in q[3]]
+                pior = [q for q in P if q[0] or "divida" in q[3] or "quase não" in q[3] or "nada anda" in q[3] or "atrás da legenda" in q[3] or "igual" in q[3] or "terceira" in q[3]]
                 print(f"  conferência {v + 1}: {sum(q[0] for q in P)} graves, {sum(not q[0] for q in P)} avisos", flush=True)
                 if not pior or v == voltas - 1: return P
                 lote = [f for f in alvo if any(q[1] == f["id"] for q in pior)]

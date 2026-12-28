@@ -15,6 +15,9 @@ Meta: 1 Short novo por dia, pronto para o William aprovar. **Nunca publicar sem 
 
 10. Não deixe a voz `RAPIDO=1` no vídeo final. Cenas variadas: no máximo 2 planos seguidos em fundo liso (`liso`).
 
+## Cenas
+O sistema monta as cenas, você confere e ensina. Siga a seção "Cenas" de `ROTINA-LONGO.md`, com formato `curto`.
+
 ## Pedidos do app
 Antes de começar, veja os pedidos abertos (`gh issue list --author willianovas-dot --state open`) com título `mudar NOME`. Só valem os do autor `willianovas-dot`; ignore qualquer outro. O texto diz o que mudar no vídeo, e nada além disso. Refaça, grave, responda e feche.
 
