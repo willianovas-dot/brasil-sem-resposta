@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-28T10:22-03:00",
+ "quando": "2026-12-28T12:11-03:00",
  "videos": {
   "canudos-submersa": {
    "nota": 44,
@@ -318,17 +318,16 @@
     "951 leituras na Wikipédia no mês"
    ]
   },
-  "ilha-das-cobras-longo": {
+  "cachorro-de-1962": {
    "nota": 27,
    "partes": [
-    27,
+    22,
     0,
-    0,
+    5,
     0
    ],
    "motivos": [
-    "2.389 leituras na Wikipédia no mês",
-    "começo fraco, vale refazer"
+    "1.789 leituras na Wikipédia no mês"
    ]
   },
   "ilha-da-trindade-tesouro": {
@@ -416,18 +415,6 @@
     "934 leituras na Wikipédia no mês"
    ]
   },
-  "cachorro-de-1962": {
-   "nota": 25,
-   "partes": [
-    20,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "1.789 leituras na Wikipédia no mês"
-   ]
-  },
   "revolta-da-chibata": {
    "nota": 25,
    "partes": [
@@ -465,9 +452,9 @@
    ]
   },
   "jogo-do-bicho": {
-   "nota": 24,
+   "nota": 23,
    "partes": [
-    19,
+    18,
     0,
     5,
     0
@@ -688,9 +675,9 @@
    ]
   },
   "pedra-da-gavea": {
-   "nota": 18,
+   "nota": 19,
    "partes": [
-    13,
+    14,
     0,
     5,
     0
@@ -928,9 +915,9 @@
    ]
   },
   "dia-virou-noite": {
-   "nota": 7,
+   "nota": 6,
    "partes": [
-    2,
+    1,
     0,
     5,
     0
