@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-28T13:59-03:00",
+ "quando": "2026-12-28T15:54-03:00",
  "videos": {
   "canudos-submersa": {
    "nota": 44,
@@ -441,6 +441,18 @@
     "999 leituras na Wikipédia no mês"
    ]
   },
+  "jogo-do-bicho": {
+   "nota": 25,
+   "partes": [
+    20,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "1.751 leituras na Wikipédia no mês"
+   ]
+  },
   "quilombo-do-quaritere": {
    "nota": 24,
    "partes": [
@@ -463,18 +475,6 @@
    ],
    "motivos": [
     "567 leituras na Wikipédia no mês"
-   ]
-  },
-  "jogo-do-bicho": {
-   "nota": 23,
-   "partes": [
-    18,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "1.751 leituras na Wikipédia no mês"
    ]
   },
   "roubo-do-masp": {
@@ -689,9 +689,9 @@
    ]
   },
   "pedra-da-gavea": {
-   "nota": 19,
+   "nota": 18,
    "partes": [
-    14,
+    13,
     0,
     5,
     0
@@ -929,9 +929,9 @@
    ]
   },
   "dia-virou-noite": {
-   "nota": 6,
+   "nota": 7,
    "partes": [
-    1,
+    2,
     0,
     5,
     0

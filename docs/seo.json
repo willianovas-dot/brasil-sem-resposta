@@ -742,5 +742,19 @@
   "falta": [],
   "titulo": "Loira do Banheiro: a moça de verdade não era loira",
   "tipo": "longo"
+ },
+ "aviao-varig-longo": {
+  "nota": 100,
+  "chave": "Voo 967",
+  "falta": [],
+  "titulo": "Voo 967 da Varig: o avião que sumiu com um tesouro",
+  "tipo": "longo"
+ },
+ "mascaras-de-chumbo-longo": {
+  "nota": 100,
+  "chave": "Máscaras de Chumbo",
+  "falta": [],
+  "titulo": "Máscaras de Chumbo: o bilhete que ninguém entendeu",
+  "tipo": "longo"
  }
 }

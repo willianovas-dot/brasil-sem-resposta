@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-28T12:10-03:00",
+ "quando": "2026-12-28T15:53-03:00",
  "temas": [
   {
    "nome": "ET de Varginha",
@@ -61,7 +61,7 @@
   },
   {
    "nome": "Máscaras de Chumbo",
-   "nota": 66,
+   "nota": 65,
    "motivos": [
     "2.988 leituras no mês",
     "subiu 123% nesta semana"
@@ -229,20 +229,21 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "O milagre do Padre Cícero",
+   "nome": "A fuga de helicóptero do Escadinha",
    "nota": 51,
    "motivos": [
-    "3.506 leituras no mês",
-    "subiu 30% nesta semana"
+    "1.430 leituras no mês",
+    "aniversário em 3 dias"
    ],
    "buscas": [
-    "padre cicero milagre da hostia",
-    "padre cícero padre cícero",
-    "milagres de padre cícero",
-    "padre cicero juazeiro"
+    "escadinha fuga helicóptero",
+    "escadinha fuga",
+    "fuga escadinha helicoptero",
+    "escadinha fuga cinematográfica"
    ],
-   "resumo": "A hóstia que teria virado sangue, em 1889",
-   "categoria": "lugar misterioso"
+   "resumo": "Saiu do presídio pelo ar, em 1985",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "Lençóis Maranhenses",
@@ -279,20 +280,19 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "A fuga de helicóptero do Escadinha",
+   "nome": "O milagre do Padre Cícero",
    "nota": 50,
    "motivos": [
-    "1.430 leituras no mês",
-    "aniversário em 3 dias"
+    "3.506 leituras no mês",
+    "subiu 30% nesta semana"
    ],
    "buscas": [
-    "escadinha fuga helicóptero",
-    "escadinha fuga",
-    "escadinha fuga cinematográfica"
+    "padre cicero milagre da hostia",
+    "padre cícero padre cícero",
+    "milagres de padre cícero"
    ],
-   "resumo": "Saiu do presídio pelo ar, em 1985",
-   "categoria": "crime",
-   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+   "resumo": "A hóstia que teria virado sangue, em 1889",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "A tragédia do circo de Niterói",
@@ -384,6 +384,18 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "Fernando de Noronha, a ilha-prisão",
+   "nota": 47,
+   "motivos": [
+    "5.753 leituras no mês"
+   ],
+   "buscas": [
+    "fernando de noronha fica onde"
+   ],
+   "resumo": "O paraíso já foi cadeia",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "Chica da Silva",
    "nota": 47,
    "motivos": [
@@ -416,16 +428,6 @@
     "pororoca me leva"
    ],
    "resumo": "A onda que sobe o rio e derruba barranco",
-   "categoria": "lugar misterioso"
-  },
-  {
-   "nome": "Fernando de Noronha, a ilha-prisão",
-   "nota": 46,
-   "motivos": [
-    "5.753 leituras no mês"
-   ],
-   "buscas": [],
-   "resumo": "O paraíso já foi cadeia",
    "categoria": "lugar misterioso"
   },
   {
@@ -579,23 +581,6 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Iara, a mãe d'água",
-   "nota": 38,
-   "motivos": [
-    "965 leituras no mês"
-   ],
-   "buscas": [
-    "iara lenda",
-    "iara lenda indigena",
-    "iara lenda musica",
-    "iara lenda folclore",
-    "iara iara",
-    "iara sereia"
-   ],
-   "resumo": "A sereia que canta no fundo do rio",
-   "categoria": "lenda"
-  },
-  {
    "nome": "Negrinho do Pastoreio",
    "nota": 38,
    "motivos": [
@@ -621,11 +606,11 @@
    ],
    "buscas": [
     "purussaurus brasiliensis",
+    "purussaurus",
     "purussaurus vs deinosuchus",
     "purussaurus ark",
     "purussaurus mattel",
-    "purussaurus vs titanoboa",
-    "purussaurus path of titans"
+    "purussaurus vs titanoboa"
    ],
    "resumo": "O bicho do Acre maior que um ônibus",
    "categoria": "lugar misterioso"
@@ -641,6 +626,22 @@
    "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
    "categoria": "lenda",
    "cuidado": "É lenda: deixar isso bem claro"
+  },
+  {
+   "nome": "Iara, a mãe d'água",
+   "nota": 37,
+   "motivos": [
+    "965 leituras no mês"
+   ],
+   "buscas": [
+    "iara lenda",
+    "iara lenda indigena",
+    "iara lenda musica",
+    "iara lenda folclore",
+    "iara lenda infantil"
+   ],
+   "resumo": "A sereia que canta no fundo do rio",
+   "categoria": "lenda"
   },
   {
    "nome": "Sambaquis, os morros de concha",
@@ -674,6 +675,23 @@
    "categoria": "lugar misterioso"
   },
   {
+   "nome": "A Cuca de verdade",
+   "nota": 35,
+   "motivos": [
+    "804 leituras no mês"
+   ],
+   "buscas": [
+    "cuca folclore",
+    "cuca folclore musica",
+    "cuca folclore desenho",
+    "cuca folclore sitio do picapáu amarelo",
+    "fantasia cuca folclore",
+    "apresentacao cuca folclore"
+   ],
+   "resumo": "De onde veio o monstro da canção de ninar",
+   "categoria": "lenda"
+  },
+  {
    "nome": "O Maracanazo",
    "nota": 35,
    "motivos": [
@@ -692,21 +710,19 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "A Cuca de verdade",
+   "nome": "O disco voador da Ilha da Trindade",
    "nota": 34,
    "motivos": [
-    "804 leituras no mês"
+    "170 leituras no mês",
+    "aniversário em 19 dias"
    ],
    "buscas": [
-    "cuca folclore",
-    "cuca folclore musica",
-    "cuca folclore desenho",
-    "cuca folclore sitio do picapáu amarelo",
-    "fantasia cuca folclore",
-    "apresentacao cuca folclore"
+    "ovni ilha da trindade",
+    "ovni que apareceu no brasil",
+    "ovni entrando no mar"
    ],
-   "resumo": "De onde veio o monstro da canção de ninar",
-   "categoria": "lenda"
+   "resumo": "A foto tirada de um navio da Marinha, em 1958",
+   "categoria": "ovni"
   },
   {
    "nome": "Vitória-régia: a índia e a lua",
@@ -724,20 +740,6 @@
    ],
    "resumo": "A lenda da flor gigante da Amazônia",
    "categoria": "lenda"
-  },
-  {
-   "nome": "O disco voador da Ilha da Trindade",
-   "nota": 33,
-   "motivos": [
-    "170 leituras no mês",
-    "aniversário em 19 dias"
-   ],
-   "buscas": [
-    "ovni ilha da trindade",
-    "ovni que apareceu no brasil"
-   ],
-   "resumo": "A foto tirada de um navio da Marinha, em 1958",
-   "categoria": "ovni"
   },
   {
    "nome": "Caso Villas Boas",
@@ -791,21 +793,6 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "França Antártica",
-   "nota": 33,
-   "motivos": [
-    "674 leituras no mês"
-   ],
-   "buscas": [
-    "frança antartica",
-    "frança antártica e frança equinocial",
-    "a frança antártica",
-    "frança antartica e equinocial"
-   ],
-   "resumo": "Quando o Rio quase falou francês, em 1555",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "O bebê-diabo",
    "nota": 32,
    "motivos": [
@@ -835,6 +822,20 @@
     "fuga da familia real para o brasil"
    ],
    "resumo": "Um rei fugiu com a corte inteira de navio, em 1807",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "França Antártica",
+   "nota": 32,
+   "motivos": [
+    "674 leituras no mês"
+   ],
+   "buscas": [
+    "frança antartica",
+    "frança antártica e frança equinocial",
+    "a frança antártica"
+   ],
+   "resumo": "Quando o Rio quase falou francês, em 1555",
    "categoria": "lugar misterioso"
   },
   {
@@ -1054,21 +1055,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Pedra da Gávea",
-   "nota": 24,
-   "motivos": [
-    "610 leituras no mês"
-   ],
-   "buscas": [
-    "mistério da pedra da gávea",
-    "pedra da gávea carrasqueira",
-    "pedra da gavea trilha",
-    "pedra da gávea"
-   ],
-   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "O avião da Varig que sumiu",
    "nota": 23,
    "motivos": [
@@ -1080,21 +1066,6 @@
    "resumo": "Um cargueiro cheio de quadros sumiu no Pacífico, em 1979",
    "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
-  },
-  {
-   "nome": "Igatu, a cidade de pedra",
-   "nota": 23,
-   "motivos": [
-    "286 leituras no mês"
-   ],
-   "buscas": [
-    "igatu bahia",
-    "cidade de igatu bahia",
-    "igatu chapada diamantina",
-    "igatu chapada diamantina luzes"
-   ],
-   "resumo": "O garimpo de diamante que virou ruína",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "Terremoto de João Câmara",
@@ -1141,6 +1112,19 @@
    "categoria": "ovni"
   },
   {
+   "nome": "Pedra da Gávea",
+   "nota": 22,
+   "motivos": [
+    "610 leituras no mês"
+   ],
+   "buscas": [
+    "mistério da pedra da gávea",
+    "pedra da gávea carrasqueira"
+   ],
+   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "A perna cabeluda",
    "nota": 22,
    "motivos": [
@@ -1149,6 +1133,20 @@
    "buscas": [],
    "resumo": "O monstro que assustou o Recife nos anos 70",
    "categoria": "lenda"
+  },
+  {
+   "nome": "Igatu, a cidade de pedra",
+   "nota": 22,
+   "motivos": [
+    "286 leituras no mês"
+   ],
+   "buscas": [
+    "igatu bahia",
+    "cidade de igatu bahia",
+    "igatu chapada diamantina"
+   ],
+   "resumo": "O garimpo de diamante que virou ruína",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Velho Airão",
@@ -1191,19 +1189,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Caso Barroso",
-   "nota": 19,
-   "motivos": [],
-   "buscas": [
-    "caso barroso",
-    "caso de ovnis no brasil",
-    "caso barroso quixada",
-    "caso feira de santana ufo"
-   ],
-   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
-   "categoria": "ovni"
-  },
-  {
    "nome": "Romãozinho",
    "nota": 17,
    "motivos": [
@@ -1219,6 +1204,17 @@
    ],
    "resumo": "O menino levado que nunca morre",
    "categoria": "lenda"
+  },
+  {
+   "nome": "Caso Barroso",
+   "nota": 17,
+   "motivos": [],
+   "buscas": [
+    "caso barroso",
+    "caso de abdução no brasil"
+   ],
+   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
+   "categoria": "ovni"
   },
   {
    "nome": "O cofre do Adhemar",
@@ -1287,13 +1283,12 @@
   },
   {
    "nome": "O navio Bahia",
-   "nota": 14,
+   "nota": 13,
    "motivos": [
     "166 leituras no mês"
    ],
    "buscas": [
-    "cruzador bahia",
-    "cruzador brasileiro"
+    "cruzador bahia"
    ],
    "resumo": "O navio que explodiu depois do fim da guerra na Europa, em 1945",
    "categoria": "tragédia",
@@ -1314,14 +1309,13 @@
   },
   {
    "nome": "Sete Cidades do Piauí",
-   "nota": 11,
+   "nota": 10,
    "motivos": [
     "152 leituras no mês"
    ],
    "buscas": [
     "sete cidades piauí",
-    "sete cidades legião urbana",
-    "sete cidades"
+    "sete cidades legião urbana"
    ],
    "resumo": "Pedras que parecem ruínas de um povo perdido",
    "categoria": "lugar misterioso"
@@ -1352,15 +1346,15 @@
   }
  ],
  "alta": [
-  "joao klauss",
-  "marcelo paz",
-  "detran ms",
-  "j. k. rowling",
-  "numerologia",
-  "fábio mahseredjian",
-  "polícia militar da bahia",
-  "goiás",
-  "maceio",
-  "volkswagen encerra"
+  "paul walker",
+  "gil vicente x arouca",
+  "alcaraz",
+  "al ahly x al ittihad",
+  "silas malafaia",
+  "tiquinho soares",
+  "cvcb3",
+  "marítimo x braga",
+  "filmes 2027 lançamentos",
+  "daniel silveira"
  ]
 }
