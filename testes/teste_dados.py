@@ -16,6 +16,8 @@ class Dados(unittest.TestCase):
         for a in RAIZ.glob("episodios/*/publicar.json"):
             with self.subTest(a.parent.name):
                 d = json.loads(a.read_text(encoding="utf-8")); self.assertLessEqual(len(d["titulo"]), 100); self.assertLessEqual(len(d["descricao"].encode()), 5000)
+    def test_queda_so_quando_pedida(self):
+        self.assertIn("format('m{0}', inputs.derruba) == format('m{0}', matrix.parte)", (RAIZ / ".github/workflows/gravar.yml").read_text(encoding="utf-8"))
     def test_fila_tem_aprovacao(self):
         ok = {(a["ep"], a["gravacao"]) for a in le("docs/aprovacoes.json") if a["estado"] == "valida"}
         for x in le("docs/espera.json"): self.assertIn((x["ep"], x["gravacao"]), ok)

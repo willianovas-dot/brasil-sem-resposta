@@ -155,7 +155,7 @@ jobs:
           for n in 1 2 3; do timeout -k 10 120 bash -c prepara && exit 0; echo "tentativa $n travou ou falhou"; done
           echo "último recurso: instalar as peças do sistema"; timeout 240 playwright install --with-deps --only-shell chromium && timeout -k 10 120 bash -c prepara
       - name: Teste de queda (só quando pedido)
-        if: inputs.derruba == format('{0}', matrix.parte) && github.run_attempt < 3
+        if: format('m{0}', inputs.derruba) == format('m{0}', matrix.parte) && github.run_attempt < 3 # o "m" evita que vazio conte como zero
         run: echo "máquina derrubada de propósito, para testar a recuperação"; exit 1
       - name: Gravar (se travar, tenta de novo sozinho)
         run: |
