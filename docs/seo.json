@@ -735,5 +735,12 @@
   ],
   "titulo": "A cidade onde o prefeito tentou proibir a morte",
   "tipo": "longo"
+ },
+ "loira-do-banheiro-longo": {
+  "nota": 100,
+  "chave": "Loira do Banheiro",
+  "falta": [],
+  "titulo": "Loira do Banheiro: a moça de verdade não era loira",
+  "tipo": "longo"
  }
 }
