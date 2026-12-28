@@ -154,6 +154,7 @@ def encaixa(falas, N, formato="curto"):
                 p[k] = bons
             if p.get("lugar") not in N["lugar"]: p["lugar"] = (difflib.get_close_matches(str(p.get("lugar")), N["lugar"], 1, .7) or ["liso"])[0]
             ids = {g.get("id", g["quem"]) for g in p["gente"]}
+            if str(p["lugar"]).startswith("banheiro"): p["objetos"] = [o for o in p["objetos"] if o["tipo"] != "espelho"]  # esse lugar já tem espelho
             p["textos"] = [x for x in p.get("textos", []) if x.get("tipo") != "balao" or x.get("de") in ids]; p["sons"] = [s for s in p.get("sons", []) if s.get("som") in cenas.SONS]
             for o in p["objetos"]:
                 if o.get("com") and o["com"] not in ids: o.pop("com")
@@ -193,6 +194,14 @@ def encaixa(falas, N, formato="curto"):
                 q = cenas.quando(o.get("em"), t, a)
                 if q is None or not a - .1 <= q <= b - .35: o["em"] = round(min(.4, (b - a) * .3), 2)
 
+    ant = False  # etiqueta em toda cena vira poluição: em cenas seguidas, só fica a segunda se tiver número
+    for f in falas:
+        for j, p in enumerate(f.get("planos") or []):
+            if j == 0 and f.get("capitulo"): ant = True; continue
+            tem = [x for x in p.get("textos", []) if x.get("tipo") == "etiqueta"]
+            if ant and tem and not any(re.search(r"\d", str(x.get("texto"))) for x in tem): p["textos"] = [x for x in p["textos"] if x not in tem]; tem = []
+            ant = bool(tem)
+
 
 SELOS = {"VERDADE": ("VERDADE", "#2f8a4e"), "LENDA": ("LENDA", "#d0453a"), "RESPOSTA": ("SEM RESPOSTA", "#5a4a9a")}
 
@@ -218,7 +227,7 @@ def enfeita(falas):
                 for o in p["gente"] + p["objetos"]: o.pop("mov", None); o.pop("muda", None)
                 pl.insert(j + 1, p); ini.insert(j + 1, cenas.quando(p["em"], t, t["ini"]))
             c = p["camera"]; m = c.get("mira") or [0, 1.2, 0]; texto, cor = SELOS[nome]; c["fixo"] = True
-            if c.get("plano") == "perto" or (c.get("dist") or 4.6) < 3.6: c.update(plano="geral", dist=4.6, livre=True, giro=0); m = c["mira"] = [m[0], 1.2, 0]
+            if c.get("plano") in ("perto", "medio", "rosto") or (c.get("dist") or 4.6) < 3.6: c.update(plano="geral", dist=4.6, livre=True, giro=0); m = c["mira"] = [m[0], 1.2, 0]
             p["textos"] = [x for x in p["textos"] if x.get("tipo") != "estouro"]
             p["objetos"].append({"tipo": "k_selo", "x": m[0], "y": round(m[1] - .55, 2), "z": .9, "texto": texto, "abre": palavra, "cor": cor, "fora": True, "esc": .85})
             p["sons"] = [s for s in p.get("sons", []) if s.get("em") != palavra] + [{"em": palavra, "som": "batida"}]

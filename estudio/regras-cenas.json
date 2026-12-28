@@ -668,5 +668,231 @@
   "vezes": 1,
   "de": "proibido-morrer-longo",
   "dia": "2026-12-28"
+ },
+ {
+  "id": 20,
+  "errado": "A moça de 1880 apareceu de camiseta e calça jeans, e depois outra pessoa fez o papel dela.",
+  "certo": "Antes de montar, escolha o elenco: uma pessoa fixa para cada nome da história, com roupa da época e com o que o texto diz dela (idade, cabelo). Antes de 1930, vestido longo, paletó, chapéu.",
+  "vezes": 1,
+  "de": "loira-do-banheiro-longo c01-5",
+  "dia": "2026-12-28",
+  "antes": {
+   "em": "Maria",
+   "lugar": "casarao",
+   "camera": {
+    "plano": "medio",
+    "mira": [
+     0,
+     1.45,
+     0
+    ],
+    "dist": 3.4
+   },
+   "gente": [
+    {
+     "quem": "moca1",
+     "x": 0,
+     "z": 0,
+     "faz": "acena",
+     "cara": "feliz"
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "MARIA AUGUSTA",
+     "em": "Maria",
+     "cor": "amarelo",
+     "tam": 104
+    }
+   ]
+  },
+  "depois": {
+   "em": "Maria",
+   "lugar": "casarao",
+   "camera": {
+    "plano": "medio",
+    "mira": [
+     0,
+     1.45,
+     0
+    ],
+    "dist": 3.4
+   },
+   "gente": [
+    {
+     "quem": "dama",
+     "x": 0,
+     "z": 0,
+     "faz": "acena",
+     "cara": "feliz"
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "MARIA AUGUSTA",
+     "em": "Maria",
+     "cor": "amarelo",
+     "tam": 104
+    }
+   ]
+  }
+ },
+ {
+  "id": 21,
+  "errado": "Uma viagem de navio em 1891 usou um barco a vela da Antiguidade.",
+  "certo": "O veículo combina com o ano: caravela em 1500, navio a vapor de 1850 a 1950 (transatlantico, c_vapor), avião a jato depois de 1960.",
+  "vezes": 1,
+  "de": "loira-do-banheiro-longo d02-1",
+  "dia": "2026-12-28",
+  "antes": {
+   "lugar": "mar",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.5,
+     0
+    ],
+    "dist": 6.0,
+    "livre": true
+   },
+   "objetos": [
+    {
+     "tipo": "navio_antigo",
+     "x": 0,
+     "y": 0,
+     "z": -1.0
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "NO NAVIO",
+     "em": "navio",
+     "cor": "amarelo",
+     "tam": 100
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "mar",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "mira": [
+     0,
+     1.9,
+     0
+    ],
+    "dist": 8
+   },
+   "objetos": [
+    {
+     "tipo": "transatlantico",
+     "x": -1,
+     "y": 0,
+     "z": 0,
+     "mov": [
+      {
+       "em": 0,
+       "dur": 4,
+       "jeito": "reto",
+       "x": 1
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "NO NAVIO",
+     "em": "navio",
+     "cor": "amarelo",
+     "tam": 100
+    }
+   ]
+  }
+ },
+ {
+  "id": 22,
+  "errado": "Uma coisa que acontece dentro de casa foi desenhada na rua, na frente do casarão.",
+  "certo": "Se a frase fala em sala, quarto, corredor ou dentro, use um lugar de dentro (sala_noite, sala_trofeus, casarao por dentro).",
+  "vezes": 1,
+  "de": "loira-do-banheiro-longo p4-1",
+  "dia": "2026-12-28",
+  "antes": {
+   "lugar": "casarao",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 4.2
+   },
+   "objetos": [
+    {
+     "tipo": "redoma",
+     "x": 0,
+     "y": 0.2,
+     "z": 0,
+     "esc": 1.2
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "numero",
+     "texto": "4",
+     "em": 0
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "A SALA",
+     "em": 0.3,
+     "cor": "amarelo",
+     "tam": 100
+    }
+   ],
+   "entra": "cortina"
+  },
+  "depois": {
+   "lugar": "sala_noite",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 4.2
+   },
+   "objetos": [
+    {
+     "tipo": "redoma",
+     "x": 0,
+     "y": 0.2,
+     "z": 0,
+     "esc": 1.2
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "numero",
+     "texto": "4",
+     "em": 0
+    },
+    {
+     "tipo": "etiqueta",
+     "texto": "A SALA",
+     "em": 0.3,
+     "cor": "amarelo",
+     "tam": 100
+    }
+   ],
+   "entra": "cortina"
+  }
  }
 ]
