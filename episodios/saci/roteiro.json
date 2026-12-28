@@ -1,7 +1,7 @@
 {
  "titulo": "Saci",
  "estilo": 2,
- "voz": "faber",
+ "voz": "gemini-gacrux",
  "velocidade": 1.0,
  "pronuncia": {
   "1917": "mil novecentos e dezessete",
@@ -817,7 +817,7 @@
    "id": "f08"
   },
   {
-   "texto": "Ele correu atrás de você? Jogue uma corda cheia de nós. O Saci para tudo, e desata um por um!",
+   "texto": "E se ele correr atrás de você? Jogue uma corda cheia de nós. O Saci para tudo, e desata um por um!",
    "tom": [
     "suspense",
     "normal",

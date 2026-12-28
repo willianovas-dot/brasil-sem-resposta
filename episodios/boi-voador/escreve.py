@@ -43,7 +43,7 @@ fa("Imagina a risada! E um frei daquela época escreveu: num dia só, a ponte re
   pl("e_deck", cam(y=1.3, dist=5.4), [ge("e_moca", -.55, "b_ri", "festa"), ge("e_povo", .5, "b_ri", "festa", z=-.2)], [], [et("KKKKK!", "risada", tam=124)], sons=[so("risada", "torcida")]),
   pl("e_gabinete", med(1.45), [ge("e_frei", 0, "le", "serio")], [ob("livro", com="e_frei", cor="#7a3f2a", texto="1648")], [et("O FREI CONTOU", "frei", "branco", 100)], em="E"),
   pl("e_ponte", cam(y=1.3, dist=5.2), [ge("e_conde", -.35, "comemora", "festa")], [ob("moedas", .5, 0, .4, esc=1.1)], [et("1.800 FLORINS", "mil", "verde", 104)], em="ponte", sons=[so("mil", "torcida")])),
-fa("Naquele mesmo ano, Nassau foi embora do Brasil. A ponte foi refeita, e hoje leva o nome dele.", ["normal", "animado"],
+fa("Ainda em 1644, Nassau foi embora do Brasil. A ponte foi refeita, e hoje leva o nome dele.", ["normal", "animado"],
   pl("mar", cam(y=1.9, dist=12, livre=True), [], [ob("navio_antigo", -.4, 0, 0, mov=[mv(0, 4, "reto", x=.3)])], [et("TCHAU, BRASIL!", "embora", tam=104)]),
   pl("e_ponte", cam(y=1.35, dist=5.2), [ge("narrador", -.4, "aponta", "feliz", para=[.7, 1.7, -3], vira=.3)], [], [et("TEM O NOME DELE", "nome", "verde", 92)], em="A")),
 fa("Moral da história: o conde prometeu um boi voador. Só não contou que era o recheado!", ["normal", "ironico"],

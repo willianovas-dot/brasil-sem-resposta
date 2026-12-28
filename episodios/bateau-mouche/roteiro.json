@@ -1,7 +1,7 @@
 {
  "titulo": "Bateau Mouche",
  "estilo": 2,
- "voz": "faber",
+ "voz": "gemini-gacrux",
  "velocidade": 1.0,
  "pronuncia": {
   "1988": "mil novecentos e oitenta e oito",
@@ -283,7 +283,7 @@
    "id": "f03"
   },
   {
-   "texto": "Ele nasceu menor, em Fortaleza, nos anos setenta. Depois, foi reformado para virar passeio. E ganhou um piso de concreto, lá em cima.",
+   "texto": "O barco nasceu menor, em Fortaleza, nos anos setenta. Depois, foi reformado para virar passeio. E ganhou um piso de concreto, lá em cima.",
    "tom": [
     "normal",
     "normal",

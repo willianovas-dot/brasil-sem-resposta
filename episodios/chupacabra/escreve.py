@@ -9,7 +9,7 @@ fa("A lenda nasceu em Porto Rico, em 1995. Cabras apareciam mortas, e diziam que
 fa("Uma testemunha descreveu o bicho: em pé, olhão de ET, e espinhos nas costas.", ["suspense"],
   pl("quartel", cam(y=1.3, dist=4.6), [ge("moca1", -.4, "aponta", "assustado", para=[.5, 1.2, .3])], [ob("cartaz", .45, .3, 0, esc=.75)], [et("A TESTEMUNHA", "testemunha", "branco", 84)]),
   pl("liso", med(1.2, dist=3.3), [ge("chupacabra", 0, "susto", "bravo")], [], [et("OLHÃO", "olhão", "amarelo", 100), et("+ ESPINHOS", "espinhos", "amarelo", 100)], em="em", fundo=ROXO)),
-fa("Só que tinha um detalhe. Dias antes, ela tinha visto um filme de ET no cinema. E o monstro do filme era bem parecido.", ["suspense", "normal", "ironico"],
+fa("Só que tinha um detalhe. Semanas antes, ela tinha visto um filme de ET no cinema. E o monstro do filme era bem parecido.", ["suspense", "normal", "ironico"],
   pl("cinema", cam(y=1.25, dist=4.8), [ge("moca1", 0, "sentado_cinema", "assustado")], [], [et("NO CINEMA...", "filme", "amarelo", 92)]),
   pl("cinema", cam(y=1.3, dist=4.4), [ge("chupacabra", -.4, "acena", "festa"), ge("narrador", .45, "desconfia", "serio", vira=-.4)], [], [ba("SOU EU!", "chupacabra", .2)], em="E", sons=[so("parecido", "boing")])),
 fa("Mesmo assim, o bicho pegou avião. Em 1997, desembarcou no Brasil.", ["ironico", "animado"],

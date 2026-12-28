@@ -1,7 +1,7 @@
 {
  "titulo": "Silvio Santos na madrugada",
  "estilo": 2,
- "voz": "faber",
+ "voz": "gemini-gacrux",
  "velocidade": 1.0,
  "pronuncia": {
   "2024": "dois mil e vinte e quatro",
@@ -417,7 +417,7 @@
    "id": "f04"
   },
   {
-   "texto": "Bora investigar. Pista um: a data. A mesma notícia tem três! 2024, 2025, 2026. Nem a mentira foi bem combinada.",
+   "texto": "Bora investigar. Pista um: a data. A mesma notícia aparece com três datas! 2024, 2025, 2026. Nem a mentira foi bem combinada.",
    "tom": [
     "animado",
     "normal",

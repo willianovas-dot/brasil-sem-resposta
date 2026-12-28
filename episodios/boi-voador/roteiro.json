@@ -1,7 +1,7 @@
 {
  "titulo": "O boi voador do Recife",
  "estilo": 2,
- "voz": "faber",
+ "voz": "gemini-gacrux",
  "velocidade": 1.0,
  "pronuncia": {
   "1644": "mil seiscentos e quarenta e quatro",
@@ -1446,7 +1446,7 @@
    "id": "f13"
   },
   {
-   "texto": "Naquele mesmo ano, Nassau foi embora do Brasil. A ponte foi refeita, e hoje leva o nome dele.",
+   "texto": "Ainda em 1644, Nassau foi embora do Brasil. A ponte foi refeita, e hoje leva o nome dele.",
    "tom": [
     "normal",
     "animado"

@@ -1,7 +1,7 @@
 {
  "titulo": "Chupacabra",
  "estilo": 2,
- "voz": "faber",
+ "voz": "gemini-gacrux",
  "velocidade": 1.0,
  "pronuncia": {
   "1995": "mil novecentos e noventa e cinco",
@@ -302,7 +302,7 @@
    "id": "f03"
   },
   {
-   "texto": "Só que tinha um detalhe. Dias antes, ela tinha visto um filme de ET no cinema. E o monstro do filme era bem parecido.",
+   "texto": "Só que tinha um detalhe. Semanas antes, ela tinha visto um filme de ET no cinema. E o monstro do filme era bem parecido.",
    "tom": [
     "suspense",
     "normal",

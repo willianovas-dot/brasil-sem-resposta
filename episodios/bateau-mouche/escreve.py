@@ -10,7 +10,7 @@ fa("Era 31 de dezembro de 1988, no Rio de Janeiro. O Bateau Mouche levava gente 
 fa("A bordo, umas cento e cinquenta pessoas. O número certo, ninguém sabe. Não havia lista de passageiros.", ["normal", "suspense", "serio"],
   pl("baia_noite", cam(y=1.3), [ge("convidado", -.7, "acena", "feliz"), ge("tia", 0, "bate_palma", "feliz", z=.1), ge("convidada", .7, "acena", "feliz")], [], [et("CERCA DE 150", "cento", tam=96)]),
   pl("liso", cam(y=.8, dist=3.4), [], [ob("carta", 0, .5, 0, esc=1.5)], [et("SEM LISTA", "lista", "vermelho", 110)], em="Não", fundo=CINZA)),
-fa("Ele nasceu menor, em Fortaleza, nos anos setenta. Depois, foi reformado para virar passeio. E ganhou um piso de concreto, lá em cima.", ["normal", "normal", "suspense"],
+fa("O barco nasceu menor, em Fortaleza, nos anos setenta. Depois, foi reformado para virar passeio. E ganhou um piso de concreto, lá em cima.", ["normal", "normal", "suspense"],
   pl("mar", cam(y=1.3, dist=6.2), [], [B(0, .05, esc=.6)], [et("O COMEÇO", "nasceu", "branco")]),
   pl("mar", cam(y=1.3, dist=6.2), [], [B(0, .1)], [et("A REFORMA", "reformado")], em="Depois"),
   pl("mar", cam(y=1.5, dist=5.2), [], [B(0, .1, balanco=.08, piso=True)], [et("MAIS PESO", "concreto", "vermelho", 110)], em="E", sons=[so("concreto", "batida")])),

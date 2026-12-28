@@ -7,6 +7,8 @@ import io
 import json
 import os
 import re
+import shutil
+import subprocess
 import time
 import unicodedata
 import urllib.error
@@ -121,6 +123,11 @@ def tudo(falas, voz):
         lotes[-1].append(f)
     for lote in lotes:
         som = pede("\n\n".join(f["texto"] for f in lote), voz)
+        if len(lotes) == 1 and 88 < len(som) / SR < 125 and shutil.which("ffmpeg"):  # Short: até uns 88 segundos, sem mudar o tom
+            v = min(1.12, len(som) / SR / 88)
+            r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={v:.3f}", "-f", "f32le", "-"], input=som.tobytes(), capture_output=True, check=True)
+            som = np.frombuffer(r.stdout, "float32").copy()
+            print(f"acelerei {v:.2f}x para caber no Short")
         ouvidas = escuta(som)
         dono = [(f["id"], s) for f in lote for s in frases_de(f["texto"])]
         pal, t, limites, nota = alinha([s for _, s in dono], som, ouvidas)

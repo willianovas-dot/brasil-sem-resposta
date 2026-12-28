@@ -10,7 +10,10 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Terminar com uma pergunta para os comentários.
 
 ## Voz
-- Voz oficial: faber. A pm_alex foi trocada por causa do sotaque.
+- Voz oficial desde 27/12/2026: gemini-gacrux (Google, cota grátis, segredo GEMINI_API_KEY). O William escolheu ouvindo. Recusou por serem robóticas ou com sotaque: faber, pm_alex, pm_santa e as vozes criadas com Qwen.
+- Cada gravação faz 1 pedido ao Google (longo: vários). Se a cota do dia acabar, a gravação para com aviso: grave de novo no dia seguinte. Nunca ativar faturamento.
+- Ela lê o roteiro inteiro de uma vez, uns 8% mais devagar que a faber: Short com até umas 215 palavras. O rascunho (prova.sh) usa a faber só para conferir desenho.
+- Coerência: "ele/ela" só depois de dizer o nome na mesma cena; "naquele ano" só se o último ano citado (também na tela) for aquele.
 - Marcar o tom de cada frase: suspense, surpresa, irônico, sério, animado. Pausa antes da virada.
 - Sigla ET: em `pronuncia` use "etê". Com "ê tê" a voz lê "esse circunflexo tê" (aconteceu nos vídeos de Varginha). Letra solta com acento nunca vai em `pronuncia`. Confira ouvindo.
 - "funk" em `pronuncia` vira "fanque"; sem isso a voz diz "fã". "GTA" vira "gê tê á".

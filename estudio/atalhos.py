@@ -35,7 +35,7 @@ def salva(nome, titulo, falas, pub, pronuncia=None):
     d = Path("episodios") / nome; d.mkdir(exist_ok=True)
     for i, f in enumerate(falas): f["id"] = f"f{i + 1:02}"
     falas[-1]["pausa"] = 1.0
-    (d / "roteiro.json").write_text(json.dumps(dict(titulo=titulo, estilo=2, voz="faber", velocidade=1.0, pronuncia=pronuncia or {}, falas=falas), ensure_ascii=False, indent=1), encoding="utf-8")
+    (d / "roteiro.json").write_text(json.dumps(dict(titulo=titulo, estilo=2, voz="gemini-gacrux", velocidade=1.0, pronuncia=pronuncia or {}, falas=falas), ensure_ascii=False, indent=1), encoding="utf-8")
     shutil.copy("episodios/roubo-da-taca/index.html", d / "index.html")
     fontes = "\n".join(f"{a}: {b}" for a, b in pub["fontes"])
     desc = f"{pub['resumo']}\n\n{pub['pergunta']} Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\n{fontes}\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n{pub['hashtags']}"
