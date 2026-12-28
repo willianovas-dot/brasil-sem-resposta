@@ -50,5 +50,16 @@
   "estado": "enviada",
   "link": "https://youtu.be/a51HG4eTx5s",
   "fim": "2026-12-28T19:33:45-03:00"
+ },
+ {
+  "ep": "canudos-submersa",
+  "gravacao": 52059057736,
+  "lacre": "becf16135e805ad237ad949846ef6bb2",
+  "video": "",
+  "titulo": "Canudos: a cidade que está embaixo d'água na Bahia #shorts",
+  "horario": "2026-12-30T12:00",
+  "pedido": 98,
+  "aprovado": "2026-12-28T19:33:53-03:00",
+  "estado": "valida"
  }
 ]
