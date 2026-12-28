@@ -260,5 +260,16 @@
   "pedido": 116,
   "aprovado": "2026-12-28T19:50:46-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "caramuru",
+  "gravacao": 52094047022,
+  "lacre": "e14688335a8ab501bb714cee91e18550",
+  "video": "",
+  "titulo": "Caramuru: o tiro que virou lenda, ou apelido de peixe? #shorts",
+  "horario": "2027-01-05T12:00",
+  "pedido": 117,
+  "aprovado": "2026-12-28T19:50:50-03:00",
+  "estado": "valida"
  }
 ]
