@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27T21:56-03:00",
+ "quando": "2026-12-27T21:57-03:00",
  "videos": {
   "bateau-mouche": {
    "nota": 56,
@@ -140,6 +140,19 @@
     "procura subiu 29% na semana"
    ]
   },
+  "padre-dos-baloes-longo": {
+   "nota": 37,
+   "partes": [
+    34,
+    0,
+    3,
+    0
+   ],
+   "motivos": [
+    "5.531 leituras na Wikipédia no mês",
+    "muito buscado no YouTube"
+   ]
+  },
   "operacao-prato-longo": {
    "nota": 36,
    "partes": [
@@ -247,18 +260,6 @@
    ],
    "motivos": [
     "2.625 leituras na Wikipédia no mês"
-   ]
-  },
-  "saci": {
-   "nota": 31,
-   "partes": [
-    26,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "1.860 leituras na Wikipédia no mês"
    ]
   },
   "et-de-varginha-longo": {
