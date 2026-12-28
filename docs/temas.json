@@ -45,10 +45,10 @@
   "nome": "Ilha das Cobras",
   "resumo": "A ilha de São Paulo onde ninguém pode morar",
   "curto": "agendado",
-  "longo": "na fila",
+  "longo": "em produção",
   "nota": 49,
   "escolhido": 1,
-  "pasta": "ilha-das-cobras"
+  "pasta": "ilha-das-cobras, ilha-das-cobras-longo"
  },
  {
   "nome": "Césio 137",
