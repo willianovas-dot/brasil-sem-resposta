@@ -274,6 +274,11 @@ Responda JSON: [{"cena": 0, "nota": 8, "problema": "curto, diga o que está erra
     return ruins
 
 
+def tenta_olhar(R, fs):
+    try: return olha(R, fs)
+    except SystemExit as e: print("  sem cota para olhar as fotos:", e, flush=True); return []
+
+
 def principal(nome, formato):
     ep = Path("episodios") / nome; R = json.loads((ep / "roteiro.json").read_text(encoding="utf-8")); falas = R["falas"]
     alvo = [f for f in falas if f.get("texto") and not f.get("planos")]  # fala que já tem cena (vinheta, tela final) fica como está
@@ -291,7 +296,11 @@ def principal(nome, formato):
             t = historia + "\n\nEXEMPLOS DE CENAS BOAS DE OUTROS VÍDEOS (imite o jeito, não copie o assunto)\n" + "\n".join(f'fala: "{q[1]["texto"]}"\nplanos: {json.dumps([limpo(p) for p in q[1]["planos"]], ensure_ascii=False)}' for q in ex.values())
             if elenco: t += "\n\nPERSONAGENS JÁ USADOS NESTE VÍDEO (mantenha): " + ", ".join(f"{k} em {v}" for k, v in elenco.items())
             t += f'\n\n{extra}\nMonte as cenas SÓ destas falas:\n' + "\n".join(f'{f["id"]} ({T[falas.index(f)]["fim"] - T[falas.index(f)]["ini"]:.0f} s, tom {f.get("tom", "normal")}): {f["texto"]}' for f in lote) + '\n\nResponda JSON: [{"id": "...", "planos": [cenas]}]'
-            r = pergunta([{"text": t}], M); arruma(lote, r.get("falas", []) if isinstance(r, dict) else r, N, formato)
+            try: r = pergunta([{"text": t}], M)
+            except SystemExit as e:
+                if not extra: raise
+                print("  sem cota para refazer:", e, flush=True); return
+            arruma(lote, r.get("falas", []) if isinstance(r, dict) else r, N, formato)
             for f in lote:
                 for p in f.get("planos", []):
                     for g in p["gente"]: elenco.setdefault(str(g.get("quem")), f["id"])
@@ -315,7 +324,7 @@ def principal(nome, formato):
 
         P = acerta(); notas = []
         if not any(g for g, *_ in P):
-            print("Olhando as fotos", flush=True); notas = olha(R, fotos(tela, ep, formato, 420)); ruins = [(f, j, q) for (f, j), q in notas if float(q.get("nota") or 0) < 6 and f in alvo]
+            print("Olhando as fotos", flush=True); notas = tenta_olhar(R, fotos(tela, ep, formato, 420)); ruins = [(f, j, q) for (f, j), q in notas if float(q.get("nota") or 0) < 6 and f in alvo]
             print(f"  {len(ruins)} cenas não contam a frase", flush=True)
             if ruins:
                 antes = copy.deepcopy(falas); lote = [f for f in alvo if any(f is x for x, *_ in ruins)]
