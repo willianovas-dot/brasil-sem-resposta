@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-28T08:41-03:00",
+ "quando": "2026-12-28T10:04-03:00",
  "videos": {
   "canudos-submersa": {
    "nota": 44,
@@ -316,6 +316,19 @@
    ],
    "motivos": [
     "951 leituras na Wikipédia no mês"
+   ]
+  },
+  "ilha-das-cobras-longo": {
+   "nota": 27,
+   "partes": [
+    27,
+    0,
+    0,
+    0
+   ],
+   "motivos": [
+    "2.389 leituras na Wikipédia no mês",
+    "começo fraco, vale refazer"
    ]
   },
   "ilha-da-trindade-tesouro": {
