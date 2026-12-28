@@ -4,14 +4,14 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "roubo-da-taca, taca-da-copa",
-  "nota": 27
+  "nota": 28
  },
  {
   "nome": "ET de Varginha",
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "et-de-varginha",
-  "nota": 74
+  "nota": 75
  },
  {
   "nome": "Operação Prato",
@@ -19,7 +19,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 59
+  "nota": 63
  },
  {
   "nome": "O padre dos balões",
@@ -37,7 +37,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "É lenda: deixar isso bem claro",
-  "nota": 45,
+  "nota": 44,
   "escolhido": 2,
   "pasta": "mapinguari"
  },
@@ -46,7 +46,7 @@
   "resumo": "A ilha de São Paulo onde ninguém pode morar",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 47,
+  "nota": 49,
   "escolhido": 1,
   "pasta": "ilha-das-cobras"
  },
@@ -56,7 +56,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 71,
+  "nota": 74,
   "pasta": "cesio-137"
  },
  {
@@ -65,7 +65,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 68,
+  "nota": 70,
   "pasta": "bateau-mouche"
  },
  {
@@ -83,7 +83,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 62,
+  "nota": 63,
   "pasta": "edificio-joelma"
  },
  {
@@ -91,7 +91,7 @@
   "resumo": "A cidade que o dono da Ford criou na Amazônia",
   "curto": "esperando aprovação",
   "longo": "na fila",
-  "nota": 49,
+  "nota": 50,
   "pasta": "fordlandia"
  },
  {
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 21,
+  "nota": 22,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -117,7 +117,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "loira-do-banheiro",
-  "nota": 55
+  "nota": 58
  },
  {
   "nome": "Manuscrito 512",
@@ -133,7 +133,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-da-gavea",
-  "nota": 23
+  "nota": 22
  },
  {
   "nome": "Serra Pelada",
@@ -142,7 +142,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "serra-pelada",
-  "nota": 49
+  "nota": 53
  },
  {
   "nome": "O Titanic brasileiro",
@@ -151,7 +151,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "titanic-brasileiro",
-  "nota": 25
+  "nota": 27
  },
  {
   "nome": "Chupacabra",
@@ -178,7 +178,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "ratanaba",
-  "nota": 41
+  "nota": 43
  },
  {
   "nome": "Pedra do Ingá",
@@ -186,7 +186,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-do-inga",
-  "nota": 33
+  "nota": 35
  },
  {
   "nome": "Macaco Tião",
@@ -209,7 +209,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "roubo-do-banco-central",
-  "nota": 41
+  "nota": 42
  },
  {
   "nome": "Meteorito do Bendegó",
@@ -265,7 +265,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 33
+  "nota": 34
  },
  {
   "nome": "A guerra da lagosta",
@@ -310,7 +310,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "voo-varig-254",
-  "nota": 47
+  "nota": 49
  },
  {
   "nome": "Lampião e o filme",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 37
+  "nota": 33
  },
  {
   "nome": "Império do Acre",
@@ -646,7 +646,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 11,
-  "nota": 46
+  "nota": 48
  },
  {
   "nome": "Furacão Catarina",
@@ -655,7 +655,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 10,
-  "nota": 42
+  "nota": 44
  },
  {
   "nome": "A noiva de Paranapiacaba",
@@ -663,7 +663,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 9,
-  "nota": 40
+  "nota": 41
  },
  {
   "nome": "Caipora",
@@ -671,7 +671,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 8,
-  "nota": 40
+  "nota": 41
  },
  {
   "nome": "Iara, a mãe d'água",
@@ -679,7 +679,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 7,
-  "nota": 39
+  "nota": 37
  },
  {
   "nome": "Negrinho do Pastoreio",
@@ -710,7 +710,7 @@
   "resumo": "A montanha de topo reto que inspirou um mundo perdido",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 63
+  "nota": 64
  },
  {
   "nome": "Matinta Pereira",
@@ -718,14 +718,6 @@
   "curto": "na fila",
   "longo": "na fila",
   "nota": 57
- },
- {
-  "nome": "Ronald Biggs no Rio",
-  "resumo": "O ladrão do trem inglês que se escondeu no Brasil",
-  "curto": "na fila",
-  "longo": "na fila",
-  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 54
  },
  {
   "nome": "Revolta dos Malês",
@@ -743,6 +735,21 @@
   "nota": 51
  },
  {
+  "nome": "Tiradentes: a cabeça que sumiu",
+  "resumo": "Expuseram a cabeça num poste, e ela desapareceu",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 51
+ },
+ {
+  "nome": "Lençóis Maranhenses",
+  "resumo": "O deserto que enche de lagoa",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 51
+ },
+ {
   "nome": "A tragédia do circo de Niterói",
   "resumo": "O incêndio que mudou a medicina no Brasil, em 1961",
   "curto": "na fila",
@@ -751,32 +758,25 @@
   "nota": 50
  },
  {
-  "nome": "Tiradentes: a cabeça que sumiu",
-  "resumo": "Expuseram a cabeça num poste, e ela desapareceu",
-  "curto": "na fila",
-  "longo": "na fila",
-  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 50
- },
- {
-  "nome": "Lençóis Maranhenses",
-  "resumo": "O deserto que enche de lagoa",
-  "curto": "na fila",
-  "longo": "na fila",
-  "nota": 50
- },
- {
   "nome": "O milagre do Padre Cícero",
   "resumo": "A hóstia que teria virado sangue, em 1889",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 48
+  "nota": 50
+ },
+ {
+  "nome": "Ronald Biggs no Rio",
+  "resumo": "O ladrão do trem inglês que se escondeu no Brasil",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 49
  },
  {
   "nome": "A pororoca",
   "resumo": "A onda que sobe o rio e derruba barranco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 47
+  "nota": 46
  }
 ]
