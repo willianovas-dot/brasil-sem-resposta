@@ -1,0 +1,128 @@
+{
+ "titulo": "Padre Landell",
+ "estilo": 2,
+ "voz": "faber",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1900": "mil e novecentos",
+  "1904": "mil novecentos e quatro",
+  "1928": "mil novecentos e vinte e oito",
+  "Landell": "Landél",
+  "Reginald": "Réginald",
+  "Fessenden": "Féssenden"
+ },
+ "falas": [
+  {
+   "texto": "Quebraram o rádio do padre! Achavam que aquilo era coisa do diabo.",
+   "tom": [
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "id": "f01"
+  },
+  {
+   "texto": "O nome dele era Roberto Landell de Moura. Gaúcho, padre, e doido por ciência.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "id": "f02"
+  },
+  {
+   "texto": "Três de junho de 1900, em São Paulo. No alto de um morro, ele liga uma máquina esquisita. Até o cônsul inglês foi ver.",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "id": "f03"
+  },
+  {
+   "texto": "O padre fala de um lado. E a voz sai do outro, longe dali. Sem fio nenhum!",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "musica": "nenhuma",
+   "id": "f04"
+  },
+  {
+   "texto": "Naquele tempo, telefone tinha fio. O telégrafo sem fio só fazia pi, pi, pi. Voz pelo ar parecia assombração!",
+   "tom": [
+    "normal",
+    "ironico",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "id": "f05"
+  },
+  {
+   "texto": "Historiadores contam que a voz voou uns oito quilômetros, até a Avenida Paulista. Hoje, o celular perde o sinal no elevador!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "id": "f06"
+  },
+  {
+   "texto": "O americano Reginald Fessenden, bem mais famoso, só mandou a voz dele seis meses depois.",
+   "tom": [
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "id": "f07"
+  },
+  {
+   "texto": "Mas muita gente se assustou. Uma multidão invadiu o laboratório, e destruiu os aparelhos.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.32,
+   "musica": "suspense",
+   "id": "f08"
+  },
+  {
+   "texto": "Ele não desistiu. Patenteou o invento no Brasil e, em 1904, ganhou três patentes nos Estados Unidos.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "id": "f09"
+  },
+  {
+   "texto": "Pediu ao governo dois navios da Marinha, para testar no mar. Contam que acharam o padre maluco. E a resposta foi não!",
+   "tom": [
+    "normal",
+    "ironico",
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "id": "f10"
+  },
+  {
+   "texto": "Landell morreu em 1928, longe da fama. Então foi ele quem inventou o rádio? Aí tem briga. Cada inventor fez um pedaço.",
+   "tom": [
+    "serio",
+    "suspense",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "id": "f11"
+  },
+  {
+   "texto": "Pra você, quem é o pai do rádio?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "id": "f12"
+  }
+ ]
+}
