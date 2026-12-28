@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-27T20:57-03:00",
+ "quando": "2026-12-27T23:59-03:00",
  "temas": [
   {
    "nome": "ET de Varginha",
@@ -17,7 +17,8 @@
     "et de varginha podcast",
     "et de varginha globo"
    ],
-   "resumo": "Três jovens e uma criatura em Minas, em 1996"
+   "resumo": "Três jovens e uma criatura em Minas, em 1996",
+   "categoria": "ovni"
   },
   {
    "nome": "Césio 137",
@@ -35,6 +36,7 @@
     "césio 137 na argentina"
    ],
    "resumo": "O pó azul que brilhava em Goiânia, em 1987",
+   "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
@@ -46,14 +48,15 @@
     "aniversário em 4 dias"
    ],
    "buscas": [
-    "bateau mouche",
     "bateau mouche iv",
     "bateau mouche o naufrágio da justiça",
     "bateau mouche naufrágio",
     "bateau mouche canal 90",
-    "bateau mouche beto ribeiro"
+    "bateau mouche beto ribeiro",
+    "bateau mouche hbo"
    ],
    "resumo": "O barco que afundou na noite de Ano-Novo, em 1988",
+   "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva"
   },
   {
@@ -72,6 +75,7 @@
     "documentario mascaras de chumbo"
    ],
    "resumo": "Dois homens achados num morro em Niterói, em 1966",
+   "categoria": "ovni",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
@@ -89,7 +93,26 @@
     "edifício joelma podcast"
    ],
    "resumo": "O incêndio de 1974 e as histórias que ficaram",
+   "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
+   "nome": "Monte Roraima",
+   "nota": 63,
+   "motivos": [
+    "2.698 leituras no mês",
+    "subiu 140% nesta semana"
+   ],
+   "buscas": [
+    "monte roraima",
+    "monte roraima ao vivo",
+    "monte roraima expedição",
+    "monte roraima fc",
+    "monte roraima x guapore",
+    "monte roraima visto de cima"
+   ],
+   "resumo": "A montanha de topo reto que inspirou um mundo perdido",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Operação Prato",
@@ -106,7 +129,8 @@
     "operação prato podcast",
     "operação prato colares"
    ],
-   "resumo": "Militares investigam luzes no céu do Pará, em 1977"
+   "resumo": "Militares investigam luzes no céu do Pará, em 1977",
+   "categoria": "ovni"
   },
   {
    "nome": "O padre dos balões",
@@ -122,7 +146,26 @@
     "história do padre dos balões"
    ],
    "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
+   "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
+   "nome": "Matinta Pereira",
+   "nota": 57,
+   "motivos": [
+    "1.291 leituras no mês",
+    "subiu 80% nesta semana"
+   ],
+   "buscas": [
+    "matinta pereira",
+    "matinta pereira musica",
+    "matinta pereira assobio",
+    "matinta pereira canto",
+    "matinta pereira cidade invisível",
+    "matinta pereira dpa"
+   ],
+   "resumo": "A velha que assobia de noite e pede tabaco",
+   "categoria": "lenda"
   },
   {
    "nome": "Loira do Banheiro",
@@ -133,7 +176,114 @@
    ],
    "buscas": [],
    "resumo": "A lenda que assustou todas as escolas do Brasil",
+   "categoria": "lenda",
    "cuidado": "É lenda: deixar isso bem claro"
+  },
+  {
+   "nome": "Ronald Biggs no Rio",
+   "nota": 54,
+   "motivos": [
+    "5.482 leituras no mês"
+   ],
+   "buscas": [
+    "ronald biggs",
+    "ronald biggs entrevista",
+    "ronald biggs filho",
+    "ronald biggs documentario",
+    "ronald biggs the noite",
+    "ronald biggs documentary"
+   ],
+   "resumo": "O ladrão do trem inglês que se escondeu no Brasil",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "A fuga de helicóptero do Escadinha",
+   "nota": 52,
+   "motivos": [
+    "1.405 leituras no mês",
+    "aniversário em 4 dias"
+   ],
+   "buscas": [
+    "escadinha fuga helicóptero",
+    "escadinha fuga",
+    "fuga escadinha helicoptero",
+    "escadinha fuga cinematográfica"
+   ],
+   "resumo": "Saiu do presídio pelo ar, em 1985",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Revolta dos Malês",
+   "nota": 52,
+   "motivos": [
+    "1.646 leituras no mês",
+    "aniversário em 29 dias"
+   ],
+   "buscas": [
+    "revolta dos malês",
+    "revolta dos malês filme",
+    "revolta dos malês resumo",
+    "revolta dos malês motivações desdobramentos e seus impactos na ordem escravocrata",
+    "revolta dos malês documentário",
+    "revolta dos malês trailer"
+   ],
+   "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "A tragédia do circo de Niterói",
+   "nota": 51,
+   "motivos": [
+    "3.382 leituras no mês",
+    "subiu 27% nesta semana"
+   ],
+   "buscas": [
+    "gran circo norte americano",
+    "gran circo norte americano linha direta",
+    "incendio gran circo norte americano",
+    "tragedia do gran circo norte americano",
+    "gran circus norte americano"
+   ],
+   "resumo": "O incêndio que mudou a medicina no Brasil, em 1961",
+   "categoria": "tragédia",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Tiradentes: a cabeça que sumiu",
+   "nota": 50,
+   "motivos": [
+    "4.125 leituras no mês"
+   ],
+   "buscas": [
+    "tiradentes mg",
+    "tiradentes",
+    "tiradentes online",
+    "tiradentes ao vivo",
+    "tiradentes minas gerais",
+    "tiradentes historia"
+   ],
+   "resumo": "Expuseram a cabeça num poste, e ela desapareceu",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Lençóis Maranhenses",
+   "nota": 50,
+   "motivos": [
+    "2.568 leituras no mês"
+   ],
+   "buscas": [
+    "lençóis maranhenses",
+    "lençóis maranhenses barreirinhas",
+    "lençóis maranhenses em janeiro",
+    "lençóis maranhenses santo amaro",
+    "lençóis maranhenses em outubro",
+    "lençóis maranhenses drone"
+   ],
+   "resumo": "O deserto que enche de lagoa",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Serra Pelada",
@@ -144,6 +294,7 @@
    ],
    "buscas": [],
    "resumo": "O formigueiro humano atrás de ouro, no Pará",
+   "categoria": "lugar misterioso",
    "cuidado": "Houve mortes de garimpeiros: sem piada com elas"
   },
   {
@@ -160,7 +311,23 @@
     "fordlândia cidade fantasma",
     "fordlândia documentário"
    ],
-   "resumo": "A cidade que o dono da Ford criou na Amazônia"
+   "resumo": "A cidade que o dono da Ford criou na Amazônia",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "O milagre do Padre Cícero",
+   "nota": 48,
+   "motivos": [
+    "3.501 leituras no mês",
+    "subiu 20% nesta semana"
+   ],
+   "buscas": [
+    "padre cicero milagre da hostia",
+    "padre cícero padre cícero",
+    "milagres de padre cícero"
+   ],
+   "resumo": "A hóstia que teria virado sangue, em 1889",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Ilha das Cobras",
@@ -176,7 +343,43 @@
     "ilha da queimada grande documentario",
     "ilha da queimada grande são paulo"
    ],
-   "resumo": "A ilha de São Paulo onde ninguém pode morar"
+   "resumo": "A ilha de São Paulo onde ninguém pode morar",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "A pororoca",
+   "nota": 47,
+   "motivos": [
+    "468 leituras no mês",
+    "subiu 68% nesta semana"
+   ],
+   "buscas": [
+    "pororoca",
+    "pororoca rio amazonas",
+    "pororoca richard",
+    "pororoca melody",
+    "pororocas parawaras",
+    "pororoca me leva"
+   ],
+   "resumo": "A onda que sobe o rio e derruba barranco",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Chica da Silva",
+   "nota": 47,
+   "motivos": [
+    "4.285 leituras no mês"
+   ],
+   "buscas": [
+    "chica da silva",
+    "chica da silva novela",
+    "chica da silva filme",
+    "chica da silva jorge ben",
+    "chica da silva música",
+    "chica da silva abertura"
+   ],
+   "resumo": "A história real por trás da novela",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Voo Varig 254",
@@ -194,6 +397,7 @@
     "voo varig 254 filme"
    ],
    "resumo": "O avião que voou para o lado errado, em 1989",
+   "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
@@ -211,7 +415,18 @@
     "mapinguari catalendas"
    ],
    "resumo": "O monstro da Amazônia que cientista foi procurar",
+   "categoria": "lenda",
    "cuidado": "É lenda: deixar isso bem claro"
+  },
+  {
+   "nome": "Fernando de Noronha, a ilha-prisão",
+   "nota": 46,
+   "motivos": [
+    "5.708 leituras no mês"
+   ],
+   "buscas": [],
+   "resumo": "O paraíso já foi cadeia",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Ratanabá",
@@ -228,6 +443,7 @@
     "ratanabá richard rasmussen"
    ],
    "resumo": "A cidade secreta da Amazônia que a internet inventou",
+   "categoria": "lenda",
    "cuidado": "É boato: explicar por que é falso"
   },
   {
@@ -244,7 +460,158 @@
     "alemao roubo ao banco central em fortaleza"
    ],
    "resumo": "O túnel de 80 metros e os milhões que sumiram, em 2005",
+   "categoria": "crime",
    "cuidado": "Não citar nem acusar pessoa viva"
+  },
+  {
+   "nome": "Bandido da Luz Vermelha",
+   "nota": 42,
+   "motivos": [
+    "1.975 leituras no mês"
+   ],
+   "buscas": [
+    "bandido da luz vermelha",
+    "bandido da luz vermelha filme",
+    "bandido da luz vermelha hermes e renato",
+    "bandido da luz vermelha react",
+    "bandido da luz vermelha kant",
+    "bandido da luz vermelha filme completo"
+   ],
+   "resumo": "O ladrão que usava lanterna e virou filme",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Furacão Catarina",
+   "nota": 42,
+   "motivos": [
+    "1.947 leituras no mês"
+   ],
+   "buscas": [
+    "furacão catarina",
+    "furacão catarina 2004",
+    "furacão catarina no brasil",
+    "furacão catarina no brasil 2004",
+    "furacão catarina videos",
+    "furacão catarina imagens"
+   ],
+   "resumo": "O furacão que não devia existir no Brasil, em 2004",
+   "categoria": "tragédia",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Mengele escondido no Brasil",
+   "nota": 41,
+   "motivos": [
+    "4.194 leituras no mês"
+   ],
+   "buscas": [
+    "mengele no brasil",
+    "josef mengele no brasil"
+   ],
+   "resumo": "O nazista mais procurado morava em São Paulo",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Caldeirão de Santa Cruz do Deserto",
+   "nota": 41,
+   "motivos": [
+    "587 leituras no mês",
+    "subiu 97% nesta semana"
+   ],
+   "buscas": [
+    "caldeirão de santa cruz do deserto"
+   ],
+   "resumo": "A comunidade destruída no Ceará, em 1937",
+   "categoria": "tragédia",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "A noiva de Paranapiacaba",
+   "nota": 40,
+   "motivos": [
+    "1.753 leituras no mês"
+   ],
+   "buscas": [
+    "paranapiacaba",
+    "paranapiacaba halloween",
+    "paranapiacaba assombrada",
+    "paranapiacaba o que fazer",
+    "paranapiacaba trem",
+    "paranapiacaba trilha"
+   ],
+   "resumo": "A vila inglesa que some na neblina",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Caipora",
+   "nota": 40,
+   "motivos": [
+    "973 leituras no mês"
+   ],
+   "buscas": [
+    "caipora",
+    "caipora na mata",
+    "caipora caipora",
+    "caipora assobiando",
+    "caipora na vida real",
+    "caipora musica"
+   ],
+   "resumo": "O dono da mata que engana o caçador",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "Serra da Capivara",
+   "nota": 40,
+   "motivos": [
+    "1.689 leituras no mês"
+   ],
+   "buscas": [
+    "serra da capivara",
+    "serra da capivara piauí",
+    "serra da capivara documentario",
+    "serra da capivara ao vivo",
+    "serra da capivara pinturas rupestres",
+    "serra da capivara unesco"
+   ],
+   "resumo": "Desenhos que podem mudar a história da América",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Iara, a mãe d'água",
+   "nota": 39,
+   "motivos": [
+    "970 leituras no mês",
+    "subiu 24% nesta semana"
+   ],
+   "buscas": [
+    "iara lenda",
+    "iara lenda indigena",
+    "iara lenda musica",
+    "iara lenda folclore",
+    "iara lenda infantil"
+   ],
+   "resumo": "A sereia que canta no fundo do rio",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "Negrinho do Pastoreio",
+   "nota": 39,
+   "motivos": [
+    "496 leituras no mês",
+    "subiu 26% nesta semana"
+   ],
+   "buscas": [
+    "negrinho do pastoreio",
+    "negrinho do pastoreio musica",
+    "negrinho do pastoreio lenda",
+    "negrinho do pastoreio turma do folclore",
+    "negrinho do pastoreio musica gaucha",
+    "negrinho do pastoreio história"
+   ],
+   "resumo": "A lenda que ajuda a achar o que você perdeu",
+   "categoria": "lenda"
   },
   {
    "nome": "Chupacabra",
@@ -255,11 +622,46 @@
    ],
    "buscas": [],
    "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
+   "categoria": "lenda",
    "cuidado": "É lenda: deixar isso bem claro"
   },
   {
-   "nome": "Caso Villas Boas",
+   "nome": "Vitória-régia: a índia e a lua",
    "nota": 37,
+   "motivos": [
+    "974 leituras no mês"
+   ],
+   "buscas": [
+    "lenda da vitória régia turma do folclore",
+    "lenda da vitória régia",
+    "lenda da vitória régia para educação infantil",
+    "lenda da vitória-régia verdadeira",
+    "lenda da vitória-régia teatro",
+    "lenda da vitória-régia musica"
+   ],
+   "resumo": "A lenda da flor gigante da Amazônia",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "Purussaurus, o jacaré gigante",
+   "nota": 37,
+   "motivos": [
+    "569 leituras no mês"
+   ],
+   "buscas": [
+    "purussaurus brasiliensis",
+    "purussaurus",
+    "purussaurus vs deinosuchus",
+    "purussaurus ark",
+    "purussaurus mattel",
+    "purussaurus vs titanoboa"
+   ],
+   "resumo": "O bicho do Acre maior que um ônibus",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Caso Villas Boas",
+   "nota": 36,
    "motivos": [
     "490 leituras no mês",
     "subiu 48% nesta semana"
@@ -267,11 +669,46 @@
    "buscas": [
     "caso villas boas",
     "caso glauco villas boas",
-    "caso antônio villas boas",
-    "caso antonio vilas boas"
+    "caso antônio villas boas"
    ],
    "resumo": "O agricultor que disse ter entrado numa nave, em 1957",
+   "categoria": "ovni",
    "cuidado": "Só a parte da nave, sem detalhe sexual"
+  },
+  {
+   "nome": "Sambaquis, os morros de concha",
+   "nota": 36,
+   "motivos": [
+    "846 leituras no mês"
+   ],
+   "buscas": [
+    "sambaqui",
+    "sambaquis",
+    "sambaquis santa catarina",
+    "sambaqui florianopolis",
+    "sambaquieiros",
+    "sambaqui suvinil"
+   ],
+   "resumo": "Povos antigos que construíam morros com conchas",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "O Maracanazo",
+   "nota": 35,
+   "motivos": [
+    "643 leituras no mês"
+   ],
+   "buscas": [
+    "maracanazo 1950",
+    "maracanazo gol",
+    "maracanazo 1950 jogo completo",
+    "maracanazo vs 7x1",
+    "maracanazo flamengo",
+    "maracanazo video"
+   ],
+   "resumo": "O silêncio de quase 200 mil pessoas, em 1950",
+   "categoria": "tragédia",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "O disco voador da Ilha da Trindade",
@@ -285,7 +722,8 @@
     "ovni que apareceu no brasil",
     "ovni entrando no mar"
    ],
-   "resumo": "A foto tirada de um navio da Marinha, em 1958"
+   "resumo": "A foto tirada de um navio da Marinha, em 1958",
+   "categoria": "ovni"
   },
   {
    "nome": "Pedra do Ingá",
@@ -298,7 +736,158 @@
     "pedra do ingá na paraíba",
     "pedra do inga mystery"
    ],
-   "resumo": "Os desenhos que ninguém consegue ler, na Paraíba"
+   "resumo": "Os desenhos que ninguém consegue ler, na Paraíba",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "O castelinho da Rua Apa",
+   "nota": 33,
+   "motivos": [
+    "492 leituras no mês"
+   ],
+   "buscas": [
+    "castelinho da rua apa daniel pires",
+    "castelinho da rua apa assombrado",
+    "castelinho da rua apa reformado",
+    "castelinho da rua apa por dentro",
+    "ghost hunters castelinho da rua apa",
+    "castelinho rua apa"
+   ],
+   "resumo": "Três mortes e nenhuma resposta, em 1937",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Capelobo",
+   "nota": 33,
+   "motivos": [
+    "347 leituras no mês"
+   ],
+   "buscas": [
+    "capelobo",
+    "capelobo o filme",
+    "capelobo lenda",
+    "capelobo reggae",
+    "capelobo capelobo",
+    "capelobo vs lobisomem"
+   ],
+   "resumo": "Focinho de tamanduá e corpo de gente",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "A Pedra do Reino",
+   "nota": 33,
+   "motivos": [
+    "802 leituras no mês"
+   ],
+   "buscas": [
+    "pedra do reino",
+    "pedra do reino ariano suassuna",
+    "pedra do reino pernambuco",
+    "pedra do reino musica",
+    "pedra do reino são jose do belmonte",
+    "teatro pedra do reino"
+   ],
+   "resumo": "Esperavam um rei morto há séculos voltar, em 1838",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "O bebê-diabo",
+   "nota": 32,
+   "motivos": [
+    "395 leituras no mês"
+   ],
+   "buscas": [
+    "bebê diabo",
+    "bebe diabo dark",
+    "bebe diabo do abc",
+    "bebe diabo paixao de cristo",
+    "bebe diabo jogo",
+    "bebe diabolico"
+   ],
+   "resumo": "O jornal que inventou um monstro no ABC, em 1975",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "A fuga da família real",
+   "nota": 32,
+   "motivos": [
+    "1.409 leituras no mês"
+   ],
+   "buscas": [
+    "fuga da família real para o brasil",
+    "fuga da família real portuguesa para o brasil",
+    "a fuga da família real para o brasil 4 ano",
+    "fuga da familia real para o brasil"
+   ],
+   "resumo": "Um rei fugiu com a corte inteira de navio, em 1807",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "França Antártica",
+   "nota": 31,
+   "motivos": [
+    "680 leituras no mês"
+   ],
+   "buscas": [
+    "frança antartica",
+    "frança antártica e frança equinocial"
+   ],
+   "resumo": "Quando o Rio quase falou francês, em 1555",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Edifício Andraus",
+   "nota": 30,
+   "motivos": [
+    "606 leituras no mês"
+   ],
+   "buscas": [
+    "edifício andraus – fevereiro de 1972",
+    "edificio andraus hoje",
+    "edificio andraus incendio",
+    "edificio andraus",
+    "edifício andraus",
+    "incêndio no edifício andraus"
+   ],
+   "resumo": "O resgate de helicóptero no topo do prédio, em 1972",
+   "categoria": "tragédia",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Candiru",
+   "nota": 30,
+   "motivos": [
+    "569 leituras no mês"
+   ],
+   "buscas": [
+    "candiru",
+    "candiru peixe",
+    "candiru rio madeira",
+    "candiru studio",
+    "candiru açu",
+    "candiru atacando"
+   ],
+   "resumo": "O peixinho mais temido da Amazônia: o que é verdade?",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "Assalto ao trem pagador",
+   "nota": 29,
+   "motivos": [
+    "785 leituras no mês"
+   ],
+   "buscas": [
+    "assalto ao trem pagador",
+    "assalto ao trem pagador filme completo",
+    "assalto ao trem pagador filme",
+    "assalto ao trem pagador trailer",
+    "assalto ao trem pagador cena",
+    "primeiro assalto ao trem pagador"
+   ],
+   "resumo": "O roubo que parou o Rio, em 1960",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "Manuscrito 512",
@@ -314,7 +903,8 @@
     "el manuscrito 512",
     "podcast paranormal manuscrito 512"
    ],
-   "resumo": "O papel que fala de uma cidade perdida na Bahia"
+   "resumo": "O papel que fala de uma cidade perdida na Bahia",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Roubo da taça da Copa",
@@ -330,7 +920,22 @@
     "jules rimet quem foi",
     "jules rimet trophy history"
    ],
-   "resumo": "A taça que sumiu do Rio, em 1983"
+   "resumo": "A taça que sumiu do Rio, em 1983",
+   "categoria": "crime"
+  },
+  {
+   "nome": "O sequestro do voo 375",
+   "nota": 28,
+   "motivos": [
+    "930 leituras no mês"
+   ],
+   "buscas": [
+    "voo vasp 375",
+    "voo vasp 375 filme"
+   ],
+   "resumo": "O piloto virou o avião de cabeça para baixo, em 1988",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "O Titanic brasileiro",
@@ -343,7 +948,25 @@
     "príncipe de astúrias naufrágio"
    ],
    "resumo": "O navio de luxo que afundou em Ilhabela, em 1916",
+   "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
+   "nome": "Batalha do Jenipapo",
+   "nota": 26,
+   "motivos": [
+    "612 leituras no mês"
+   ],
+   "buscas": [
+    "batalha do jenipapo",
+    "batalha do jenipapo campo maior piauí",
+    "batalha do jenipapo filme",
+    "batalha do jenipapo maranhão",
+    "batalha do jenipapo pmma"
+   ],
+   "resumo": "Foram para a guerra com facão e enxada, em 1823",
+   "categoria": "tragédia",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "Coronel Fawcett",
@@ -359,7 +982,65 @@
     "percy fawcett documentary",
     "percy fawcett disappearance"
    ],
-   "resumo": "O explorador que sumiu procurando uma cidade perdida"
+   "resumo": "O explorador que sumiu procurando uma cidade perdida",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "O Plano Cohen",
+   "nota": 25,
+   "motivos": [
+    "760 leituras no mês"
+   ],
+   "buscas": [
+    "plano cohen eduardo bueno",
+    "plano cohen",
+    "discurso vargas plano cohen"
+   ],
+   "resumo": "A notícia falsa que ajudou a virar uma ditadura, em 1937",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "A perna cabeluda",
+   "nota": 25,
+   "motivos": [
+    "364 leituras no mês"
+   ],
+   "buscas": [],
+   "resumo": "O monstro que assustou o Recife nos anos 70",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "O Papa-Figo",
+   "nota": 25,
+   "motivos": [
+    "333 leituras no mês"
+   ],
+   "buscas": [
+    "papa figo",
+    "papa figo do corre",
+    "papa figo meme",
+    "papa figo do morrao",
+    "papa figo filme",
+    "papa figo brega funk"
+   ],
+   "resumo": "O velho do saco que o Recife teme há cem anos",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "Salamanca do Jarau",
+   "nota": 24,
+   "motivos": [
+    "397 leituras no mês"
+   ],
+   "buscas": [
+    "salamanca do jarau",
+    "salamanca do jarau musica",
+    "salamanca do jarau lenda",
+    "salamanca do jarau hino"
+   ],
+   "resumo": "A princesa lagartixa que guarda um tesouro no Sul",
+   "categoria": "lenda"
   },
   {
    "nome": "O avião da Varig que sumiu",
@@ -371,6 +1052,7 @@
     "voo varig 967"
    ],
    "resumo": "Um cargueiro cheio de quadros sumiu no Pacífico, em 1979",
+   "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
@@ -384,7 +1066,55 @@
     "pedra da gávea carrasqueira",
     "pedra da gavea trilha"
    ],
-   "resumo": "O rosto e as letras na pedra do Rio de Janeiro"
+   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "A Cuca de verdade",
+   "nota": 23,
+   "motivos": [],
+   "buscas": [
+    "cuca folclore",
+    "cuca folclore musica",
+    "cuca folclore desenho",
+    "cuca folclore sitio do picapáu amarelo",
+    "fantasia cuca folclore",
+    "apresentacao cuca folclore"
+   ],
+   "resumo": "De onde veio o monstro da canção de ninar",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "Terremoto de João Câmara",
+   "nota": 23,
+   "motivos": [
+    "391 leituras no mês"
+   ],
+   "buscas": [
+    "terremoto joao camara 1986",
+    "terremoto joao camara",
+    "terremoto em joão câmara rio grande do norte",
+    "terremoto em joão câmara"
+   ],
+   "resumo": "A cidade que tremeu milhares de vezes, em 1986",
+   "categoria": "tragédia",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Dom Obá, o príncipe das ruas",
+   "nota": 23,
+   "motivos": [
+    "270 leituras no mês"
+   ],
+   "buscas": [
+    "dom obá",
+    "dom oba mangueira",
+    "dom oba ii",
+    "dom oba 2",
+    "dom oba femi"
+   ],
+   "resumo": "O príncipe africano que visitava Dom Pedro II",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Noite dos Discos Voadores",
@@ -395,7 +1125,155 @@
    "buscas": [
     "noite dos discos voadores"
    ],
-   "resumo": "Caças atrás de luzes no céu, em 1986"
+   "resumo": "Caças atrás de luzes no céu, em 1986",
+   "categoria": "ovni"
+  },
+  {
+   "nome": "Igatu, a cidade de pedra",
+   "nota": 20,
+   "motivos": [
+    "280 leituras no mês"
+   ],
+   "buscas": [
+    "igatu bahia",
+    "cidade de igatu bahia",
+    "igatu chapada diamantina"
+   ],
+   "resumo": "O garimpo de diamante que virou ruína",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Os marajoaras",
+   "nota": 20,
+   "motivos": [
+    "538 leituras no mês"
+   ],
+   "buscas": [
+    "cultura marajoara"
+   ],
+   "resumo": "A civilização dos vasos gigantes na foz do Amazonas",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Dana de Teffé",
+   "nota": 18,
+   "motivos": [
+    "329 leituras no mês"
+   ],
+   "buscas": [
+    "dana de teffé",
+    "dana de teffé beto ribeiro",
+    "dana de teffé linha direta"
+   ],
+   "resumo": "A milionária que sumiu na estrada, em 1961",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Romãozinho",
+   "nota": 17,
+   "motivos": [
+    "191 leituras no mês"
+   ],
+   "buscas": [
+    "romãozinho",
+    "romãozinho lenda",
+    "romãozinho lapada",
+    "romãozinho romãozinho",
+    "romãozinho lapada 2026",
+    "romãozinho da gaita"
+   ],
+   "resumo": "O menino levado que nunca morre",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "Velho Airão",
+   "nota": 17,
+   "motivos": [
+    "195 leituras no mês"
+   ],
+   "buscas": [
+    "velho airão",
+    "velho airão amazonas"
+   ],
+   "resumo": "A cidade que teria sido expulsa pelas formigas",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Caso Barroso",
+   "nota": 17,
+   "motivos": [],
+   "buscas": [
+    "caso barroso",
+    "caso de abdução no brasil"
+   ],
+   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
+   "categoria": "ovni"
+  },
+  {
+   "nome": "O cofre do Adhemar",
+   "nota": 15,
+   "motivos": [],
+   "buscas": [],
+   "resumo": "Levaram milhões de dólares sem dar um tiro, em 1969",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "O crime da mala",
+   "nota": 15,
+   "motivos": [
+    "20 leituras no mês"
+   ],
+   "buscas": [
+    "crime da mala linha direta",
+    "crime da mala rfm",
+    "crime da mala fefe",
+    "crime da mala beto ribeiro",
+    "crime da mala sao paulo",
+    "crime da mala"
+   ],
+   "resumo": "A bagagem que assustou o porto de Santos, em 1928",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Voo VASP 169 e o OVNI",
+   "nota": 15,
+   "motivos": [],
+   "buscas": [],
+   "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
+   "categoria": "ovni"
+  },
+  {
+   "nome": "A fotografia inventada em Campinas",
+   "nota": 15,
+   "motivos": [
+    "295 leituras no mês"
+   ],
+   "buscas": [
+    "hercule florence"
+   ],
+   "resumo": "O francês que chegou antes da fama, em 1833",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "O motim da Ilha Anchieta",
+   "nota": 14,
+   "motivos": [
+    "77 leituras no mês"
+   ],
+   "buscas": [
+    "ilha anchieta ubatuba",
+    "ilha anchieta",
+    "ilha anchieta ubatuba presidio",
+    "ilha anchieta ubatuba história",
+    "ilha anchieta ubatuba como chegar",
+    "ilha anchieta sbc"
+   ],
+   "resumo": "A rebelião que esvaziou uma ilha-presídio, em 1952",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "A preguiça gigante",
@@ -407,19 +1285,70 @@
     "preguiça gigante encontrada no brasil",
     "preguiça gigante"
    ],
-   "resumo": "O bicho de 6 metros que andava pelo Brasil"
+   "resumo": "O bicho de 6 metros que andava pelo Brasil",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "O navio Bahia",
+   "nota": 11,
+   "motivos": [
+    "168 leituras no mês"
+   ],
+   "buscas": [
+    "cruzador bahia"
+   ],
+   "resumo": "O navio que explodiu depois do fim da guerra na Europa, em 1945",
+   "categoria": "tragédia",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Sete Cidades do Piauí",
+   "nota": 10,
+   "motivos": [
+    "151 leituras no mês"
+   ],
+   "buscas": [
+    "sete cidades piauí",
+    "sete cidades legião urbana"
+   ],
+   "resumo": "Pedras que parecem ruínas de um povo perdido",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Toca da Boa Vista",
+   "nota": 8,
+   "motivos": [
+    "83 leituras no mês"
+   ],
+   "buscas": [
+    "toca da boa vista",
+    "toca da boa vista bahia",
+    "toca da boa vista campo formoso"
+   ],
+   "resumo": "A caverna que passa de 100 quilômetros, na Bahia",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "A máquina do Padre Azevedo",
+   "nota": 5,
+   "motivos": [
+    "68 leituras no mês"
+   ],
+   "buscas": [],
+   "resumo": "A máquina de escrever feita em Pernambuco, em 1861",
+   "categoria": "lugar misterioso"
   }
  ],
  "alta": [
-  "banho",
-  "pistons x trail blazers",
-  "fatima do sul",
-  "hugo souza",
-  "spurs x hawks",
-  "kings x jazz",
-  "final fantasy vii revelation",
-  "tempestade · rio grande do sul",
-  "lyanco",
-  "ebenezer"
+  "matt smith",
+  "juliette",
+  "cameron boozer",
+  "dallas cowboys",
+  "golden state",
+  "jogador de futebol",
+  "warriors vs timberwolves",
+  "sidney sampaio",
+  "previsões signos 2027",
+  "shawn mendes bruna marquezine"
  ]
 }

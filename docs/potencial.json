@@ -1,45 +1,6 @@
 {
- "quando": "2026-12-27T22:15-03:00",
+ "quando": "2026-12-28T00:00-03:00",
  "videos": {
-  "bateau-mouche": {
-   "nota": 56,
-   "partes": [
-    28,
-    25,
-    3,
-    0
-   ],
-   "motivos": [
-    "a data da história é daqui a 4 dias",
-    "1.709 leituras na Wikipédia no mês",
-    "procura subiu 47% na semana"
-   ]
-  },
-  "dedo-do-cristo": {
-   "nota": 47,
-   "partes": [
-    32,
-    10,
-    5,
-    0
-   ],
-   "motivos": [
-    "a data da história é daqui a 20 dias",
-    "5.508 leituras na Wikipédia no mês"
-   ]
-  },
-  "silvio-madrugada": {
-   "nota": 45,
-   "partes": [
-    40,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "20.387 leituras na Wikipédia no mês"
-   ]
-  },
   "canudos-submersa": {
    "nota": 44,
    "partes": [
@@ -50,18 +11,6 @@
    ],
    "motivos": [
     "17.378 leituras na Wikipédia no mês"
-   ]
-  },
-  "pedro-e-o-telefone": {
-   "nota": 44,
-   "partes": [
-    39,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "16.990 leituras na Wikipédia no mês"
    ]
   },
   "edificio-joelma": {
@@ -138,32 +87,6 @@
    "motivos": [
     "4.007 leituras na Wikipédia no mês",
     "procura subiu 29% na semana"
-   ]
-  },
-  "padre-dos-baloes-longo": {
-   "nota": 37,
-   "partes": [
-    34,
-    0,
-    3,
-    0
-   ],
-   "motivos": [
-    "5.531 leituras na Wikipédia no mês",
-    "muito buscado no YouTube"
-   ]
-  },
-  "operacao-prato-longo": {
-   "nota": 36,
-   "partes": [
-    33,
-    0,
-    3,
-    0
-   ],
-   "motivos": [
-    "1.858 leituras na Wikipédia no mês",
-    "muito buscado no YouTube"
    ]
   },
   "fuga-de-anita": {
@@ -260,20 +183,6 @@
    ],
    "motivos": [
     "2.625 leituras na Wikipédia no mês"
-   ]
-  },
-  "et-de-varginha-longo": {
-   "nota": 29,
-   "partes": [
-    16,
-    10,
-    3,
-    0
-   ],
-   "motivos": [
-    "a data da história é daqui a 24 dias",
-    "206 leituras na Wikipédia no mês",
-    "procura subiu 76% na semana"
    ]
   },
   "voo-varig-254": {
@@ -1003,9 +912,9 @@
    ]
   },
   "dia-virou-noite": {
-   "nota": 7,
+   "nota": 6,
    "partes": [
-    2,
+    1,
     0,
     5,
     0

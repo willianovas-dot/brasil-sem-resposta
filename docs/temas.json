@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 37
+  "nota": 36
  },
  {
   "nome": "Império do Acre",
@@ -639,5 +639,79 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "silvio-madrugada, silvio-madrugada-longo"
+ },
+ {
+  "nome": "Monte Roraima",
+  "resumo": "A montanha de topo reto que inspirou um mundo perdido",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 63
+ },
+ {
+  "nome": "Matinta Pereira",
+  "resumo": "A velha que assobia de noite e pede tabaco",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 57
+ },
+ {
+  "nome": "Ronald Biggs no Rio",
+  "resumo": "O ladrão do trem inglês que se escondeu no Brasil",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 54
+ },
+ {
+  "nome": "A fuga de helicóptero do Escadinha",
+  "resumo": "Saiu do presídio pelo ar, em 1985",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 52
+ },
+ {
+  "nome": "Revolta dos Malês",
+  "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 52
+ },
+ {
+  "nome": "A tragédia do circo de Niterói",
+  "resumo": "O incêndio que mudou a medicina no Brasil, em 1961",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 51
+ },
+ {
+  "nome": "Tiradentes: a cabeça que sumiu",
+  "resumo": "Expuseram a cabeça num poste, e ela desapareceu",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 50
+ },
+ {
+  "nome": "Lençóis Maranhenses",
+  "resumo": "O deserto que enche de lagoa",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 50
+ },
+ {
+  "nome": "O milagre do Padre Cícero",
+  "resumo": "A hóstia que teria virado sangue, em 1889",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 48
+ },
+ {
+  "nome": "A pororoca",
+  "resumo": "A onda que sobe o rio e derruba barranco",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 47
  }
 ]
