@@ -19,6 +19,8 @@
   "horario": "2026-12-28T20:00",
   "pedido": 85,
   "aprovado": "2026-12-28T11:18:14-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/obbEd3R4Sy0",
+  "fim": "2026-12-28T15:52:23-03:00"
  }
 ]
