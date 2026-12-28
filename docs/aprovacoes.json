@@ -102,5 +102,16 @@
   "estado": "enviada",
   "link": "https://youtu.be/1Z7qIBrCezo",
   "fim": "2026-12-28T19:37:09-03:00"
+ },
+ {
+  "ep": "zumbi-dos-palmares",
+  "gravacao": 52094319853,
+  "lacre": "b373f9dc46a1a419fb99cacdfc041a2a",
+  "video": "",
+  "titulo": "Zumbi dos Palmares: o herói que ninguém sabe como era #shorts",
+  "horario": "2026-12-31T18:00",
+  "pedido": 103,
+  "aprovado": "2026-12-28T19:49:31-03:00",
+  "estado": "valida"
  }
 ]
