@@ -2,7 +2,8 @@
 Ficam em docs/espera.json, com o título e o horário escolhidos. O sistema tenta de novo de hora em hora e envia sozinho."""
 import json, re
 from datetime import datetime, timedelta
-from app import FUSO, base, grava, le, situacao
+import aprovacao
+from app import FUSO, atualiza, base, grava, le, situacao
 
 ARQ, PAUSA = "docs/espera.json", timedelta(minutes=60)
 CHEIO = "limite de envios por dia"
@@ -37,7 +38,9 @@ def tira(ep, volta=True):
         raise SystemExit("Esse vídeo não está na fila de envio. Atualize o app.")
     grava(ARQ, [x for x in lista() if x["ep"] != ep])
     if volta:
+        aprovacao.anula(ep, "saiu da fila de envio")
         grava("docs/prontos.json", [x for x in le("docs/prontos.json") if x["ep"] != ep] + [{k: w for k, w in v.items() if k not in ("para", "aprovado", "tentou", "problema")}])
+        atualiza(ep)
         situacao(ep, "esperando aprovação")
 
 
@@ -67,5 +70,9 @@ def tenta(envia, guarda):
             grava(ARQ, [y | {"tentou": t} for y in lista()])
             guarda("Fila de envio: o YouTube ainda não liberou")
             return
+        if msg.startswith(aprovacao.NAO) and "confirmar no GitHub" not in msg:  # mudou depois do "sim": volta para o dono aprovar de novo
+            tira(ep)
+            guarda(f"Fila de envio: {ep} precisa de aprovação nova")
+            continue
         muda(ep, problema=re.sub(r"\s+", " ", msg)[:200])  # não insiste: pode ter entrado pela metade
         guarda(f"Fila de envio: {ep} com problema")

@@ -1,5 +1,6 @@
 """Envia um vídeo pronto ao YouTube. A chave vem do segredo YT_TOKEN e nunca é mostrada.
-Uso: python estudio/publica.py episodios/NOME video.mp4 public|unlisted|private|agendado|teste
+Uso: python estudio/publica.py episodios/NOME video.mp4 public|unlisted|private|agendado|teste   (RUN = número da gravação aprovada)
+Todo envio, até o privado, exige aprovação registrada (estudio/aprovacao.py).
 agendado: entra na próxima vaga livre de agenda.json e o próprio YouTube publica na hora.
 teste: só mostra a vaga, sem enviar."""
 import json, os, random, sys, time, unicodedata
@@ -12,12 +13,16 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
+sys.path.insert(0, str(Path(__file__).parent))
+import aprovacao
 
 CANAL = "brasil sem resposta"
 ep, video, visivel = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
 d = json.loads((ep / "publicar.json").read_text(encoding="utf-8"))
 if len(d["titulo"]) > 100 or len(d["descricao"].encode()) > 5000 or any(c in d["titulo"] + d["descricao"] for c in "<>"):
     raise SystemExit("Título ou descrição fora das regras do YouTube.")
+if visivel != "teste":  # regra que ninguém contorna: sem o "sim" do dono para exatamente este vídeo, nada sai daqui
+    aprovacao.confere(ep.name, os.environ.get("RUN", ""), video)
 try:
     info = json.loads(os.environ.get("YT_TOKEN", ""))
 except ValueError:
@@ -97,6 +102,7 @@ while r is None:
         if falhas > 6:
             raise SystemExit("A conexão caiu. Veja no YouTube Studio se o vídeo entrou antes de tentar de novo.")
         time.sleep(2 ** falhas + random.random())
+aprovacao.usada(ep.name, os.environ["RUN"], f"https://youtu.be/{r['id']}")
 capa = ep / "capa.jpg"
 if capa.exists():
     try:

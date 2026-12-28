@@ -14,6 +14,9 @@ on:
         type: choice
         options: [curto, longo]
         default: curto
+      derruba:
+        description: "Teste: derruba esta máquina nas 2 primeiras tentativas (deixe vazio)"
+        default: ""
 permissions:
   contents: read
 env:
@@ -136,15 +139,23 @@ jobs:
         with: { name: audio, path: episodios }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - name: Preparar
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/ms-playwright, key: "chromium-1.63.0" }
+      - name: Preparar # sem apt-get: era ele que travava a máquina
         run: |
           prepara() {
-            pip install -q playwright==1.63.0 &&
-            playwright install --with-deps --only-shell chromium > /dev/null &&
-            { command -v ffmpeg || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null; }; }
+            pip install -q playwright==1.63.0 imageio-ffmpeg==0.6.0 &&
+            playwright install --only-shell chromium > /dev/null &&
+            mkdir -p "$HOME/bin" && ln -sf "$(python -c 'import imageio_ffmpeg as f;print(f.get_ffmpeg_exe())')" "$HOME/bin/ffmpeg" && "$HOME/bin/ffmpeg" -version > /dev/null &&
+            python -c "from playwright.sync_api import sync_playwright as s; p=s().start(); p.chromium.launch().close(); p.stop()"
           }
           export -f prepara
-          for n in 1 2 3; do timeout -k 10 200 bash -c prepara && exit 0; echo "tentativa $n travou ou falhou"; sudo pkill apt-get || true; sudo dpkg --configure -a || true; done; exit 1
+          echo "$HOME/bin" >> "$GITHUB_PATH"
+          for n in 1 2 3; do timeout -k 10 120 bash -c prepara && exit 0; echo "tentativa $n travou ou falhou"; done
+          echo "último recurso: instalar as peças do sistema"; timeout 240 playwright install --with-deps --only-shell chromium && timeout -k 10 120 bash -c prepara
+      - name: Teste de queda (só quando pedido)
+        if: inputs.derruba == format('{0}', matrix.parte) && github.run_attempt < 3
+        run: echo "máquina derrubada de propósito, para testar a recuperação"; exit 1
       - name: Gravar (se travar, tenta de novo sozinho)
         run: |
           for n in 1 2 3; do timeout -k 10 420 python estudio/filma.py "episodios/$EP" ${{ matrix.parte }} ${{ strategy.job-total }} && exit 0; echo "tentativa $n travou ou falhou"; done; exit 1
@@ -187,7 +198,7 @@ jobs:
           git config user.name "Gravador"; git config user.email "actions@github.com"
           for n in 1 2 3; do
             git fetch -q origin main; git reset -q --hard origin/main
-            python3 estudio/app.py pronto "$EP" "$RUN" "$FORMATO" "$seg" "https://github.com/$GITHUB_REPOSITORY/releases/download/previas/$EP-$RUN.mp4"
+            python3 estudio/app.py pronto "$EP" "$RUN" "$FORMATO" "$seg" "https://github.com/$GITHUB_REPOSITORY/releases/download/previas/$EP-$RUN.mp4" "$(sha256sum video.mp4 | cut -d" " -f1)"
             python3 estudio/seo.py "episodios/$EP"
             timeout 90 python3 estudio/potencial.py "$EP" || true
             mkdir -p docs/capas; cp /tmp/capa.jpg "docs/capas/$EP.jpg"

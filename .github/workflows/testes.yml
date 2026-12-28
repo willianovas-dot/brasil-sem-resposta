@@ -1,0 +1,24 @@
+name: Testes
+# A cada mudança no programa, confere se a trava de aprovação e os dados continuam certos.
+on:
+  push:
+    branches: [main]
+    paths: ["estudio/**", "testes/**", "motor/**", "docs/painel.html", ".github/workflows/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q --disable-pip-version-check google-api-python-client google-auth
+      - run: python -m unittest discover -s testes -p "teste_*.py" -v
+      - name: O programa abre sem erro de escrita
+        run: |
+          for f in motor/*.js; do cp "$f" /tmp/x.mjs; node --check /tmp/x.mjs; done
+          python - <<'P'
+          import re; s=open("docs/painel.html",encoding="utf-8").read(); open("/tmp/p.mjs","w").write("\n".join(re.findall(r"<script(?![^>]*src)[^>]*>(.*?)</script>",s,re.S)))
+          P
+          node --check /tmp/p.mjs

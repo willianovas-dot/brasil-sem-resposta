@@ -3,11 +3,11 @@ Assim nenhum pedido se perde: se dez chegarem juntos, a última execução atend
 import json, os, re, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-import espera
-from app import comando, escolhe
+import aprovacao, espera
+from app import atualiza, comando, escolhe, grava, le, situacao
 
 R, DONO = os.environ["GITHUB_REPOSITORY"], int(os.environ["DONO"])
-BOM = re.compile(r"^(Enviado para|O vídeo entrou|Já existe|O acesso|Canal errado|Esse horário|O YouTube recusou|A conexão caiu|Não achei|Título ou)")
+BOM = re.compile(r"^(Enviado para|Sem aprovação|O vídeo entrou|Já existe|O acesso|Canal errado|Esse horário|O YouTube recusou|A conexão caiu|Não achei|Título ou)")
 
 
 def gh(*a, **campos):
@@ -40,7 +40,7 @@ def envia(ep, run, quando):
     pasta = f"/tmp/pronto-{ep}-{run}"
     if not Path(pasta, "video.mp4").exists() and subprocess.run(["gh", "run", "download", run, "-R", R, "-n", f"video-{ep}", "-D", pasta]).returncode:
         return False, "Não achei a gravação desse vídeo. Peça para gravar de novo."
-    cod, linhas = roda("estudio/publica.py", f"episodios/{ep}", f"{pasta}/video.mp4", "agendado", QUANDO=quando)
+    cod, linhas = roda("estudio/publica.py", f"episodios/{ep}", f"{pasta}/video.mp4", "agendado", QUANDO=quando, RUN=str(run))
     return not cod, " ".join(l for l in linhas if BOM.match(l)) or ("Enviado." if not cod else "Deu erro. Veja no YouTube Studio antes de tentar de novo.")
 
 
@@ -56,6 +56,9 @@ def atende(i):
             escolhe(ep, i["body"] or "")
         except SystemExit as e:
             return str(e), True
+        atualiza(ep)
+        aprovacao.registra(ep, run, p["quando"], i["number"], next((x.get("video", "") for x in le("docs/prontos.json") if x["ep"] == ep), ""))
+        guarda(f"Aprovação registrada: {ep}")
         if espera.fechado():  # já sei que o limite de hoje acabou: guarda direto
             return espera.poe(ep, run, p["quando"]), True
         ok, msg = envia(ep, run, p["quando"])
@@ -70,6 +73,28 @@ def atende(i):
         except SystemExit as e:
             return str(e), True
         return "Pronto. O vídeo saiu da fila de envio e voltou para a lista de aprovar.", True
+    if p["acao"] == "rejeitar":
+        v = next(x for x in le("docs/prontos.json") if x["ep"] == p["ep"])
+        grava("docs/rejeitados.json", [x for x in le("docs/rejeitados.json") if x["ep"] != p["ep"]] + [v | {"motivo": p["motivo"], "rejeitado": aprovacao.agora()}])
+        grava("docs/prontos.json", [x for x in le("docs/prontos.json") if x["ep"] != p["ep"]])
+        aprovacao.anula(p["ep"], "rejeitado pelo dono"); situacao(p["ep"], "rejeitado")
+        return "Vídeo rejeitado e guardado com o motivo. Ele não vai ao ar.", True
+    if p["acao"] == "voltar":
+        v = next((x for x in le("docs/rejeitados.json") if x["ep"] == p["ep"]), None) or next((x for x in le("docs/prontos.json") if x["ep"] == p["ep"] and x.get("correcao")), None)
+        if not v:
+            return "Esse vídeo não está rejeitado nem em correção.", True
+        grava("docs/rejeitados.json", [x for x in le("docs/rejeitados.json") if x["ep"] != p["ep"]])
+        grava("docs/prontos.json", [x for x in le("docs/prontos.json") if x["ep"] != p["ep"]] + [{k: w for k, w in v.items() if k not in ("motivo", "rejeitado", "correcao")}])
+        atualiza(p["ep"]); situacao(p["ep"], "esperando aprovação")
+        return "Pronto. O vídeo voltou para a lista de aprovar.", True
+    if p["acao"] == "capa":
+        cod, linhas = roda("estudio/capa.py", p["ep"], PEDIDO=str(i["number"]))
+        return linhas[-1] or "Deu erro. A capa não mudou.", True
+    if p["acao"] == "guardar" and p["ep"]:
+        if any(x["ep"] == p["ep"] for x in espera.lista()):
+            espera.tira(p["ep"])
+        aprovacao.anula(p["ep"], "o dono pediu correção")
+        grava("docs/prontos.json", [x | {"correcao": aprovacao.agora()} if x["ep"] == p["ep"] else x for x in le("docs/prontos.json")])
     if p["acao"] == "canal":
         _, linhas = roda("estudio/canal.py", p["modo"], p["alvo"], GITHUB_OUTPUT="", **texto)
         roda("estudio/seo.py")
@@ -105,6 +130,10 @@ def main():
             gh(f"repos/{R}/issues/{i['number']}/comments", body=msg)
             if fecha:
                 gh("-X", "PATCH", f"repos/{R}/issues/{i['number']}", state="closed")
+    for x in le("docs/prontos.json"):  # mudou título, descrição ou capa: o app passa a mostrar o que vale agora
+        if x.get("lacre") != aprovacao.lacre(x["ep"]):
+            atualiza(x["ep"])
+    guarda("Lista de aprovar em dia")
     espera.tenta(envia, guarda)
 
 

@@ -23,6 +23,7 @@ on:
 permissions:
   contents: write
   actions: read
+  issues: read # confere se o pedido de aprovação é mesmo do dono
 concurrency: publicar
 jobs:
   publicar:
@@ -42,6 +43,8 @@ jobs:
       - run: python estudio/publica.py "episodios/$EP" pronto/video.mp4 "$VER"
         env:
           YT_TOKEN: ${{ secrets.YT_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          DONO: ${{ github.repository_owner_id }}
       - name: Atualizar o painel
         run: |
           git diff --quiet docs/videos.json && exit 0

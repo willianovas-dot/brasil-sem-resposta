@@ -1,4 +1,4 @@
-"""Coloca a capa num vídeo longo que já está no canal. Uso: python estudio/capa.py NOME-DO-EPISODIO"""
+"""Coloca a capa num vídeo longo que já está no canal. Uso: python estudio/capa.py NOME-DO-EPISODIO   (PEDIDO = número do pedido "capa NOME" aberto pelo dono)"""
 import json, os, sys
 from pathlib import Path
 from google.auth.transport.requests import Request
@@ -7,6 +7,10 @@ from googleapiclient.discovery import build
 from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
 
+sys.path.insert(0, str(Path(__file__).parent))
+import aprovacao
+if not aprovacao.dono_pediu(os.environ.get("PEDIDO", ""), f"capa {sys.argv[1]}"):
+    raise SystemExit("Sem o pedido do dono no app, a capa não muda.")
 ep = Path("episodios") / sys.argv[1]
 titulo = json.loads((ep / "publicar.json").read_text(encoding="utf-8"))["titulo"].replace(" #shorts", "")
 video = next((v for v in json.loads(Path("docs/videos.json").read_text(encoding="utf-8")) if v["titulo"] == titulo), None)
