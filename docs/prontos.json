@@ -880,5 +880,18 @@
   "quando": "2026-12-27T22:15:45-03:00",
   "voz": "gemini-gacrux",
   "lacre": "c89cb50da2f5717ab6ee832946321bcb"
+ },
+ {
+  "ep": "proibido-morrer-longo",
+  "gravacao": 52330006045,
+  "titulo": "A cidade onde o prefeito tentou proibir a morte",
+  "descricao": "Um prefeito tentou proibir a morte em Biritiba Mirim, na Grande São Paulo, em 2005. O cemitério estava lotado, e construir outro era proibido.\n\nNeste vídeo a gente investiga se virou lei, o plano por trás do projeto, outros lugares do mundo onde é proibido morrer e o que aconteceu depois. Cada resposta ganha um carimbo: verdade, lenda ou sem resposta.\n\nO que você ia proibir na sua cidade? Escreve nos comentários!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nCapítulos:\n0:00 A história\n\nFontes:\nFolhapress, no JCNet: https://sampi.net.br/bauru/noticias/2555054/nacional/2006/02/biritiba-mirim-garante----direito-de-morrer\nAgenda do Poder: https://agendadopoder.com.br/o-prefeito-que-tentou-proibir-os-moradores-de-morrer/\nCâmara de Poços de Caldas: https://www.pocosdecaldas.mg.leg.br/institucional/biblioteca-do-poder-legislativo-de-pocos-de-caldas/dose-legal/1a-temporada/12-biritiba-mirim-sp-o-projeto-que-proibia-morrer\nGazeta do Povo: https://www.gazetadopovo.com.br/vida-publica/prefeito-apresenta-projeto-proibindo-moradores-de-morrer-9t633wycxma3eq6g2vgp1c0ni/\nO Liberal: https://www.oliberal.com/brasil/covid-cidade-que-queria-proibir-mortes-esta-com-o-cemiterio-lotado-1.358521\nGazeta de S. Paulo: https://www.gazetasp.com.br/estilo-de-vida/a-cidade-de-sp-em-que-o-prefeito-quis-proibir-a-morte/\nSAPO 24: https://24noticias.sapo.pt/vida/artigos/ha-cidades-onde-nao-se-pode-morrer\nMental Floss (inglês): https://www.mentalfloss.com/article/561935/is-it-illegal-to-die-longyearbyen-norway\nIFLScience (inglês): https://www.iflscience.com/it-is-against-the-law-to-die-in-this-town-for-very-good-reason-46724\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#biritibamirim #leisestranhas #saopaulo #curiosidades #historiareal",
+  "tipo": "longo",
+  "voz": "gemini-gacrux",
+  "segundos": 631,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/proibido-morrer-longo-52330006045.mp4",
+  "lacre": "0aee9ea65b01b11c84b2c8684db3afa1",
+  "video": "58b33edb938e48998474f1942984c1689c38f5d254c40a85e1eb7726149b10b0",
+  "quando": "2026-12-28T13:02:03-03:00"
  }
 ]

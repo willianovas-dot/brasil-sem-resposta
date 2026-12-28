@@ -726,5 +726,14 @@
   "falta": [],
   "titulo": "Ilha das Cobras: o que aconteceu com o faroleiro?",
   "tipo": "longo"
+ },
+ "proibido-morrer-longo": {
+  "nota": 85,
+  "chave": "proibir a morte",
+  "falta": [
+   "“proibir a morte” logo no começo do título"
+  ],
+  "titulo": "A cidade onde o prefeito tentou proibir a morte",
+  "tipo": "longo"
  }
 }
