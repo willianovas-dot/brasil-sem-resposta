@@ -155,7 +155,7 @@ def enfeita(falas):
             c = p["camera"]; m = c.get("mira") or [0, 1.2, 0]; texto, cor = SELOS[nome]; c["fixo"] = True
             p["textos"] = [x for x in p["textos"] if x.get("tipo") != "estouro"]
             p["objetos"].append({"tipo": "k_selo", "x": m[0], "y": round(m[1] - .55, 2), "z": .9, "texto": texto, "abre": palavra, "cor": cor, "fora": True, "esc": .85})
-            p["sons"] = [s for s in p["sons"] if s.get("em") != palavra] + [{"em": palavra, "som": "batida"}]
+            p["sons"] = [s for s in p.get("sons", []) if s.get("em") != palavra] + [{"em": palavra, "som": "batida"}]
 
 
 def conserta(R, P):
