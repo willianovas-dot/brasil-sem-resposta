@@ -250,6 +250,9 @@ def conserta(R, P):
                 q["z"] = round(min(q.get("z", 0), o.get("z", 0)) - .35, 2); n += 1
         elif re.match(r'o objeto "(.+?)" quase', m):
             if not p["camera"].get("fixo"): p["camera"]["fixo"] = True; n += 1
+        elif re.match(r'o objeto "(.+?)" ficou embaixo', m):
+            c = p["camera"]; y = (c.get("mira") or [0, 1.2, 0])[1]
+            if y > .3: p["camera"] = {"plano": "geral", "livre": True, "fixo": True, "mira": [0, round(y - .45, 2), 0], "dist": round(min(c.get("dist") or 4.2, 4.2), 1)}; n += 1
         elif a := re.match(r'a etiqueta "(.+?)" (?:só repete|é demais)', m):
             p["textos"] = [t for t in p["textos"] if t.get("texto") != a[1]]; n += 1
         elif re.match(r'o texto "(.+?)" cobre o objeto', m):

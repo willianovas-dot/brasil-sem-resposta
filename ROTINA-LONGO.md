@@ -7,6 +7,8 @@ Valem todas as regras de `ROTINA-DIARIA.md`, `APRENDIZADO.md`, `LICOES.md` e `GU
 ## Antes de começar
 - Escreva as respostas sugeridas dos comentários novos, como explica "Respostas de comentários" em `ROTINA-DIARIA.md`, e envie logo ao repositório. Faça isso mesmo que a reserva de longos esteja cheia.
 - Se já houver 3 vídeos longos em `docs/prontos.json`, pare: a reserva está cheia. Diga isso em uma frase.
+- Conte também os temas com `longo` "pronto para gravar" em `docs/temas.json`. Se eles somados aos de `docs/prontos.json` derem 3 ou mais, a reserva está cheia: só grave os que estão prontos, sem escrever vídeo novo.
+- **Cota grátis da voz: 10 pedidos por dia** (volta por volta das 5h da manhã, horário de Brasília). Um longo usa 4, então cabem 2 longos por dia. Se a gravação parar com "Acabou o limite grátis", não insista: deixe `longo` como "pronto para gravar" e grave no dia seguinte.
 - Veja os pedidos abertos `mudar NOME-longo` do autor `willianovas-dot` (só dele). Se houver, atenda esse pedido no lugar de um vídeo novo.
 - **Se houver tema com `longo` "roteiro pronto", ele vem antes de todos** (semana de 28/12/2026: Loira do Banheiro, Máscaras de Chumbo, avião da Varig, nesta ordem). O texto já está em `episodios/NOME-longo/roteiro.json`: não reescreva. Vá direto para a seção "Cenas".
 - Se não houver, escolha o tema em `docs/temas.json`: o primeiro com `longo` "na fila" cujo Short já foi feito (publicado, agendado ou esperando aprovação), porque a pesquisa já existe. Se não houver, pegue o primeiro da fila. Respeite `cuidado`.

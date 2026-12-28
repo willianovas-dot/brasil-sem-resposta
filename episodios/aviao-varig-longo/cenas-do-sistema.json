@@ -1,0 +1,6591 @@
+{
+ "titulo": "O avião da Varig que sumiu",
+ "estilo": 2,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1979": "mil novecentos e setenta e nove",
+  "1973": "mil novecentos e setenta e três",
+  "2005": "dois mil e cinco",
+  "967": "novecentos e sessenta e sete",
+  "707": "setecentos e sete"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Um avião do tamanho de um prédio deitado decola do Japão. Vinte e dois minutos depois, o comandante avisa que está tudo bem. É a última vez que alguém ouve a voz dele.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_mar_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": -0.6,
+       "y": 0.8,
+       "z": 0,
+       "deita": 0.18,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.8,
+         "jeito": "suave",
+         "x": 0.5,
+         "y": 2.0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JAPÃO, 1979",
+       "em": 0.05,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Vinte",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TUDO BEM POR AQUI!",
+       "de": "b_comandante",
+       "em": "avisa"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "última",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.1
+     },
+     "objetos": [
+      {
+       "tipo": "e_radio",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "SILÊNCIO...",
+       "em": "voz",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#2b323d",
+      "cor2": "#3a4452"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "texto": "Nenhum pedido de socorro. Nenhum pedaço de metal. Nenhuma mancha no mar. Até hoje, nunca acharam nem um parafuso.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 7.0,
+      "livre": true
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NENHUM SINAL",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Até",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "sucata",
+       "x": 0,
+       "y": 1.0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#3d4a5a",
+      "cor2": "#506073"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "texto": "E ele não levava só máquinas. No porão, tinha um tesouro de mais de um milhão de dólares. E no comando, um homem que já tinha escapado do impossível.",
+   "tom": [
+    "surpresa",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_caixote",
+       "x": -0.6,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "b_caixote",
+       "x": 0.5,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "milhão",
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "objetos": [
+      {
+       "tipo": "dinheiro",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "+US$ 1 MILHÃO",
+       "em": "milhão",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "milhão",
+       "som": "torcida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "comando",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Hoje a gente vai investigar o voo 967 da Varig. São quatro perguntas. O que tinha dentro daquele avião? Quem era o comandante? Alguém derrubou ou roubou a aeronave? E como uma coisa tão grande some sem deixar nada?",
+   "tom": [
+    "animado",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "aponta",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOO 967 VARIG",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "investigar",
+       "som": "toc"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "São",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.6
+     },
+     "objetos": [
+      {
+       "tipo": "k_pastas",
+       "x": 0,
+       "y": 0.62,
+       "z": 0,
+       "nomes": [
+        "O QUE TINHA?",
+        "QUEM ERA?",
+        "DERRUBARAM?",
+        "COMO SUMIU?"
+       ]
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "dentro",
+     "lugar": "b_galeria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "b_tela_arte",
+       "x": 0,
+       "y": 0.6,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CARGA VALIOSA",
+       "em": "avião",
+       "cor": "branco",
+       "tam": 90
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Quem",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Alguém",
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "caca",
+       "x": -0.5,
+       "y": 1.5,
+       "z": 0,
+       "esc": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "some",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "SUMIU!",
+       "em": "nada",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "texto": "Cada resposta ganha um carimbo: verdade, lenda ou sem resposta. Tem disco voador nesta pasta, tem caça soviético, e tem quadro. Aperte o cinto.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": -1.3,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "VERDADE",
+       "cor": "#2f8a4e",
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "LENDA",
+       "cor": "#d0453a",
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 1.3,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "SEM RESPOSTA",
+       "cor": "#5a4a9a",
+       "esc": 0.8
+      }
+     ],
+     "sons": [
+      {
+       "em": "carimbo",
+       "som": "batida"
+      }
+     ],
+     "textos": []
+    },
+    {
+     "em": "Tem",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": -0.8,
+       "y": 1.2,
+       "z": 0,
+       "esc": 0.7
+      },
+      {
+       "tipo": "caca",
+       "x": 0.8,
+       "y": 1.2,
+       "z": 0,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TEORIAS",
+       "em": "soviético",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "texto": "Trinta de janeiro de 1979. Aeroporto de Narita, perto de Tóquio.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    1,
+    "O VOO"
+   ],
+   "planos": [
+    {
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.8
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": 0,
+       "y": 1.1,
+       "z": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O VOO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Na pista, um Boeing 707 cargueiro, com o nome da Varig na lateral. Para quem é mais novo: a Varig era a maior companhia aérea do Brasil. Daquelas que serviam comida com talher de verdade.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": 0,
+       "y": 1.1,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BOEING 707 VARIG",
+       "em": "Boeing",
+       "cor": "amarelo",
+       "tam": 90
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Para",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "prato",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.1
+      },
+      {
+       "tipo": "colheres",
+       "x": 0.5,
+       "y": 0.8,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Daquelas",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 2.7
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "prato",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.1
+      },
+      {
+       "tipo": "colheres",
+       "x": 0.5,
+       "y": 0.8,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TALHER DE VERDADE",
+       "em": "talher",
+       "cor": "branco",
+       "tam": 70
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "texto": "A viagem era longa. Tóquio, Los Angeles, Lima, e depois o Rio de Janeiro. A bordo, seis tripulantes, todos muito experientes. Nenhum passageiro.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "c_quarto_mapas",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "a_mapa_voo",
+       "x": 0,
+       "y": 0.2,
+       "z": 0
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Rio",
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO DE JANEIRO",
+       "em": "Rio",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b02b",
+   "texto": "Avião cargueiro é um lugar estranho. Não tem janela, não tem poltrona, não tem lanche. Só caixa amarrada até o teto, e a cabine lá na frente. Para aqueles seis, era mais uma noite de trabalho.",
+   "tom": [
+    "normal",
+    "ironico",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_caixote",
+       "x": -0.5,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "b_caixote",
+       "x": -0.5,
+       "y": 0.8,
+       "z": 0
+      },
+      {
+       "tipo": "b_caixote",
+       "x": 0.5,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "não#3",
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "b_caixote",
+       "x": -0.5,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "b_caixote",
+       "x": -0.5,
+       "y": 0.8,
+       "z": 0
+      },
+      {
+       "tipo": "b_caixote",
+       "x": 0.5,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ CAIXA",
+       "em": "caixa",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Para",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "texto": "Oito e vinte e três da noite. O avião decola. Embaixo, as luzes do Japão vão ficando para trás. Na frente, só o Oceano Pacífico, escuro.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.5
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": -0.6,
+       "y": 0.8,
+       "z": 0,
+       "deita": 0.15,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "suave",
+         "x": 0.5,
+         "y": 1.8
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20h23",
+       "em": "três",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "as",
+     "lugar": "vila_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 1.2,
+       "z": -0.5,
+       "esc": 0.6,
+       "cor": "#ffc93a"
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Na",
+     "lugar": "b_mar_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.0
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": 0,
+       "y": 1.35,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PACÍFICO ESCURO",
+       "em": "Pacífico",
+       "cor": "azul",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "texto": "Vinte e dois minutos depois, o comandante chama o controle. Dá a posição. Tudo normal. O próximo contato está marcado para nove e vinte e três.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "POSIÇÃO OK!",
+       "de": "b_comandante",
+       "em": "posição"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Tudo",
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "b_controladora",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTATO 21H23",
+       "em": "nove",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "texto": "Nove e vinte e três. Ninguém chama. O controlador tenta. Tenta de novo. Fica quase uma hora chamando. E o rádio só devolve chiado.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_controladora",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "21h23 - NADA",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0.1,
+       "som": "toc"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Fica",
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5
+     },
+     "gente": [
+      {
+       "quem": "b_controladora",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b05b",
+   "texto": "Aí começa o protocolo. Avisam os outros aeroportos. Perguntam para outros aviões que estão no ar. Ninguém viu, ninguém ouviu. Uma hora depois, é declarada a emergência.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_controladora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "controlador",
+       "x": 0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AVISANDO OUTROS",
+       "em": "outros",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Perguntam",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "controlador",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Ninguém",
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "b_controladora",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NADA!",
+       "em": "ninguém",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "texto": "Quando a notícia chegou ao Brasil, todo mundo quis saber o que tinha lá dentro.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    2,
+    "O TESOURO"
+   ],
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O TESOURO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "Eram umas vinte toneladas. Computador, aparelho eletrônico, máquina de costura, peça de navio. E cinquenta e três quadros de Manabu Mabe.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.6,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_caixote",
+       "x": 0.4,
+       "y": 0,
+       "z": -0.2,
+       "esc": 1.0
+      },
+      {
+       "tipo": "b_caixote",
+       "x": 0.4,
+       "y": 0.8,
+       "z": -0.2,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 TONELADAS",
+       "em": "vinte",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "aparelho",
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_caixote",
+       "x": -0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      },
+      {
+       "tipo": "tv",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9,
+       "tela": "CARGA"
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "cinquenta",
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "b_tela_arte",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "53 QUADROS",
+       "em": "cinquenta",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "Mabe",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "texto": "Mabe nasceu no Japão e veio criança para o Brasil. Trabalhou na lavoura de café, e pintava quando dava. Virou um dos artistas mais importantes do país.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "d_japao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_desenhista",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Trabalhou",
+     "lugar": "c_cafezal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "b_desenhista",
+       "x": 0,
+       "z": 0,
+       "faz": "cava",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LAVOURA DE CAFÉ",
+       "em": "café",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "café",
+       "som": "toc"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Virou",
+     "lugar": "b_galeria",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_desenhista",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "texto": "Aqueles quadros tinham acabado de ser mostrados em Tóquio. Estavam voltando para casa. Valiam mais de um milhão e duzentos mil dólares. E eram anos de trabalho de um homem só.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_galeria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "dama",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_tela_arte",
+       "x": 0.5,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXPOSIÇÃO EM TÓQUIO",
+       "em": "Tóquio",
+       "cor": "branco",
+       "tam": 84
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Valiam",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "moedas",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "US$ 1.200.000",
+       "em": "milhão",
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "sons": [
+      {
+       "em": "milhão",
+       "som": "torcida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "anos",
+     "lugar": "b_galeria",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_desenhista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c03b",
+   "texto": "Algumas páginas falam em cento e cinquenta e três quadros. O número que aparece nos jornais da época é cinquenta e três. Alguém digitou um um a mais, e a internet copiou para sempre.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "153 OU 53?",
+       "em": "cinquenta",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "número",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "jornal_a",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOS JORNAIS: 53",
+       "em": "época",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Alguém",
+     "lugar": "redacao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "eletronico",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "copiou",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "texto": "Aí a imaginação correu. E se alguém roubou o avião para ficar com os quadros? Parece roteiro de cinema. Mas pense no trabalho. Você precisa esconder cinquenta e três quadros e um Boeing.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "ladrao",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ROUBO DO AVIÃO?",
+       "em": "roubou",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Parece",
+     "lugar": "cinema",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "sentado_cinema",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Você",
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "aviaozinho",
+       "x": -0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 1.2
+      },
+      {
+       "tipo": "b_tela_arte",
+       "x": 0.8,
+       "y": 0,
+       "z": 0.4,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESCONDER UM BOEING!",
+       "em": "Boeing",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "texto": "Então, os carimbos. O tesouro a bordo? Verdade. O roubo? Em quase cinquenta anos, nenhum daqueles quadros apareceu à venda. Sem prova nenhuma, lenda.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ],
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_tela_arte",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.1
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.65,
+       "z": 0.9,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "em": "roubo",
+     "lugar": "b_galeria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_moldura_vazia",
+       "x": 0.8,
+       "y": 0.3,
+       "z": -0.2,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "nenhum",
+     "lugar": "b_galeria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6,
+      "giro": 0,
+      "fixo": true,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_moldura_vazia",
+       "x": 0.8,
+       "y": 0.3,
+       "z": -0.2,
+       "esc": 1.0
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.65,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "texto": "Só que o nome que mais chamou a atenção não estava na carga. Estava na cabine.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.5,
+        1.3,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_caixote",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Estava",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NA CABINE",
+       "em": "cabine",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "texto": "O nome dele era Gilberto Araújo da Silva. E a França já conhecia aquele nome.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    3,
+    "O COMANDANTE"
+   ],
+   "planos": [
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O COMANDANTE",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "França",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Ele nasceu no sertão da Paraíba, e aprendeu a voar ainda jovem, em Goiânia. Tinha mais de vinte e três mil horas de voo. Isso dá quase três anos inteiros dentro do ar.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARAÍBA",
+       "em": "Paraíba",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Tinha",
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "a_dirige",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "23.000 HORAS DE VOO",
+       "em": "três",
+       "cor": "branco",
+       "tam": 80
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Isso",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 ANOS NO AR",
+       "em": "inteiros",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d01b",
+   "texto": "Antes da Varig, ele voou pelo interior do país, em avião pequeno, com pista de terra. Levava remédio, carta e gente para lugares onde não chegava estrada. Quem aprende a voar assim não se assusta fácil.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "fazenda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "aviaozinho",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Levava",
+     "lugar": "b_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      },
+      {
+       "quem": "sertanejo",
+       "x": 0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pacote",
+       "x": -0.4,
+       "y": 0.2,
+       "z": 0,
+       "com": "b_comandante"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CARTAS E REMÉDIOS",
+       "em": "remédio",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Quem",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "orgulhoso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SEM MEDO!",
+       "de": "b_comandante",
+       "em": "fácil"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "texto": "Agora volta seis anos. Julho de 1973. Ele comanda outro avião da Varig, do Rio para Paris. Falta muito pouco para o pouso. E começa um incêndio no banheiro do fundo.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": -0.2,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARIS, 1973",
+       "em": "1973",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Ele",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "a_dirige",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Falta",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "começa",
+     "lugar": "banheiro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "aluno",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "INCÊNDIO!",
+       "em": "incêndio",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "incêndio",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "texto": "A fumaça toma conta de tudo. Na cabine, os pilotos quase não enxergam o painel. O aeroporto está perto, mas não dá tempo. Embaixo, tem casas.",
+   "tom": [
+    "serio",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.3,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "piloto",
+       "x": 0.3,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FUMAÇA NA CABINE",
+       "em": "fumaça",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "os",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.3,
+       1.6,
+       0
+      ],
+      "dist": 2.5
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.3,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "aeroporto",
+     "lugar": "predio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.5
+     },
+     "objetos": [
+      {
+       "tipo": "aviaozinho",
+       "x": 0,
+       "y": 0.8,
+       "z": -0.5,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CASAS EMBAIXO!",
+       "em": "casas",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "texto": "Eles abrem a janela, põem a cabeça para fora, e descem numa plantação de cebolas. O avião para sem atingir nenhuma casa. Mas a fumaça já tinha feito o pior.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "grito"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "descem",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "aviaozinho",
+       "x": 0,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POUSO NA PLANTÇÃO",
+       "em": "cebolas",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "sons": [
+      {
+       "em": "plantação",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "Mas",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "texto": "Morreram cento e vinte e três pessoas. Sobreviveram dez tripulantes e um único passageiro. O comandante foi tratado como herói. E carregou aquilo pelo resto da vida.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "123 MORTOS",
+       "em": "cento",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Sobreviveram",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "aluno",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "11 SOBREVIVENTES",
+       "em": "tripulantes",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "comandante",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "continencia",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d05b",
+   "texto": "O único passageiro que sobreviveu era um brasileiro de vinte e um anos. Ele tinha saído do lugar dele e ido para a frente do avião, perto da tripulação. Aquela caminhada pelo corredor salvou a vida dele.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "a_cabine_zep",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "moca2",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "suave",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Ele",
+     "lugar": "a_cabine_zep",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0.5,
+       1.6,
+       0
+      ],
+      "dist": 2.5
+     },
+     "gente": [
+      {
+       "quem": "moca2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "frente",
+     "lugar": "a_cabine_zep",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "moca2",
+       "x": -0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "normal",
+       "para": [
+        0.6,
+        1.4,
+        -0.5
+       ]
+      },
+      {
+       "quem": "b_comandante",
+       "x": 0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "COM A TRIPULAÇÃO",
+       "de": "moca2",
+       "em": "frente"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "corredor",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "moca2",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "SALVO!",
+       "em": "salvou",
+       "y": 0.15,
+       "cor": "verde"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "sons": [
+      {
+       "em": "salvou",
+       "som": "torcida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "texto": "Depois disso, as regras de segurança mudaram no mundo inteiro. O homem do voo 967 já tinha escapado de um desastre? Verdade. E ele voltou a voar. Até aquela noite no Pacífico.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "sala_cofre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOVAS REGRAS",
+       "em": "regras",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "a_cabine_zep",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "em": "homem",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0,
+      "fixo": true
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VERDADE",
+       "em": "Verdade",
+       "cor": "verde",
+       "tam": 120
+      }
+     ],
+     "em": "Verdade",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.65,
+       "z": 0.9,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.85
+      }
+     ]
+    },
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.9,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": -1.0,
+       "y": 0,
+       "z": 0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.5,
+         "jeito": "reto",
+         "x": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "voltou",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_mar_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 1.9,
+       "z": -1.5,
+       "esc": 0.4,
+       "cor": "#ff9a3a"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOITE NO PACÍFICO",
+       "em": "noite",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Até",
+     "sons": [
+      {
+       "em": "Pacífico",
+       "som": "chuva"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "texto": "Com o silêncio no rádio, os japoneses começaram a procurar na mesma hora.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    4,
+    "A BUSCA"
+   ],
+   "planos": [
+    {
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_controladora",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_relogio",
+       "x": 0.5,
+       "y": 0.9,
+       "z": 0,
+       "h": 21,
+       "m": 45
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A BUSCA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "De manhã, os americanos entraram também. Aviões e navios varreram o mar por oito dias. Procuravam qualquer coisa. Um banco, uma caixa, uma mancha de óleo.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "navio_guerra",
+       "x": -0.5,
+       "y": 0,
+       "z": 0,
+       "cor": "#7c8c7c"
+      },
+      {
+       "tipo": "aviaozinho",
+       "x": 0.5,
+       "y": 2.1,
+       "z": -0.5,
+       "fora": true,
+       "esc": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": -0.5
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.6
+     },
+     "objetos": [
+      {
+       "tipo": "b_navio_busca",
+       "x": 0,
+       "y": 0.1,
+       "z": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "8 DIAS DE VARREDURA",
+       "em": "oito",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Aviões",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.8,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "k_caixa",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "em": "Procuravam",
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "texto": "Não acharam nada. E isso é muito raro. Quando um avião cai no mar, alguma coisa costuma boiar. Vinte toneladas de carga, e nem uma almofada.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.2
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA ACHADO",
+       "em": "nada",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "nada",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "objetos": []
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "colete",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "em": "Quando",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_hangar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_caixote",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 TONELADAS",
+       "em": "toneladas",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "Vinte",
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "texto": "Só que olhe o tamanho do problema. Naquela região, o mar passa dos cinco mil metros de fundura. E ninguém sabia o lugar certo. É procurar uma agulha num palheiro que se mexe.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 8.0
+     },
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 10.0,
+      "giro": 0.3
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5.000 METROS DE FUNDURA",
+       "em": "cinco",
+       "cor": "azul",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": [],
+     "em": "o#2"
+    },
+    {
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_controladora",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "em": "ninguém",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AGULHA NO PALHEIRO",
+       "em": "agulha",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "procurar",
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e03b",
+   "texto": "E tem outro problema. Se o avião continuou voando depois do último contato, procuraram no lugar errado. A cada hora, ele andava uns oitocentos quilômetros. Em poucas horas, a área de busca vira meio oceano.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": -1.0,
+       "y": 1.5,
+       "z": 0,
+       "esc": 0.6,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.5,
+         "jeito": "reto",
+         "x": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "procuraram",
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 8.8
+     },
+     "objetos": [
+      {
+       "tipo": "b_navio_busca",
+       "x": 1.0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "A",
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8
+     },
+     "objetos": [
+      {
+       "tipo": "b_relogio",
+       "x": 0,
+       "y": 0.9,
+       "z": 0,
+       "h": 22,
+       "m": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "800 KM POR HORA",
+       "em": "oitocentos",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Em",
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 9.0
+     },
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "texto": "Hoje, um avião avisa por satélite onde está. Em 1979, longe da costa, ele dependia do rádio e do relógio. Entre um contato e outro, era quase uma hora sem ninguém saber.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 6.5
+     },
+     "objetos": [
+      {
+       "tipo": "satelite",
+       "x": 0,
+       "y": 2.2,
+       "z": -0.5,
+       "esc": 0.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HOJE: SATÉLITE",
+       "em": "satélite",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "1979",
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "objetos": [
+      {
+       "tipo": "b_relogio",
+       "x": 0,
+       "y": 0.85,
+       "z": 0,
+       "h": 19,
+       "m": 79
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1979: SÓ RÁDIO",
+       "em": "1979",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Entre",
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 2.6
+     },
+     "objetos": [
+      {
+       "tipo": "b_relogio",
+       "x": 0,
+       "y": 0.85,
+       "z": 0,
+       "h": 19,
+       "m": 79
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1 HORA SEM SABER",
+       "em": "hora",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "texto": "E foi dentro dessa hora que tudo aconteceu. A pergunta é: o quê?",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "b_controladora",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "O QUÊ?",
+       "em": "quê",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "quê",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "texto": "Aqui a pasta fica grossa. Vamos em ordem, da mais famosa para a mais séria.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    5,
+    "AS TEORIAS"
+   ],
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "k_pastas",
+       "x": 0,
+       "y": 0.62,
+       "z": 0,
+       "nomes": [
+        "GUERRA FRIA",
+        "DISCO VOADOR",
+        "FALHA"
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "AS TEORIAS",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "f01",
+   "texto": "Era a época da Guerra Fria. A teoria diz que o avião entrou por engano no céu soviético e foi derrubado. Um ano antes, um avião da Coreia do Sul tinha sido atacado assim.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.0,
+      "giro": 0.3
+     },
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "sons": [],
+     "em": "A#2"
+    },
+    {
+     "em": "Um",
+     "lugar": "a_hangar_zep",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "caca",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM ANO ANTES",
+       "em": "antes",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "texto": "E ainda juntaram um segredo. Que ele levaria pedaços de um caça soviético, entregue no Japão por um piloto que fugiu. É uma história ótima. Só que ninguém achou uma fonte confiável para ela.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "a_hangar_zep",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "caca",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "entregue",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO JAPÃO",
+       "em": "Japão",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "É#2",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#c75c5c",
+      "cor2": "#d97373"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "texto": "E tem o mapa. O caminho dele ia para o meio do oceano, na direção da América. Para cair na mão dos soviéticos, precisava errar muito, com seis pessoas experientes na cabine.",
+   "tom": [
+    "normal",
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "c_quarto_mapas",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "mapa",
+       "x": 0,
+       "y": 0.6,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DIREÇÃO ERRADA",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Para",
+     "lugar": "a_cabine_zep",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "precisava",
+     "lugar": "a_cabine_zep",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PILOTOS EXPERIENTES",
+       "em": "experientes",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "f03b",
+   "texto": "Teve ainda quem falasse em bomba, em falha na estrutura, em raio. Falha repentina é possível, e ninguém descarta. Mas uma explosão perto do Japão costuma deixar alguma coisa boiando. E a gente já sabe o que acharam.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "sucata",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "BOMBA!",
+       "em": "bomba",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#c75c5c",
+      "cor2": "#d97373"
+     },
+     "sons": [
+      {
+       "em": "bomba",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "em#3",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FALHA?",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#c75c5c",
+      "cor2": "#d97373"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Mas",
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.5,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "colete",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "E#3",
+     "lugar": "b_torre",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_controladora",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A GENTE JÁ SABE",
+       "em": "sabe",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "texto": "Até disco voador entrou na lista. Um amigo do comandante disse na televisão que acreditava nisso. Eu respeito a saudade dele. Mas saudade não é prova.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.5
+     },
+     "objetos": [
+      {
+       "tipo": "disco",
+       "x": 0,
+       "y": 1.5,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "amigo",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "sertanejo",
+       "x": -0.6,
+       "z": 0,
+       "faz": "fala",
+       "cara": "triste",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.0,
+       "tela": "ENTREVISTA"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ACREDITO NISSO!",
+       "de": "sertanejo",
+       "em": "nisso"
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "respeito",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SAUDADE NÃO É PROVA",
+       "em": "prova",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "texto": "Derrubado por caça, ou levado por disco voador? Sem documento, sem destroço, sem testemunha. Lenda.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "b_mar_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.5
+     },
+     "objetos": [
+      {
+       "tipo": "caca",
+       "x": -0.5,
+       "y": 1.6,
+       "z": -0.5,
+       "esc": 0.8
+      },
+      {
+       "tipo": "disco",
+       "x": 0.5,
+       "y": 2.0,
+       "z": -1,
+       "esc": 0.7
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_mar_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 8.1,
+      "giro": 0.3,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "caca",
+       "x": -0.5,
+       "y": 1.6,
+       "z": -0.5,
+       "esc": 0.8
+      },
+      {
+       "tipo": "disco",
+       "x": 0.5,
+       "y": 2.0,
+       "z": -1,
+       "esc": 0.7
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.95,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM PROVAS!",
+       "em": "documento",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ],
+     "em": "Sem"
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "texto": "Sobra a explicação que assusta mais. Porque ela é silenciosa.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    6,
+    "O AR"
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O AR",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#2b3a4a",
+      "cor2": "#3b4a5a"
+     },
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Lá em cima, o ar é fino demais para respirar. O avião enche a cabine de ar, como uma bolha. Se essa bolha perde pressão devagar, a pessoa nem percebe.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": -0.4,
+       "y": 1.2,
+       "z": 0,
+       "esc": 0.75,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "cabine",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.4,
+       "z": 0,
+       "faz": "a_dirige",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BOLHA DE AR",
+       "em": "bolha",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Se",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.4,
+       1.6,
+       0
+      ],
+      "dist": 2.5
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.4,
+       "z": 0,
+       "faz": "a_dirige",
+       "cara": "normal"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "texto": "Ela fica lenta. Fica confusa. Às vezes, até se sente bem. E desmaia. Ninguém pede socorro, porque ninguém entende que precisa.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.4,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "desmaia",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.4,
+       "z": 0,
+       "faz": "c_debrucos",
+       "cara": "dormindo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DESMAIO",
+       "em": "desmaia",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "texto": "E o avião? O piloto automático continua. Mesma altura, mesma direção. Por horas. Até acabar o combustível, muito longe de onde as buscas foram feitas.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 7,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": -0.8,
+       "y": 1.5,
+       "z": -0.5,
+       "esc": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Mesma",
+     "lugar": "ceu_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 8.8,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": 0.8,
+       "y": 1.5,
+       "z": -0.5,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "acabar",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 3.7
+     },
+     "objetos": [
+      {
+       "tipo": "a_medidor",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FIM DO COMBUSTÍVEL",
+       "em": "combustível",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#3a3a3a",
+      "cor2": "#4a4a4a"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "texto": "Isso já aconteceu de verdade. Em 2005, um avião perdeu a pressão perto da Grécia, e voou sozinho no piloto automático até acabar o combustível.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": -0.3,
+       "y": 1.4,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GRÉCIA, 2005",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "um",
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 7.5,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": -0.3,
+       "y": 1.4,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "sozinho",
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": -0.4,
+       "y": 1.8,
+       "z": -1,
+       "esc": 0.65,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOO FANTASMA",
+       "em": "sozinho",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h04b",
+   "texto": "Quem cuidou da investigação ficou sem as três coisas que todo investigador precisa. O avião, os corpos e os gravadores. Sobrou o relógio, um mapa e uma conta de combustível. O caso foi fechado como acidente presumido.",
+   "tom": [
+    "serio",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.4,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM CAIXA-PRETA",
+       "em": "gravadores",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "em": "O"
+    },
+    {
+     "em": "Sobrou",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "a_mapa_voo",
+       "x": -0.5,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.75
+      },
+      {
+       "tipo": "b_relogio",
+       "x": 0.5,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "O#3",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.7,
+      "giro": 0.3
+     },
+     "objetos": [
+      {
+       "tipo": "a_mapa_voo",
+       "x": -0.5,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.75
+      },
+      {
+       "tipo": "b_relogio",
+       "x": 0.5,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACIDENTE PRESUMIDO",
+       "em": "presumido",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "texto": "Essa ideia explica o silêncio, e explica o mar vazio. É a mais aceita. Mas, para confirmar, seria preciso achar o avião. E a caixa-preta está no fundo, junto com ele.",
+   "tom": [
+    "serio",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6
+     },
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 7.5,
+      "giro": 0.3
+     },
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "sons": [],
+     "em": "Mas"
+    },
+    {
+     "em": "fundo",
+     "lugar": "fundo_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.5,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": 0,
+       "y": -0.2,
+       "z": -0.5,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO FUNDO DO MAR",
+       "em": "fundo",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "texto": "O que aconteceu com o voo 967? Sem resposta.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "b_mar_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": 0,
+       "y": 1.5,
+       "z": -1,
+       "esc": 0.5
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.9,
+       "texto": "SEM RESPOSTA",
+       "abre": "resposta",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOO 967",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "gente": [],
+     "sons": [
+      {
+       "em": "resposta",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "E, quando um avião some, tem uma parte que ninguém investiga. Quem ficou esperando.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma",
+   "capitulo": [
+    7,
+    "QUEM FICOU"
+   ],
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "dama",
+       "x": -0.4,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "7",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM FICOU",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Meses depois, as famílias receberam a certidão de óbito. Sem corpo, sem destroço, sem despedida. Só um papel, dizendo que tinha acabado.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "dama",
+       "x": -0.4,
+       "z": 0,
+       "faz": "le",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0.3,
+       "y": 0.9,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.4,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "dama",
+       "x": -0.4,
+       "z": 0,
+       "faz": "le",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "sem#2"
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "texto": "E o Mabe? Perdeu cinquenta e três quadros de uma vez. Ele podia ter parado. Voltou para o ateliê e continuou pintando, por quase vinte anos.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_desenhista",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "53 QUADROS PERDIDOS",
+       "em": "quadros",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Voltou",
+     "lugar": "b_quarto_desenho",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_desenhista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_quadro",
+       "x": 0.6,
+       "y": 1.0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS 20 ANOS PINTANDO",
+       "em": "anos",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "texto": "Em algum lugar do Pacífico, no escuro, existe uma exposição que ninguém nunca vai visitar. E seis homens que saíram para trabalhar.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.7,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "fundo_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "objetos": [
+      {
+       "tipo": "b_tela_arte",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "fundo_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.0,
+      "giro": 0.3
+     },
+     "objetos": [
+      {
+       "tipo": "b_tela_arte",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXPOSIÇÃO SUBMERSA",
+       "em": "exposição",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": [],
+     "em": "existe"
+    },
+    {
+     "em": "homens",
+     "lugar": "b_cabine",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_comandante",
+       "x": -0.4,
+       "z": 0,
+       "faz": "a_dirige",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "militar",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "6 HOMENS DO MAR",
+       "em": "trabalhar",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z01",
+   "texto": "Vamos fechar a pasta. O tesouro no porão: verdade. O comandante que já tinha sobrevivido a um desastre: verdade. O roubo dos quadros: lenda. Os caças e o disco voador: lenda. O que aconteceu naquela noite: sem resposta.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "k_abre",
+       "x": 0.3,
+       "y": 0.62,
+       "z": 0,
+       "texto": "O|CASO"
+      }
+     ],
+     "sons": [
+      {
+       "em": "fechar",
+       "som": "porta"
+      }
+     ],
+     "entra": "cortina",
+     "gente": [],
+     "textos": []
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.2,
+       "texto": "TESOURO|VERDADE",
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.6,
+       "texto": "VERDADE",
+       "abre": "verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "em": "porão",
+     "sons": [
+      {
+       "em": "verdade",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.2,
+       "texto": "COMANDANTE|VERDADE",
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.6,
+       "texto": "VERDADE",
+       "abre": "verdade#2",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "em": "desastre",
+     "sons": [
+      {
+       "em": "verdade#2",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.2,
+       "texto": "ROUBO|LENDA",
+       "esc": 0.8,
+       "fundo": "#7a1f24"
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.6,
+       "texto": "LENDA",
+       "abre": "lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "em": "quadros",
+     "sons": [
+      {
+       "em": "lenda",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.2,
+       "texto": "DISCO OU CAÇA|LENDA",
+       "esc": 0.8,
+       "fundo": "#7a1f24"
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.6,
+       "texto": "LENDA",
+       "abre": "lenda#2",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "em": "disco",
+     "sons": [
+      {
+       "em": "lenda#2",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.2,
+       "texto": "A NOITE|SEM RESPOSTA",
+       "esc": 0.8,
+       "fundo": "#3d3169"
+      }
+     ],
+     "em": "noite",
+     "gente": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z02",
+   "texto": "É um dos poucos aviões desse tamanho que sumiram por completo. E ele era brasileiro.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 7
+     },
+     "objetos": [
+      {
+       "tipo": "transatlantico",
+       "x": 0,
+       "y": 0,
+       "z": -1,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SUMIU TUDO",
+       "em": "completo",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "completo",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "texto": "BRASILEIRO",
+       "esc": 1
+      }
+     ],
+     "textos": [],
+     "em": "brasileiro",
+     "fundo": {
+      "cor": "#1b4d3e",
+      "cor2": "#286f5a"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z03",
+   "texto": "Agora é com você. Se um dia acharem o voo 967, qual é a primeira coisa que você ia querer saber? Escreve aqui embaixo. Eu quero ver a sua teoria.",
+   "tom": [
+    "normal",
+    "suspense",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "objetos": [
+      {
+       "tipo": "a_mapa_voo",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOO 967",
+       "em": "967",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "acharem",
+     "sons": [
+      {
+       "em": "967",
+       "som": "boing"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [],
+     "em": "Escreve",
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z04",
+   "texto": "No próximo caso, um explorador inglês entra na mata do Mato Grosso atrás de uma cidade perdida. Ele deixou um aviso: não venham me procurar. Se inscreve para não perder. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "explorador",
+       "x": -0.3,
+       "z": 0.4,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "ruina",
+       "x": 0.7,
+       "y": 0,
+       "z": -1.6,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "próximo",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.3,
+       1.6,
+       0.4
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "explorador",
+       "x": -0.3,
+       "z": 0.4,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "ruina",
+       "x": 0.7,
+       "y": 0,
+       "z": -1.6,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MATO GROSSO",
+       "em": "Grosso",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "Mato"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "explorador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO VENHAM!",
+       "de": "explorador",
+       "em": "procurar"
+      }
+     ],
+     "em": "aviso",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "INSCREVE-SE",
+       "em": "inscreve",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "inscreve",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 9
+     },
+     "textos": [],
+     "em": "Brasil",
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.35
+      },
+      {
+       "quem": "piloto",
+       "x": 2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -12,7 +12,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - run: gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$RUN/rerun-failed-jobs"
+      - run: |
+          for j in $(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$RUN/jobs?per_page=60" -q '.jobs[]|select(.conclusion=="failure" and (.name|startswith("falas")))|.id'); do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$j/logs" | grep -q "Acabou o limite"; then echo "a cota grátis da voz acabou: refazer agora só gastaria mais"; exit 0; fi; done
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$RUN/rerun-failed-jobs"
         env:
           GH_TOKEN: ${{ github.token }}
           RUN: ${{ github.event.workflow_run.id }}

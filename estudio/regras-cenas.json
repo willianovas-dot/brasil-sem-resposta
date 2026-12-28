@@ -517,7 +517,7 @@
   "id": 17,
   "errado": "A frase falava de uma novela, e a cena mostrou um cinema com um monstro na tela.",
   "certo": "Leia o objeto antes de usar: a tela do cinema tem um monstro pronto. Para novela ou notícia, use a tv da sala com o texto na tela.",
-  "vezes": 1,
+  "vezes": 2,
   "de": "proibido-morrer-longo d05-1",
   "dia": "2026-12-28",
   "antes": {
@@ -1077,6 +1077,204 @@
      "em": "novidade",
      "cor": "branco",
      "tam": 92
+    }
+   ]
+  }
+ },
+ {
+  "id": 25,
+  "errado": "Usou \"transatlantico\" achando que era avião. É um navio.",
+  "certo": "Avião de passageiro ou de carga é b_jato. transatlantico, c_vapor e navio_guerra são navios. aviaozinho é avião pequeno de hélice.",
+  "vezes": 1,
+  "de": "aviao-varig-longo d02-1",
+  "dia": "2026-12-28",
+  "antes": {
+   "lugar": "ceu",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.5,
+     0
+    ],
+    "dist": 6.0
+   },
+   "objetos": [
+    {
+     "tipo": "transatlantico",
+     "x": -0.2,
+     "y": 0.5,
+     "z": 0,
+     "esc": 1.1
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "PARIS, 1973",
+     "em": "1973",
+     "cor": "branco",
+     "tam": 104
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "ceu",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "mira": [
+     0,
+     1.6,
+     0
+    ],
+    "dist": 6
+   },
+   "objetos": [
+    {
+     "tipo": "b_jato",
+     "x": -0.8,
+     "y": 1.6,
+     "z": 0,
+     "esc": 1.1,
+     "mov": [
+      {
+       "em": 0,
+       "dur": 4,
+       "jeito": "reto",
+       "x": 0.9
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "PARIS, 1973",
+     "em": "1973",
+     "cor": "branco",
+     "tam": 104
+    }
+   ]
+  }
+ },
+ {
+  "id": 26,
+  "errado": "Um mapa pronto de outra história (Belém e Marabá) apareceu numa viagem do Japão para o Rio.",
+  "certo": "Mapa pronto só serve se os nomes escritos nele forem os da história. Rota Tóquio-Rio é w_rota. Sem mapa certo, mostre o veículo ou um quadro k_conta com os nomes.",
+  "vezes": 1,
+  "de": "aviao-varig-longo b02-1",
+  "dia": "2026-12-28",
+  "antes": {
+   "lugar": "c_quarto_mapas",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.1,
+     0
+    ],
+    "dist": 4.2
+   },
+   "objetos": [
+    {
+     "tipo": "a_mapa_voo",
+     "x": 0,
+     "y": 0.2,
+     "z": 0
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "liso",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 4.4
+   },
+   "objetos": [
+    {
+     "tipo": "w_rota",
+     "x": 0,
+     "y": 0.25,
+     "z": 0
+    }
+   ],
+   "fundo": {
+    "cor": "#5b9bd5",
+    "cor2": "#76afe0"
+   }
+  }
+ },
+ {
+  "id": 27,
+  "errado": "O texto fala de um rapaz de 21 anos, e a cena mostrou uma mulher.",
+  "certo": "O personagem tem o sexo e a idade que o texto diz. Confira ele, ela, rapaz, moça, senhor antes de escolher.",
+  "vezes": 1,
+  "de": "aviao-varig-longo d05b-1",
+  "dia": "2026-12-28",
+  "antes": {
+   "lugar": "a_cabine_zep",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 4.5
+   },
+   "gente": [
+    {
+     "quem": "moca2",
+     "x": 0,
+     "z": 0,
+     "faz": "anda",
+     "cara": "feliz",
+     "vira": 0.3,
+     "mov": [
+      {
+       "em": 0,
+       "dur": 2.5,
+       "jeito": "suave",
+       "x": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "a_cabine_zep",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 4.5
+   },
+   "gente": [
+    {
+     "quem": "campista",
+     "x": 0,
+     "z": 0,
+     "faz": "anda",
+     "cara": "feliz",
+     "vira": 0.3,
+     "mov": [
+      {
+       "em": 0,
+       "dur": 2.5,
+       "jeito": "suave",
+       "x": 0.5
+      }
+     ]
     }
    ]
   }

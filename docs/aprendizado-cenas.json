@@ -25,5 +25,14 @@
   "falas_que_faltaram": 0,
   "certas": 90,
   "regras": 24
+ },
+ {
+  "ep": "aviao-varig-longo",
+  "dia": "2026-12-28",
+  "cenas": 168,
+  "corrigidas": 42,
+  "falas_que_faltaram": 0,
+  "certas": 75,
+  "regras": 27
  }
 ]
