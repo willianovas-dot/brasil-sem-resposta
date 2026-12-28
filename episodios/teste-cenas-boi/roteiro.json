@@ -1,0 +1,161 @@
+{
+ "titulo": "O boi voador do Recife",
+ "estilo": 2,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1644": "mil seiscentos e quarenta e quatro",
+  "28": "vinte e oito",
+  "Nassau": "Nassáu",
+  "Melchior": "Mélquior"
+ },
+ "falas": [
+  {
+   "texto": "Um boi voou no Recife! E foi o conde que prometeu.",
+   "tom": [
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "id": "f01"
+  },
+  {
+   "texto": "Foi em 1644. Os holandeses mandavam na região, e o chefe era o conde Maurício de Nassau.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "id": "f02"
+  },
+  {
+   "texto": "Ele queria uma ponte enorme, sobre o rio Capibaribe. A primeira ponte grande do Brasil!",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "id": "f03"
+  },
+  {
+   "texto": "Só que a obra custava caro, e não acabava nunca. E meia ponte só serve para pescar.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "musica": "nenhuma",
+   "id": "f04"
+  },
+  {
+   "texto": "Então, Nassau tirou dinheiro do próprio bolso, e terminou a ponte. Agora, ele queria recuperar a grana.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "id": "f05"
+  },
+  {
+   "texto": "Aí, ele espalhou a notícia: na inauguração, um boi ia voar por cima da ponte!",
+   "tom": [
+    "animado"
+   ],
+   "pausa": 0.32,
+   "id": "f06"
+  },
+  {
+   "texto": "Um boi. Voar. Quem ia perder isso? Só que, para atravessar a ponte, tinha que pagar.",
+   "tom": [
+    "ironico",
+    "ironico",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "musica": "nenhuma",
+   "id": "f07"
+  },
+  {
+   "texto": "Na cidade, tinha um boi famoso, bem mansinho. O dono era Melchior Álvares. E foi ele que apareceu na festa.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "id": "f08"
+  },
+  {
+   "texto": "28 de fevereiro. Ponte lotada. Todo mundo olhando para o alto.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.32,
+   "musica": "suspense",
+   "id": "f09"
+  },
+  {
+   "texto": "E, de repente, o boi saiu lá de cima, e foi flutuando sobre a multidão!",
+   "tom": [
+    "surpresa"
+   ],
+   "pausa": 0.32,
+   "id": "f10"
+  },
+  {
+   "texto": "Milagre? Nada disso. Era só um couro de boi, recheado de palha. Puxado por cordas e roldanas.",
+   "tom": [
+    "surpresa",
+    "ironico",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "id": "f11"
+  },
+  {
+   "texto": "O boi de verdade nem saiu do chão.",
+   "tom": "ironico",
+   "pausa": 0.32,
+   "musica": "nenhuma",
+   "id": "f12"
+  },
+  {
+   "texto": "Imagina a risada! E um frei daquela época escreveu: num dia só, a ponte rendeu mil e oitocentos florins.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.32,
+   "id": "f13"
+  },
+  {
+   "texto": "Ainda em 1644, Nassau foi embora do Brasil. A ponte foi refeita, e hoje leva o nome dele.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.32,
+   "id": "f14"
+  },
+  {
+   "texto": "Moral da história: o conde prometeu um boi voador. Só não contou que era o recheado!",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.32,
+   "musica": "nenhuma",
+   "id": "f15"
+  },
+  {
+   "texto": "E você, pagaria para ver um boi voar?",
+   "tom": "animado",
+   "pausa": 1.0,
+   "id": "f16"
+  }
+ ]
+}
