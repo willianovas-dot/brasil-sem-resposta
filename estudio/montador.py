@@ -130,7 +130,7 @@ def conserta(R, P):
     """Consertos de posição: contas simples, sem gastar pedido."""
     F, n = {f["id"]: f for f in R["falas"]}, 0
     for g, fid, j, m in P:
-        if not g or j >= len(F[fid].get("planos") or []): continue
+        if j >= len(F[fid].get("planos") or []): continue
         p = F[fid]["planos"][j]; ache = lambda q: next((o for o in p["gente"] if o.get("id", o.get("quem")) == q), None)
         if a := re.match(r'"(.+?)" está cortado', m):
             if o := ache(a[1]):
@@ -141,6 +141,10 @@ def conserta(R, P):
             if o and q:
                 lado = 1 if q.get("x", 0) >= o.get("x", 0) else -1; q["x"] = round(q.get("x", 0) + .3 * lado, 2); o["x"] = round(o.get("x", 0) - .15 * lado, 2)
                 q["z"] = round(min(q.get("z", 0), o.get("z", 0)) - .35, 2); n += 1
+        elif re.match(r'o objeto "(.+?)" quase', m):
+            if not p["camera"].get("fixo"): p["camera"]["fixo"] = True; n += 1
+        elif a := re.match(r'a etiqueta "(.+?)" só repete', m):
+            p["textos"] = [t for t in p["textos"] if t.get("texto") != a[1]]; n += 1
         elif a := re.match(r'o texto "(.+?)" cobre', m):
             for t in p["textos"]:
                 if t.get("texto", "").replace("|", " ") == a[1].replace("|", " "):
@@ -200,9 +204,9 @@ def principal(nome, formato):
             for v in range(voltas):
                 guarda(); P = cenas.confere(tela, ep, formato)
                 for _ in range(3):
-                    if not any(g for g, *_ in P) or not conserta(R, P): break
+                    if not conserta(R, P): break
                     guarda(); P = cenas.confere(tela, ep, formato)
-                pior = [q for q in P if q[0] or "divida" in q[3] or "igual" in q[3] or "terceira" in q[3]]
+                pior = [q for q in P if q[0] or "divida" in q[3] or "quase não" in q[3] or "igual" in q[3] or "terceira" in q[3]]
                 print(f"  conferência {v + 1}: {sum(q[0] for q in P)} graves, {sum(not q[0] for q in P)} avisos", flush=True)
                 if not pior or v == voltas - 1: return P
                 lote = [f for f in alvo if any(q[1] == f["id"] for q in pior)]

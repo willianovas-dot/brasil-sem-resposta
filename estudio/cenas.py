@@ -64,7 +64,7 @@ def quando(em, fala, base):
 
 def papel(R, T, N, formato="curto"):
     """O que dá para conferir só lendo. Devolve [(grave, fala, cena, texto)]."""
-    P = []; diz = lambda g, f, j, m: P.append((g, f["id"], j, m)); lisos = 0; antes = None
+    P = []; diz = lambda g, f, j, m: P.append((g, f["id"], j, m)); lisos = 0; antes = None; rep = []
     for f, t in zip(R["falas"], T):
         pl = f.get("planos") or []
         if not pl:
@@ -101,11 +101,17 @@ def papel(R, T, N, formato="curto"):
                     if q is None: diz(1, f, j, f'usa a palavra "{e}", que não está na fala')
                     elif not a - .15 <= q <= b - .2: diz(1, f, j, f'"{o.get("texto") or o.get("som") or e}" entra na palavra "{e}", que é dita fora desta cena')
             if not p.get("gente") and not p.get("objetos") and not p.get("textos") and p.get("lugar") == "liso": diz(1, f, j, "cena vazia: só o fundo liso")
+            for x in p.get("textos", []):
+                w = norma(str(x.get("texto", "")).replace("|", " ")).split(); dito = norma(f["texto"]).split(); proprios = {norma(q) for q in re.findall(r"(?<![.!?] )(?<!^)\b[A-ZÀ-Ý][\wÀ-ÿ]+", f["texto"])}
+                if x.get("tipo") == "etiqueta" and w and not re.search(r"\d", x["texto"]) and all(q in dito for q in w) and not all(len(q) < 4 or q in proprios for q in w): rep.append((f, j, x["texto"], str(x["texto"])))
             lisos = lisos + 1 if p.get("lugar") == "liso" else 0
             if lisos == 3: diz(0, f, j, "terceira cena seguida em fundo liso; use um lugar de verdade")
             cara = json.dumps([p.get("lugar"), sorted(str(g.get("quem")) + str(g.get("faz")) for g in p.get("gente", [])), sorted(str(o.get("tipo")) for o in p.get("objetos", []))])
             if cara == antes and (p.get("gente") or p.get("objetos")): diz(0, f, j, "igual à cena anterior; mude o lugar, a ação ou o objeto")
             antes = cara
+    total = sum(len(f.get("planos") or []) for f in R["falas"])
+    if len(rep) > max(3, .3 * total):  # legenda já mostra a fala: etiqueta igual em toda cena vira poluição
+        for f, j, tx, _ in rep[3:]: diz(0, f, j, f'a etiqueta "{tx}" só repete a narração; tire, ou troque por um dado novo ou uma reação')
     return P
 
 
@@ -132,9 +138,13 @@ def olho(tela, ep, R, formato="curto", so=None):
                 for tp, tx, x0, y0, x1, y1 in e["textos"]:
                     r = g["r"] * .7; ax, ay = max(0, min(x1, g["x"] + r) - max(x0, g["x"] - r)), max(0, min(y1, g["y"] + r) - max(y0, g["y"] - r))
                     if g["olha"] > .25 and ax * ay > (2 * r) ** 2 * .15: visto.setdefault(("texto", g["id"], tx), []).extend([k] * (2 if ax * ay > (2 * r) ** 2 * .25 else 1))  # texto fica parado: uma vez já é defeito
+            for o in e["coisas"]:
+                if o["fora"] or o["com"] or o["some"]: continue
+                if o["visto"] < .35: visto.setdefault(("sumiu", o["id"], ""), []).append(k)
         for (tipo, quem, por), ks in visto.items():
             if len(ks) < 2: continue  # passou na frente por um instante: normal
-            P.append((1, fid, j, {"corte": f'"{quem}" está cortado na borda da tela; chegue mais perto do centro (x menor) ou afaste a câmera',
+            P.append((int(tipo != "sumiu"), fid, j, {"sumiu": f'o objeto "{quem}" quase não aparece na tela; ponha "fixo": true na câmera e o objeto mais perto do centro',
+                                  "corte": f'"{quem}" está cortado na borda da tela; chegue mais perto do centro (x menor) ou afaste a câmera',
                                   "tapa": f'o rosto de "{quem}" está coberto por {por}; separe os dois no x ou ponha {por} mais atrás (z menor)',
                                   "texto": f'o texto "{por}" cobre o rosto de "{quem}"; suba ou encurte o texto, ou desça a mira da câmera'}[tipo]))
     return P
