@@ -26,5 +26,19 @@
   "para": "2027-01-01T18:00",
   "aprovado": "2026-12-28T19:50:01-03:00",
   "tentou": "2026-12-28T19:49:56-03:00"
+ },
+ {
+  "ep": "aleijadinho",
+  "gravacao": 52058449823,
+  "titulo": "Aleijadinho: o que é verdade e o que é lenda?",
+  "descricao": "Aleijadinho: Antônio Francisco Lisboa é lembrado como o maior escultor do Brasil colônia. Mas a data de nascimento, a doença e até a autoria de muitas obras ainda dividem os historiadores. Conheça os doze profetas de Congonhas e as dúvidas que sobraram.\n\nA história das ferramentas amarradas é verdade ou lenda? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nRevista Pesquisa FAPESP: https://revistapesquisa.fapesp.br/paranoia-ou-mistificacao/\nAgência Gov, sobre Congonhas: https://agenciagov.ebc.com.br/noticias/202608/conheca-congonhas-mg-onde-a-principal-obra-de-aleijadinho-se-tornou-patrimonio-mundial-da-unesco\nWikipedia em inglês: https://en.wikipedia.org/wiki/Aleijadinho\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#aleijadinho #ouropreto #congonhas #arte #historiadobrasil",
+  "tipo": "curto",
+  "segundos": 85,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/aleijadinho-52058449823.mp4",
+  "quando": "2026-12-27T01:50:33-03:00",
+  "lacre": "34e23735b6b0ffcb8cfc7e1b1ed4609c",
+  "para": "2027-01-02T07:00",
+  "aprovado": "2026-12-28T19:50:06-03:00",
+  "tentou": "2026-12-28T19:49:56-03:00"
  }
 ]
