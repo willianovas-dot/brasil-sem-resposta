@@ -172,5 +172,16 @@
   "pedido": 108,
   "aprovado": "2026-12-28T19:50:08-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "cobra-que-fumou",
+  "gravacao": 52058630121,
+  "lacre": "d3150faf5328e65394eb9d68735bfcd9",
+  "video": "",
+  "titulo": "A cobra que fumou: a piada que foi parar na guerra #shorts",
+  "horario": "2027-01-02T18:00",
+  "pedido": 109,
+  "aprovado": "2026-12-28T19:50:13-03:00",
+  "estado": "valida"
  }
 ]
