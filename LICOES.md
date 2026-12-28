@@ -2,5 +2,5 @@
 
 Escrito sozinho por `estudio/numeros.py`. Leia antes de escrever um roteiro novo.
 
-- Shorts: ainda é cedo para concluir. Preciso de 4 vídeos com 2 dias no ar e tenho 0.
+- Shorts: ainda é cedo para concluir. Preciso de 4 vídeos com 2 dias no ar e tenho 1.
 - Vídeos longos: ainda é cedo para concluir. Preciso de 4 vídeos com 2 dias no ar e tenho 0.
