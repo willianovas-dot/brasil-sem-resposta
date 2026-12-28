@@ -1,0 +1,188 @@
+{
+ "cenas": 30,
+ "graves": [],
+ "avisos": [],
+ "notas": [
+  [
+   "f01",
+   1,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f01",
+   2,
+   10,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f02",
+   1,
+   6,
+   "Roupas dos personagens são modernas e não combinam com a época dos holandeses em 1644."
+  ],
+  [
+   "f02",
+   2,
+   10,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f03",
+   1,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f03",
+   2,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f04",
+   1,
+   8,
+   "Personagens vestem roupas modernas em vez de trajes da época colonial."
+  ],
+  [
+   "f04",
+   2,
+   5,
+   "O homem está cortado ao meio e atravessando a madeira do chão da ponte, e falta uma vara de pescar."
+  ],
+  [
+   "f05",
+   1,
+   4,
+   "Erro de renderização: as mãos do conde estão flutuando e atravessando a aba do chapéu."
+  ],
+  [
+   "f05",
+   2,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f06",
+   1,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f06",
+   2,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f07",
+   1,
+   8,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f07",
+   2,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f08",
+   1,
+   8,
+   "Aparece uma mulher ao lado do boi em vez do dono Melchior Álvares."
+  ],
+  [
+   "f08",
+   2,
+   10,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f08",
+   3,
+   10,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f09",
+   1,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f09",
+   2,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f10",
+   1,
+   7,
+   "O boi que deveria estar voando aparece quase totalmente cortado no topo da imagem."
+  ],
+  [
+   "f11",
+   1,
+   7,
+   "Falta mostrar o boi empalhado com palha enquanto a frase o descreve."
+  ],
+  [
+   "f11",
+   2,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f12",
+   1,
+   4,
+   "O homem está cortado da cintura para baixo, enterrado dentro do chão de terra."
+  ],
+  [
+   "f13",
+   1,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f13",
+   2,
+   10,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f14",
+   1,
+   10,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f14",
+   2,
+   10,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f15",
+   1,
+   10,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f15",
+   2,
+   9,
+   "Nenhum problema relevante."
+  ],
+  [
+   "f16",
+   1,
+   10,
+   "Nenhum problema relevante."
+  ]
+ ],
+ "pedidos": 16
+}
