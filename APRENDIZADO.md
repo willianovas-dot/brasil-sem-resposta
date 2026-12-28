@@ -54,3 +54,17 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - A segunda frase não pode entregar a resposta ("é lenda", "não o fantasma"): ela aumenta a curiosidade. O aviso de que é lenda vem logo depois, até a terceira fala.
 - Título com curiosidade e sem mentira, com no máximo uma palavra em maiúscula. Caso com mortes: sem maiúscula e com respeito.
 - Teste em andamento: cacareco, saci, chupacabra, bateau-mouche e boi-voador. Comparar quantos ficam com os Shorts antigos.
+
+## O que os vídeos grandes do assunto ensinam (28/12/2026)
+- Tema pesa mais que tamanho do canal: um canal de 25 mil inscritos fez 3,2 milhões com o padre do balão, publicado no aniversário do voo.
+- No canal, lenda e lugar proibido seguraram mais gente (Loira 58,6%, Ilha das Cobras 55,9%). Média dos Shorts: 50,4%.
+- Longos: o problema é clique (1,8% e 0,7%) e tempo assistido (1:42 e 2:17). Meta: 4% de cliques e 3 minutos.
+- Capa: uma coisa enorme, fundo simples de cor forte, até 3 palavras com um fato, seta ou círculo. Faça com `estudio/faz_capa.py`.
+- Copie a técnica, nunca a imagem nem o texto dos outros.
+
+## Modelo de vídeo longo aprovado pelo William (28/12/2026): `episodios/ilha-das-cobras-longo`
+- Abertura de 30 segundos com a parte mais forte, vinheta, e a promessa em perguntas.
+- 7 partes curtas; quase todas terminam puxando a próxima. A pergunta mais forte fica para o fim.
+- Cada pergunta ganha um carimbo (`k_selo`): VERDADE, LENDA ou SEM RESPOSTA. É a marca da série.
+- Fala como amigo: pergunta, resposta curta, piada na situação. Final com pergunta fácil de comentar e a chamada do próximo caso.
+- Palavra repetida na mesma fala: `"lenda#2"` é a segunda vez que ela aparece.

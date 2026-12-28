@@ -131,6 +131,15 @@ def tudo(falas, voz):
         ouvidas = escuta(som)
         dono = [(f["id"], s) for f in lote for s in frases_de(f["texto"])]
         pal, t, limites, nota = alinha([s for _, s in dono], som, ouvidas)
+        for vez in range(2):  # às vezes a voz repete ou inventa uma frase: aí uma palavra fica "comprida" demais. Pede a leitura de novo.
+            ruim = [(pal[k][1], round(q - p, 1)) for k, (p, q) in enumerate(t) if q - p > 2.6]
+            if not ruim or len(lotes) == 1:
+                break
+            print("frase a mais perto de:", ruim, "- gravando este trecho de novo")
+            som = pede("\n\n".join(f["texto"] for f in lote), voz); ouvidas = escuta(som)
+            pal, t, limites, nota = alinha([s for _, s in dono], som, ouvidas)
+        else:
+            print("ATENÇÃO: confira o áudio, pode ter frase repetida.")
         print(f"voz {voz}: {len(som) / SR:.1f} s, {nota:.0%} das palavras reconhecidas")
         print("ouvi:", " ".join(w[0] for w in ouvidas))
         if nota < .7:

@@ -202,7 +202,7 @@ f("h05", "Mas espere. Se não existe registro de ninguém morto, o que aconteceu
 # ---------------- parte 6 ----------------
 f("p6", "A última pasta. Vamos abrir.", ["suspense", "suspense"],
   cap(6, "O FAROLEIRO", pl("k_mesa", W(3.0, 1.15, 1.35), (), [ob("k_pastas", 0, .62, 0)])),
-  pl("k_mesa", W(3.4, 1.35), (), [ob("k_abre", .3, .62, 0)], em="abrir", sons=[so("abrir", "porta")]), pausa=.5, **S)
+  pl("k_mesa", W(3.4, 1.35), (), [ob("k_abre", .3, .62, 0)], em="Vamos", sons=[so("abrir", "porta")]), pausa=.5, **S)
 f("i01", "O farol existe mesmo. A Marinha construiu, e alguém precisava cuidar da luz. Então, sim: já morou gente na ilha das cobras. Com cachorro, com gato e com galinha.", ["normal", "normal", "surpresa", "animado"],
   pl("k_topo", W(6.0, 1.9, .9), (), (), [et("O FAROL É REAL", "existe", "verde", 100)]),
   pl("k_topo_noite", G(1.3), [ge("k_antonio", 0, "ergue", "serio", .4)], [ob("b_lamparina", com="k_antonio")], em="cuidar"),
