@@ -1,0 +1,4 @@
+{"voz":"faber","falas":[{"id":"capa","texto":"","silencio":1.0,"planos":[{"lugar":"q_ceu_tarde","camera":{"plano":"geral","livre":true,"mira":[0.75,1.75,0],"dist":2.7,"giro":0.05,"zoom":0},
+"gente":[{"quem":"q_padre","x":-0.1,"z":0.5,"vira":0.2,"faz":"telefone","cara":"assustado"}],
+"objetos":[{"tipo":"fone","x":0,"y":0,"z":0,"com":"q_padre"},{"tipo":"q_cacho","x":-0.35,"y":2.1,"z":-1.0,"n":30,"raio":1.0,"esc":0.8}],
+"textos":[{"tipo":"capa","texto":"PEDIU|AJUDA|NO AR","em":0}]}]}]}

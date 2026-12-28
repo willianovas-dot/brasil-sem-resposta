@@ -712,5 +712,12 @@
   "falta": [],
   "titulo": "Silvio Santos: a candidatura que durou só 9 DIAS #shorts",
   "tipo": "curto"
+ },
+ "padre-dos-baloes-longo": {
+  "nota": 100,
+  "chave": "padre do balão",
+  "falta": [],
+  "titulo": "Padre do balão: a ligação que ele fez lá de cima",
+  "tipo": "longo"
  }
 }
