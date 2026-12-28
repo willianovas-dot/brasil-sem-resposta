@@ -21,6 +21,7 @@ Valem todas as regras de `ROTINA-DIARIA.md`, `APRENDIZADO.md`, `LICOES.md` e `GU
 - Humor nas situações e nos erros, nunca nas vítimas. Morte real: tom sério.
 - Cada fato em pelo menos 2 fontes. O que não é certo entra como dúvida. Não reaproveite frases das fontes.
 - Pelo menos 130 planos variados, no máximo 2 seguidos em fundo `liso`. Falta desenho? Crie em `motor/`, sem rosto real nem marca.
+- Peça o gostei uma vez, em uma frase curta, logo depois da primeira resposta forte (entre 25% e 40% do vídeo) e ligada ao que acabou de ser contado. Nunca na abertura, nem junto de morte ou de família. No fim, quase ninguém mais está assistindo.
 - Feche com uma pergunta para os comentários e a tela final de 12 segundos, igual à fala `tela-final` do ET longo.
 
 ## Cenas: o sistema monta, você confere e ensina (decisão do William, 28/12/2026)
