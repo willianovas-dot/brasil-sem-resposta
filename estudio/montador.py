@@ -2,7 +2,7 @@
 Aprende de dois lugares: as cenas dos vídeos já feitos (exemplos) e as regras que o Claude escreve quando corrige (estudio/regras-cenas.json, por estudio/ensina.py).
 Uso: python3 estudio/montador.py NOME [curto|longo]   (roda na nuvem: montar.yml; usa a cota grátis do Gemini)
 Entra: episodios/NOME/roteiro.json só com as falas (id, texto, tom, pausa). Sai: o mesmo arquivo com as cenas, cenas-do-sistema.json e a pasta fotos-cenas/."""
-import base64, collections, copy, json, math, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
+import base64, collections, copy, difflib, json, math, os, re, shutil, subprocess, sys, time, urllib.error, urllib.request
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import cenas
@@ -113,7 +113,7 @@ PEÇAS QUE EXISTEM
 {catalogo(N, A)}"""
 
 
-def arruma(falas, novas):
+def arruma(falas, novas, N=None, formato="curto"):
     """Encaixa as cenas que vieram na resposta e tira o que o programa sabe consertar sem perguntar."""
     por = {n.get("id"): n.get("planos") for n in novas if isinstance(n, dict)}
     for f in falas:
@@ -126,7 +126,72 @@ def arruma(falas, novas):
             for o in p["gente"] + p["objetos"]:
                 for e in ("x", "y", "z"):
                     if o.get(e) is not None and not isinstance(o[e], (int, float)): o[e] = 0
+    if N: encaixa(falas, N, formato)
     enfeita(falas)
+
+
+TROCA = {"pensa": "confuso", "surpreso": "assustado", "surpresa": "assustado", "esperanca": "feliz", "desespero": "grito", "raiva": "bravo", "chocado": "assustado", "neutro": "normal", "ironico": "maroto", "medo": "assustado", "negacao": "nega", "conta": "escreve", "senta": "sentado", "chora": "desespero", "ri": "b_ri", "olha": "parado"}
+VOZES = lambda w: re.sub(r"[^\wÀ-ÿ-]", "", w)
+
+
+def encaixa(falas, N, formato="curto"):
+    """Conserta sem perguntar o que é só nome ou tempo: cara e ação que não existem, cena fora de ordem, curta ou longa demais, efeito fora da cena."""
+    for f, t in zip(falas, cenas.ensaio(falas)):
+        pl = f.get("planos")
+        if not pl or not t["pal"]: continue
+        for p in pl:
+            for g in p.get("gente", []):
+                for q in [g, *g.get("muda", [])]:
+                    for k, padrao in (("faz", "parado"), ("cara", "normal")):
+                        v = q.get(k)
+                        if v and v not in N[k]:
+                            c = TROCA.get(norma(v), ""); q[k] = c if c in N[k] else (difflib.get_close_matches(str(v), N[k], 1, .75) or [padrao])[0]
+            for k, tipo in (("gente", "quem"), ("objetos", "tipo")):
+                nomes = N["gente" if k == "gente" else "objeto"]; bons = []
+                for o in p.get(k, []):
+                    if o.get(tipo) not in nomes: o[tipo] = (difflib.get_close_matches(str(o.get(tipo)), nomes, 1, .8) or [None])[0]
+                    if o[tipo]: bons.append(o)
+                p[k] = bons
+            if p.get("lugar") not in N["lugar"]: p["lugar"] = (difflib.get_close_matches(str(p.get("lugar")), N["lugar"], 1, .7) or ["liso"])[0]
+            ids = {g.get("id", g["quem"]) for g in p["gente"]}
+            p["textos"] = [x for x in p.get("textos", []) if x.get("tipo") != "balao" or x.get("de") in ids]; p["sons"] = [s for s in p.get("sons", []) if s.get("som") in cenas.SONS]
+            for o in p["objetos"]:
+                if o.get("com") and o["com"] not in ids: o.pop("com")
+        # cenas em ordem, nenhuma com menos de 1 segundo
+        ini = [(t["ini"], pl[0])] + sorted(((q, p) for p in pl[1:] if (q := cenas.quando(p.get("em"), t, t["ini"])) is not None and q > t["ini"] + .9), key=lambda x: x[0])
+        bons = []
+        for q, p in ini:
+            if bons and q - bons[-1][0] < 1 or t["fim"] - q < 1 and bons: continue
+            bons.append((q, p))
+        # cena longa demais: corta para outro enquadramento da mesma coisa, no começo de uma frase ou palavra
+        teto = 6 if formato == "longo" else 4.5; k = 0
+        while k < len(bons):
+            a, p = bons[k]; b = bons[k + 1][0] if k + 1 < len(bons) else t["fim"]
+            if b - a > teto and p.get("lugar") != "vinheta":
+                pal = [(x, w, i) for i, (x, _, w) in enumerate(t["pal"]) if a + 1.8 < x < b - 1.5 and VOZES(w)]
+                frase = [q for q in pal if t["pal"][q[2] - 1][2][-1] in ".!?:,"] or pal
+                if frase:
+                    x, w, i = min(frase, key=lambda q: abs(q[0] - (a + b) / 2)); vez = sum(norma(v[2]) == norma(w) for v in t["pal"][:i + 1])
+                    n = copy.deepcopy(p); n["em"] = VOZES(w) + (f"#{vez}" if vez > 1 else ""); n["textos"] = []; n["sons"] = []; n.pop("entra", None)
+                    for o in n["gente"] + n["objetos"]:
+                        fim = o.pop("mov", None) or []; [o.update({e: v for e, v in m.items() if e in ("x", "y", "z", "vira")}) for m in fim]
+                        for m in o.pop("muda", None) or []: o.update({e: v for e, v in m.items() if e in ("faz", "cara")})
+                    alvo = next((g for g in n["gente"] if not g.get("fora")), None); c = p.get("camera") or {}
+                    if alvo and c.get("plano") != "perto": n["camera"] = {"plano": "perto", "mira": [alvo.get("x", 0), 1.6 + alvo.get("y", 0), alvo.get("z", 0)], "dist": 2.5, "giro": .25 if k % 2 else -.25}; n["objetos"] = [o for o in n["objetos"] if o.get("com") == alvo.get("id", alvo["quem"]) or o.get("z", 0) < alvo.get("z", 0)]; n["gente"] = [g for g in n["gente"] if g is alvo or g.get("z", 0) <= alvo.get("z", 0)]
+                    else: n["camera"] = c | {"dist": round((c.get("dist") or 4.6) * (.72 if k % 2 else 1.25), 1), "giro": .3}
+                    # texto e som que já eram da segunda metade vão junto
+                    for tipo in ("textos", "sons"):
+                        for o in list(p.get(tipo, [])):
+                            q = cenas.quando(o.get("em"), t, a)
+                            if q is not None and q >= x and isinstance(o.get("em"), str) and (o.get("de") is None or o["de"] in {g.get("id", g["quem"]) for g in n["gente"]}): p[tipo].remove(o); n[tipo].append(o)
+                    bons.insert(k + 1, (x, n)); continue
+            k += 1
+        f["planos"] = [p for _, p in bons]
+        for k, (a, p) in enumerate(bons):
+            b = bons[k + 1][0] if k + 1 < len(bons) else t["fim"]
+            for o in [*p["textos"], *p["sons"], *[m for q in [*p["gente"], *p["objetos"]] for m in [*q.get("mov", []), *q.get("muda", [])]]]:
+                q = cenas.quando(o.get("em"), t, a)
+                if q is None or not a - .1 <= q <= b - .35: o["em"] = round(min(.4, (b - a) * .3), 2)
 
 
 SELOS = {"VERDADE": ("VERDADE", "#2f8a4e"), "LENDA": ("LENDA", "#d0453a"), "RESPOSTA": ("SEM RESPOSTA", "#5a4a9a")}
@@ -153,6 +218,7 @@ def enfeita(falas):
                 for o in p["gente"] + p["objetos"]: o.pop("mov", None); o.pop("muda", None)
                 pl.insert(j + 1, p); ini.insert(j + 1, cenas.quando(p["em"], t, t["ini"]))
             c = p["camera"]; m = c.get("mira") or [0, 1.2, 0]; texto, cor = SELOS[nome]; c["fixo"] = True
+            if c.get("plano") == "perto" or (c.get("dist") or 4.6) < 3.6: c.update(plano="geral", dist=4.6, livre=True, giro=0); m = c["mira"] = [m[0], 1.2, 0]
             p["textos"] = [x for x in p["textos"] if x.get("tipo") != "estouro"]
             p["objetos"].append({"tipo": "k_selo", "x": m[0], "y": round(m[1] - .55, 2), "z": .9, "texto": texto, "abre": palavra, "cor": cor, "fora": True, "esc": .85})
             p["sons"] = [s for s in p.get("sons", []) if s.get("em") != palavra] + [{"em": palavra, "som": "batida"}]
@@ -225,7 +291,7 @@ def principal(nome, formato):
             t = historia + "\n\nEXEMPLOS DE CENAS BOAS DE OUTROS VÍDEOS (imite o jeito, não copie o assunto)\n" + "\n".join(f'fala: "{q[1]["texto"]}"\nplanos: {json.dumps([limpo(p) for p in q[1]["planos"]], ensure_ascii=False)}' for q in ex.values())
             if elenco: t += "\n\nPERSONAGENS JÁ USADOS NESTE VÍDEO (mantenha): " + ", ".join(f"{k} em {v}" for k, v in elenco.items())
             t += f'\n\n{extra}\nMonte as cenas SÓ destas falas:\n' + "\n".join(f'{f["id"]} ({T[falas.index(f)]["fim"] - T[falas.index(f)]["ini"]:.0f} s, tom {f.get("tom", "normal")}): {f["texto"]}' for f in lote) + '\n\nResponda JSON: [{"id": "...", "planos": [cenas]}]'
-            r = pergunta([{"text": t}], M); arruma(lote, r.get("falas", []) if isinstance(r, dict) else r)
+            r = pergunta([{"text": t}], M); arruma(lote, r.get("falas", []) if isinstance(r, dict) else r, N, formato)
             for f in lote:
                 for p in f.get("planos", []):
                     for g in p["gente"]: elenco.setdefault(str(g.get("quem")), f["id"])

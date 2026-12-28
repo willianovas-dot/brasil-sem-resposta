@@ -1,0 +1,11 @@
+[
+ {
+  "ep": "proibido-morrer-longo",
+  "dia": "2026-12-28",
+  "cenas": 125,
+  "corrigidas": 10,
+  "falas_que_faltaram": 17,
+  "certas": 92,
+  "regras": 19
+ }
+]

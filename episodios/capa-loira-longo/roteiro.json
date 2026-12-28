@@ -1,0 +1,42 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "banheiro_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.35,
+       1.62,
+       0
+      ],
+      "dist": 1.75,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "loira",
+       "x": 0.75,
+       "z": 0.3,
+       "faz": "parado",
+       "cara": "bravo",
+       "fora": true,
+       "vira": -0.2,
+       "esc": 1
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    }
+   ]
+  }
+ ]
+}

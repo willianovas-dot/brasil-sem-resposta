@@ -1,0 +1,55 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "liso",
+     "fundo": {
+      "cor": "#b3261e",
+      "cor2": "#d0453a"
+     },
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 3.2,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": -0.95,
+       "z": 0.3,
+       "y": -0.1,
+       "faz": "nega",
+       "cara": "bravo",
+       "fora": true,
+       "esc": 1.05
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_lapide",
+       "x": 0.95,
+       "y": -0.28,
+       "z": 0,
+       "esc": 1.12,
+       "vira": -0.15
+      }
+     ],
+     "textos": []
+    }
+   ]
+  }
+ ]
+}

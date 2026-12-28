@@ -30,8 +30,11 @@ def main(a):
         r = next(r for r in R if r["id"] == int(a[1])); r["vezes"] += 1; grava(REG, R); print("regra", a[1], "errada", r["vezes"], "vezes")
     elif a[0] == "fecha":
         b = Path("episodios") / a[1]; A, B = ({f["id"]: f.get("planos", []) for f in le(b / n)["falas"]} for n in ("cenas-do-sistema.json", "roteiro.json"))
-        total = sum(map(len, A.values())); mudou = sum(1 for f in A for j, p in enumerate(A[f]) if j >= len(B.get(f, [])) or B[f][j] != p) + sum(max(0, len(B[f]) - len(A.get(f, []))) for f in B)
-        P = [x for x in le(PLACAR) if x["ep"] != a[1]] + [{"ep": a[1], "dia": str(date.today()), "cenas": total, "corrigidas": mudou, "certas": round(100 * (1 - min(mudou, total) / total)), "regras": len(R)}]
+        # conta como corrigida a cena que mudou de lugar, gente, ação, objeto ou texto; ajuste de posição não conta
+        cara = lambda p: (p["lugar"], [(g["quem"], g.get("faz")) for g in p.get("gente", [])], [(o["tipo"], o.get("texto")) for o in p.get("objetos", [])], [t.get("texto") for t in p.get("textos", [])])
+        A = {k: v for k, v in A.items() if v and k not in ("vinheta", "tela-final")}; total = sum(map(len, A.values())) or 1
+        mudou = sum(cara(p) not in [cara(q) for q in B.get(f, [])] for f in A for p in A[f]); faltou = [f for f in B if B[f] and f not in A and f not in ("vinheta", "tela-final")]
+        P = [x for x in le(PLACAR) if x["ep"] != a[1]] + [{"ep": a[1], "dia": str(date.today()), "cenas": total, "corrigidas": mudou, "falas_que_faltaram": len(faltou), "certas": round(100 * (1 - min(mudou, total) / total)), "regras": len(R)}]
         grava(PLACAR, P); print(P[-1])
 
 

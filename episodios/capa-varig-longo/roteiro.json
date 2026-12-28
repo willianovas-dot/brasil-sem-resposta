@@ -1,0 +1,41 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "b_mar_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 4.2,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": 0.1,
+       "y": 1.55,
+       "z": 0,
+       "esc": 1.55,
+       "vira": 0.12,
+       "deita": -0.12
+      }
+     ],
+     "textos": []
+    }
+   ]
+  }
+ ]
+}
