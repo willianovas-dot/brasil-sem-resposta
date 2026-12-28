@@ -21,7 +21,7 @@ SR = 24000
 URL = os.environ.get("GEMINI_URL", "https://generativelanguage.googleapis.com/v1beta/interactions")
 MODELO = "gemini-3.8-flash-tts"
 JEITO = ("Narrador brasileiro, português do Brasil, sotaque neutro de São Paulo. Voz grave, natural e misteriosa, "
-         "como quem conta um segredo a um amigo. Ritmo fluido e ágil, de vídeo curto, com pausas curtas de suspense e leve ironia nas brincadeiras.")
+         "como quem conta um segredo a um amigo. Mantém a voz grave e baixa do começo ao fim, mesmo nas frases com exclamação. Ritmo fluido, com pausas curtas de suspense e leve ironia nas brincadeiras.")
 limpa = lambda s: re.sub(r"[^a-z0-9]", "", "".join(c for c in unicodedata.normalize("NFD", s.lower()) if not unicodedata.combining(c)))
 frases_de = lambda t: re.split(r"(?<=[.!?])\s+", t)
 
