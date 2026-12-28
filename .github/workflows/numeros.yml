@@ -55,3 +55,9 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           [ "$(python3 -c "import json;print(sum(not x.get('problema') for x in json.load(open('docs/espera.json'))))")" -gt 0 ] && gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/comandos.yml/dispatches" -f ref=main || true
+      - name: Chamar o radar de temas, se a última medida tem mais de 3 horas
+        if: always()
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          python3 -c "import json,sys;from datetime import *;sys.exit(datetime.now(timezone.utc)-datetime.fromisoformat(json.load(open('docs/radar.json'))['quando'])<timedelta(hours=3))" && gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/radar.yml/dispatches" -f ref=main || true

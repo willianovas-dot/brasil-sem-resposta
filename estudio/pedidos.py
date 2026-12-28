@@ -76,6 +76,8 @@ def atende(i):
         return linhas[-1] or "Deu erro. Tente de novo.", True
     if p["acao"] == "ler":
         gh("-X", "POST", f"repos/{R}/actions/workflows/numeros.yml/dispatches", ref="main")
+    if p["acao"] == "medir":
+        gh("-X", "POST", f"repos/{R}/actions/workflows/radar.yml/dispatches", ref="main")
     return p["resposta"], p["acao"] != "guardar"
 
 

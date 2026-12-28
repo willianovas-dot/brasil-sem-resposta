@@ -95,6 +95,8 @@ def comando(titulo, texto):
         return {"acao": "canal", "modo": acao, "alvo": ""}
     if acao == "atualizar" and len(p) == 1:
         return {"acao": "ler", "resposta": "Lendo o YouTube agora. Os números novos chegam em 1 minuto."}
+    if acao == "radar" and len(p) == 1:
+        return {"acao": "medir", "resposta": "Medindo os temas agora. A lista nova chega em uns 5 minutos."}
     if acao == "mudar":
         return {"acao": "guardar", "resposta": "Pedido guardado. O Claude lê na próxima rotina e refaz o vídeo."}
     raise SystemExit("Não entendi esse pedido.")

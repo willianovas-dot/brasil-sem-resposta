@@ -229,5 +229,454 @@
   "data": "12-19",
   "youtube": 4,
   "categoria": "crime"
+ },
+ {
+  "nome": "Tiradentes: a cabeça que sumiu",
+  "artigo": "Tiradentes",
+  "busca": "tiradentes",
+  "resumo": "Expuseram a cabeça num poste, e ela desapareceu",
+  "data": "04-21",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "O cofre do Adhemar",
+  "artigo": "Roubo do cofre do Adhemar",
+  "busca": "cofre do adhemar",
+  "resumo": "Levaram milhões de dólares sem dar um tiro, em 1969",
+  "data": "07-18",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "O sequestro do voo 375",
+  "artigo": "Voo VASP 375",
+  "busca": "voo vasp 375",
+  "resumo": "O piloto virou o avião de cabeça para baixo, em 1988",
+  "data": "09-29",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "Ronald Biggs no Rio",
+  "artigo": "Ronald Biggs",
+  "busca": "ronald biggs",
+  "resumo": "O ladrão do trem inglês que se escondeu no Brasil",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "A fuga de helicóptero do Escadinha",
+  "artigo": "José Carlos dos Reis Encina",
+  "busca": "escadinha fuga helicóptero",
+  "resumo": "Saiu do presídio pelo ar, em 1985",
+  "data": "12-31",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "O castelinho da Rua Apa",
+  "artigo": "Castelinho da Rua Apa",
+  "busca": "castelinho da rua apa",
+  "resumo": "Três mortes e nenhuma resposta, em 1937",
+  "data": "05-12",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "O crime da mala",
+  "artigo": "Crime da Mala",
+  "busca": "crime da mala",
+  "resumo": "A bagagem que assustou o porto de Santos, em 1928",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "Dana de Teffé",
+  "artigo": "Dana de Teffé",
+  "busca": "dana de teffé",
+  "resumo": "A milionária que sumiu na estrada, em 1961",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "Assalto ao trem pagador",
+  "artigo": "Assalto ao Trem Pagador",
+  "busca": "assalto ao trem pagador",
+  "resumo": "O roubo que parou o Rio, em 1960",
+  "data": "06-14",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "Bandido da Luz Vermelha",
+  "artigo": "Bandido da Luz Vermelha",
+  "busca": "bandido da luz vermelha",
+  "resumo": "O ladrão que usava lanterna e virou filme",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "Mengele escondido no Brasil",
+  "artigo": "Josef Mengele",
+  "busca": "mengele no brasil",
+  "resumo": "O nazista mais procurado morava em São Paulo",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "O Plano Cohen",
+  "artigo": "Plano Cohen",
+  "busca": "plano cohen",
+  "resumo": "A notícia falsa que ajudou a virar uma ditadura, em 1937",
+  "data": "09-30",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "O motim da Ilha Anchieta",
+  "artigo": "Ilha Anchieta",
+  "busca": "ilha anchieta",
+  "resumo": "A rebelião que esvaziou uma ilha-presídio, em 1952",
+  "data": "06-20",
+  "categoria": "crime",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "O bebê-diabo",
+  "artigo": "Bebê-diabo",
+  "busca": "bebê diabo",
+  "resumo": "O jornal que inventou um monstro no ABC, em 1975",
+  "data": "05-10",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "A perna cabeluda",
+  "artigo": "Perna Cabeluda",
+  "busca": "perna cabeluda",
+  "resumo": "O monstro que assustou o Recife nos anos 70",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "Matinta Pereira",
+  "artigo": "Matinta Pereira",
+  "busca": "matinta pereira",
+  "resumo": "A velha que assobia de noite e pede tabaco",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "Iara, a mãe d'água",
+  "artigo": "Iara",
+  "busca": "iara lenda",
+  "resumo": "A sereia que canta no fundo do rio",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "Negrinho do Pastoreio",
+  "artigo": "Negrinho do Pastoreio",
+  "busca": "negrinho do pastoreio",
+  "resumo": "A lenda que ajuda a achar o que você perdeu",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "A Cuca de verdade",
+  "artigo": "Cuca (folclore)",
+  "busca": "cuca folclore",
+  "resumo": "De onde veio o monstro da canção de ninar",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "Capelobo",
+  "artigo": "Capelobo",
+  "busca": "capelobo",
+  "resumo": "Focinho de tamanduá e corpo de gente",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "Romãozinho",
+  "artigo": "Romãozinho",
+  "busca": "romãozinho",
+  "resumo": "O menino levado que nunca morre",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "O Papa-Figo",
+  "artigo": "Papa-figo",
+  "busca": "papa figo",
+  "resumo": "O velho do saco que o Recife teme há cem anos",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "Salamanca do Jarau",
+  "artigo": "Salamanca do Jarau",
+  "busca": "salamanca do jarau",
+  "resumo": "A princesa lagartixa que guarda um tesouro no Sul",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "A noiva de Paranapiacaba",
+  "artigo": "Paranapiacaba",
+  "busca": "paranapiacaba",
+  "resumo": "A vila inglesa que some na neblina",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Vitória-régia: a índia e a lua",
+  "artigo": "Vitória-régia",
+  "busca": "lenda da vitória régia",
+  "resumo": "A lenda da flor gigante da Amazônia",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "Caipora",
+  "artigo": "Caipora",
+  "busca": "caipora",
+  "resumo": "O dono da mata que engana o caçador",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "O milagre do Padre Cícero",
+  "artigo": "Padre Cícero",
+  "busca": "padre cícero milagre",
+  "resumo": "A hóstia que teria virado sangue, em 1889",
+  "data": "03-24",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "A Pedra do Reino",
+  "artigo": "Pedra do Reino",
+  "busca": "pedra do reino",
+  "resumo": "Esperavam um rei morto há séculos voltar, em 1838",
+  "data": "05-14",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Velho Airão",
+  "artigo": "Velho Airão",
+  "busca": "velho airão",
+  "resumo": "A cidade que teria sido expulsa pelas formigas",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Sete Cidades do Piauí",
+  "artigo": "Parque Nacional de Sete Cidades",
+  "busca": "sete cidades piauí",
+  "resumo": "Pedras que parecem ruínas de um povo perdido",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Serra da Capivara",
+  "artigo": "Parque Nacional Serra da Capivara",
+  "busca": "serra da capivara",
+  "resumo": "Desenhos que podem mudar a história da América",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Monte Roraima",
+  "artigo": "Monte Roraima",
+  "busca": "monte roraima",
+  "resumo": "A montanha de topo reto que inspirou um mundo perdido",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Toca da Boa Vista",
+  "artigo": "Toca da Boa Vista",
+  "busca": "toca da boa vista",
+  "resumo": "A caverna que passa de 100 quilômetros, na Bahia",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Igatu, a cidade de pedra",
+  "artigo": "Igatu",
+  "busca": "igatu bahia",
+  "resumo": "O garimpo de diamante que virou ruína",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Lençóis Maranhenses",
+  "artigo": "Parque Nacional dos Lençóis Maranhenses",
+  "busca": "lençóis maranhenses",
+  "resumo": "O deserto que enche de lagoa",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "A pororoca",
+  "artigo": "Pororoca",
+  "busca": "pororoca",
+  "resumo": "A onda que sobe o rio e derruba barranco",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Sambaquis, os morros de concha",
+  "artigo": "Sambaqui",
+  "busca": "sambaqui",
+  "resumo": "Povos antigos que construíam morros com conchas",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Os marajoaras",
+  "artigo": "Cultura marajoara",
+  "busca": "cultura marajoara",
+  "resumo": "A civilização dos vasos gigantes na foz do Amazonas",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Fernando de Noronha, a ilha-prisão",
+  "artigo": "Fernando de Noronha",
+  "busca": "fernando de noronha presídio",
+  "resumo": "O paraíso já foi cadeia",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Terremoto de João Câmara",
+  "artigo": "João Câmara",
+  "busca": "terremoto joão câmara",
+  "resumo": "A cidade que tremeu milhares de vezes, em 1986",
+  "data": "11-30",
+  "categoria": "tragédia",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "Furacão Catarina",
+  "artigo": "Furacão Catarina",
+  "busca": "furacão catarina",
+  "resumo": "O furacão que não devia existir no Brasil, em 2004",
+  "data": "03-27",
+  "categoria": "tragédia",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "Edifício Andraus",
+  "artigo": "Incêndio do Edifício Andraus",
+  "busca": "edifício andraus",
+  "resumo": "O resgate de helicóptero no topo do prédio, em 1972",
+  "data": "02-24",
+  "categoria": "tragédia",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "O navio Bahia",
+  "artigo": "Bahia (C-12)",
+  "busca": "cruzador bahia",
+  "resumo": "O navio que explodiu depois do fim da guerra na Europa, em 1945",
+  "data": "07-04",
+  "categoria": "tragédia",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "A tragédia do circo de Niterói",
+  "artigo": "Tragédia do Gran Circus Norte-Americano",
+  "busca": "gran circo norte americano",
+  "resumo": "O incêndio que mudou a medicina no Brasil, em 1961",
+  "data": "12-17",
+  "categoria": "tragédia",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "Voo VASP 169 e o OVNI",
+  "artigo": "Voo VASP 169",
+  "busca": "vasp 169 ovni",
+  "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
+  "data": "02-08",
+  "categoria": "ovni"
+ },
+ {
+  "nome": "Caso Barroso",
+  "artigo": "Caso Barroso",
+  "busca": "caso barroso ufo",
+  "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
+  "data": "04-03",
+  "categoria": "ovni"
+ },
+ {
+  "nome": "Revolta dos Malês",
+  "artigo": "Revolta dos Malês",
+  "busca": "revolta dos malês",
+  "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
+  "data": "01-25",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Batalha do Jenipapo",
+  "artigo": "Batalha do Jenipapo",
+  "busca": "batalha do jenipapo",
+  "resumo": "Foram para a guerra com facão e enxada, em 1823",
+  "data": "03-13",
+  "categoria": "tragédia",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "A fuga da família real",
+  "artigo": "Transferência da corte portuguesa para o Brasil",
+  "busca": "fuga da família real para o brasil",
+  "resumo": "Um rei fugiu com a corte inteira de navio, em 1807",
+  "data": "11-29",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "França Antártica",
+  "artigo": "França Antártica",
+  "busca": "frança antártica",
+  "resumo": "Quando o Rio quase falou francês, em 1555",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Chica da Silva",
+  "artigo": "Chica da Silva",
+  "busca": "chica da silva",
+  "resumo": "A história real por trás da novela",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Dom Obá, o príncipe das ruas",
+  "artigo": "Dom Obá II",
+  "busca": "dom obá",
+  "resumo": "O príncipe africano que visitava Dom Pedro II",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "A fotografia inventada em Campinas",
+  "artigo": "Hercule Florence",
+  "busca": "hercule florence",
+  "resumo": "O francês que chegou antes da fama, em 1833",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "A máquina do Padre Azevedo",
+  "artigo": "Francisco João de Azevedo",
+  "busca": "padre azevedo máquina de escrever",
+  "resumo": "A máquina de escrever feita em Pernambuco, em 1861",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "O Maracanazo",
+  "artigo": "Maracanazo",
+  "busca": "maracanazo",
+  "resumo": "O silêncio de quase 200 mil pessoas, em 1950",
+  "data": "07-16",
+  "categoria": "tragédia",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+ },
+ {
+  "nome": "Purussaurus, o jacaré gigante",
+  "artigo": "Purussaurus",
+  "busca": "purussaurus",
+  "resumo": "O bicho do Acre maior que um ônibus",
+  "categoria": "lugar misterioso"
+ },
+ {
+  "nome": "Candiru",
+  "artigo": "Candiru",
+  "busca": "candiru",
+  "resumo": "O peixinho mais temido da Amazônia: o que é verdade?",
+  "categoria": "lenda"
+ },
+ {
+  "nome": "Caldeirão de Santa Cruz do Deserto",
+  "artigo": "Caldeirão de Santa Cruz do Deserto",
+  "busca": "caldeirão de santa cruz do deserto",
+  "resumo": "A comunidade destruída no Ceará, em 1937",
+  "categoria": "tragédia",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
  }
 ]

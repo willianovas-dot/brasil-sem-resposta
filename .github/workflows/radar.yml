@@ -1,7 +1,7 @@
 name: Radar de temas
 on:
   schedule:
-    - cron: "20 2,8,14,20 * * *" # 05:20, 11:20, 17:20 e 23:20 em São Paulo
+    - cron: "20 */3 * * *" # de 3 em 3 horas; se o relógio do GitHub atrasar, numeros.yml chama
   workflow_dispatch:
 permissions:
   contents: write

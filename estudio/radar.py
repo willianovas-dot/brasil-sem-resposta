@@ -94,7 +94,7 @@ if __name__ == "__main__":
         if any(t["busca"].lower() in a.lower() for a in alta):
             nota += 20
             motivos.append("em alta no Brasil hoje")
-        radar.append({"nome": t["nome"], "nota": max(0, min(100, round(nota))), "motivos": motivos, "buscas": s[:6], "resumo": t["resumo"]} | ({"cuidado": t["cuidado"]} if "cuidado" in t else {}))
+        radar.append({"nome": t["nome"], "nota": max(0, min(100, round(nota))), "motivos": motivos, "buscas": s[:6], "resumo": t["resumo"], "categoria": t["categoria"]} | ({"cuidado": t["cuidado"]} if "cuidado" in t else {}))
         time.sleep(.3)
     medidos = sum(bool(r["motivos"]) for r in radar)
     print(f"{len(radar)} temas, {medidos} com leitura, {sum(bool(r['buscas']) for r in radar)} com sugestão de busca, {len(alta)} assuntos em alta")
