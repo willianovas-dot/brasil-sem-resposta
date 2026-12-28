@@ -131,6 +131,7 @@ jobs:
     timeout-minutes: 30
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false # se uma máquina cair, as outras terminam e só ela é refeita
       matrix:
         parte: ${{ fromJSON(needs.voz.outputs.partes) }}
     steps:
