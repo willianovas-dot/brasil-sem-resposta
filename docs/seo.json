@@ -719,5 +719,12 @@
   "falta": [],
   "titulo": "Padre do balão: 3 perguntas ainda sem resposta",
   "tipo": "longo"
+ },
+ "ilha-das-cobras-longo": {
+  "nota": 100,
+  "chave": "Ilha das Cobras",
+  "falta": [],
+  "titulo": "Ilha das Cobras: o que aconteceu com o faroleiro?",
+  "tipo": "longo"
  }
 }

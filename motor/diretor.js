@@ -12,6 +12,7 @@ import '/motor/longo-prato.js';
 import '/motor/leva-d.js';
 import '/motor/leva-e.js';
 import '/motor/longo-baloes.js';
+import '/motor/longo-cobras.js';
 const S = Math.sin, Q = new URLSearchParams(location.search), longo = Q.get('formato') === 'longo';
 const W = longo ? 1920 : 1080, H = longo ? 1080 : 1920, U = longo ? .78 : 1;
 const [R, tempos] = await Promise.all(['roteiro.json', 'tempos.json'].map(u => fetch(u).then(r => r.json())));
@@ -20,7 +21,8 @@ const re = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true })
 const tela = document.getElementById('c'); tela.width = W; tela.height = H; const x = tela.getContext('2d'); uni.aspecto.value = W / H;
 const norma = s => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g, '').trim();
 // "em" aceita segundos ou uma palavra da fala; devolve o instante absoluto
-function instante(em, fala, base) { if (typeof em !== 'string') return base + (em ?? 0); const alvo = norma(em), p = fala.pal.find(q => norma(q[2]) === alvo); if (!p) throw Error(`palavra "${em}" não está na fala ${fala.id}`); return p[0]; }
+function instante(em, fala, base) { if (typeof em !== 'string') return base + (em ?? 0); const [pal, vez = 1] = em.split('#'), alvo = norma(pal), p = fala.pal.filter(q => norma(q[2]) === alvo)[vez - 1]; // "lenda#2" = a segunda vez da palavra
+  if (!p) throw Error(`palavra "${em}" não está na fala ${fala.id}`); return p[0]; }
 
 const planos = [];
 R.falas.forEach((f, i) => { const tm = tempos[i]; f.planos.forEach((p, j) => planos.push({ ...p, fala: tm, ini: j ? instante(p.em, tm, tm.ini) - .06 : tm.ini })); });

@@ -7,7 +7,7 @@ from numpy import pi
 SR = 48000; ep = Path(sys.argv[1]); R = json.loads((ep/'roteiro.json').read_text('utf-8')); T = json.loads((ep/'tempos.json').read_text('utf-8'))
 D = T[-1]['fim']; N = int(D*SR); m = np.zeros(N); e = np.zeros(N); r = np.random.default_rng(4)
 norma = lambda s: re.sub(r'[^a-z0-9 ]', '', unicodedata.normalize('NFD', s.lower())).strip()
-def quando(em, f, base): return next(a for a, _, p in f['pal'] if norma(p) == norma(em)) if isinstance(em, str) else base+(em or 0)
+def quando(em, f, base): return [a for a, _, p in f['pal'] if norma(p) == norma(em.split('#')[0])][int((em.split('#')+[1])[1])-1] if isinstance(em, str) else base+(em or 0)
 def poe(b, t, s, v=1.):
     i = max(0, int(t*SR)); s = s[:max(0, N-i)]; b[i:i+len(s)] += s*v
 t_ = lambda d: np.arange(int(d*SR))/SR

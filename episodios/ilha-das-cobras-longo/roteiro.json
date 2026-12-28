@@ -1,0 +1,8262 @@
+{
+ "titulo": "Ilha das Cobras, a história do faroleiro",
+ "estilo": 2,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1911": "mil novecentos e onze",
+  "1920": "mil novecentos e vinte",
+  "1925": "mil novecentos e vinte e cinco",
+  "2021": "dois mil e vinte e um"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Contam que, numa noite, as cobras entraram pela janela de um farol. Lá dentro moravam o faroleiro, a mulher e os filhos. Ninguém saiu vivo.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_quarto",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.55,
+       1.7,
+       0
+      ],
+      "dist": 3.6,
+      "giro": 0.22,
+      "zoom": 0.16
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_vultos",
+       "x": 0.75,
+       "y": 1.75,
+       "z": -1.5,
+       "lento": 1.4
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      },
+      {
+       "em": "janela",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -0.9,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.9,
+       "id": "a"
+      },
+      {
+       "tipo": "cobra",
+       "x": 0.9,
+       "y": 0,
+       "z": 0.0,
+       "esc": 0.9,
+       "vira": 3.1,
+       "id": "b"
+      },
+      {
+       "tipo": "cobra",
+       "x": 0.1,
+       "y": 0,
+       "z": -0.9,
+       "esc": 0.8,
+       "id": "c"
+      }
+     ],
+     "textos": [],
+     "em": "farol"
+    },
+    {
+     "lugar": "k_quarto",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -0.75,
+       "z": 0.2,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": 0.3
+      },
+      {
+       "quem": "k_mulher",
+       "x": -1.55,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": 0.3
+      },
+      {
+       "quem": "aluno",
+       "x": -0.1,
+       "z": 0.3,
+       "faz": "susto",
+       "cara": "assustado",
+       "esc": 0.68
+      },
+      {
+       "quem": "aluna",
+       "x": 0.45,
+       "z": 0.2,
+       "faz": "susto",
+       "cara": "assustado",
+       "esc": 0.62
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_vultos",
+       "x": 0.75,
+       "y": 1.75,
+       "z": -1.5,
+       "lento": 0.3,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "dentro",
+     "sons": [
+      {
+       "em": "filhos",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 8.5,
+      "zoom": 0.2
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM SAIU VIVO?",
+       "em": "vivo",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "Ninguém"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "g02",
+   "texto": "O lugar é este: a Ilha das Cobras, no litoral de São Paulo. Turista é proibido de pisar. E lá vive uma cobra que não existe em nenhum outro ponto do planeta.",
+   "tom": [
+    "suspense",
+    "serio",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 9.5
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ILHA DAS COBRAS",
+       "em": "Cobras",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_costao",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -1.25,
+       "z": 0.5,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_placa",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [],
+     "em": "Turista",
+     "sons": [
+      {
+       "em": "proibido",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -0.1,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ EXISTE AQUI",
+       "em": "existe",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "cobra"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "g03",
+   "texto": "Só que a gente foi atrás dessa família. E encontrou outra coisa. O faroleiro existiu. Tem nome e sobrenome. E foi ele que revelou o segredo da ilha para o mundo.",
+   "tom": [
+    "serio",
+    "suspense",
+    "surpresa",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.95,
+       "z": -0.7,
+       "faz": "le",
+       "cara": "serio",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_retrato",
+       "x": 0.8,
+       "y": 0.62,
+       "z": -0.4,
+       "duvida": 1
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.2,
+       1.45,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_retrato",
+       "x": 0.2,
+       "y": 0.62,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "em": "outra",
+     "sons": [
+      {
+       "em": "coisa",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": 0,
+       "z": 0.5,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELE EXISTIU!",
+       "em": "existiu",
+       "cor": "verde",
+       "tam": 120
+      }
+     ],
+     "em": "faroleiro",
+     "sons": [
+      {
+       "em": "existiu",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -0.35,
+       "z": 0.5,
+       "faz": "cochicha",
+       "cara": "maroto",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_caixa",
+       "x": 0.85,
+       "y": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [],
+     "em": "segredo"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Hoje a gente vai investigar esse caso. São quatro perguntas. Quantas cobras tem ali de verdade? Como elas foram parar no meio do mar? O veneno é tudo isso que falam? E o que aconteceu com o faroleiro?",
+   "tom": [
+    "animado",
+    "normal",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.8,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        0.8,
+        1.0,
+        0.5
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O CASO",
+       "em": 0,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_pastas",
+       "x": 0,
+       "y": 0.62,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "em": "quatro",
+     "sons": [
+      {
+       "em": "quatro",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.3,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.95,
+       "id": "c1"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.2,
+       "y": 0,
+       "z": -0.3,
+       "esc": 1,
+       "vira": 3.1,
+       "id": "c2"
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.1,
+       "y": 0,
+       "z": -0.9000000000000001,
+       "esc": 0.85,
+       "id": "c3"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUANTAS?",
+       "em": "Quantas",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "Quantas"
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.1
+      },
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0.42,
+       "z": 0.2,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMO?",
+       "em": "Como",
+       "cor": "azul",
+       "tam": 110
+      }
+     ],
+     "em": "Como"
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 1.15,
+       "y": 0.45,
+       "z": -0.3,
+       "vira": 3.1,
+       "esc": 0.8,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O VENENO",
+       "em": "veneno",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "veneno"
+    },
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       1.0,
+       1.9,
+       0
+      ],
+      "dist": 6.0,
+      "zoom": 0.2
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E O FAROLEIRO?",
+       "em": "faroleiro",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "aconteceu"
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "texto": "Cada resposta vai ganhar um carimbo: verdade, lenda ou sem resposta. A do faroleiro fica para o final. Tente adivinhar o carimbo dela antes de mim.",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": -1.45,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "VERDADE",
+       "abre": "verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.8,
+       "id": "s1"
+      },
+      {
+       "tipo": "k_selo",
+       "x": 1.4,
+       "y": 0.75,
+       "z": 0.3,
+       "texto": "LENDA",
+       "abre": "lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.8,
+       "id": "s2"
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 1.45,
+       "z": 0.4,
+       "texto": "SEM RESPOSTA",
+       "abre": "sem",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.9,
+       "id": "s3"
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "verdade",
+       "som": "batida"
+      },
+      {
+       "em": "lenda",
+       "som": "batida"
+      },
+      {
+       "em": "sem",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       1.35,
+       1.15,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_pastas",
+       "x": 0,
+       "y": 0.62,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "em": "faroleiro",
+     "sons": [
+      {
+       "em": "final",
+       "som": "porta"
+      }
+     ]
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DUVIDO!",
+       "de": "narrador",
+       "em": 0.7
+      }
+     ],
+     "em": "Tente"
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "texto": "Vamos chegar lá de barco. São uns trinta e cinco quilômetros de mar, cerca de duas horas de viagem. Você já está enjoado e ainda nem viu a cobra.",
+   "tom": [
+    "animado",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.35,
+       "z": 0,
+       "faz": "acena",
+       "cara": "festa",
+       "y": 0.3,
+       "fora": true
+      },
+      {
+       "quem": "marinheiro",
+       "x": 0.55,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "y": 0.3,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A ILHA QUE NINGUÉM VISITA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 8.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": -2.4,
+       "y": 0,
+       "z": -1,
+       "esc": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": 1.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "35 KM",
+       "em": "trinta",
+       "cor": "branco",
+       "tam": 130
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "2 HORAS",
+       "em": "duas",
+       "cor": "azul",
+       "tam": 110
+      }
+     ],
+     "em": "uns"
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 3.6,
+      "treme": 0.5
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "triste",
+       "y": 0.3,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "UUURGH...",
+       "de": "turista",
+       "em": 0.2
+      }
+     ],
+     "em": "Você",
+     "sons": [
+      {
+       "em": "enjoado",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Aí a ilha aparece. E cadê a praia? Não tem. É só pedra. Pedra molhada, escorregadia, com onda batendo. Para desembarcar, você precisa escolher a hora certa e pular.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "normal",
+    "normal",
+    "serio",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 9.0,
+      "zoom": 0.2
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_costao",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ A PRAIA?",
+       "em": "cadê",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "cadê"
+    },
+    {
+     "lugar": "k_costao",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ PEDRA",
+       "em": "pedra",
+       "cor": "branco",
+       "tam": 120
+      }
+     ],
+     "em": "só"
+    },
+    {
+     "lugar": "k_costao",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -1.7,
+       "z": 0.6,
+       "faz": "b_pula",
+       "cara": "grito",
+       "vira": 1,
+       "fora": true,
+       "mov": [
+        {
+         "em": "pular",
+         "dur": 0.7,
+         "jeito": "reto",
+         "x": 0.7,
+         "arco": 0.9
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": -2.0,
+       "y": -0.35,
+       "z": 0.9,
+       "esc": 0.8,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AGORA?",
+       "de": "turista",
+       "em": 0.3
+      }
+     ],
+     "em": "desembarcar",
+     "sons": [
+      {
+       "em": "pular",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "texto": "O nome oficial é Ilha da Queimada Grande. E esse “queimada” não é enfeite. Durante muito tempo, quem chegava ali botava fogo no mato para espantar as cobras. Dava para ver o fogo lá do continente.",
+   "tom": [
+    "normal",
+    "ironico",
+    "serio",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 8.2
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEIMADA GRANDE",
+       "em": "Queimada",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "b_queimada",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.6,
+       "z": 0.4,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        1,
+        0.6,
+        -1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0.8,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "em": "Durante",
+     "sons": [
+      {
+       "em": "fogo",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_fogo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.4,
+       0
+      ],
+      "dist": 9.0
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VISTO DO CONTINENTE",
+       "em": "continente",
+       "cor": "vermelho",
+       "tam": 84
+      }
+     ],
+     "em": "Dava"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "b03",
+   "texto": "O primeiro registro é de mil quinhentos e trinta e dois, na expedição de Martim Afonso de Sousa. Contam que os homens caçaram umas aves, tocaram fogo na ilha e foram embora. Que visita educada.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 6.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_caravela",
+       "x": 0,
+       "y": 0,
+       "z": -0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1532",
+       "em": "mil",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ]
+    },
+    {
+     "lugar": "k_costao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "capitao_mor",
+       "x": -0.6,
+       "z": 0.3,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        1,
+        1.8,
+        -0.5
+       ]
+      },
+      {
+       "quem": "p_capitao",
+       "x": 0.5,
+       "z": 0.3,
+       "faz": "corre",
+       "cara": "festa",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "passaro",
+       "x": 1.2,
+       "y": 2.0,
+       "z": 0,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 2.4,
+         "y": 2.9
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "homens"
+    },
+    {
+     "lugar": "k_fogo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 8.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "c_caravela",
+       "x": 1.6,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.7,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.5,
+         "jeito": "reto",
+         "x": 3.4
+        }
+       ],
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TCHAU!",
+       "em": "embora",
+       "cor": "branco",
+       "tam": 110
+      }
+     ],
+     "em": "tocaram"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "visita",
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "texto": "E sabe quem não ligou para o fogo? Elas. Séculos de incêndio, e as cobras continuam lá. Mas quantas são?",
+   "tom": [
+    "suspense",
+    "ironico",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "b_queimada",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "fogo",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "b_queimada",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.25,
+       0.72,
+       0
+      ],
+      "dist": 2.6,
+      "zoom": 0.14
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_oculos",
+       "x": -0.1,
+       "y": 0,
+       "z": 0.4,
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NEM LIGOU",
+       "em": "Elas",
+       "cor": "azul",
+       "tam": 110
+      }
+     ],
+     "em": "Elas",
+     "sons": [
+      {
+       "em": "Elas",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.3,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.95,
+       "id": "c1"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.2,
+       "y": 0,
+       "z": -0.3,
+       "esc": 1,
+       "vira": 3.1,
+       "id": "c2"
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.1,
+       "y": 0,
+       "z": -0.9000000000000001,
+       "esc": 0.85,
+       "id": "c3"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUANTAS SÃO?",
+       "em": "quantas",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "Mas"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "texto": "Na internet, você acha de tudo. Tem quem fale em cinco cobras por metro quadrado. Vamos fazer essa conta?",
+   "tom": [
+    "ironico",
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": -0.6,
+       "z": 0.1,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "celular",
+       "x": 0.75,
+       "y": 0.2,
+       "z": 0.2,
+       "esc": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "QUANTAS COBRAS?",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0,
+       "z": -0.6,
+       "texto": "1 METRO|QUADRADO",
+       "fundo": "#f3e6cc",
+       "cor": "#17120f"
+      },
+      {
+       "tipo": "cobra",
+       "x": -1.4,
+       "y": 0,
+       "z": 0.45,
+       "esc": 0.55,
+       "id": "m0"
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.7,
+       "y": 0,
+       "z": 0.7,
+       "esc": 0.55,
+       "id": "m1"
+      },
+      {
+       "tipo": "cobra",
+       "x": 0.0,
+       "y": 0,
+       "z": 0.45,
+       "esc": 0.55,
+       "id": "m2"
+      },
+      {
+       "tipo": "cobra",
+       "x": 0.6999999999999997,
+       "y": 0,
+       "z": 0.7,
+       "esc": 0.55,
+       "id": "m3"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.4,
+       "y": 0,
+       "z": 0.45,
+       "esc": 0.55,
+       "id": "m4"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5 COBRAS?!",
+       "em": "cinco",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "Tem",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "Vamos"
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "A ilha tem quatrocentos e trinta mil metros quadrados. Cinco cobras em cada um dariam mais de dois milhões de cobras. Você não pisaria no chão. Você pisaria em cobra, em cima de cobra.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.3
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "430.000 m²|x 5"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.3,
+      "treme": 0.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "2.150.000|COBRAS!",
+       "fundo": "#7a1f24",
+       "cor": "#ffd23d"
+      }
+     ],
+     "textos": [],
+     "em": "dois",
+     "sons": [
+      {
+       "em": "milhões",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": 0,
+       "z": -0.2,
+       "faz": "a_equilibra",
+       "cara": "grito",
+       "y": 0.18
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_tapete",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "Você"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.5,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_tapete",
+       "x": 0,
+       "y": 0,
+       "z": 0.4
+      }
+     ],
+     "textos": [],
+     "em": "cima",
+     "sons": [
+      {
+       "em": "cima",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "texto": "Outros textos falam em quinze mil. Só que aí os cientistas foram lá contar. E como é que se conta cobra? Eles marcam pedaços de mata, procuram em cada um e calculam o resto.",
+   "tom": [
+    "normal",
+    "animado",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "reporter",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "15 MIL!",
+       "de": "reporter",
+       "em": "quinze"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio",
+       "x": -0.6,
+       "z": 0.2,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.6
+      },
+      {
+       "quem": "k_bio2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.6
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "cientistas"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio2",
+       "x": -0.55,
+       "z": 0.2,
+       "faz": "agachado",
+       "cara": "confuso",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0.7,
+       "y": 0,
+       "z": 0.1,
+       "vira": 3.1,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "UMA...",
+       "de": "k_bio2",
+       "em": 0.2
+      }
+     ],
+     "em": "conta"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio",
+       "x": 0,
+       "z": 0.2,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 1.9,
+       "y": 0,
+       "z": -1.6,
+       "texto": "ÁREA 1",
+       "esc": 0.55,
+       "fora": true
+      },
+      {
+       "tipo": "k_conta",
+       "x": -1.9,
+       "y": 0,
+       "z": -1.6,
+       "texto": "ÁREA 2",
+       "esc": 0.55,
+       "fora": true,
+       "id": "a2"
+      }
+     ],
+     "textos": [],
+     "em": "marcam"
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "texto": "Um estudo chegou perto de duas mil e cem. Outro, mais novo, publicado em 2021, calculou umas duas mil e novecentas.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "1º ESTUDO|2.100",
+       "fundo": "#fffaf0",
+       "cor": "#17120f"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.7,
+       "y": 0,
+       "z": 0.7,
+       "esc": 0.6,
+       "vira": 3.1,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "cem",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "2021|2.900",
+       "fundo": "#fffaf0",
+       "cor": "#d0453a"
+      },
+      {
+       "tipo": "cobra",
+       "x": -1.7,
+       "y": 0,
+       "z": 0.7,
+       "esc": 0.7,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "Outro",
+     "sons": [
+      {
+       "em": "novecentas",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "texto": "Parece pouco? Então imagine um apartamento bem grande, de cento e cinquenta metros. Agora imagine uma jararaca morando nele. Na ilha, a média é mais ou menos essa. E ninguém avisa em qual cômodo ela está.",
+   "tom": [
+    "ironico",
+    "normal",
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SÓ ISSO?",
+       "de": "campista",
+       "em": 0.1
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_apto",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "cobra": false
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "150 m²",
+       "em": "cento",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "imagine",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       -0.75,
+       0.95,
+       0
+      ],
+      "dist": 3.0,
+      "zoom": 0.14
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_apto",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "em": "jararaca",
+     "sons": [
+      {
+       "em": "jararaca",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": -0.6,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "assustado",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "e_tv_chiado",
+       "x": 1.1,
+       "y": 0,
+       "z": -0.9,
+       "esc": 0.7,
+       "fora": true
+      },
+      {
+       "tipo": "cobra",
+       "x": -1.9,
+       "y": 0,
+       "z": -0.9,
+       "esc": 0.8,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "OI?",
+       "de": "campista",
+       "em": "cômodo"
+      }
+     ],
+     "em": "ninguém"
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "texto": "Numa expedição de dois dias e meio, uma equipe encontrou trinta e quatro. É cobra o bastante para olhar três vezes antes de sentar.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio2",
+       "x": -0.7,
+       "z": 0.2,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        0.8,
+        0.5,
+        0
+       ]
+      },
+      {
+       "quem": "k_bio",
+       "x": -1.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0.8,
+       "y": 0,
+       "z": 0.1,
+       "vira": 3.1
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.7,
+       "y": 0,
+       "z": -0.8,
+       "esc": 0.8,
+       "id": "z",
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "34 COBRAS",
+       "em": "trinta",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio2",
+       "x": 0,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "feliz",
+       "y": -0.1,
+       "muda": [
+        {
+         "em": "três",
+         "faz": "susto",
+         "cara": "grito"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_caixote",
+       "x": 0,
+       "y": 0,
+       "z": -0.25,
+       "esc": 0.6,
+       "fora": true
+      },
+      {
+       "tipo": "cobra",
+       "x": 0.75,
+       "y": 0,
+       "z": 0.1,
+       "vira": 3.1,
+       "esc": 0.85
+      }
+     ],
+     "textos": [],
+     "em": "olhar",
+     "sons": [
+      {
+       "em": "sentar",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "texto": "Então, o carimbo. Uma ilha cheia de cobras? Verdade. Cinco por metro quadrado? Lenda.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio",
+    "ironico",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.3,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.95,
+       "id": "c1"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.2,
+       "y": 0,
+       "z": -0.3,
+       "esc": 1,
+       "vira": 3.1,
+       "id": "c2"
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.1,
+       "y": 0,
+       "z": -0.9000000000000001,
+       "esc": 0.85,
+       "id": "c3"
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.75,
+       "z": 1.0,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_tapete",
+       "x": 0,
+       "y": 0,
+       "z": -0.2
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.7,
+       "z": 1.2,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "em": "Cinco",
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "texto": "Só que isso cria um problema. Cobra não tem barco. Como milhares de jararacas foram parar no meio do mar?",
+   "tom": [
+    "suspense",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.1
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.1,
+       "y": 0.42,
+       "z": 0.2,
+       "esc": 0.95
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO TEM BARCO",
+       "em": "barco",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "Cobra",
+     "sons": [
+      {
+       "em": "barco",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.4,
+       0
+      ],
+      "dist": 9.5,
+      "zoom": 0.18
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMO?",
+       "em": "parar",
+       "cor": "amarelo",
+       "tam": 140
+      }
+     ],
+     "em": "milhares"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "p3",
+   "texto": "Existe uma versão maravilhosa. Piratas esconderam um tesouro na ilha e soltaram as cobras para tomar conta. É um ótimo alarme. O problema é na hora de voltar para buscar o ouro.",
+   "tom": [
+    "animado",
+    "suspense",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "c_quarto_mapas",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM PÔS AS COBRAS LÁ?",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pirata",
+       "x": -0.95,
+       "z": 0.1,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "pirata2",
+       "x": 1.0,
+       "z": 0.1,
+       "faz": "ergue",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "aberto": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O TESOURO",
+       "em": "tesouro",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Piratas"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": 0,
+       "y": 0,
+       "z": -0.1
+      },
+      {
+       "tipo": "cobra",
+       "x": -1.2,
+       "y": 0,
+       "z": 0.3
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.2,
+       "y": 0,
+       "z": 0.3,
+       "vira": 3.1,
+       "id": "b"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ALARME",
+       "em": "alarme",
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "em": "soltaram",
+     "sons": [
+      {
+       "em": "alarme",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "pirata",
+       "x": -0.2,
+       "z": 0.4,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1.2,
+       "fora": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.6,
+         "jeito": "reto",
+         "x": 2.6
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": -1.6,
+       "y": 0,
+       "z": -0.7
+      },
+      {
+       "tipo": "cobra",
+       "x": -1.0,
+       "y": 0,
+       "z": 0.3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.8,
+         "jeito": "reto",
+         "x": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SOCORRO!",
+       "de": "pirata",
+       "em": 0.2
+      }
+     ],
+     "em": "problema",
+     "sons": [
+      {
+       "em": "voltar",
+       "som": "passos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "A história de verdade é mais estranha. As cobras não foram até a ilha. A ilha é que foi embora com elas dentro.",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "cochicha",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.2
+      }
+     ],
+     "textos": [],
+     "em": "cobras"
+    },
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 7.5,
+      "giro": 0.4
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A ILHA FOI EMBORA!",
+       "em": "embora",
+       "cor": "azul",
+       "tam": 100
+      }
+     ],
+     "em": "que",
+     "sons": [
+      {
+       "em": "embora",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "d02",
+   "texto": "Há milhares de anos, o nível do mar era mais baixo. Aquele morro fazia parte do continente. Dava para ir andando. Aí o clima esquentou, o gelo derreteu e o mar subiu.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_corte",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "abre": 99
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAR BAIXO",
+       "em": "baixo",
+       "cor": "branco",
+       "tam": 90
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     }
+    },
+    {
+     "lugar": "morro",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.4,
+       "y": 0,
+       "z": 0.3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 1.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DAVA PARA IR ANDANDO",
+       "em": "andando",
+       "cor": "verde",
+       "tam": 84
+      }
+     ],
+     "em": "Dava",
+     "sons": [
+      {
+       "em": "andando",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "b_monte_neve",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.7,
+       0
+      ],
+      "dist": 6.0
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [],
+     "em": "clima"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.9
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_corte",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "abre": 0.1,
+       "dur": 2.2
+      }
+     ],
+     "textos": [],
+     "em": "gelo",
+     "sons": [
+      {
+       "em": "subiu",
+       "som": "chuva"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "texto": "A água cercou o morro. E quem estava lá em cima ficou.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.95,
+       1.55,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_corte",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "abre": -5
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "ilhota",
+       "x": 0,
+       "y": -0.2,
+       "z": -1.6,
+       "esc": 1.0
+      },
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0.05,
+       "z": 0.1,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRESAS",
+       "em": "ficou",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "quem",
+     "sons": [
+      {
+       "em": "ficou",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "d04",
+   "texto": "Quando foi isso? Um estudo genético fala em duas separações: uma há cerca de cem mil anos, e outra há onze mil. Os próprios cientistas avisam que não dá para ter certeza de cada passo.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_dna",
+       "x": 1.0,
+       "y": 0.3,
+       "z": -0.8,
+       "fora": true
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "100 MIL ANOS|e 11 MIL ANOS",
+       "fundo": "#2a3a6a",
+       "cor": "#ffd23d"
+      }
+     ],
+     "textos": [],
+     "em": "duas",
+     "sons": [
+      {
+       "em": "mil",
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio",
+       "x": -0.5,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      },
+      {
+       "quem": "k_bio2",
+       "x": 0.5,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM CERTEZA TOTAL",
+       "em": "certeza",
+       "cor": "branco",
+       "tam": 90
+      }
+     ],
+     "em": "próprios"
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "texto": "O tesouro dos piratas? Lenda. A ilha que se soltou? Verdade.",
+   "tom": [
+    "ironico",
+    "serio",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pirata",
+       "x": -1.15,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": 0.2,
+       "y": 0,
+       "z": 0,
+       "aberto": 1,
+       "vazio": 1
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0.1,
+       "y": 0.8,
+       "z": 1.0,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 8.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 1.6,
+       "z": 1.0,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 1.5
+      }
+     ],
+     "textos": [],
+     "em": "soltou",
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "texto": "Agora pense na situação delas. Uma jararaca comum come rato. E naquela ilha não tem rato. O mar fechou a porta, e a geladeira estava vazia.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.3,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.95,
+       "id": "c1"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.2,
+       "y": 0,
+       "z": -0.3,
+       "esc": 1,
+       "vira": 3.1,
+       "id": "c2"
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.1,
+       "y": 0,
+       "z": -0.9000000000000001,
+       "esc": 0.85,
+       "id": "c3"
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.2,
+       "cor": "#7a5a3c",
+       "cor2": "#4f3826"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COME RATO",
+       "em": "rato",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "jararaca"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ O RATO?",
+       "em": "tem",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "naquela",
+     "sons": [
+      {
+       "em": "tem",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "geladeira",
+       "x": 0.9,
+       "y": 0,
+       "z": -0.5
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.7,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VAZIA!",
+       "em": "vazia",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "porta",
+     "sons": [
+      {
+       "em": "porta",
+       "som": "porta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "texto": "Era para todas terem morrido. O que elas fizeram?",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.3,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.95,
+       "id": "c1"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.2,
+       "y": 0,
+       "z": -0.3,
+       "esc": 1,
+       "vira": 3.1,
+       "id": "c2"
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.1,
+       "y": 0,
+       "z": -0.9000000000000001,
+       "esc": 0.85,
+       "id": "c3"
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.3,
+       0.75,
+       0
+      ],
+      "dist": 2.7,
+      "zoom": 0.16
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E AGORA?",
+       "em": "fizeram",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "em": "elas",
+     "sons": [
+      {
+       "em": "fizeram",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "p4",
+   "texto": "A resposta chegou da ilha dentro de uma carga nada elegante. Cocô de cobra.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_porto_antigo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -1.0,
+       "z": 0.2,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        0.4,
+        0.7,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_caixa",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A COBRA QUE OLHOU PARA CIMA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_amaral",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COCÔ!",
+       "em": "Cocô",
+       "cor": "vermelho",
+       "tam": 140
+      }
+     ],
+     "em": "Cocô",
+     "sons": [
+      {
+       "em": "Cocô",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "Em São Paulo, um cientista chamado Afrânio do Amaral, do Instituto Butantan, recebeu um lote daquelas cobras. Foi examinar, e achou penas no meio da sujeira.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_amaral",
+       "x": 0,
+       "z": 0,
+       "faz": "acena",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AFRÂNIO DO AMARAL",
+       "em": "Afrânio",
+       "cor": "amarelo",
+       "tam": 90
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_amaral",
+       "x": -0.8,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "feliz",
+       "muda": [
+        {
+         "em": "lote",
+         "faz": "susto",
+         "cara": "assustado"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_caixa",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.1
+      }
+     ],
+     "textos": [],
+     "em": "recebeu"
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 2.9
+     },
+     "gente": [
+      {
+       "quem": "k_amaral",
+       "x": -0.45,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "confuso",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_pena",
+       "x": 0.55,
+       "y": 1.05,
+       "z": 0.3,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "em": "achou",
+     "sons": [
+      {
+       "em": "penas",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "e02",
+   "texto": "Penas. Numa cobra. Ele ficou tão intrigado que, em abril de 1920, foi até a ilha ver de perto.",
+   "tom": [
+    "surpresa",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 2.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_pena",
+       "x": 0,
+       "y": 0.25,
+       "z": 0,
+       "esc": 1.7
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PENAS?",
+       "em": "Penas",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.25
+      },
+      {
+       "tipo": "k_pena",
+       "x": 0.85,
+       "y": 0.85,
+       "z": 0.1,
+       "esc": 0.6,
+       "vira": 0.4
+      }
+     ],
+     "textos": [],
+     "em": "cobra",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "k_amaral",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio",
+       "y": 0.3,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.35
+      },
+      {
+       "tipo": "binoculo",
+       "x": 0,
+       "y": 0.64,
+       "z": -0.02,
+       "com": "k_amaral"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ABRIL DE 1920",
+       "em": "abril",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "intrigado"
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "texto": "E o que tinha acontecido? Sem rato no chão, a cobra olhou para cima. Aprendeu a subir em árvore e a esperar passarinho.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_amaral",
+       "x": 0,
+       "z": 0.2,
+       "faz": "aponta_cima",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.6,
+      "sobe": 0.18
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.2
+      }
+     ],
+     "textos": [],
+     "em": "rato"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_galho",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.5,
+       "y": 0.2,
+       "z": 0.15,
+       "esc": 1.05,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "suave",
+         "y": 1.05
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SUBIU NA ÁRVORE",
+       "em": "árvore",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "em": "Aprendeu"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_galho",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.7,
+       "y": 1.05,
+       "z": 0.15
+      },
+      {
+       "tipo": "passaro",
+       "x": 1.9,
+       "y": 2.4,
+       "z": 0.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "suave",
+         "x": 0.9,
+         "y": 1.5
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "esperar",
+     "sons": [
+      {
+       "em": "passarinho",
+       "som": "toc"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "e04",
+   "texto": "São aves que viajam e param na ilha para descansar. Imagine: você voa horas, encontra um galho no meio do oceano, respira aliviado. E o galho pisca.",
+   "tom": [
+    "normal",
+    "animado",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "passaro",
+       "x": -1.6,
+       "y": 1.1,
+       "z": 0.0,
+       "id": "v0",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": -0.2
+        }
+       ]
+      },
+      {
+       "tipo": "passaro",
+       "x": -0.8,
+       "y": 1.6,
+       "z": -0.3,
+       "id": "v1",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": 0.6000000000000001
+        }
+       ]
+      },
+      {
+       "tipo": "passaro",
+       "x": 0.0,
+       "y": 1.1,
+       "z": -0.6,
+       "id": "v2",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": 1.4000000000000001
+        }
+       ]
+      },
+      {
+       "tipo": "passaro",
+       "x": 0.8000000000000003,
+       "y": 1.6,
+       "z": -0.8999999999999999,
+       "id": "v3",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": 2.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AVES QUE VIAJAM",
+       "em": "viajam",
+       "cor": "azul",
+       "tam": 90
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "passaro",
+       "x": 0,
+       "y": 1.4,
+       "z": 0,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CANSADO...",
+       "em": "horas",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "você"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_galho",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "passaro",
+       "x": -1.6,
+       "y": 2.4,
+       "z": 0.2,
+       "esc": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.2,
+         "jeito": "suave",
+         "x": -0.2,
+         "y": 1.28
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UFA!",
+       "em": "aliviado",
+       "cor": "verde",
+       "tam": 120
+      }
+     ],
+     "em": "galho"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.3,
+       1.2,
+       0
+      ],
+      "dist": 2.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_galho",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "passaro",
+       "x": -0.35,
+       "y": 1.28,
+       "z": 0.2,
+       "esc": 1.2
+      },
+      {
+       "tipo": "k_olho",
+       "x": 0.5,
+       "y": 1.0,
+       "z": 0.2,
+       "abre": "pisca",
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "em": "pisca",
+     "sons": [
+      {
+       "em": "pisca",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "texto": "Com o tempo, ela mudou até de cor. A jararaca do continente é escura. A da ilha é amarelada. Virou outra espécie, com nome próprio: jararaca-ilhoa. Ela só existe ali. No mundo inteiro, só ali.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal",
+    "surpresa",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.15,
+       "y": 0,
+       "z": 0,
+       "cor": "#7a5a3c",
+       "cor2": "#4f3826"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.15,
+       "y": 0,
+       "z": 0,
+       "vira": 3.1,
+       "id": "b"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.25,
+       "cor": "#7a5a3c",
+       "cor2": "#4f3826"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTINENTE",
+       "em": "continente",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "jararaca",
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.25
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A DA ILHA",
+       "em": 0.05,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "amarelada"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.25,
+       0.85,
+       0
+      ],
+      "dist": 2.5,
+      "zoom": 0.12
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -0.1,
+       "y": 0,
+       "z": 0.3,
+       "esc": 1.35
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JARARACA-ILHOA",
+       "em": "próprio",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "espécie",
+     "sons": [
+      {
+       "em": "próprio",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.6,
+       0
+      ],
+      "dist": 10,
+      "zoom": -0.15
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ AQUI",
+       "em": "mundo",
+       "cor": "branco",
+       "tam": 120
+      }
+     ],
+     "em": "existe"
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "texto": "Guarde essa informação. Porque ela vira a história de cabeça para baixo daqui a pouco. Mas antes, a pergunta que todo mundo faz. Se ela picar alguém, já era?",
+   "tom": [
+    "serio",
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.4,
+        2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUARDE ISSO",
+       "em": "Guarde",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.7,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.1,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "torcedor",
+       "x": 0.9,
+       "z": 0,
+       "faz": "fala",
+       "cara": "grito"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "antes"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.35,
+       0.75,
+       0
+      ],
+      "dist": 2.3,
+      "zoom": 0.2
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.4,
+       "esc": 1.45
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JÁ ERA?",
+       "em": "era",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "em": "Se",
+     "sons": [
+      {
+       "em": "era",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "p5",
+   "texto": "No começo, o próprio Afrânio do Amaral se assustou. Nas contas dele, o veneno seria cinquenta vezes mais forte que o da jararaca comum. Imagine esse número correndo o Brasil.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_amaral",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O VENENO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4,
+      "treme": 0.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "50 VEZES|MAIS FORTE?!",
+       "fundo": "#7a1f24",
+       "cor": "#ffd23d"
+      }
+     ],
+     "textos": [],
+     "em": "cinquenta",
+     "sons": [
+      {
+       "em": "cinquenta",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#ef7a5b",
+      "cor2": "#f58e70"
+     }
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "e_reporter70",
+       "x": -0.6,
+       "z": 0.1,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 0.8
+      },
+      {
+       "quem": "editor",
+       "x": 0.7,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EXTRA!",
+       "de": "e_reporter70",
+       "em": 0.2
+      }
+     ],
+     "em": "Imagine",
+     "sons": [
+      {
+       "em": "correndo",
+       "som": "passos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Só que a ciência confere a própria lição de casa. Décadas depois, outros pesquisadores refizeram os testes. E o veneno não era mais forte. Ele funciona muito bem contra aves. E a jararaca do continente também tem essa característica.",
+   "tom": [
+    "ironico",
+    "normal",
+    "surpresa",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "escola",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "professora",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "REFAÇA!",
+       "de": "professora",
+       "em": "lição"
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio",
+       "x": -0.55,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "k_bio2",
+       "x": 0.55,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_micro",
+       "x": 1.6,
+       "y": 0.5,
+       "z": -0.9,
+       "esc": 0.7,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "outros"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "50 VEZES",
+       "fundo": "#7a1f24",
+       "cor": "#ffd23d",
+       "mov": [
+        {
+         "em": "forte",
+         "dur": 0.5,
+         "jeito": "reto",
+         "y": -3,
+         "tomba": 1
+        }
+       ]
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.7,
+       "z": 0.8,
+       "texto": "ERRADO",
+       "abre": "não",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "em": "veneno",
+     "sons": [
+      {
+       "em": "não",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     }
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_galho",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.7,
+       "y": 1.05,
+       "z": 0.15
+      },
+      {
+       "tipo": "passaro",
+       "x": 0.9,
+       "y": 1.28,
+       "z": 0.1,
+       "mov": [
+        {
+         "em": "aves",
+         "dur": 0.8,
+         "jeito": "reto",
+         "x": 2.6,
+         "y": 2.8
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "funciona"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.15,
+       "y": 0,
+       "z": 0,
+       "cor": "#7a5a3c",
+       "cor2": "#4f3826"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.15,
+       "y": 0,
+       "z": 0,
+       "vira": 3.1,
+       "id": "b"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AS DUAS",
+       "em": "também",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "jararaca",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "texto": "E quantas pessoas ela já matou? Aqui vem a parte que quase ninguém conta. Num levantamento de cem anos de história, o pessoal do Butantan não encontrou nenhum acidente bem documentado com gente.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.5,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUANTAS PESSOAS?",
+       "em": 0,
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "cochicha",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "Aqui"
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio",
+       "x": -0.7,
+       "z": 0.3,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_papelada",
+       "x": 0.7,
+       "y": 0,
+       "z": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "100 ANOS",
+       "em": "cem",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "levantamento"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "PESSOAS:|NENHUM REGISTRO",
+       "fundo": "#24493c"
+      }
+     ],
+     "textos": [],
+     "em": "nenhum",
+     "sons": [
+      {
+       "em": "nenhum",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "h03",
+   "texto": "Calma. Isso não quer dizer que ela é boazinha. É uma jararaca. O veneno é perigoso, e o socorro fica a duas horas de barco. Quase não tem acidente porque quase não tem gente.",
+   "tom": [
+    "serio",
+    "ironico",
+    "serio",
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.7,
+       "z": 0.2,
+       "faz": "agachado",
+       "cara": "feliz",
+       "vira": 0.5,
+       "muda": [
+        {
+         "em": "boazinha",
+         "faz": "susto",
+         "cara": "grito"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0.7,
+       "y": 0,
+       "z": 0.1,
+       "vira": 3.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AI, QUE FOFA!",
+       "de": "turista",
+       "em": 0.5
+      }
+     ],
+     "sons": [
+      {
+       "em": "jararaca",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio2",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PERIGOSO!",
+       "em": "perigoso",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "veneno"
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 8.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 1.6,
+       "y": 0,
+       "z": -0.8,
+       "esc": 0.9,
+       "vira": 3.14,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4,
+         "jeito": "reto",
+         "x": -1.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2 HORAS ATÉ O SOCORRO",
+       "em": "duas",
+       "cor": "branco",
+       "tam": 84
+      }
+     ],
+     "em": "socorro"
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 7.0
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NINGUÉM EM CASA",
+       "em": "gente",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "Quase"
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "texto": "Então o carimbo é duplo. Perigosa? Verdade. O veneno cinquenta vezes mais forte? Lenda.",
+   "tom": [
+    "animado",
+    "suspense",
+    "serio",
+    "ironico",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.35
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.5,
+       "z": 1.0,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "50 VEZES|MAIS FORTE",
+       "fundo": "#7a1f24",
+       "cor": "#ffd23d"
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.6,
+       "z": 0.8,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "cinquenta",
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "texto": "Mas espere. Se não existe registro de ninguém morto, o que aconteceu com a família do farol?",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_retrato",
+       "x": 0,
+       "y": 0.62,
+       "z": 0,
+       "duvida": 1
+      }
+     ],
+     "textos": [],
+     "em": "ninguém",
+     "sons": [
+      {
+       "em": "aconteceu",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.9,
+       2.0,
+       0
+      ],
+      "dist": 6.4,
+      "zoom": 0.22
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [],
+     "em": "família"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "p6",
+   "texto": "A última pasta. Vamos abrir.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       1.35,
+       1.15,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_pastas",
+       "x": 0,
+       "y": 0.62,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O FAROLEIRO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_abre",
+       "x": 0.3,
+       "y": 0.62,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "em": "abrir",
+     "sons": [
+      {
+       "em": "abrir",
+       "som": "porta"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "i01",
+   "texto": "O farol existe mesmo. A Marinha construiu, e alguém precisava cuidar da luz. Então, sim: já morou gente na ilha das cobras. Com cachorro, com gato e com galinha.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.9,
+       1.9,
+       0
+      ],
+      "dist": 6.0
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O FAROL É REAL",
+       "em": "existe",
+       "cor": "verde",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": 0,
+       "z": 0.4,
+       "faz": "ergue",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_lamparina",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "k_antonio"
+      }
+     ],
+     "textos": [],
+     "em": "cuidar"
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -0.5,
+       "z": 0.4,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "k_mulher",
+       "x": 0.5,
+       "z": 0.3,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MORAVA GENTE",
+       "em": "morou",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "sim"
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cachorro",
+       "x": -1.3,
+       "y": 0,
+       "z": 0.4,
+       "esc": 1.2
+      },
+      {
+       "tipo": "a_gato",
+       "x": 0,
+       "y": 0,
+       "z": 0.4,
+       "esc": 1
+      },
+      {
+       "tipo": "galinha",
+       "x": 1.2,
+       "y": 0,
+       "z": 0.4,
+       "esc": 1.2
+      }
+     ],
+     "textos": [],
+     "em": "cachorro",
+     "sons": [
+      {
+       "em": "galinha",
+       "som": "boing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "texto": "Agora imagine essa rotina. Acordar, olhar embaixo da cama. Calçar a bota, mas primeiro virar a bota. Ir até o galinheiro com muito respeito.",
+   "tom": [
+    "animado",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "c_quarto_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -1.45,
+       "z": 0.5,
+       "faz": "agachado",
+       "cara": "assustado",
+       "vira": 1.0
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cama",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.3
+      },
+      {
+       "tipo": "cobra",
+       "x": 0.5,
+       "y": -0.02,
+       "z": 0.35,
+       "esc": 0.55,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BOM DIA?",
+       "de": "k_antonio",
+       "em": "embaixo"
+      }
+     ],
+     "sons": [
+      {
+       "em": "cama",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -0.3,
+       "z": 0.4,
+       "faz": "desconfia",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_bota",
+       "x": 0.6,
+       "y": 0.2,
+       "z": 0.5,
+       "vira2": 1,
+       "esc": 1.2
+      },
+      {
+       "tipo": "cobra",
+       "x": 0.75,
+       "y": 0,
+       "z": 0.5,
+       "esc": 0.45
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIRA A BOTA",
+       "em": "virar",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "Calçar",
+     "sons": [
+      {
+       "em": "virar",
+       "som": "boing"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -0.9,
+       "z": 0.3,
+       "faz": "espreita",
+       "cara": "assustado",
+       "vira": 0.8
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "galinha",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.4,
+       "esc": 1.3
+      },
+      {
+       "tipo": "galinha",
+       "x": 1.3,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1,
+       "id": "g2"
+      },
+      {
+       "tipo": "cobra",
+       "x": 2.1,
+       "y": 0,
+       "z": -0.5,
+       "vira": 3.1,
+       "esc": 0.7,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "COM LICENÇA...",
+       "de": "k_antonio",
+       "em": 0.2
+      }
+     ],
+     "em": "galinheiro",
+     "sons": [
+      {
+       "em": "galinheiro",
+       "som": "passos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "texto": "Um desses moradores se chamava Antônio Esperidião da Silva. E, em vez de fugir, ele teve uma ideia que ninguém esperava.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": 0,
+       "z": 0.5,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ANTÔNIO ESPERIDIÃO DA SILVA",
+       "em": "Antônio",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ],
+     "sons": [
+      {
+       "em": "Antônio",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -0.6,
+       "z": 0.4,
+       "faz": "pensa",
+       "cara": "maroto",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0.8,
+       "y": 0,
+       "z": 0.3,
+       "vira": 3.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UMA IDEIA...",
+       "em": "ideia",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "em": "fugir"
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "texto": "Em 1911, ele mandou para o Instituto Butantan o primeiro lote daquelas cobras. Depois vieram outros. A ciência ainda não conhecia aquele bicho. Lembra das penas, do cientista que foi até a ilha? Tudo começou com um faroleiro.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "surpresa",
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_costao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -0.9,
+       "z": 0.4,
+       "faz": "aponta",
+       "cara": "orgulhoso",
+       "para": [
+        0.6,
+        0.6,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_caixa",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1911",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -1.1,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito",
+       "y": 0.3,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "barco",
+       "x": 0,
+       "y": 0,
+       "z": 0.35,
+       "esc": 1.1
+      },
+      {
+       "tipo": "k_caixa",
+       "x": 0.1,
+       "y": 0.42,
+       "z": 0.1,
+       "esc": 0.7,
+       "id": "k1",
+       "fora": true
+      },
+      {
+       "tipo": "k_caixa",
+       "x": 0.85,
+       "y": 0.42,
+       "z": -0.1,
+       "esc": 0.6,
+       "id": "k2",
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "Depois"
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_amaral",
+       "x": -0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0.7,
+       "y": 0.0,
+       "z": 0.1,
+       "vira": 3.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BICHO NOVO!",
+       "em": "bicho",
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "em": "ciência",
+     "sons": [
+      {
+       "em": "bicho",
+       "som": "torcida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_pena",
+       "x": 0,
+       "y": 0.25,
+       "z": 0,
+       "esc": 1.6
+      }
+     ],
+     "textos": [],
+     "em": "penas",
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     }
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.6,
+       1.5,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": 0,
+       "z": 0.5,
+       "faz": "ombros",
+       "cara": "orgulhoso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FOI ELE!",
+       "em": "faroleiro",
+       "cor": "amarelo",
+       "tam": 130
+      }
+     ],
+     "em": "Tudo",
+     "sons": [
+      {
+       "em": "faroleiro",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "texto": "E quando Afrânio do Amaral desembarcou, nove anos depois, quem estava lá para acompanhar? O seu Antônio. Vivo.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "k_costao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_amaral",
+       "x": 0,
+       "z": 0.4,
+       "faz": "espreita",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "9 ANOS DEPOIS",
+       "em": "nove",
+       "cor": "branco",
+       "tam": 96
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -0.55,
+       "z": 0.4,
+       "faz": "aponta",
+       "cara": "feliz",
+       "vira": 0.3,
+       "para": [
+        2,
+        1.2,
+        0
+       ]
+      },
+      {
+       "quem": "k_amaral",
+       "x": 0.55,
+       "z": 0.4,
+       "faz": "acena",
+       "cara": "festa",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "seu"
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": 0,
+       "z": 0.4,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIVO!",
+       "em": "Vivo",
+       "cor": "verde",
+       "tam": 160
+      }
+     ],
+     "em": "Vivo",
+     "sons": [
+      {
+       "em": "Vivo",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "texto": "E a família morta de madrugada? Os pesquisadores não acharam registro disso. O que existe são relatos de ataques aos bichos: cachorros, gatos e galinhas dos faroleiros. Pode ser que a história tenha crescido a partir daí, de boca em boca.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_quarto",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.3,
+       1.6,
+       0
+      ],
+      "dist": 4.0,
+      "zoom": 0.16
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_vultos",
+       "x": 0.75,
+       "y": 1.75,
+       "z": -1.5,
+       "lento": 1.2
+      }
+     ],
+     "textos": []
+    },
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio2",
+       "x": 0,
+       "z": 0.3,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "c_papelada",
+       "x": 1.0,
+       "y": 0,
+       "z": 0.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM REGISTRO",
+       "em": "registro",
+       "cor": "branco",
+       "tam": 110
+      }
+     ],
+     "em": "pesquisadores",
+     "sons": [
+      {
+       "em": "registro",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ]
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "galinha",
+       "x": -1.1,
+       "y": 0,
+       "z": 0.4,
+       "esc": 1.2
+      },
+      {
+       "tipo": "cachorro",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "esc": 1.2
+      },
+      {
+       "tipo": "a_gato",
+       "x": 1.1,
+       "y": 0,
+       "z": 0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ OS BICHOS",
+       "em": "bichos",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "relatos"
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -1.1,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      },
+      {
+       "quem": "torcedor",
+       "x": 1.1,
+       "z": 0,
+       "faz": "fala",
+       "cara": "grito",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ERAM MIL COBRAS!",
+       "de": "torcedor",
+       "em": "boca"
+      }
+     ],
+     "em": "história"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "i07",
+   "texto": "Em 1925, o farol passou a funcionar sozinho. Os faroleiros foram embora, e nunca mais morou ninguém.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       1.0,
+       2.1,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1925",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 140
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -0.2,
+       "z": 0.5,
+       "faz": "anda",
+       "cara": "triste",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.4,
+         "jeito": "reto",
+         "x": 2.2
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "galinha",
+       "x": -1.1,
+       "y": 0,
+       "z": 0.5,
+       "esc": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.4,
+         "jeito": "reto",
+         "x": 1.4
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "faroleiros",
+     "sons": [
+      {
+       "em": "embora",
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 7.5,
+      "zoom": -0.12
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.0,
+       "y": 0,
+       "z": 0.4
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.0,
+       "y": 0,
+       "z": 0.2,
+       "vira": 3.1,
+       "id": "b"
+      }
+     ],
+     "textos": [],
+     "em": "nunca"
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "i08",
+   "texto": "A noite das cobras na janela? Lenda. Só que faltava descobrir quem inventou, e quando. Isso, até hoje, está sem resposta.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.7,
+   "planos": [
+    {
+     "lugar": "k_quarto",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.5,
+       1.6,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_vultos",
+       "x": 0.75,
+       "y": 1.75,
+       "z": -1.5,
+       "lento": 0.2
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0.5,
+       "y": 1.0,
+       "z": 0.5,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM INVENTOU?",
+       "em": "inventou",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "faltava"
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_retrato",
+       "x": 0,
+       "y": 0.62,
+       "z": -0.2,
+       "duvida": 1
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.6,
+       "texto": "SEM RESPOSTA",
+       "abre": "sem",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "em": "hoje",
+     "sons": [
+      {
+       "em": "sem",
+       "som": "batida"
+      }
+     ]
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "p7",
+   "texto": "E agora a virada que eu prometi. A gente passou o vídeo inteiro com medo da cobra. Mas quem deveria ter medo é ela.",
+   "tom": [
+    "animado",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "calma",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "7",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM CORRE PERIGO?",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.8,
+       "z": 0.2,
+       "faz": "b_treme",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0.8,
+       "y": 0,
+       "z": 0.1,
+       "vira": 3.1
+      }
+     ],
+     "textos": [],
+     "em": "medo"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.3,
+       0.75,
+       0
+      ],
+      "dist": 2.6,
+      "zoom": 0.16
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "esc": 1.35,
+       "treme": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELA!",
+       "em": "ela",
+       "cor": "vermelho",
+       "tam": 150
+      }
+     ],
+     "em": "quem",
+     "sons": [
+      {
+       "em": "ela",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "j01",
+   "texto": "Lembra que essa espécie só existe ali? Então basta um desastre, uma doença, um incêndio. Acabou a ilha, acabou a cobra. No mundo inteiro.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 9.0
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ EXISTE ALI",
+       "em": "existe",
+       "cor": "branco",
+       "tam": 110
+      }
+     ]
+    },
+    {
+     "lugar": "b_queimada",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "esc": 1.15,
+       "treme": 0.5
+      }
+     ],
+     "textos": [],
+     "em": "desastre",
+     "sons": [
+      {
+       "em": "incêndio",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.4,
+      "zoom": -0.08
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACABOU",
+       "em": 0.05,
+       "cor": "vermelho",
+       "tam": 150
+      }
+     ],
+     "em": "acabou"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "j02",
+   "texto": "E tem gente ajudando a acabar. Uma pesquisadora foi procurada por um homem com uma proposta: cinquenta mil reais por cobra. Era só trazer escondido e dividir o lucro.",
+   "tom": [
+    "serio",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_traficante",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_traficante",
+       "x": -0.7,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "maroto",
+       "vira": 0.4
+      },
+      {
+       "quem": "k_bio",
+       "x": 0.7,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "procurada"
+    },
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_traficante",
+       "x": -1.05,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "festa",
+       "vira": 0.4,
+       "para": [
+        0.3,
+        0.5,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_mala",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "R$ 50 MIL POR COBRA",
+       "em": "cinquenta",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "proposta",
+     "sons": [
+      {
+       "em": "cinquenta",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DE JEITO NENHUM!",
+       "de": "k_bio",
+       "em": 0.2
+      }
+     ],
+     "em": "dividir"
+    }
+   ],
+   "musica": "suspense"
+  },
+  {
+   "id": "j03",
+   "texto": "Outro pesquisador achou a jararaca-ilhoa anunciada num mercado em Amsterdã, na Holanda. Do outro lado do oceano.",
+   "tom": [
+    "surpresa",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_mercado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio2",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_placa",
+       "x": 1.5,
+       "y": 0,
+       "z": -0.5,
+       "frente": "VENDE-SE|COBRA",
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "anunciada",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_globo",
+       "x": 0,
+       "y": 0.05,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "em": "Amsterdã",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "j04",
+   "texto": "Os cientistas calculam que a população pode ter caído pela metade em cerca de dez anos. Hoje, a espécie está criticamente ameaçada. É o último degrau antes de sumir da natureza.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.5,
+       "y": 0,
+       "z": 0.2,
+       "id": "q0",
+       "esc": 0.9,
+       "mov": []
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.5,
+       "y": 0,
+       "z": -0.49999999999999994,
+       "id": "q1",
+       "esc": 0.9,
+       "mov": [
+        {
+         "em": "metade",
+         "dur": 0.6,
+         "jeito": "suave",
+         "esc": 0.01
+        }
+       ]
+      },
+      {
+       "tipo": "cobra",
+       "x": 0.5,
+       "y": 0,
+       "z": 0.2,
+       "id": "q2",
+       "esc": 0.9,
+       "mov": []
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.5,
+       "y": 0,
+       "z": -0.49999999999999994,
+       "id": "q3",
+       "esc": 0.9,
+       "mov": [
+        {
+         "em": "metade",
+         "dur": 0.6,
+         "jeito": "suave",
+         "esc": 0.01
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "METADE",
+       "em": "metade",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": "metade",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CRITICAMENTE AMEAÇADA",
+       "em": "criticamente",
+       "cor": "vermelho",
+       "tam": 84
+      }
+     ],
+     "em": "espécie"
+    },
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "em": "último"
+    }
+   ],
+   "musica": "nenhuma"
+  },
+  {
+   "id": "j05",
+   "texto": "Por isso o Butantan cria algumas em São Paulo, como uma cópia de segurança. E por isso você não pode desembarcar. A placa de proibido não protege só você da cobra. Ela protege a cobra de você.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.7,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_bio",
+       "x": -1.75,
+       "z": 0.1,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_viveiro",
+       "x": 0.3,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CÓPIA DE SEGURANÇA",
+       "em": "cópia",
+       "cor": "verde",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "k_costao",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -1.3,
+       "z": 0.5,
+       "faz": "ombros",
+       "cara": "triste",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_placa",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.3
+      }
+     ],
+     "textos": [],
+     "em": "desembarcar"
+    },
+    {
+     "lugar": "k_costao",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_placa",
+       "x": 0,
+       "y": 0,
+       "z": 0.3,
+       "abre": "Ela"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.3,
+       "y": -0.05,
+       "z": 0.5,
+       "vira": 3.1,
+       "esc": 0.7,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "proibido",
+     "sons": [
+      {
+       "em": "Ela",
+       "som": "porta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "z01",
+   "texto": "Vamos fechar a pasta. A ilha cheia de cobras: verdade. As cinco por metro quadrado: lenda. O tesouro dos piratas: lenda. O veneno cinquenta vezes mais forte: lenda. A família do faroleiro: lenda, com um autor que ninguém descobriu.",
+   "tom": [
+    "serio",
+    "normal",
+    "normal",
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_abre",
+       "x": 0.3,
+       "y": 0.62,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "fechar",
+       "som": "porta"
+      }
+     ],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": -1.3,
+       "y": 0,
+       "z": 0.2,
+       "esc": 0.95,
+       "id": "c1"
+      },
+      {
+       "tipo": "cobra",
+       "x": 1.2,
+       "y": 0,
+       "z": -0.3,
+       "esc": 1,
+       "vira": 3.1,
+       "id": "c2"
+      },
+      {
+       "tipo": "cobra",
+       "x": -0.1,
+       "y": 0,
+       "z": -0.9000000000000001,
+       "esc": 0.85,
+       "id": "c3"
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.7,
+       "z": 1.0,
+       "texto": "VERDADE",
+       "abre": "verdade",
+       "cor": "#2f8a4e",
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "ilha",
+     "sons": [
+      {
+       "em": "verdade",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_tapete",
+       "x": 0,
+       "y": 0,
+       "z": -0.2
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.6,
+       "z": 1.2,
+       "texto": "LENDA",
+       "abre": "lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "em": "cinco",
+     "sons": [
+      {
+       "em": "lenda",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "pirata",
+       "x": -1.15,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "bau",
+       "x": 0.2,
+       "y": 0,
+       "z": 0,
+       "aberto": 1,
+       "vazio": 1
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0.1,
+       "y": 0.8,
+       "z": 1.0,
+       "texto": "LENDA",
+       "abre": "lenda#2",
+       "cor": "#d0453a",
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "tesouro",
+     "sons": [
+      {
+       "em": "lenda#2",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "50 VEZES|MAIS FORTE",
+       "fundo": "#7a1f24",
+       "cor": "#ffd23d"
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.6,
+       "z": 0.8,
+       "texto": "LENDA",
+       "abre": "lenda#3",
+       "cor": "#d0453a",
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "em": "veneno",
+     "sons": [
+      {
+       "em": "lenda#3",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     }
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "k_retrato",
+       "x": 0,
+       "y": 0.62,
+       "z": -0.2,
+       "duvida": 1
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.6,
+       "texto": "LENDA",
+       "abre": "lenda#4",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "em": "família",
+     "sons": [
+      {
+       "em": "lenda#4",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "z02",
+   "texto": "E o seu Antônio, que devia ser a vítima dessa história, foi quem apresentou a cobra da ilha para o mundo.",
+   "tom": [
+    "animado"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -0.6,
+       "z": 0.4,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 0.8,
+       "y": 0,
+       "z": 0.3,
+       "vira": 3.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEU ANTÔNIO",
+       "em": "Antônio",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": 0,
+       "z": 0.4,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "k_amaral",
+       "x": 1.0,
+       "z": 0.2,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      },
+      {
+       "quem": "k_bio",
+       "x": -1.0,
+       "z": 0.2,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "apresentou",
+     "sons": [
+      {
+       "em": "apresentou",
+       "som": "torcida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "z03",
+   "texto": "Agora é com você. Quantos carimbos acertou? E me conta: por quanto dinheiro você passaria uma noite naquele farol? Escreve o valor nos comentários. Quero ver quem cobra menos.",
+   "tom": [
+    "animado",
+    "animado",
+    "suspense",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.4,
+        2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0.4,
+       "faz": "b_treme",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cobra",
+       "x": 1.0,
+       "y": 0,
+       "z": 0.3,
+       "vira": 3.1
+      },
+      {
+       "tipo": "cobra",
+       "x": -1.2,
+       "y": 0,
+       "z": 0,
+       "id": "b"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUANTO VOCÊ COBRA?",
+       "em": "quanto",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "quanto",
+     "sons": [
+      {
+       "em": "noite",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_topo_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.7,
+       "z": 0.4,
+       "faz": "aponta",
+       "cara": "maroto",
+       "vira": 0.3,
+       "para": [
+        0.6,
+        1.2,
+        0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0.75,
+       "y": 0.35,
+       "z": 0.2,
+       "texto": "R$ 20",
+       "esc": 0.5,
+       "fundo": "#fffaf0",
+       "cor": "#17120f",
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA O VALOR!",
+       "em": "valor",
+       "cor": "verde",
+       "tam": 90
+      }
+     ],
+     "em": "Escreve"
+    }
+   ]
+  },
+  {
+   "id": "z04",
+   "texto": "Este foi o primeiro caso da série Lugares Proibidos do Brasil. No próximo, uma cidade onde o prefeito tentou proibir as pessoas de morrer. É sério. Se inscreve para não perder. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 9.0
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUGARES PROIBIDOS DO BRASIL",
+       "em": "Lugares",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ]
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROIBIDO MORRER?!",
+       "em": "proibir",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "cidade",
+     "sons": [
+      {
+       "em": "morrer",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "inscreve"
+    }
+   ]
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "k_topo",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.35
+      },
+      {
+       "quem": "k_antonio",
+       "x": 2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

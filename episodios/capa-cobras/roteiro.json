@@ -1,0 +1,62 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "liso",
+     "fundo": {
+      "cor": "#1c4fa8",
+      "cor2": "#2f6fd6"
+     },
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 3.4,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "k_antonio",
+       "x": -1.35,
+       "z": -0.6,
+       "esc": 0.62,
+       "vira": 0.3,
+       "faz": "susto",
+       "cara": "grito",
+       "fora": true,
+       "y": -0.05
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "farol",
+       "x": -2.02,
+       "z": -1.2,
+       "esc": 0.52,
+       "y": -0.12
+      },
+      {
+       "tipo": "k_cobrona",
+       "x": 0.55,
+       "y": -0.42,
+       "z": 0.5,
+       "esc": 1.0
+      }
+     ],
+     "textos": []
+    }
+   ]
+  }
+ ]
+}
