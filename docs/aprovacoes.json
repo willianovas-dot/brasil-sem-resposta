@@ -271,5 +271,16 @@
   "pedido": 117,
   "aprovado": "2026-12-28T19:50:50-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "gripe-espanhola",
+  "gravacao": 52088201788,
+  "lacre": "7be00375c8c378629ead199f74b4b61d",
+  "video": "",
+  "titulo": "Gripe espanhola no Brasil: o ano em que tudo parou #shorts",
+  "horario": "2027-01-05T18:00",
+  "pedido": 118,
+  "aprovado": "2026-12-28T19:50:55-03:00",
+  "estado": "valida"
  }
 ]
