@@ -73,9 +73,9 @@
   "resumo": "Dois homens achados num morro em Niterói, em 1966",
   "cuidado": "Morte real: tom sério, sem piada com as vítimas",
   "curto": "esperando aprovação",
-  "longo": "na fila",
+  "longo": "roteiro pronto",
   "nota": 66,
-  "pasta": "mascaras-de-chumbo"
+  "pasta": "mascaras-de-chumbo, mascaras-de-chumbo-longo"
  },
  {
   "nome": "Edifício Joelma",
@@ -115,8 +115,8 @@
   "resumo": "A lenda que assustou todas as escolas do Brasil",
   "cuidado": "É lenda: deixar isso bem claro",
   "curto": "agendado",
-  "longo": "na fila",
-  "pasta": "loira-do-banheiro",
+  "longo": "roteiro pronto",
+  "pasta": "loira-do-banheiro, loira-do-banheiro-longo",
   "nota": 58
  },
  {
@@ -167,8 +167,8 @@
   "resumo": "Um cargueiro cheio de quadros sumiu no Pacífico, em 1979",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
   "curto": "esperando aprovação",
-  "longo": "na fila",
-  "pasta": "aviao-varig",
+  "longo": "roteiro pronto",
+  "pasta": "aviao-varig, aviao-varig-longo",
   "nota": 23
  },
  {
@@ -256,8 +256,8 @@
  {
   "nome": "Cidade onde é proibido morrer",
   "curto": "esperando aprovação",
-  "longo": "na fila",
-  "pasta": "proibido-morrer"
+  "longo": "em produção",
+  "pasta": "proibido-morrer, proibido-morrer-longo"
  },
  {
   "nome": "O disco voador da Ilha da Trindade",

@@ -46,14 +46,14 @@ def pergunta(partes, sistema, calor=.7):
 palavras = lambda t: {w for w in norma(t).split() if len(w) > 2 and w not in VAZIAS}
 
 
-def acervo(texto):
-    """Todas as falas já desenhadas, menos as do mesmo assunto (seria copiar)."""
+def acervo(texto, teste=False):
+    """Todas as falas já desenhadas. O Short do mesmo assunto ajuda muito: já tem os personagens certos."""
     meu, saida = palavras(texto), []
     for a in sorted(Path("episodios").glob("*/roteiro.json")):
         if a.parent.name.startswith(("capa-", "teste")) or a.parent.name in ("vinheta", "taca-etapa-3"): continue
         F = [f for f in json.loads(a.read_text(encoding="utf-8"))["falas"] if f.get("planos") and f.get("texto")]
         dele = palavras(" ".join(f["texto"] for f in F))
-        if len(meu & dele) > .55 * min(len(meu), len(dele) or 1): continue
+        if teste and len(meu & dele) > .55 * min(len(meu), len(dele) or 1): continue  # em teste, não pode copiar o próprio vídeo
         saida += [(palavras(f["texto"]), f, a.parent.name) for f in F]
     return saida
 
@@ -104,6 +104,7 @@ COMO ESCOLHER
 - Uma cena nova a cada 2 ou 3 segundos (umas 5 a 8 palavras). Varie lugar, plano e quem aparece.
 - Combine a peça com a época e o lugar da história. Na dúvida, prefira a peça mais simples.
 - Dê um personagem fixo para cada pessoa da história.
+- O carimbo (VERDADE, LENDA, SEM RESPOSTA) e o título do capítulo entram sozinhos: não use k_selo nem escreva essas palavras em etiqueta ou estouro. Na hora do carimbo, mostre a coisa que está sendo julgada.
 
 REGRAS APRENDIDAS COM OS ERROS (obrigatórias)
 {regras()}
@@ -125,6 +126,36 @@ def arruma(falas, novas):
             for o in p["gente"] + p["objetos"]:
                 for e in ("x", "y", "z"):
                     if o.get(e) is not None and not isinstance(o[e], (int, float)): o[e] = 0
+    enfeita(falas)
+
+
+SELOS = {"VERDADE": ("VERDADE", "#2f8a4e"), "LENDA": ("LENDA", "#d0453a"), "RESPOSTA": ("SEM RESPOSTA", "#5a4a9a")}
+
+
+def enfeita(falas):
+    """Abertura de capítulo e carimbos: sempre iguais, então o programa põe sozinho. No roteiro: "capitulo": [1, "A CIDADE"] e "selos": [["LENDA", "Lenda"]]."""
+    for f, t in zip(falas, cenas.ensaio(falas)):
+        pl = f.get("planos")
+        if not pl: continue
+        if f.get("capitulo"):
+            n, rotulo = f["capitulo"]; pl[0]["entra"] = "cortina"
+            pl[0]["textos"] = [{"tipo": "numero", "texto": str(n), "em": 0}, {"tipo": "etiqueta", "texto": rotulo, "em": .3, "cor": "amarelo", "tam": 100}]
+        if not f.get("selos"): continue
+        for p in pl: p["objetos"] = [o for o in p.get("objetos", []) if not str(o.get("tipo", "")).endswith("_selo")]
+        ini = [t["ini"]] + [cenas.quando(p.get("em"), t, t["ini"]) or t["fim"] for p in pl[1:]]
+        for nome, palavra in f["selos"]:
+            q = cenas.quando(palavra, t, 0)
+            if q is None: continue
+            j = max(i for i, a in enumerate(ini) if a <= q + .05); p = pl[j]
+            if any(str(o.get("tipo")) == "k_selo" for o in p["objetos"]):  # dois carimbos na mesma cena: o segundo ganha uma cena só dele
+                ant = [w for a, _, w in t["pal"] if a < q][-1]; vez = sum(norma(w) == norma(ant) for a, _, w in t["pal"] if a < q)
+                p = copy.deepcopy(p); p["em"] = re.sub(r"[^\wÀ-ÿ]", "", ant) + (f"#{vez}" if vez > 1 else ""); p["objetos"] = [o for o in p["objetos"] if o.get("tipo") != "k_selo"]; p["textos"] = []; p["sons"] = []; p.pop("entra", None)
+                for o in p["gente"] + p["objetos"]: o.pop("mov", None); o.pop("muda", None)
+                pl.insert(j + 1, p); ini.insert(j + 1, cenas.quando(p["em"], t, t["ini"]))
+            c = p["camera"]; m = c.get("mira") or [0, 1.2, 0]; texto, cor = SELOS[nome]; c["fixo"] = True
+            p["textos"] = [x for x in p["textos"] if x.get("tipo") != "estouro"]
+            p["objetos"].append({"tipo": "k_selo", "x": m[0], "y": round(m[1] - .55, 2), "z": .9, "texto": texto, "abre": palavra, "cor": cor, "fora": True, "esc": .85})
+            p["sons"] = [s for s in p["sons"] if s.get("em") != palavra] + [{"em": palavra, "som": "batida"}]
 
 
 def conserta(R, P):
@@ -182,7 +213,7 @@ def principal(nome, formato):
     alvo = [f for f in falas if f.get("texto") and not f.get("planos")]  # fala que já tem cena (vinheta, tela final) fica como está
     if not alvo: raise SystemExit("Todas as falas já têm cena. Apague as cenas que quer refazer.")
     if not (ep / "index.html").exists(): shutil.copy("episodios/roubo-da-taca/index.html", ep / "index.html")
-    R.setdefault("estilo", 2); A = acervo(" ".join(f.get("texto", "") for f in falas)); T = cenas.ensaio(falas)
+    R.setdefault("estilo", 2); A = acervo(" ".join(f.get("texto", "") for f in falas), nome.startswith("teste")); T = cenas.ensaio(falas)
     c = collections.Counter(w for p, *_ in A for w in p); peso = collections.defaultdict(lambda: 0, {w: math.log(len(A) / n) for w, n in c.items()})
     guarda = lambda: (ep / "roteiro.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8")
     with cenas.Tela() as tela:

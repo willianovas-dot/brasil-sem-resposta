@@ -23,6 +23,10 @@ class Cenas(unittest.TestCase):
     def test_conserta_posicao(self):
         R = copy.deepcopy(BOA); g = R["falas"][0]["planos"][0]["gente"][0]; g["x"] = 2
         self.assertEqual(montador.conserta(R, [(1, "f1", 0, '"chefe" está cortado na borda da tela; x')]), 1); self.assertLess(g["x"], 2)
+    def test_carimbo_e_capitulo(self):
+        F = copy.deepcopy(BOA["falas"]); F[0] |= {"capitulo": [1, "A PRAÇA"], "selos": [["LENDA", "velho"], ["VERDADE", "livro"]]}
+        montador.enfeita(F); montador.enfeita(F); pl = F[0]["planos"]
+        self.assertEqual(sum(o["tipo"] == "k_selo" for p in pl for o in p["objetos"]), 2); self.assertEqual(pl[0]["textos"][1]["texto"], "A PRAÇA")
     def test_regras_inteiras(self):
         for r in json.loads((RAIZ / "estudio/regras-cenas.json").read_text(encoding="utf-8")): self.assertTrue(r["id"] and r["errado"] and r["certo"])
 

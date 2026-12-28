@@ -1,0 +1,854 @@
+{
+ "titulo": "A moça por trás da Loira do Banheiro",
+ "estilo": 2,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1981": "mil novecentos e oitenta e um",
+  "1891": "mil oitocentos e noventa e um",
+  "1902": "mil novecentos e dois",
+  "1916": "mil novecentos e dezesseis",
+  "USP": "uspi"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Três descargas. Três palavrões. E um nome falado baixinho, na frente do espelho. Toda escola do Brasil teve uma criança que saiu correndo do banheiro.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "g02",
+   "texto": "Mas, numa cidade do interior de São Paulo, dizem que o fantasma tem nome, sobrenome e túmulo. Dá para ir lá visitar.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "g03",
+   "texto": "A gente foi atrás dessa moça. E a história dela não tem banheiro nenhum. Tem uma fuga, um navio, e um caixão de vidro no meio da sala.",
+   "tom": [
+    "suspense",
+    "serio",
+    "surpresa"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Hoje a gente vai investigar a Loira do Banheiro. São quatro perguntas. Quem era a moça de verdade? O corpo ficou mesmo guardado dentro de casa? Por que logo o banheiro? E ela era loira?",
+   "tom": [
+    "animado",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "a02",
+   "texto": "Cada resposta ganha um carimbo: verdade, lenda ou sem resposta. A última vai incomodar muita gente. Pode deixar a luz acesa.",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.6
+  },
+  {
+   "id": "p1",
+   "texto": "Primeiro, vamos lembrar da regra do jogo. Você entra sozinho no banheiro da escola. Já começou mal.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    1,
+    "O RITUAL"
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Aí depende da região. Tem lugar em que se chama o nome dela três vezes. Em outro, são três descargas. Tem quem peça um fio de cabelo loiro no vaso. Parece receita de bolo, só que com arrependimento.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "b02",
+   "texto": "E ela aparece. Vestida de branco, com algodão no nariz. Quem contava sempre jurava que era verdade. E quem viu era sempre o primo de um amigo.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "b02b",
+   "texto": "Repare que ninguém nunca viu a loira sozinho e com calma. É sempre no recreio, com cinco amigos empurrando a porta. Um grita, os outros correm. E, na volta para a sala, já são cinco testemunhas.",
+   "tom": [
+    "ironico",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b03",
+   "texto": "Teve cidade em que isso virou notícia. Em 1981, em Campo Grande, uma menina de onze anos saiu do banheiro apavorada. Disse que viu uma mulher loira, vestida de noiva, com algodão no rosto.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b04",
+   "texto": "E, na versão de lá, a história da noiva era outra. Outra idade, outro nome, outro crime. Guarde isso. Porque a mesma loira tem um passado diferente em cada cidade.",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b04b",
+   "texto": "Em outra versão, ela era só uma aluna. Estava matando aula, escorregou no banheiro e bateu a cabeça. Essa, com certeza, foi inventada por algum inspetor de corredor.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b05",
+   "texto": "Só que, quando os pesquisadores procuram a origem, quase todos param no mesmo lugar. Um casarão, em Guaratinguetá.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "p2",
+   "texto": "Guaratinguetá fica no Vale do Paraíba, no caminho entre São Paulo e o Rio de Janeiro.",
+   "tom": [
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    2,
+    "O CASARÃO"
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "No século dezenove, ali corria o dinheiro do café. E um dos homens mais poderosos era o Visconde de Guaratinguetá. Casarão, título, piano na sala. E uma filha chamada Maria Augusta.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c02",
+   "texto": "Maria Augusta de Oliveira Borges. Quando ela tinha catorze anos, a família decidiu com quem ela ia se casar. Era um homem importante, vinte e um anos mais velho. Ninguém perguntou o que ela queria.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "c03",
+   "texto": "Naquele tempo, isso era tratado como negócio entre famílias. Hoje a gente chama pelo nome certo: uma violência. E a menina guardou aquilo por quatro anos.",
+   "tom": [
+    "serio",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "c04",
+   "texto": "Aí, aos dezoito, ela fez uma coisa que quase nenhuma mulher daquela época conseguia fazer. Vendeu as joias. E foi embora para Paris.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c05",
+   "texto": "Imagine a fofoca. Sem telefone, sem internet, e a cidade inteira sabendo antes do almoço. A filha do visconde fugiu. E ela nunca mais voltou. Pelo menos, não viva.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "c05b",
+   "texto": "Ninguém sabe direito como foi a vida dela em Paris. As cartas não apareceram. Os jornais contam a fuga e pulam para o final. Oito anos inteiros viraram uma linha em branco.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "p3",
+   "texto": "Em 1891, chega a notícia da França. Maria Augusta estava morta, aos vinte e seis anos.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    3,
+    "O NAVIO"
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Morreu de quê? Ninguém sabe ao certo. Falaram em raiva, a doença do cachorro louco. Mas o atestado de óbito desapareceu.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "d02",
+   "texto": "E o jeito que ele desapareceu parece filme. Contam que, na viagem de navio, ladrões abriram o caixão para roubar as joias. Levaram as joias. E o papel sumiu junto.",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "d02b",
+   "texto": "Pense no tamanho da viagem. Eram semanas no mar, com o caixão no porão. Quando o navio chegou, faltavam as joias, faltava o papel, e sobravam perguntas. A família recebeu a filha, mas não recebeu a explicação.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "d03",
+   "texto": "Então, do que ela morreu? Sem resposta. E, sem esse papel, vai continuar assim.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ]
+  },
+  {
+   "id": "d04",
+   "texto": "O corpo chegou a Guaratinguetá. E aí entra a parte que transformou uma tristeza em assombração. A mãe não deixou enterrar.",
+   "tom": [
+    "serio",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "p4",
+   "texto": "Dizem que ela mandou pôr a filha num caixão de vidro. No meio da sala.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    4,
+    "A SALA"
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "Não por um dia. Por meses. Alguns contam que era arrependimento por causa do casamento forçado. Ela não conseguia se despedir.",
+   "tom": [
+    "serio",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "e02",
+   "texto": "Agora pense em quem trabalhava naquela casa. Você vai tirar o pó da sala, e a moça está lá. Vai apagar a vela, e a moça está lá. Eu pedia demissão pela janela.",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e03",
+   "texto": "E foi aí que os empregados começaram a falar. Diziam que viam um vulto. Que sentiam perfume de rosa. Que o piano dela tocava sozinho, de madrugada.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "e03b",
+   "texto": "Piano antigo, em casa de madeira, faz barulho mesmo. A madeira estala, o rato passeia por dentro. Mas tenta explicar isso às três da manhã, com um caixão de vidro do lado.",
+   "tom": [
+    "normal",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e04",
+   "texto": "Contam que a mãe só aceitou o enterro depois de muito tempo. Maria Augusta foi levada para o Cemitério dos Passos. E o túmulo está lá até hoje.",
+   "tom": [
+    "serio",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.45,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "e05",
+   "texto": "Vamos carimbar. Existiu uma Maria Augusta, filha do visconde? Verdade. O caixão de vidro na sala? Muitos jornais repetem, mas ninguém mostrou um documento da época. Por enquanto, sem resposta.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ],
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ]
+  },
+  {
+   "id": "e06",
+   "texto": "Só que falta uma peça. Uma moça rica, que morreu em Paris, dentro de um casarão. Como é que ela foi parar num banheiro de escola?",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "p5",
+   "texto": "Porque o casarão virou a escola.",
+   "tom": [
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    5,
+    "A ESCOLA"
+   ]
+  },
+  {
+   "id": "f01",
+   "texto": "Em 1902, a casa do visconde passou a receber alunos. Centenas de crianças, no mesmo corredor onde a cidade dizia ouvir um piano. Quem teve essa ideia não tinha medo de nada.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f02",
+   "texto": "E, em 1916, parte do prédio pegou fogo. Ninguém descobriu a causa. E teve gente jurando que viu a moça andando no meio das chamas. E que o piano tocava.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "f02b",
+   "texto": "O prédio foi reconstruído, e as aulas voltaram. Só que agora a escola tinha uma dona invisível. Porta que bate? Foi ela. Torneira aberta? Foi ela. Prova difícil? Aí já era o professor.",
+   "tom": [
+    "serio",
+    "normal",
+    "ironico",
+    "ironico",
+    "ironico",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f03",
+   "texto": "Pronto. Fogo misterioso, casarão antigo e um monte de criança. A história tinha tudo para crescer. Só faltava alguém empurrar.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f04",
+   "texto": "E quem empurrou, talvez, tenham sido os adultos. Um professor da USP e um historiador da região pensam parecido. A lenda servia para uma coisa bem prática.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f05",
+   "texto": "Aluno que mata aula vai para onde? Para o banheiro. Agora coloca um fantasma lá dentro. Acabou a fila. É o segurança mais barato da história da educação.",
+   "tom": [
+    "surpresa",
+    "ironico",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f05b",
+   "texto": "E a cidade fica bem na estrada entre São Paulo e o Rio de Janeiro. Gente passava, ouvia o caso e levava embora. De escola em escola, de ônibus em ônibus. Em poucos anos, cada cidade tinha a sua loira.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f06",
+   "texto": "A escola funciona até hoje, no mesmo endereço. E alunos ainda contam que têm medo. A casa da moça virou escola? Verdade.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ]
+   ]
+  },
+  {
+   "id": "p6",
+   "texto": "Mas a loira de Guaratinguetá não está sozinha. Ela tem primas no mundo inteiro.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    6,
+    "O MUNDO"
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Nos Estados Unidos, é a Bloody Mary. Nome três vezes, na frente do espelho. Na Espanha, é a Verónica. O espelho também não ajuda.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h02",
+   "texto": "E, no Japão, tem a Hanako. Uma menina que mora no banheiro da escola. Você bate na porta e pergunta se ela está. Do outro lado do planeta, e com a mesma mania de banheiro.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h02b",
+   "texto": "Por que banheiro? Porque é o único lugar da escola em que a criança fica sozinha. Tem espelho, tem eco, tem cano fazendo barulho. O cenário já vem pronto. Só falta alguém contar a história.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h03",
+   "texto": "Então, o que veio primeiro? A moça de Guaratinguetá, ou o susto do espelho? Provavelmente, as duas histórias se misturaram. O ritual parece o de fora. A tristeza é daqui.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "h04",
+   "texto": "Foi ela quem deu origem à lenda no Brasil inteiro? Muita gente acredita que sim. Prova mesmo, ninguém tem. Sem resposta.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "E agora, a pergunta que incomoda. Ela era loira?",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    7,
+    "A LOIRA?"
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Um pesquisador da cidade foi atrás. E respondeu que não. Maria Augusta tinha o cabelo ruivo. O Brasil passou décadas chamando a pessoa errada.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i02",
+   "texto": "Imagine você no espelho, chamando a loira três vezes. E uma ruiva, muito ofendida, esperando alguém acertar. A moça era loira? Lenda.",
+   "tom": [
+    "normal",
+    "ironico",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "selos": [
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ]
+  },
+  {
+   "id": "i02b",
+   "texto": "E existe um retrato dela, pintado a óleo, que a cidade ainda mostra. Então dá para olhar no rosto da lenda. Sem algodão, sem vestido rasgado. Só uma moça, bem arrumada, olhando para a frente.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i03",
+   "texto": "E tem outra surpresa. O marido, que nessa história parece só o vilão, ajudou a pagar um jornal feito por mulheres e para mulheres. E defendeu o fim da escravidão na cidade.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i04",
+   "texto": "Isso não apaga o casamento forçado. Mas mostra que gente de verdade é mais complicada do que personagem de lenda.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "i05",
+   "texto": "E talvez o que assusta de verdade não seja o fantasma. É pensar que uma menina precisou atravessar o oceano para escolher a própria vida.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "z01",
+   "texto": "Vamos fechar a pasta. A moça existiu: verdade. A casa virou escola: verdade. Ela era loira: lenda. O caixão de vidro, a causa da morte e a origem da lenda: sem resposta.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z02",
+   "texto": "E, se algum dia você passar por Guaratinguetá, leve uma flor. Ela passou cem anos assustando criança, sem nunca ter pedido esse emprego.",
+   "tom": [
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "z03",
+   "texto": "Agora é com você. Como era o ritual na sua escola? Eram três descargas, três nomes, ou outra coisa? Escreve aqui, e conta a sua cidade. Quero montar o mapa da loira no Brasil.",
+   "tom": [
+    "animado",
+    "ironico",
+    "animado",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z04",
+   "texto": "No próximo caso, dois homens de terno, no alto de um morro, com máscaras de chumbo nos olhos. E um bilhete que ninguém entendeu até hoje. Se inscreve para não perder. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "suspense",
+    "serio",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.8
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "escola",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.35
+      },
+      {
+       "quem": "loira",
+       "x": 2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

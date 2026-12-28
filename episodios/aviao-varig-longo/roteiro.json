@@ -1,0 +1,843 @@
+{
+ "titulo": "O avião da Varig que sumiu",
+ "estilo": 2,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1979": "mil novecentos e setenta e nove",
+  "1973": "mil novecentos e setenta e três",
+  "2005": "dois mil e cinco",
+  "967": "novecentos e sessenta e sete",
+  "707": "setecentos e sete"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Um avião do tamanho de um prédio deitado decola do Japão. Vinte e dois minutos depois, o comandante avisa que está tudo bem. É a última vez que alguém ouve a voz dele.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "g02",
+   "texto": "Nenhum pedido de socorro. Nenhum pedaço de metal. Nenhuma mancha no mar. Até hoje, nunca acharam nem um parafuso.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "g03",
+   "texto": "E ele não levava só máquinas. No porão, tinha um tesouro de mais de um milhão de dólares. E no comando, um homem que já tinha escapado do impossível.",
+   "tom": [
+    "surpresa",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Hoje a gente vai investigar o voo 967 da Varig. São quatro perguntas. O que tinha dentro daquele avião? Quem era o comandante? Alguém derrubou ou roubou a aeronave? E como uma coisa tão grande some sem deixar nada?",
+   "tom": [
+    "animado",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "a02",
+   "texto": "Cada resposta ganha um carimbo: verdade, lenda ou sem resposta. Tem disco voador nesta pasta, tem caça soviético, e tem quadro. Aperte o cinto.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.6
+  },
+  {
+   "id": "p1",
+   "texto": "Trinta de janeiro de 1979. Aeroporto de Narita, perto de Tóquio.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    1,
+    "O VOO"
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Na pista, um Boeing 707 cargueiro, com o nome da Varig na lateral. Para quem é mais novo: a Varig era a maior companhia aérea do Brasil. Daquelas que serviam comida com talher de verdade.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b02",
+   "texto": "A viagem era longa. Tóquio, Los Angeles, Lima, e depois o Rio de Janeiro. A bordo, seis tripulantes, todos muito experientes. Nenhum passageiro.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b02b",
+   "texto": "Avião cargueiro é um lugar estranho. Não tem janela, não tem poltrona, não tem lanche. Só caixa amarrada até o teto, e a cabine lá na frente. Para aqueles seis, era mais uma noite de trabalho.",
+   "tom": [
+    "normal",
+    "ironico",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b03",
+   "texto": "Oito e vinte e três da noite. O avião decola. Embaixo, as luzes do Japão vão ficando para trás. Na frente, só o Oceano Pacífico, escuro.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "b04",
+   "texto": "Vinte e dois minutos depois, o comandante chama o controle. Dá a posição. Tudo normal. O próximo contato está marcado para nove e vinte e três.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "b05",
+   "texto": "Nove e vinte e três. Ninguém chama. O controlador tenta. Tenta de novo. Fica quase uma hora chamando. E o rádio só devolve chiado.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense"
+  },
+  {
+   "id": "b05b",
+   "texto": "Aí começa o protocolo. Avisam os outros aeroportos. Perguntam para outros aviões que estão no ar. Ninguém viu, ninguém ouviu. Uma hora depois, é declarada a emergência.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "p2",
+   "texto": "Quando a notícia chegou ao Brasil, todo mundo quis saber o que tinha lá dentro.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    2,
+    "O TESOURO"
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "Eram umas vinte toneladas. Computador, aparelho eletrônico, máquina de costura, peça de navio. E cinquenta e três quadros de Manabu Mabe.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c02",
+   "texto": "Mabe nasceu no Japão e veio criança para o Brasil. Trabalhou na lavoura de café, e pintava quando dava. Virou um dos artistas mais importantes do país.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c03",
+   "texto": "Aqueles quadros tinham acabado de ser mostrados em Tóquio. Estavam voltando para casa. Valiam mais de um milhão e duzentos mil dólares. E eram anos de trabalho de um homem só.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c03b",
+   "texto": "Algumas páginas falam em cento e cinquenta e três quadros. O número que aparece nos jornais da época é cinquenta e três. Alguém digitou um um a mais, e a internet copiou para sempre.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c04",
+   "texto": "Aí a imaginação correu. E se alguém roubou o avião para ficar com os quadros? Parece roteiro de cinema. Mas pense no trabalho. Você precisa esconder cinquenta e três quadros e um Boeing.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c05",
+   "texto": "Então, os carimbos. O tesouro a bordo? Verdade. O roubo? Em quase cinquenta anos, nenhum daqueles quadros apareceu à venda. Sem prova nenhuma, lenda.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ],
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ]
+  },
+  {
+   "id": "c06",
+   "texto": "Só que o nome que mais chamou a atenção não estava na carga. Estava na cabine.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "p3",
+   "texto": "O nome dele era Gilberto Araújo da Silva. E a França já conhecia aquele nome.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    3,
+    "O COMANDANTE"
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Ele nasceu no sertão da Paraíba, e aprendeu a voar ainda jovem, em Goiânia. Tinha mais de vinte e três mil horas de voo. Isso dá quase três anos inteiros dentro do ar.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d01b",
+   "texto": "Antes da Varig, ele voou pelo interior do país, em avião pequeno, com pista de terra. Levava remédio, carta e gente para lugares onde não chegava estrada. Quem aprende a voar assim não se assusta fácil.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d02",
+   "texto": "Agora volta seis anos. Julho de 1973. Ele comanda outro avião da Varig, do Rio para Paris. Falta muito pouco para o pouso. E começa um incêndio no banheiro do fundo.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "d03",
+   "texto": "A fumaça toma conta de tudo. Na cabine, os pilotos quase não enxergam o painel. O aeroporto está perto, mas não dá tempo. Embaixo, tem casas.",
+   "tom": [
+    "serio",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "d04",
+   "texto": "Eles abrem a janela, põem a cabeça para fora, e descem numa plantação de cebolas. O avião para sem atingir nenhuma casa. Mas a fumaça já tinha feito o pior.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "d05",
+   "texto": "Morreram cento e vinte e três pessoas. Sobreviveram dez tripulantes e um único passageiro. O comandante foi tratado como herói. E carregou aquilo pelo resto da vida.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "d05b",
+   "texto": "O único passageiro que sobreviveu era um brasileiro de vinte e um anos. Ele tinha saído do lugar dele e ido para a frente do avião, perto da tripulação. Aquela caminhada pelo corredor salvou a vida dele.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d06",
+   "texto": "Depois disso, as regras de segurança mudaram no mundo inteiro. O homem do voo 967 já tinha escapado de um desastre? Verdade. E ele voltou a voar. Até aquela noite no Pacífico.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ]
+   ]
+  },
+  {
+   "id": "p4",
+   "texto": "Com o silêncio no rádio, os japoneses começaram a procurar na mesma hora.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    4,
+    "A BUSCA"
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "De manhã, os americanos entraram também. Aviões e navios varreram o mar por oito dias. Procuravam qualquer coisa. Um banco, uma caixa, uma mancha de óleo.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e02",
+   "texto": "Não acharam nada. E isso é muito raro. Quando um avião cai no mar, alguma coisa costuma boiar. Vinte toneladas de carga, e nem uma almofada.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e03",
+   "texto": "Só que olhe o tamanho do problema. Naquela região, o mar passa dos cinco mil metros de fundura. E ninguém sabia o lugar certo. É procurar uma agulha num palheiro que se mexe.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "e03b",
+   "texto": "E tem outro problema. Se o avião continuou voando depois do último contato, procuraram no lugar errado. A cada hora, ele andava uns oitocentos quilômetros. Em poucas horas, a área de busca vira meio oceano.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e04",
+   "texto": "Hoje, um avião avisa por satélite onde está. Em 1979, longe da costa, ele dependia do rádio e do relógio. Entre um contato e outro, era quase uma hora sem ninguém saber.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e05",
+   "texto": "E foi dentro dessa hora que tudo aconteceu. A pergunta é: o quê?",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "p5",
+   "texto": "Aqui a pasta fica grossa. Vamos em ordem, da mais famosa para a mais séria.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    5,
+    "AS TEORIAS"
+   ]
+  },
+  {
+   "id": "f01",
+   "texto": "Era a época da Guerra Fria. A teoria diz que o avião entrou por engano no céu soviético e foi derrubado. Um ano antes, um avião da Coreia do Sul tinha sido atacado assim.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "f02",
+   "texto": "E ainda juntaram um segredo. Que ele levaria pedaços de um caça soviético, entregue no Japão por um piloto que fugiu. É uma história ótima. Só que ninguém achou uma fonte confiável para ela.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f03",
+   "texto": "E tem o mapa. O caminho dele ia para o meio do oceano, na direção da América. Para cair na mão dos soviéticos, precisava errar muito, com seis pessoas experientes na cabine.",
+   "tom": [
+    "normal",
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f03b",
+   "texto": "Teve ainda quem falasse em bomba, em falha na estrutura, em raio. Falha repentina é possível, e ninguém descarta. Mas uma explosão perto do Japão costuma deixar alguma coisa boiando. E a gente já sabe o que acharam.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f04",
+   "texto": "Até disco voador entrou na lista. Um amigo do comandante disse na televisão que acreditava nisso. Eu respeito a saudade dele. Mas saudade não é prova.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f05",
+   "texto": "Derrubado por caça, ou levado por disco voador? Sem documento, sem destroço, sem testemunha. Lenda.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ]
+  },
+  {
+   "id": "p6",
+   "texto": "Sobra a explicação que assusta mais. Porque ela é silenciosa.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    6,
+    "O AR"
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Lá em cima, o ar é fino demais para respirar. O avião enche a cabine de ar, como uma bolha. Se essa bolha perde pressão devagar, a pessoa nem percebe.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h02",
+   "texto": "Ela fica lenta. Fica confusa. Às vezes, até se sente bem. E desmaia. Ninguém pede socorro, porque ninguém entende que precisa.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "h03",
+   "texto": "E o avião? O piloto automático continua. Mesma altura, mesma direção. Por horas. Até acabar o combustível, muito longe de onde as buscas foram feitas.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "h04",
+   "texto": "Isso já aconteceu de verdade. Em 2005, um avião perdeu a pressão perto da Grécia, e voou sozinho no piloto automático até acabar o combustível.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h04b",
+   "texto": "Quem cuidou da investigação ficou sem as três coisas que todo investigador precisa. O avião, os corpos e os gravadores. Sobrou o relógio, um mapa e uma conta de combustível. O caso foi fechado como acidente presumido.",
+   "tom": [
+    "serio",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h05",
+   "texto": "Essa ideia explica o silêncio, e explica o mar vazio. É a mais aceita. Mas, para confirmar, seria preciso achar o avião. E a caixa-preta está no fundo, junto com ele.",
+   "tom": [
+    "serio",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.45
+  },
+  {
+   "id": "h06",
+   "texto": "O que aconteceu com o voo 967? Sem resposta.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "E, quando um avião some, tem uma parte que ninguém investiga. Quem ficou esperando.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma",
+   "capitulo": [
+    7,
+    "QUEM FICOU"
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Meses depois, as famílias receberam a certidão de óbito. Sem corpo, sem destroço, sem despedida. Só um papel, dizendo que tinha acabado.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "i02",
+   "texto": "E o Mabe? Perdeu cinquenta e três quadros de uma vez. Ele podia ter parado. Voltou para o ateliê e continuou pintando, por quase vinte anos.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i03",
+   "texto": "Em algum lugar do Pacífico, no escuro, existe uma exposição que ninguém nunca vai visitar. E seis homens que saíram para trabalhar.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.7,
+   "musica": "suspense"
+  },
+  {
+   "id": "z01",
+   "texto": "Vamos fechar a pasta. O tesouro no porão: verdade. O comandante que já tinha sobrevivido a um desastre: verdade. O roubo dos quadros: lenda. Os caças e o disco voador: lenda. O que aconteceu naquela noite: sem resposta.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z02",
+   "texto": "É um dos poucos aviões desse tamanho que sumiram por completo. E ele era brasileiro.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "z03",
+   "texto": "Agora é com você. Se um dia acharem o voo 967, qual é a primeira coisa que você ia querer saber? Escreve aqui embaixo. Eu quero ver a sua teoria.",
+   "tom": [
+    "normal",
+    "suspense",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z04",
+   "texto": "No próximo caso, um explorador inglês entra na mata do Mato Grosso atrás de uma cidade perdida. Ele deixou um aviso: não venham me procurar. Se inscreve para não perder. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.8
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "ceu",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.35
+      },
+      {
+       "quem": "piloto",
+       "x": 2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

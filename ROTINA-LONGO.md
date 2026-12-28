@@ -8,7 +8,8 @@ Valem todas as regras de `ROTINA-DIARIA.md`, `APRENDIZADO.md`, `LICOES.md` e `GU
 - Escreva as respostas sugeridas dos comentários novos, como explica "Respostas de comentários" em `ROTINA-DIARIA.md`, e envie logo ao repositório. Faça isso mesmo que a reserva de longos esteja cheia.
 - Se já houver 3 vídeos longos em `docs/prontos.json`, pare: a reserva está cheia. Diga isso em uma frase.
 - Veja os pedidos abertos `mudar NOME-longo` do autor `willianovas-dot` (só dele). Se houver, atenda esse pedido no lugar de um vídeo novo.
-- Escolha o tema em `docs/temas.json`: o primeiro com `longo` "na fila" cujo Short já foi feito (publicado, agendado ou esperando aprovação), porque a pesquisa já existe. Se não houver, pegue o primeiro da fila. Respeite `cuidado`.
+- **Se houver tema com `longo` "roteiro pronto", ele vem antes de todos** (semana de 28/12/2026: Loira do Banheiro, Máscaras de Chumbo, avião da Varig, nesta ordem). O texto já está em `episodios/NOME-longo/roteiro.json`: não reescreva. Vá direto para a seção "Cenas".
+- Se não houver, escolha o tema em `docs/temas.json`: o primeiro com `longo` "na fila" cujo Short já foi feito (publicado, agendado ou esperando aprovação), porque a pesquisa já existe. Se não houver, pegue o primeiro da fila. Respeite `cuidado`.
 - Mude `longo` para "em produção", ponha a pasta `NOME-longo` em `pasta` (sem tirar a do Short) e envie ao repositório antes de seguir, para duas rotinas não fazerem o mesmo.
 
 ## Roteiro

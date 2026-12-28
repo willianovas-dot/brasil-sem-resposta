@@ -1,0 +1,826 @@
+{
+ "titulo": "A cidade onde o prefeito tentou proibir a morte",
+ "estilo": 2,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "2003": "dois mil e três",
+  "2005": "dois mil e cinco",
+  "2006": "dois mil e seis",
+  "2010": "dois mil e dez",
+  "2015": "dois mil e quinze",
+  "2021": "dois mil e vinte e um",
+  "1999": "mil novecentos e noventa e nove",
+  "1918": "mil novecentos e dezoito"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Um prefeito brasileiro escreveu um projeto para proibir as pessoas de morrer. Não é piada. Quem desobedecesse ia responder pelos seus atos.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "g02",
+   "texto": "Responder como? O projeto não explicava. E ninguém conseguiu imaginar a polícia batendo na porta do cemitério.",
+   "tom": [
+    "ironico",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "g03",
+   "texto": "Só que, por trás dessa maluquice, tinha uma cidade desesperada. E um plano. O mais estranho é que ele deu certo. Quase.",
+   "tom": [
+    "serio",
+    "suspense",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Hoje a gente vai investigar esse caso. São quatro perguntas. Isso virou lei de verdade? Por que alguém escreve um negócio desses? Existem outros lugares no mundo onde é proibido morrer? E o que aconteceu com a cidade depois que o mundo parou de rir?",
+   "tom": [
+    "animado",
+    "normal",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "a02",
+   "texto": "Cada resposta ganha um carimbo: verdade, lenda ou sem resposta. Já vou avisando: muita página da internet erra logo a primeira. Escolha o seu carimbo antes de mim.",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.6
+  },
+  {
+   "id": "p1",
+   "texto": "A cidade se chama Biritiba Mirim. Fica na Grande São Paulo, perto da serra. Em 2005, tinha uns vinte e oito mil moradores, todos com o direito de morrer garantido.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    1,
+    "A CIDADE"
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Era um lugar tranquilo, de horta, de represa e de mata. Só que tinha um endereço que não parava de receber gente. O cemitério municipal, aberto em mil novecentos e dez.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b02",
+   "texto": "Ali cabiam cerca de três mil e quinhentos túmulos. E, em noventa e cinco anos, uns cinquenta mil corpos passaram por lá. Tinha mais morador embaixo da terra do que em cima.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b03",
+   "texto": "Todo mês, morriam de quinze a vinte e cinco pessoas. E chegou o dia em que não havia mais onde colocar ninguém. Imagine receber essa notícia bem na hora do enterro.",
+   "tom": [
+    "serio",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "b03b",
+   "texto": "Para abrir espaço, começaram a retirar restos de túmulos com menos de dois anos. Quem trabalhava ali fazia conta todo dia. Se morresse mais gente do que o normal numa semana, não tinha plano B.",
+   "tom": [
+    "serio",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "b04",
+   "texto": "Teve família que emprestou o próprio túmulo para gente que nem conhecia. Contam que o coveiro ofereceu o jazigo da família dele para enterrar um bebê. Isso ninguém achou engraçado.",
+   "tom": [
+    "serio",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "b05",
+   "texto": "A solução parecia fácil. Se o cemitério lotou, constrói outro. E foi aí que a cidade bateu de frente com um inimigo que ninguém esperava.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "p2",
+   "texto": "O inimigo era a água. A água que sai da torneira de milhões de pessoas em São Paulo.",
+   "tom": [
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    2,
+    "O INIMIGO"
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "Cerca de noventa por cento de Biritiba Mirim fica em área de mananciais. São as nascentes e as represas que ajudam a abastecer a Grande São Paulo. E cemitério, perto de nascente, é um problema sério.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c02",
+   "texto": "Um corpo enterrado solta um líquido que pode chegar até a água embaixo da terra. Por isso, uma regra federal de 2003 travou cemitério novo nesse tipo de área. A regra fazia sentido. Só esqueceu de avisar os mortos.",
+   "tom": [
+    "suspense",
+    "serio",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c02b",
+   "texto": "A prefeitura chegou a separar um terreno para o cemitério novo. Estava lá, prontinho, esperando. Só que a obra não podia começar. O terreno ficou parado, e a fila, não.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c03",
+   "texto": "O prefeito pediu ajuda. Pediu de novo. E dizia que só recebia promessa. Promessa, como você sabe, não ocupa espaço. Mas também não enterra ninguém.",
+   "tom": [
+    "normal",
+    "ironico",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c04",
+   "texto": "Então ele teve uma ideia. Se não dá para aumentar o cemitério, é só diminuir o movimento.",
+   "tom": [
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "p3",
+   "texto": "O nome dele era Roberto Pereira da Silva. Mas, na cidade, todo mundo chamava o prefeito de Jacaré. E, em novembro de 2005, o Jacaré mordeu.",
+   "tom": [
+    "animado",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    3,
+    "O PROJETO"
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Ele mandou para a Câmara o projeto de lei número sessenta e sete. Ficava proibido morrer em Biritiba Mirim. E o morador tinha a obrigação de cuidar bem da saúde, para não falecer.",
+   "tom": [
+    "serio",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d02",
+   "texto": "E terminava com uma ameaça. Os infratores responderão pelos seus atos. Responder o quê? E, principalmente, com que boca?",
+   "tom": [
+    "suspense",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d02b",
+   "texto": "Pensa na multa. Vai no nome de quem? Do falecido? Da família? E se a pessoa morresse na cidade vizinha, escapava? O projeto deixou todas essas perguntas no ar, e ninguém teve coragem de perguntar oficialmente.",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado",
+    "animado",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d03",
+   "texto": "A notícia saiu da cidade, saiu do estado e saiu do país. Um vereador contou que foi parar em mais de vinte países. O jornal espanhol El País deu a história com um título de duas palavras: Prohibido morirse.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d04",
+   "texto": "E olha que coincidência. Naquele mesmo ano, o escritor José Saramago lançou um livro sobre um país onde ninguém mais morria. Ninguém achou prova de que o prefeito tinha lido. Mas parece que os dois combinaram.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d05",
+   "texto": "E tem mais uma. Na novela O Bem-Amado, um prefeito constrói um cemitério e torce para alguém morrer, só para poder inaugurar. O Jacaré tinha o problema contrário.",
+   "tom": [
+    "animado",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d06",
+   "texto": "Só que ainda faltava o voto dos vereadores. E, enquanto eles discutiam, aconteceu uma coisa muito esquisita na cidade.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense"
+  },
+  {
+   "id": "p4",
+   "texto": "As pessoas começaram a obedecer.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    4,
+    "A VOTAÇÃO"
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "O normal eram uns quinze enterros por mês. Em janeiro de 2006, com o projeto ainda na Câmara, foram só sete. Coincidência, claro. Mas eu queria ver a cara do prefeito.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e01b",
+   "texto": "Se fosse filme, a música ia ficar tensa agora. A cidade inteira segurando a respiração, literalmente. Mas os números sobem e descem de um mês para o outro. E a votação estava marcada.",
+   "tom": [
+    "ironico",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "e02",
+   "texto": "Seis de fevereiro de 2006, oito da noite. Nove vereadores na sala. A comissão de justiça já tinha avisado que aquilo não podia. E começa a votação.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e03",
+   "texto": "Quatro votos contra. Quatro votos a favor. Pare e pense: quatro pessoas, acordadas, votaram para proibir a morte. Empatou.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e04",
+   "texto": "Quem decide é o presidente da Câmara. E ele vota contra. Disse que ainda não estava com problemas mentais para aprovar uma coisa dessas.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e05",
+   "texto": "Então, o primeiro carimbo. Muita página diz que a lei foi aprovada, que está valendo até hoje. Virou lei? Lenda. Faltou um voto.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ]
+  },
+  {
+   "id": "e06",
+   "texto": "O prefeito perdeu. E não ficou nem um pouco triste. Porque aquele projeto nunca foi feito para passar.",
+   "tom": [
+    "ironico",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "p5",
+   "texto": "Pensa comigo. Se ele escrevesse uma carta pedindo um cemitério, quem ia ler?",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    5,
+    "O PLANO"
+   ]
+  },
+  {
+   "id": "f01",
+   "texto": "Ele tinha tentado o caminho normal, e nada andou. Aí escreveu a coisa mais absurda que conseguiu. E, de repente, a imprensa do mundo inteiro estava falando do cemitério dele.",
+   "tom": [
+    "ironico",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f02",
+   "texto": "E funcionou. Poucas semanas depois da votação, o conselho federal mudou a regra. Agora, cemitério em área de manancial podia, com cuidados especiais.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f02b",
+   "texto": "E o governo do estado ajudou com dinheiro para a obra. Quatrocentos mil reais, em duas partes. O mesmo assunto que ninguém atendia no telefone, de repente, ficou urgente.",
+   "tom": [
+    "normal",
+    "ironico",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "f03",
+   "texto": "Isso foi só por causa do projeto? Não dá para provar. Mas o próprio prefeito disse que o objetivo era chamar atenção. Foi um protesto? Verdade.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ]
+   ]
+  },
+  {
+   "id": "f04",
+   "texto": "Só que o Jacaré não foi o primeiro a ter essa ideia. Tem prefeito proibindo a morte em meio mundo.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "p6",
+   "texto": "Pega a mala. A primeira parada é a Espanha.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    6,
+    "OUTROS LUGARES"
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Lanjarón, 1999. Cemitério lotado, quatro mil moradores. O prefeito publicou um aviso: fica proibido morrer aqui até a gente comprar um terreno.",
+   "tom": [
+    "normal",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h02",
+   "texto": "Um ano depois, no sul da França, a cidade de Le Lavandou fez igual. E o prefeito explicou: era uma lei absurda, contra uma situação absurda. Guarde essa frase para a próxima reunião de condomínio.",
+   "tom": [
+    "animado",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h03",
+   "texto": "Na Itália, em 2015, a pequena Sellia foi além. Proibiu até ficar doente. Quem não fizesse os exames de saúde pagava uma taxa a mais. Ali o problema não era falta de cova. Era falta de gente.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h03b",
+   "texto": "E, no Japão, tem uma ilha sagrada, com um portão vermelho no meio do mar. Itsukushima. Durante séculos, quem estava perto de morrer era levado para fora dela. Não era falta de espaço. Era para a ilha continuar pura.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "h04",
+   "texto": "E aí chegamos no lugar mais famoso de todos. Longyearbyen, na Noruega, pertinho do Polo Norte. Lá tem urso, tem meses de escuridão, e dizem que tem uma lei que proíbe morrer.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "h05",
+   "texto": "O motivo é de arrepiar. O chão é congelado. O corpo enterrado não se desfaz. E, nos anos noventa, cientistas foram estudar ali vítimas da gripe de 1918.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "h06",
+   "texto": "Só que perguntaram para o governo de lá. E a resposta foi bem tranquila: não é proibido morrer, acontece de vez em quando. O que quase não pode é ser enterrado. Urna com cinzas, em alguns casos, pode.",
+   "tom": [
+    "ironico",
+    "normal",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h07",
+   "texto": "Então o carimbo é duplo. Prefeitos que proibiram a morte como protesto? Verdade. A lei secreta do Polo Norte? Lenda.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ],
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "Agora volta comigo para Biritiba Mirim. Porque falta a pergunta que quase ninguém faz. O que aconteceu depois?",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    7,
+    "E DEPOIS?"
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "O cemitério novo saiu. Só que demorou. Inaugurou em dezembro de 2010, cinco anos depois do projeto. Finalmente, podia morrer com calma.",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i02",
+   "texto": "E aí veio a pandemia. Em janeiro de 2021, dez anos depois da inauguração, sobravam poucas vagas. O coordenador do cemitério corria para abrir mais covas.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.45,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "i03",
+   "texto": "Ou seja: a cidade que tentou proibir a morte viu o problema voltar pela mesma porta. A prefeitura abriu concorrência para ampliar o lugar de novo.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "i04",
+   "texto": "E ninguém sabe dizer até quando vai caber. Tem jornal que fala em doze mil sepulturas. Outro levantamento fala em menos de mil enterros. A diferença é enorme.",
+   "tom": [
+    "serio",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i05",
+   "texto": "Até quando dura o cemitério novo? Sem resposta.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ]
+  },
+  {
+   "id": "z01",
+   "texto": "Vamos fechar a pasta. A lei que proibiu a morte: lenda, perdeu por um voto. O protesto do prefeito Jacaré: verdade. Outras cidades que fizeram igual: verdade. A lei do Polo Norte: lenda. E quanto tempo ainda cabe gente: sem resposta.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z02",
+   "texto": "E a melhor parte é esta. O homem que tentou proibir a morte só queria que as pessoas pudessem descansar em paz.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "z03",
+   "texto": "Agora é com você. Se você fosse prefeito por um dia, qual coisa ia proibir na sua cidade? Vale barulho de moto. Vale grupo de família. Escreve aqui embaixo.",
+   "tom": [
+    "animado",
+    "ironico",
+    "animado",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z04",
+   "texto": "No próximo caso, uma lenda que todo mundo conhece, e quase ninguém sabe que tinha nome e sobrenome. A moça por trás da Loira do Banheiro. Se inscreve para não perder. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "suspense",
+    "normal",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.8
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "praca",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.35
+      },
+      {
+       "quem": "b_prefeito",
+       "x": 2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
