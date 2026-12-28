@@ -27,8 +27,9 @@ def pergunta(partes, sistema, calor=.7):
             pedidos += 1
             try:
                 r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", corpo, {"x-goog-api-key": chave, "Content-Type": "application/json"})
-                with urllib.request.urlopen(r, timeout=400) as x: d = json.load(x)
+                with urllib.request.urlopen(r, timeout=200) as x: d = json.load(x)
                 t = "".join(p.get("text", "") for p in d["candidates"][0]["content"]["parts"] if not p.get("thought"))
+                MODELOS.remove(m); MODELOS.insert(0, m)  # quem respondeu vai na frente nos próximos pedidos
                 print(f"  {m}: {d.get('usageMetadata', {}).get('totalTokenCount')} tokens", flush=True)
                 return json.loads(re.sub(r"^```(json)?|```$", "", t.strip()))
             except urllib.error.HTTPError as e:
