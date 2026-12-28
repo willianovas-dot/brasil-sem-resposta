@@ -114,6 +114,27 @@ def alinha(frases, som, ouvidas):
     return pal, t, limites, certas / max(1, sum(map(bool, a)))
 
 
+def espalha(lista):
+    """A transcrição às vezes não ouve um trecho: as palavras dele ficam espremidas num instante, a legenda some e uma palavra vizinha fica "comprida".
+    Divide o tempo desse trecho entre as palavras, pelo tamanho delas. A voz não muda."""
+    n, i, feitos = len(lista), 0, 0
+    while i < n:
+        j = i
+        while j < n and lista[j][1] - lista[j][0] < .05: j += 1
+        if j - i < 3:
+            i = max(j, i + 1); continue
+        normal = lambda k: .2 + .06 * len(lista[k][2])
+        a = min([k for k in range(max(0, i - 5), i) if lista[k][1] - lista[k][0] > 2.5 * normal(k)] or [max(0, i - 1)])
+        b = max([k for k in range(j, min(n, j + 3)) if lista[k][1] - lista[k][0] > 2.5 * normal(k)] or [j - 1])
+        t0, t1 = lista[a][0], max(lista[b][1], lista[min(b + 1, n - 1)][0])
+        peso = [len(lista[k][2]) + 2 + (6 if lista[k][2][-1] in ".!?" else 0) for k in range(a, b + 1)]; t = t0
+        for k, q in zip(range(a, b + 1), peso):
+            d = (t1 - t0) * q / sum(peso); fala = d * (len(lista[k][2]) + 2) / q
+            lista[k][0], lista[k][1] = round(t, 3), round(t + fala, 3); t += d
+        feitos += 1; i = b + 1
+    return feitos
+
+
 def tudo(falas, voz):
     """Grava as falas (até 2.600 letras por pedido) e devolve {id: (som, palavras)}."""
     lotes, saida = [[]], {}
@@ -174,5 +195,6 @@ def tudo(falas, voz):
                 pausa = np.zeros(int(max(0, quer - usado) * SR), "float32")
                 partes += [x, pausa]
                 c += dur + len(pausa) / SR
+            if espalha(lista): print("legenda refeita em um trecho que a transcrição não ouviu:", f["id"])
             saida[f["id"]] = (np.concatenate(partes), lista)
     return saida
