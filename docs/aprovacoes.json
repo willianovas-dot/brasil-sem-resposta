@@ -216,5 +216,16 @@
   "pedido": 112,
   "aprovado": "2026-12-28T19:50:27-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "roubo-do-banco-central",
+  "gravacao": 52036629554,
+  "lacre": "88981ff400bae47f8454823090f61d72",
+  "video": "",
+  "titulo": "Roubo do Banco Central: o túnel da loja de grama #shorts",
+  "horario": "2027-01-04T07:00",
+  "pedido": 113,
+  "aprovado": "2026-12-28T19:50:32-03:00",
+  "estado": "valida"
  }
 ]
