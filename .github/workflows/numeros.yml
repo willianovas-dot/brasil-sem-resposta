@@ -7,6 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write # acorda a fila de envio
 concurrency: { group: numeros, cancel-in-progress: false }
 jobs:
   numeros:
@@ -48,3 +49,9 @@ jobs:
           git add -A docs LICOES.md; git diff --cached --quiet && exit 0
           git commit -qm "Lições e comentários novos"
           for n in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null; sleep 3; done; exit 1
+      - name: Acordar a fila de envio, se tiver vídeo esperando
+        if: always()
+        continue-on-error: true
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          [ "$(python3 -c "import json;print(sum(not x.get('problema') for x in json.load(open('docs/espera.json'))))")" -gt 0 ] && gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/comandos.yml/dispatches" -f ref=main || true

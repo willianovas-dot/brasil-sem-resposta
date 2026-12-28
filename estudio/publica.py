@@ -73,6 +73,8 @@ if visivel in ("agendado", "teste"):
         if quando < datetime.now(ZoneInfo("UTC")) + timedelta(minutes=5) or quando in ocupadas:
             raise SystemExit("Esse horário já passou ou já tem outro vídeo. Nada foi enviado. Escolha outro no app.")
     else:
+        fila = Path("docs/espera.json")  # horários prometidos a outros vídeos que esperam o YouTube
+        ocupadas |= {datetime.fromisoformat(x["para"]).replace(tzinfo=ZoneInfo(agenda["fuso"])) for x in (json.loads(fila.read_text(encoding="utf-8")) if fila.exists() else []) if x["para"] != "livre" and x["ep"] != ep.name}
         quando = proxima_vaga(agenda, d.get("tipo", "curto"), ocupadas, datetime.now(ZoneInfo("UTC")))
     print(f"Vaga: {quando:%d/%m/%Y às %H:%M} (já marcados: {len(ocupadas)})")
     if visivel == "teste":

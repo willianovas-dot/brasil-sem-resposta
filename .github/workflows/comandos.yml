@@ -1,10 +1,12 @@
 name: Pedido do app
-run-name: Pedido ${{ github.event.issue.title }}
+run-name: "${{ github.event_name == 'issues' && format('Pedido {0}', github.event.issue.title) || 'Fila de envio' }}"
 # O app abre um pedido (issue). Só vale se quem enviou for o dono do canal. Cada execução atende todos os pedidos abertos.
 on:
   issues:
     types: [opened]
   workflow_dispatch:
+  schedule: # fila de envio: vídeos aprovados que o YouTube ainda não aceitou
+    - cron: "13,43 * * * *"
 permissions:
   contents: write
   issues: write
@@ -12,7 +14,7 @@ permissions:
 concurrency: { group: comandos, cancel-in-progress: false }
 jobs:
   pedido:
-    if: github.event_name == 'workflow_dispatch' || (github.event.issue.user.id == github.repository_owner_id && github.event.sender.id == github.repository_owner_id)
+    if: github.event_name != 'issues' || (github.event.issue.user.id == github.repository_owner_id && github.event.sender.id == github.repository_owner_id)
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:

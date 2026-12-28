@@ -3,6 +3,7 @@ Assim nenhum pedido se perde: se dez chegarem juntos, a última execução atend
 import json, os, re, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
+import espera
 from app import comando, escolhe
 
 R, DONO = os.environ["GITHUB_REPOSITORY"], int(os.environ["DONO"])
@@ -34,6 +35,15 @@ def guarda(msg):
         raise RuntimeError("não consegui guardar")
 
 
+def envia(ep, run, quando):
+    """Baixa a gravação aprovada e manda ao YouTube. Devolve (deu certo, mensagem)."""
+    pasta = f"/tmp/pronto-{ep}-{run}"
+    if not Path(pasta, "video.mp4").exists() and subprocess.run(["gh", "run", "download", run, "-R", R, "-n", f"video-{ep}", "-D", pasta]).returncode:
+        return False, "Não achei a gravação desse vídeo. Peça para gravar de novo."
+    cod, linhas = roda("estudio/publica.py", f"episodios/{ep}", f"{pasta}/video.mp4", "agendado", QUANDO=quando)
+    return not cod, " ".join(l for l in linhas if BOM.match(l)) or ("Enviado." if not cod else "Deu erro. Veja no YouTube Studio antes de tentar de novo.")
+
+
 def atende(i):
     try:
         p = comando(i["title"], (i["body"] or "").replace("\r", ""))
@@ -42,17 +52,24 @@ def atende(i):
     texto = {"TEXTO": i["body"] or ""}
     if p["acao"] == "aprovar":
         ep, run = p["ep"], p["gravacao"]
-        pasta = f"/tmp/pronto-{ep}-{run}"
-        if subprocess.run(["gh", "run", "download", run, "-R", R, "-n", f"video-{ep}", "-D", pasta]).returncode:
-            return "Não achei a gravação desse vídeo. Peça para gravar de novo.", True
         try:
             escolhe(ep, i["body"] or "")
         except SystemExit as e:
             return str(e), True
-        cod, linhas = roda("estudio/publica.py", f"episodios/{ep}", f"{pasta}/video.mp4", "agendado", QUANDO=p["quando"])
-        if not cod:
+        if espera.fechado():  # já sei que o limite de hoje acabou: guarda direto
+            return espera.poe(ep, run, p["quando"]), True
+        ok, msg = envia(ep, run, p["quando"])
+        if ok:
             subprocess.run([sys.executable, "estudio/app.py", "enviado", ep], check=True)
-        return " ".join(l for l in linhas if BOM.match(l)) or ("Enviado." if not cod else "Deu erro. Veja no YouTube Studio antes de tentar de novo."), True
+        elif espera.CHEIO in msg:
+            msg = espera.poe(ep, run, p["quando"])
+        return msg, True
+    if p["acao"] == "tirar":
+        try:
+            espera.tira(p["ep"])
+        except SystemExit as e:
+            return str(e), True
+        return "Pronto. O vídeo saiu da fila de envio e voltou para a lista de aprovar.", True
     if p["acao"] == "canal":
         _, linhas = roda("estudio/canal.py", p["modo"], p["alvo"], GITHUB_OUTPUT="", **texto)
         roda("estudio/seo.py")
@@ -86,6 +103,7 @@ def main():
             gh(f"repos/{R}/issues/{i['number']}/comments", body=msg)
             if fecha:
                 gh("-X", "PATCH", f"repos/{R}/issues/{i['number']}", state="closed")
+    espera.tenta(envia, guarda)
 
 
 if __name__ == "__main__":

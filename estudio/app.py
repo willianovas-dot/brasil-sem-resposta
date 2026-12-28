@@ -13,6 +13,11 @@ grava = lambda a, x: Path(a).write_text(json.dumps(x, ensure_ascii=False, indent
 base = lambda ep: re.sub(r"-longo$", "", ep)
 
 
+def voz(ep):
+    a = Path(f"episodios/{ep}/roteiro.json")
+    return json.loads(a.read_text(encoding="utf-8")).get("voz", "") if a.exists() else ""
+
+
 def situacao(ep, texto):
     d = json.loads(Path(f"episodios/{ep}/publicar.json").read_text(encoding="utf-8"))
     fila = le("docs/temas.json")
@@ -50,10 +55,14 @@ def comando(titulo, texto):
             raise SystemExit("Pedido escrito errado.")
         if not any(x["ep"] == ep and str(x["gravacao"]) == run for x in le("docs/prontos.json")):
             raise SystemExit("Esse vídeo não está na lista de aprovação. Atualize o app.")
+        if any(x.get("ep") == ep for x in le("docs/videos.json")):
+            raise SystemExit("Esse vídeo já foi enviado ao YouTube. Não enviei de novo.")
         if quando != "livre":
             if not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d", quando) or datetime.fromisoformat(quando).replace(tzinfo=FUSO) <= datetime.now(FUSO):
                 raise SystemExit("Esse horário já passou ou está escrito errado.")
         return {"acao": "aprovar", "ep": ep, "gravacao": run, "quando": quando}
+    if acao == "tirar" and len(p) == 2 and re.fullmatch(r"[a-z0-9-]+", p[1]):
+        return {"acao": "tirar", "ep": p[1]}
     if acao == "tema":
         nome = " ".join(p[1:])[:60]
         if not re.fullmatch(r"[\w .,:'()-]{3,60}", nome):
@@ -99,8 +108,8 @@ if __name__ == "__main__":
         if pub.exists():
             d = json.loads(pub.read_text(encoding="utf-8"))
             titulo = d["titulo"].replace(" #shorts", "")
-            if not any(v["titulo"] == titulo for v in le("docs/videos.json")):
-                grava("docs/prontos.json", [x for x in le("docs/prontos.json") if x["ep"] != ep] + [{"ep": ep, "gravacao": int(run), "titulo": titulo, "descricao": d["descricao"], "tipo": tipo, "segundos": round(float(seg)), "previa": link, "quando": datetime.now(FUSO).isoformat(timespec="seconds")}])
+            if not any(v["titulo"] == titulo or v.get("ep") == ep for v in [*le("docs/videos.json"), *le("docs/espera.json")]):  # já postado ou já aprovado não volta para a lista
+                grava("docs/prontos.json", [x for x in le("docs/prontos.json") if x["ep"] != ep] + [{"ep": ep, "gravacao": int(run), "titulo": titulo, "descricao": d["descricao"], "tipo": tipo, "voz": voz(ep), "segundos": round(float(seg)), "previa": link, "quando": datetime.now(FUSO).isoformat(timespec="seconds")}])
                 situacao(ep, "esperando aprovação")
     elif modo == "enviado":
         grava("docs/prontos.json", [x for x in le("docs/prontos.json") if x["ep"] != sys.argv[2]])
