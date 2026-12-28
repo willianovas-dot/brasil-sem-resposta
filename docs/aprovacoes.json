@@ -205,5 +205,16 @@
   "pedido": 111,
   "aprovado": "2026-12-28T19:50:23-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "curupira",
+  "gravacao": 52053944640,
+  "lacre": "c23e406f721578d3102eab2ddcbdaee6",
+  "video": "",
+  "titulo": "Curupira: por que os pés dele são virados para trás #shorts",
+  "horario": "2027-01-03T18:00",
+  "pedido": 112,
+  "aprovado": "2026-12-28T19:50:27-03:00",
+  "estado": "valida"
  }
 ]
