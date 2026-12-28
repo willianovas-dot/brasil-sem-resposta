@@ -23,7 +23,151 @@
     "suspense"
    ],
    "pausa": 0.34,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "grito",
+       "vira": 0.5
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.5,
+       "mov": [
+        {
+         "em": 0.5,
+         "dur": 1.5,
+         "x": 0.9,
+         "jeito": "suave"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROIBIDO MORRER!",
+       "em": 0.05,
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": 0.1,
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Não",
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": -0.4,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_vereadora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO É PIADA!",
+       "de": "b_prefeito",
+       "em": "piada"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Quem",
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "vira": 0.5
+      },
+      {
+       "quem": "idoso",
+       "x": 0.4,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "x": 1.2,
+         "jeito": "reto"
+        }
+       ]
+      }
+     ],
+     "sons": [
+      {
+       "em": "responder",
+       "som": "boing"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    }
+   ]
   },
   {
    "id": "g02",
@@ -34,7 +178,133 @@
     "ironico"
    ],
    "pausa": 0.34,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_prefeito",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "RESPONDER COMO?",
+       "de": "b_vereador",
+       "em": 0.2
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "projeto",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "b_folha_lei",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROJETO Nº 67",
+       "em": "explicava",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "cemitério",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "confuso",
+       "vira": 0.5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "x": 0.1,
+         "jeito": "suave"
+        }
+       ]
+      },
+      {
+       "quem": "b_coveiro",
+       "x": 0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "sons": [
+      {
+       "em": "cemitério",
+       "som": "porta"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    }
+   ]
   },
   {
    "id": "g03",
@@ -46,7 +316,116 @@
     "suspense"
    ],
    "pausa": 0.5,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste",
+       "vira": 0.4
+      },
+      {
+       "quem": "idoso",
+       "x": 0.4,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "plano",
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TENHO UM PLANO!",
+       "de": "b_prefeito",
+       "em": "plano"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "estranho",
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_coveiro",
+       "x": 0.4,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEU CERTO!",
+       "em": "certo",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "vinheta",
@@ -125,7 +504,184 @@
     "suspense",
     "suspense"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.8,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 PERGUNTAS",
+       "em": "quatro",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "investigar",
+       "som": "toc"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "virou",
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_vereadora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VIROU LEI?",
+       "de": "b_vereadora",
+       "em": "verdade"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "escreve",
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "pensa"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "outros",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "b_mapa_br",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PELO MUNDO?",
+       "em": "mundo",
+       "cor": "azul",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "aconteceu",
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": 0.4
+      },
+      {
+       "quem": "idoso",
+       "x": 0.4,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "a02",
@@ -135,7 +691,116 @@
     "ironico",
     "animado"
    ],
-   "pausa": 0.6
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": -1.3,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "VERDADE",
+       "cor": "#2f8a4e",
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "LENDA",
+       "cor": "#d0453a",
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 1.3,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "SEM RESPOSTA",
+       "cor": "#5a4a9a",
+       "esc": 0.8
+      }
+     ],
+     "sons": [
+      {
+       "em": "verdade",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "em": "internet",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ERROU TUDO!",
+       "de": "campista",
+       "em": "erra"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Escolha",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "p1",
@@ -149,6 +814,142 @@
    "capitulo": [
     1,
     "A CIDADE"
+   ],
+   "planos": [
+    {
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.5
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "x": 0.1,
+         "jeito": "suave"
+        }
+       ]
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A CIDADE",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "2005",
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      },
+      {
+       "quem": "aluna",
+       "x": 0,
+       "z": 0.2,
+       "faz": "comemora",
+       "cara": "festa"
+      },
+      {
+       "quem": "b_coveiro",
+       "x": 0.6,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "28 MIL HABITANTES",
+       "em": "vinte",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "direito",
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "DIREITO NOSSO!",
+       "de": "idoso",
+       "em": "garantido"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -159,7 +960,117 @@
     "suspense",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_represa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "x": 0.2,
+         "jeito": "suave"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "endereço",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "x": 0.1,
+         "jeito": "suave"
+        }
+       ]
+      },
+      {
+       "quem": "senhora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "triste",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "aberto",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "b_lapide",
+       "x": 0,
+       "y": 0.15,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ABERTO EM 1910",
+       "em": "dez",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "b02",
@@ -169,7 +1080,106 @@
     "surpresa",
     "ironico"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3.500 TÚMULOS",
+       "em": "quinhentos",
+       "cor": "branco",
+       "tam": 90
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "cinquenta",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "50 MIL CORPOS",
+       "em": "corpos",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "embaixo",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "MAIS EMBAIXO?",
+       "de": "idoso",
+       "em": "cima"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "b03",
@@ -180,7 +1190,114 @@
     "suspense"
    ],
    "pausa": 0.34,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "15 A 25 POR MÊS",
+       "em": "pessoas",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "havia",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "triste",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "sons": [
+      {
+       "em": "ninguém",
+       "som": "porta"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "em": "enterro",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "susto",
+       "cara": "triste",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_coveiro",
+       "x": 0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "b03b",
@@ -191,7 +1308,100 @@
     "serio"
    ],
    "pausa": 0.34,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "b_cava",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "conta",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "semana",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM PLANO B",
+       "em": "plano",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "b04",
@@ -202,7 +1412,110 @@
     "normal"
    ],
    "pausa": 0.5,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "triste",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "coveiro",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "triste",
+       "vira": 0.4
+      },
+      {
+       "quem": "senhora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "engraçado",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0.4
+      },
+      {
+       "quem": "idoso",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "b05",
@@ -212,7 +1525,79 @@
     "ironico",
     "suspense"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "CONSTRÓI OUTRO!",
+       "de": "b_prefeito",
+       "em": "outro"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "inimigo",
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": -0.4,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "policial",
+       "x": 0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "sons": [
+      {
+       "em": "esperava",
+       "som": "batida"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    }
+   ]
   },
   {
    "id": "p2",
@@ -225,6 +1610,71 @@
    "capitulo": [
     2,
     "O INIMIGO"
+   ],
+   "planos": [
+    {
+     "lugar": "b_represa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "binoculo",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O INIMIGO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "torneira",
+     "lugar": "cozinha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -235,7 +1685,109 @@
     "normal",
     "serio"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_represa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ÁREA PROTEGIDA 90%",
+       "em": "noventa",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "nascentes",
+     "lugar": "b_represa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "idoso",
+       "x": 0.4,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "problema",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_coveiro",
+       "x": 0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c02",
@@ -246,7 +1798,116 @@
     "ironico",
     "ironico"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "objetos": [
+      {
+       "tipo": "b_lapide",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ÁGUA SUBTERRÂNEA",
+       "em": "líquido",
+       "cor": "azul",
+       "tam": 78
+      }
+     ],
+     "sons": [
+      {
+       "em": "líquido",
+       "som": "chuva"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "REGRA DE 2003",
+       "em": "2003",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Por",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO ME AVISARAM!",
+       "de": "b_coveiro",
+       "em": "mortos"
+      }
+     ],
+     "em": "Só",
+     "sons": [
+      {
+       "em": "mortos",
+       "som": "porta"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "c02b",
@@ -257,7 +1918,123 @@
     "suspense",
     "suspense"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "pedreiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "esperanca"
+      },
+      {
+       "quem": "b_prefeito",
+       "x": 0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        -0.5,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TERRENO PRONTO",
+       "em": "prontinho",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "pedreiro",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EMBARGADO!",
+       "de": "pedreiro",
+       "em": "começar"
+      }
+     ],
+     "em": "Só",
+     "sons": [
+      {
+       "em": "começar",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "desespero"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A FILA SÓ CRESCE",
+       "em": "fila",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "O",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c03",
@@ -269,7 +2046,120 @@
     "ironico",
     "ironico"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PRECISO DE AJUDA!",
+       "de": "b_prefeito",
+       "em": "ajuda"
+      }
+     ],
+     "sons": [
+      {
+       "em": "ajuda",
+       "som": "porta"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "confuso",
+       "muda": [
+        {
+         "em": "novo",
+         "faz": "nega",
+         "cara": "bravo"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SÓ PROMESSA?!",
+       "de": "b_prefeito",
+       "em": "promessa"
+      }
+     ],
+     "em": "Pediu",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.6
+     },
+     "objetos": [
+      {
+       "tipo": "b_folha_lei",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.1,
+       "selo": "PROMESSA"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ PROMESSA",
+       "em": "promessa",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "Promessa",
+     "fundo": {
+      "cor": "#6b82a6",
+      "cor2": "#869cc2"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c04",
@@ -279,7 +2169,96 @@
     "animado"
    ],
    "pausa": 0.5,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "maroto",
+       "muda": [
+        {
+         "em": "ideia",
+         "faz": "aponta_cima",
+         "cara": "festa"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "JÁ SEI!",
+       "de": "b_prefeito",
+       "em": "ideia"
+      }
+     ],
+     "sons": [
+      {
+       "em": "ideia",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_prefeito",
+       "x": 0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        -0.4,
+        1.3,
+        0
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MENOS MORTE",
+       "em": "diminuir",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "Se",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "p3",
@@ -293,6 +2272,126 @@
    "capitulo": [
     3,
     "O PROJETO"
+   ],
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "orgulhoso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O PROJETO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "Silva",
+       "som": "batida"
+      }
+     ],
+     "objetos": [],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O \"JACARÉ\"",
+       "em": "Jacaré",
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "em": "chamava",
+     "sons": [
+      {
+       "em": "Jacaré",
+       "som": "torcida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        1.5,
+        1.3,
+        0
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NOVEMBRO DE 2005",
+       "em": "2005",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "novembro",
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -303,7 +2402,86 @@
     "ironico",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": -0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_vereador",
+       "x": 0.5,
+       "z": 0,
+       "faz": "le",
+       "cara": "surpreso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROJETO Nº 67",
+       "em": "sessenta",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "b_folha_lei",
+       "x": 0,
+       "y": 0.55,
+       "z": 0,
+       "esc": 1.1,
+       "selo": "PROIBIDO MORRER"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROIBIDO MORRER",
+       "em": "morrer",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "em": "Ficava",
+     "fundo": {
+      "cor": "#c76c6c",
+      "cor2": "#d98b8b"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d02",
@@ -314,7 +2492,83 @@
     "ironico",
     "ironico"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUE AMEAÇA É ESSA?",
+       "de": "b_vereador",
+       "em": "ameaça"
+      }
+     ],
+     "sons": [
+      {
+       "em": "ameaça",
+       "som": "porta"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "negacao",
+       "cara": "confuso"
+      },
+      {
+       "quem": "b_vereadora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "RESPONDER O QUÊ?",
+       "de": "b_vereadora",
+       "em": "Responder"
+      }
+     ],
+     "em": "Responder",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d02b",
@@ -327,7 +2581,84 @@
     "animado",
     "animado"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "E A MULTA?",
+       "de": "b_prefeito",
+       "em": "multa"
+      }
+     ],
+     "sons": [
+      {
+       "em": "multa",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "confuso"
+      },
+      {
+       "quem": "b_vereadora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NEM UM PI",
+       "em": "coragem",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "projeto",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d03",
@@ -337,7 +2668,80 @@
     "normal",
     "animado"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "surpreso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO MUNDO INTEIRO",
+       "em": "estado",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "estado",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "jornal_a",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.2,
+       "texto": "PROHIBIDO|MORRISE"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EL PAÍS",
+       "em": "espanhol",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "em": "jornal",
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d04",
@@ -348,7 +2752,81 @@
     "suspense",
     "suspense"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JOSÉ SARAMAGO",
+       "em": "Saramago",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#7c5c8c",
+      "cor2": "#9872ab"
+     },
+     "sons": [
+      {
+       "em": "Saramago",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "FOI COINCIDÊNCIA!",
+       "de": "b_prefeito",
+       "em": "combinaram"
+      }
+     ],
+     "em": "Ninguém",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d05",
@@ -358,7 +2836,84 @@
     "ironico",
     "ironico"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "cinema",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.3,
+        -1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O BEM-AMADO",
+       "em": "Bem-Amado",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "Bem-Amado",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O PROBLEMA ERA O OPOSTO",
+       "em": "contrário",
+       "cor": "vermelho",
+       "tam": 84
+      }
+     ],
+     "em": "Jacaré",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d06",
@@ -368,7 +2923,91 @@
     "suspense"
    ],
    "pausa": 0.55,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_vereadora",
+       "x": 0.45,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOTAÇÃO",
+       "em": "vereadores",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "vereadores",
+       "som": "porta"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COISA ESQUISITA",
+       "em": "esquisita",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "enquanto",
+     "sons": [
+      {
+       "em": "esquisita",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "p4",
@@ -381,6 +3020,58 @@
    "capitulo": [
     4,
     "A VOTAÇÃO"
+   ],
+   "planos": [
+    {
+     "lugar": "b_praca_vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "senhora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A VOTAÇÃO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ],
+     "objetos": [],
+     "entra": "cortina"
+    }
    ]
   },
   {
@@ -392,7 +3083,110 @@
     "ironico",
     "ironico"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "conta",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "15 ENTERROS / MÊS",
+       "em": "quinze",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "surpresa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ 7 EM JANEIRO",
+       "em": "sete",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "janeiro",
+     "sons": [
+      {
+       "em": "sete",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUERO VER ISSO!",
+       "de": "b_prefeito",
+       "em": "prefeito"
+      }
+     ],
+     "em": "Mas",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e01b",
@@ -404,7 +3198,159 @@
     "suspense"
    ],
    "pausa": 0.34,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MÚSICA TENSA",
+       "em": "filme",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#2f3f78",
+      "cor2": "#3a4c8c"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_vereadora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      },
+      {
+       "quem": "b_vereador",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "RESPIRA...",
+       "de": "b_vereadora",
+       "em": "respiração"
+      }
+     ],
+     "em": "A",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4
+     },
+     "objetos": [
+      {
+       "tipo": "b_cartas_chuva",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÚMEROS",
+       "em": "números",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "Mas",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOTAÇÃO MARCADA",
+       "em": "votação",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "E",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e02",
@@ -415,7 +3361,171 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "relogio",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "hora": [
+        20,
+        0
+       ],
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "6 DE FEVEREIRO",
+       "em": "fevereiro",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#2f3f78",
+      "cor2": "#3a4c8c"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": -0.6,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_vereadora",
+       "x": 0,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_prefeito",
+       "x": 0.6,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "9 VEREADORES",
+       "em": "Nove",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "Nove",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_vereadora",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO PODE!",
+       "de": "b_vereadora",
+       "em": "podia"
+      }
+     ],
+     "em": "A",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "VOTAÇÃO!",
+       "em": "votação",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "votação",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "e03",
@@ -426,7 +3536,128 @@
     "ironico",
     "ironico"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_vereadora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      },
+      {
+       "quem": "b_vereador",
+       "x": 0.5,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 CONTRA / 4 A FAVOR",
+       "em": "favor",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PROIBIR A MORTE?",
+       "de": "narrador",
+       "em": "morte"
+      }
+     ],
+     "em": "Pare",
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_vereadora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "assustado"
+      },
+      {
+       "quem": "b_vereador",
+       "x": 0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "EMPATOU!",
+       "em": "Empatou",
+       "y": 0.16,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "Empatou",
+     "sons": [
+      {
+       "em": "Empatou",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "e04",
@@ -436,7 +3667,110 @@
     "normal",
     "ironico"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRESIDENTE",
+       "em": "presidente",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VOTO CONTRA!",
+       "de": "b_vereador",
+       "em": "contra"
+      }
+     ],
+     "em": "E",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_vereador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO SOU LOUCO!",
+       "de": "b_vereador",
+       "em": "mentais"
+      }
+     ],
+     "em": "Disse",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e05",
@@ -454,6 +3788,132 @@
      "LENDA",
      "Lenda"
     ]
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1º CARIMBO",
+       "em": "carimbo",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "APROVADA?",
+       "em": "aprovada",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "Muita",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_folha_lei",
+       "x": 0,
+       "y": 0.55,
+       "z": 0,
+       "esc": 1.1,
+       "selo": "LENDA"
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.55,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FALTOU UM VOTO",
+       "em": "Faltou",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "Virou",
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
    ]
   },
   {
@@ -465,7 +3925,78 @@
     "suspense"
    ],
    "pausa": 0.5,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PERDEU!",
+       "em": "perdeu",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": " ERA SÓ PLANO!",
+       "de": "b_prefeito",
+       "em": "passar"
+      }
+     ],
+     "em": "Porque",
+     "sons": [
+      {
+       "em": "passar",
+       "som": "torcida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "p5",
@@ -478,6 +4009,82 @@
    "capitulo": [
     5,
     "O PLANO"
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O PLANO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM IA LER?",
+       "em": "quem",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "Se",
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -488,7 +4095,128 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA ANDOU",
+       "em": "nada",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        0,
+        1.6,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VOU APELAR!",
+       "de": "b_prefeito",
+       "em": "absurda"
+      }
+     ],
+     "em": "Aí",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "grito",
+       "para": [
+        0.5,
+        1.3,
+        0
+       ]
+      },
+      {
+       "quem": "editor",
+       "x": 0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NO MUNDO TODO!",
+       "em": "mundo",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "em": "E",
+     "sons": [
+      {
+       "em": "mundo",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "f02",
@@ -498,7 +4226,120 @@
     "normal",
     "animado"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "DEU CERTO!",
+       "em": "funcionou",
+       "y": 0.16,
+       "cor": "verde"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "sons": [
+      {
+       "em": "funcionou",
+       "som": "torcida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "b_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_vereadora",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "REGRA MUDOU",
+       "em": "regra",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "Poucas",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PODE CONSTRUIR!",
+       "em": "manancial",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "em": "Agora",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "f02b",
@@ -508,7 +4349,124 @@
     "ironico",
     "serio"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "dinheiro",
+       "x": 0.4,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "R$ 400 MIL",
+       "em": "reais",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "sons": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ALÔ? ATENDE!",
+       "de": "b_prefeito",
+       "em": "ninguém"
+      }
+     ],
+     "em": "O",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "URGENTE!",
+       "em": "urgente",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "em": "de",
+     "sons": [
+      {
+       "em": "urgente",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "f03",
@@ -526,6 +4484,134 @@
      "VERDADE",
      "Verdade"
     ]
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÓ POR CAUSA DISSO?",
+       "em": "projeto",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUERIA ATENÇÃO!",
+       "de": "b_prefeito",
+       "em": "atenção"
+      }
+     ],
+     "em": "Mas",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.9,
+       "z": 0.9,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FOI UM PROTESTO",
+       "em": "protesto",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "Foi",
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ]
+    }
    ]
   },
   {
@@ -536,7 +4622,81 @@
     "ironico"
    ],
    "pausa": 0.5,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        0,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO FOI O PRIMEIRO",
+       "em": "primeiro",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TEM NO MUNDO TODO!",
+       "de": "narrador",
+       "em": "mundo"
+      }
+     ],
+     "em": "Tem",
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "p6",
@@ -549,6 +4709,86 @@
    "capitulo": [
     6,
     "OUTROS LUGARES"
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "OUTROS LUGARES",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "rota",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ESPANHA",
+       "em": "Espanha",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "em": "A",
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "gente": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -559,7 +4799,121 @@
     "ironico",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "b_lapide",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LANJARÓN • 1999",
+       "em": "1999",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#2f3f78",
+      "cor2": "#3a4c8c"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_gabinete",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_prefeito",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "para": [
+        0,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "PROIBIDO MORRER!",
+       "em": "proibido",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "O",
+     "sons": [
+      {
+       "em": "proibido",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "pedreiro",
+       "x": 0,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ATÉ COMPRAR TERRENO",
+       "em": "comprar",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "até",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h02",
