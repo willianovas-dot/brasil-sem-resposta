@@ -249,5 +249,16 @@
   "pedido": 115,
   "aprovado": "2026-12-28T19:50:41-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "fordlandia",
+  "gravacao": 52032881580,
+  "lacre": "b1798a16f9fabb48ded66588981b6bb8",
+  "video": "",
+  "titulo": "Fordlândia: a cidade da Ford no meio da Amazônia #shorts",
+  "horario": "2027-01-05T07:00",
+  "pedido": 116,
+  "aprovado": "2026-12-28T19:50:46-03:00",
+  "estado": "valida"
  }
 ]
