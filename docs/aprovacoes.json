@@ -8,7 +8,9 @@
   "horario": "2026-12-30T07:00",
   "pedido": 69,
   "aprovado": "2026-12-27T23:14:39-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/cKGcabNtDB0",
+  "fim": "2026-12-28T15:52:34-03:00"
  },
  {
   "ep": "ilha-das-cobras-longo",
