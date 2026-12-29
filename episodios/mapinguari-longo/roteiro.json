@@ -1,0 +1,849 @@
+{
+ "titulo": "Mapinguari: o cientista que foi atrás do monstro",
+ "estilo": 2,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1895": "mil oitocentos e noventa e cinco",
+  "1898": "mil oitocentos e noventa e oito",
+  "1928": "mil novecentos e vinte e oito",
+  "1930": "mil novecentos e trinta",
+  "1975": "mil novecentos e setenta e cinco",
+  "1993": "mil novecentos e noventa e três",
+  "1999": "mil novecentos e noventa e nove",
+  "2010": "dois mil e dez",
+  "2023": "dois mil e vinte e três"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Um cientista entrou na Amazônia para procurar um monstro. Não era filme. Era um pesquisador de verdade, de um museu importante, gritando no meio da mata para ver se o bicho respondia.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "g02",
+   "texto": "O nome do bicho é Mapinguari. Peludo, fedorento, mais alto que um homem. E, em muitas histórias, com um olho só e uma boca enorme na barriga.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "g03",
+   "texto": "Parece invenção. Só que ele tinha uma pista. E essa pista tinha ossos, garras e uma toca do tamanho de um túnel.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Hoje a gente abre a pasta do Mapinguari. São quatro perguntas. O monstro de um olho só existe? Que animal de verdade poderia estar por trás dele? O cientista achou alguma prova? E de onde saiu essa história?",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "a02",
+   "texto": "Cada resposta ganha um carimbo: verdade, lenda ou sem resposta. E já aviso que uma delas divide os estudiosos até hoje. Escolha o seu carimbo antes de mim.",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.6
+  },
+  {
+   "id": "p1",
+   "texto": "Vamos começar pela história que o povo conta. Acre, Amazonas, Pará. Fim de tarde, e você está sozinho na mata.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    1,
+    "O MONSTRO"
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "De repente, um grito. Parece gente. Parece um caçador perdido, chamando um amigo. Você vai responder?",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "b02",
+   "texto": "Não responda. Na lenda, é assim que ele descobre onde você está. O grito vem de novo, e agora vem mais perto.",
+   "tom": [
+    "serio",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "b03",
+   "texto": "Aí chega o cheiro. Dizem que é tão ruim que a pessoa fica tonta e perde o rumo. É um monstro que ataca primeiro pelo nariz.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b04",
+   "texto": "Depois, os galhos quebram. E ele aparece, em pé. O pelo é comprido e avermelhado, e as garras são enormes. O pé, em muitas versões, é virado para trás, para você fugir justamente na direção dele.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "b05",
+   "texto": "Atirar não adianta. A bala bate no couro e não entra. Tem quem diga que ele usa um casco de tartaruga, como se fosse um colete. O ponto fraco, contam, é o umbigo.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b06",
+   "texto": "Então pense na situação. Está escuro, você está tonto, um gigante vem correndo, e o seu plano é acertar o umbigo.",
+   "tom": [
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "p2",
+   "texto": "Quem contava essa história? Principalmente os seringueiros, que passavam meses na floresta tirando borracha. E um desses contos saiu num livro de 1928.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    2,
+    "QUEM CONTOU"
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "Nele, dois seringueiros dividem o mesmo rancho. Um deles resolve caçar no domingo. O outro avisa que domingo é dia santo, e ele responde que no domingo também se come. Os dois entram na mata e se separam.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c02",
+   "texto": "O final é triste. O caçador encontra o companheiro sendo levado pelo Mapinguari.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "c03",
+   "texto": "Percebeu o recado? Respeite o dia de descanso. E respeite a floresta, porque em outras versões ele castiga quem caça demais e quem derruba árvore à toa.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c04",
+   "texto": "E de onde veio o monstro? Depende de quem conta. Pode ter sido um pajé que descobriu como não morrer, e pagou caro por isso. Pode ter sido um guerreiro valente, que renasceu para guardar a mata.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c05",
+   "texto": "Para o povo Karitiana, de Rondônia, nem é lenda. É um ser que existe, e merece respeito. Isso faz parte do jeito deles de entender a floresta, e não cabe num carimbo meu.",
+   "tom": [
+    "normal",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c06",
+   "texto": "Mas e o monstro das histórias, com um olho na testa e a boca na barriga? Nunca apareceu um osso, um dente, uma foto que resistisse a uma conferência. Para a ciência, esse bicho nunca foi encontrado. Carimbo: lenda.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "LENDA",
+     "lenda"
+    ]
+   ]
+  },
+  {
+   "id": "c07",
+   "texto": "Só que aí alguém tirou da história o olho e a boca. E o que sobrou parecia um animal conhecido.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense"
+  },
+  {
+   "id": "p3",
+   "texto": "Esqueça a preguicinha pendurada na árvore. Imagine uma preguiça que anda no chão, fica em pé e tem garras do tamanho de facas. Ela existiu, bem aqui na América do Sul.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    3,
+    "O SUSPEITO"
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Eram as preguiças gigantes, e havia muitos tipos. Algumas chegavam ao tamanho de um elefante. Outras eram mais baixas, da altura de uma pessoa.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d02",
+   "texto": "Agora compare. O Mapinguari tem garras, e ela tinha garras. O Mapinguari fica em pé, e ela também ficava. A bala não entra no Mapinguari, e algumas preguiças tinham pedrinhas de osso dentro da pele, como uma armadura.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d03",
+   "texto": "E o pé virado? Quando ela andava, as garras dobravam para dentro. A pegada devia ficar bem esquisita.",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d04",
+   "texto": "Ela também deixou casa. Em Rondônia, um geólogo chamado Amilcar Adamy entrou numa caverna estranha, em 2010. Não foi a água que abriu aquilo, foi bicho, cavando. Somando os corredores, são uns seiscentos metros de túnel.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "d05",
+   "texto": "A principal suspeita é uma preguiça gigante, há mais de dez mil anos. Em alguns pontos, a toca passa de três metros de altura. Tem apartamento por aí que é bem menor.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d06",
+   "texto": "E gente chegou a ver esse animal vivo? Em Mato Grosso, acharam três ossinhos de preguiça gigante com furos feitos por mãos humanas. Pareciam pingentes de colar.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "d07",
+   "texto": "Um estudo de 2023 calculou que eles têm uns vinte e cinco mil anos. Tem pesquisador que discute essa idade. Mas que pessoas e preguiças gigantes viveram na mesma época, isso a ciência aceita.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d08",
+   "texto": "Então, segundo carimbo. Um gigante de garras que andou por aqui e cruzou com gente: verdade.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "VERDADE",
+     "verdade"
+    ]
+   ]
+  },
+  {
+   "id": "l01",
+   "texto": "Se você também não sabia que existia pingente de preguiça gigante, deixa o seu gostei, que ajuda muito o canal.",
+   "tom": [
+    "animado"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "p4",
+   "texto": "A dúvida agora é outra. Será que alguma sobrou? Essa pergunta já enganou muita gente boa.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    4,
+    "A PELE FRESCA"
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "Em 1895, no sul do Chile, um fazendeiro alemão chamado Hermann Eberhard entrou numa caverna. Achou um pedaço de couro grosso e peludo, de um animal que ninguém reconhecia. E parecia fresco.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "e02",
+   "texto": "Ele pendurou o couro numa árvore, perto de casa. E os cientistas começaram a aparecer.",
+   "tom": [
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e03",
+   "texto": "Na Argentina, o pesquisador Florentino Ameghino juntou esse tipo de pista com o relato de um viajante. E anunciou, em 1898, que a preguiça gigante ainda estava viva.",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e04",
+   "texto": "Virou notícia. Um jornal de Londres pagou uma expedição para procurar o bicho. O explorador Hesketh Prichard rodou a Patagônia atrás da preguiça.",
+   "tom": [
+    "animado",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e05",
+   "texto": "E encontrou o quê? Nenhuma preguiça, e muito vento.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e06",
+   "texto": "Décadas depois, a ciência aprendeu a medir a idade dessas coisas. O couro fresco tinha mais de dez mil anos. O frio e o ar seco da caverna tinham guardado tudo, como uma geladeira.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "e07",
+   "texto": "Mas segure essa informação. Em ilhas do Caribe, preguiças do chão duraram muito mais. As últimas ainda estavam vivas há pouco mais de quatro mil anos. As pirâmides do Egito já estavam de pé, e tinha preguiça gigante passeando em Cuba.",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.55
+  },
+  {
+   "id": "p5",
+   "texto": "Agora, sim, o nosso cientista. David Oren nasceu nos Estados Unidos, estudou aves e trabalhava no Museu Goeldi, em Belém. Um homem de passarinho, não de monstro.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    5,
+    "A CAÇADA"
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Viajando pela Amazônia, ele ouvia falar do Mapinguari. No começo, achou que era só lenda. Só que gente de lugares distantes, que nunca tinha se encontrado, contava quase a mesma coisa.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "h02",
+   "texto": "Em 1993, ele publicou a ideia numa revista científica do museu. E se a lenda falasse de uma preguiça gigante? E se ela tivesse sobrevivido até pouco tempo atrás, ou até hoje?",
+   "tom": [
+    "normal",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "h03",
+   "texto": "Imagine a cara dos colegas. Uma pesquisadora disse que aquilo era uma farsa. Outros defenderam que valia a pena escutar quem mora na floresta.",
+   "tom": [
+    "ironico",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h04",
+   "texto": "E ele foi. Até 1999, já eram seis expedições. Andava até nove horas por dia, com calor, chuva e mosquito.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h05",
+   "texto": "Várias vezes por dia, ele parava, punha as mãos em volta da boca e soltava o grito do Mapinguari. Lembra da regra número um? Não responda ao grito. O homem estava gritando primeiro.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h06",
+   "texto": "Silêncio. Aí, lá do alto, alguém respondeu. Era um passarinho.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.6,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "h07",
+   "texto": "Ele também ouviu mais de cinquenta testemunhas. Um caçador contou que, em 1975, o bicho veio andando em pé na direção dele. O cheiro foi tão forte que ele passou dois meses mal, e nunca mais quis entrar na mata.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "p6",
+   "texto": "Só que história não é prova. Prova é pelo, é osso, é pegada. E a equipe trouxe material para o laboratório.",
+   "tom": [
+    "normal",
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    6,
+    "O LABORATÓRIO"
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Primeiro, um tufo de pelo. Seria do monstro? Era de cutia.",
+   "tom": [
+    "animado",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i02",
+   "texto": "Depois, cocô misterioso. Muito cocô, tratado como joia. O exame só reconheceu um dono, e era um tamanduá.",
+   "tom": [
+    "animado",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i03",
+   "texto": "Sobraram os moldes de pegadas. E o próprio Oren avisou que eles não valiam como prova, porque pegada é fácil de falsificar.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i04",
+   "texto": "E os caçadores que juravam ter matado um? Oren ouviu alguns. Disseram que jogaram tudo fora, por causa do fedor. É a desculpa mais azarada da história da ciência.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i05",
+   "texto": "Tem mais um problema. Um animal desse tamanho deixa rastro: osso, dente, filhote. Na Amazônia, ninguém nunca encontrou um resto recente de preguiça gigante.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i06",
+   "texto": "Terceiro carimbo. O cientista achou prova de que ela está viva? Não achou, e essa preguiça escondida na mata, por enquanto, é lenda.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "LENDA",
+     "lenda"
+    ]
+   ]
+  },
+  {
+   "id": "i07",
+   "texto": "Mas cuidado antes de rir dele. Existe um porco-do-mato, o taguá, que a ciência só conhecia por fóssil. Foi descrito em 1930, e dado como extinto. Nos anos setenta, apareceu vivo, na região do Chaco.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i08",
+   "texto": "E sabe quem não ficou surpreso? Os moradores, que conheciam o bicho desde sempre.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.55
+  },
+  {
+   "id": "p7",
+   "texto": "Falta a última pergunta, a mais bonita. De onde saiu o Mapinguari?",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    7,
+    "A MEMÓRIA"
+   ]
+  },
+  {
+   "id": "j01",
+   "texto": "Uma ideia arrepia. Gente antiga viu a preguiça gigante, contou para os filhos, que contaram para os netos. Por milhares de anos, até virar monstro.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "j02",
+   "texto": "O próprio Oren, anos depois, resumiu assim: a lenda deve ter nascido do contato das pessoas com as últimas preguiças gigantes. Se ainda existe alguma viva, ele disse que não dava para responder.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "j03",
+   "texto": "Do outro lado está Câmara Cascudo, um dos maiores estudiosos do nosso folclore. Ele achava que a lenda era nova. Os viajantes do tempo da colônia escreveram sobre tantos monstros, e nenhum falou do Mapinguari. Para ele, era uma mistura de bichos de outras histórias, contada pelos seringueiros.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "j04",
+   "texto": "Lembrança de milhares de anos, ou história de cem anos atrás? As duas ideias têm bons argumentos, e nenhuma tem prova. Carimbo: sem resposta.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "musica": "suspense",
+   "selos": [
+    [
+     "RESPOSTA",
+     "sem"
+    ]
+   ]
+  },
+  {
+   "id": "z01",
+   "texto": "Vamos fechar a pasta. O monstro de um olho só: lenda. O gigante de garras que viveu com a gente: verdade. A preguiça escondida até hoje: lenda, até alguém trazer um osso. A origem da história: sem resposta.",
+   "tom": [
+    "serio",
+    "normal",
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z02",
+   "texto": "E tem uma coisa que ninguém discute. A mata que guarda essa história é real, e se ela sumir, some até o lugar de procurar.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "z03",
+   "texto": "Agora é com você. Está escuro, você está na mata, e alguém grita o seu nome. Você responde, corre ou finge que não ouviu? Escreve aqui embaixo, e me conta se na sua família tem história de Mapinguari.",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z04",
+   "texto": "No próximo caso, a gente continua na mata. Um explorador inglês entrou no Mato Grosso atrás de uma cidade perdida, e nunca mais voltou. Se inscreve para não perder. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.8
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "mata",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.35
+      },
+      {
+       "quem": "mapinguari",
+       "x": 2.6,
+       "z": -0.4,
+       "faz": "acena",
+       "cara": "maroto",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  }
+ ]
+}
