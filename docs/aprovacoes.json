@@ -370,5 +370,16 @@
   "pedido": 128,
   "aprovado": "2026-12-28T21:08:13-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "transamazonica",
+  "gravacao": 52089128382,
+  "lacre": "ab07ce82230df72787183c7a374ab44f",
+  "video": "",
+  "titulo": "Transamazônica: a estrada que parou no meio #shorts",
+  "horario": "2027-01-08T18:00",
+  "pedido": 129,
+  "aprovado": "2026-12-28T21:08:18-03:00",
+  "estado": "valida"
  }
 ]
