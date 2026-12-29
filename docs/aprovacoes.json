@@ -164,7 +164,9 @@
   "horario": "2027-01-02T07:00",
   "pedido": 107,
   "aprovado": "2026-12-28T19:50:04-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/oiHGJbcoSZc",
+  "fim": "2026-12-29T16:09:24-03:00"
  },
  {
   "ep": "monge-do-contestado",
