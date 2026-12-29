@@ -535,5 +535,16 @@
   "pedido": 144,
   "aprovado": "2026-12-28T21:09:26-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "lampiao-filme",
+  "gravacao": 52053127621,
+  "lacre": "fab570cf0aad13ba4ba10ef84de31f7b",
+  "video": "",
+  "titulo": "Lampião e o filme: o cangaceiro que virou ator #shorts",
+  "horario": "2027-01-13T18:00",
+  "pedido": 145,
+  "aprovado": "2026-12-28T21:09:30-03:00",
+  "estado": "valida"
  }
 ]
