@@ -513,5 +513,16 @@
   "pedido": 142,
   "aprovado": "2026-12-28T21:09:17-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "balao-de-gusmao",
+  "gravacao": 52090102933,
+  "lacre": "7986a297d18e9079d1ef7edff9f03067",
+  "video": "",
+  "titulo": "Bartolomeu de Gusmão: o padre que quase queimou o palácio #shorts",
+  "horario": "2027-01-13T07:00",
+  "pedido": 143,
+  "aprovado": "2026-12-28T21:09:21-03:00",
+  "estado": "valida"
  }
 ]
