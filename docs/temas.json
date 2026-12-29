@@ -35,11 +35,11 @@
   "nome": "Mapinguari",
   "resumo": "O monstro da Amazônia que cientista foi procurar",
   "curto": "agendado",
-  "longo": "na fila",
+  "longo": "em produção",
   "cuidado": "É lenda: deixar isso bem claro",
   "nota": 44,
   "escolhido": 2,
-  "pasta": "mapinguari"
+  "pasta": "mapinguari, mapinguari-longo"
  },
  {
   "nome": "Ilha das Cobras",
