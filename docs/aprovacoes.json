@@ -458,5 +458,16 @@
   "pedido": 136,
   "aprovado": "2026-12-28T21:08:50-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "cacareco",
+  "gravacao": 52198762088,
+  "lacre": "dfd21b86ad5c373170c4971493474323",
+  "video": "",
+  "titulo": "Cacareco: 100 mil votos para uma RINOCERONTE #shorts",
+  "horario": "2027-01-11T12:00",
+  "pedido": 138,
+  "aprovado": "2026-12-28T21:08:57-03:00",
+  "estado": "valida"
  }
 ]
