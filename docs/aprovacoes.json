@@ -348,5 +348,16 @@
   "pedido": 126,
   "aprovado": "2026-12-28T21:08:05-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "ratanaba",
+  "gravacao": 52034366525,
+  "lacre": "fe92e424c6272329999cd11ef2d140c4",
+  "video": "",
+  "titulo": "Ratanabá: a cidade de ouro que nunca existiu #shorts",
+  "horario": "2027-01-08T07:00",
+  "pedido": 127,
+  "aprovado": "2026-12-28T21:08:09-03:00",
+  "estado": "valida"
  }
 ]
