@@ -502,5 +502,16 @@
   "pedido": 141,
   "aprovado": "2026-12-28T21:09:11-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "chico-rei",
+  "gravacao": 52058930919,
+  "lacre": "8a8ea87311ad38491278e74045309668",
+  "video": "",
+  "titulo": "Chico Rei: o rei africano que comprou uma mina de ouro? #shorts",
+  "horario": "2027-01-12T18:00",
+  "pedido": 142,
+  "aprovado": "2026-12-28T21:09:17-03:00",
+  "estado": "valida"
  }
 ]
