@@ -39,7 +39,7 @@
   "id": 7,
   "errado": "Usar a mesma pessoa como dois personagens diferentes da história.",
   "certo": "Cada pessoa da história tem um personagem só, do começo ao fim, com roupa da época.",
-  "vezes": 0
+  "vezes": 1
  },
  {
   "id": 8,
@@ -359,7 +359,7 @@
   "id": 13,
   "errado": "Várias cenas seguidas com duas pessoas em pé, lado a lado, olhando para a câmera.",
   "certo": "As pessoas fazem algo que a frase conta (puxam, carregam, correm, escrevem, apontam para a coisa), viradas umas para as outras ou para o objeto.",
-  "vezes": 1,
+  "vezes": 2,
   "de": "teste-cenas-boi",
   "dia": "2026-12-28"
  },
@@ -509,7 +509,7 @@
   "id": 16,
   "errado": "Nenhuma cena com movimento: todo mundo parado no lugar o vídeo inteiro.",
   "certo": "Pelo menos uma cena a cada quatro tem \"mov\": alguém atravessa a tela correndo, um veículo passa, um objeto cai ou sobe.",
-  "vezes": 1,
+  "vezes": 2,
   "de": "teste-cenas-landell",
   "dia": "2026-12-28"
  },
@@ -819,7 +819,7 @@
   "id": 22,
   "errado": "Uma coisa que acontece dentro de casa foi desenhada na rua, na frente do casarão.",
   "certo": "Se a frase fala em sala, quarto, corredor ou dentro, use um lugar de dentro (sala_noite, sala_trofeus, casarao por dentro).",
-  "vezes": 1,
+  "vezes": 2,
   "de": "loira-do-banheiro-longo p4-1",
   "dia": "2026-12-28",
   "antes": {
@@ -1215,7 +1215,7 @@
   "id": 27,
   "errado": "O texto fala de um rapaz de 21 anos, e a cena mostrou uma mulher.",
   "certo": "O personagem tem o sexo e a idade que o texto diz. Confira ele, ela, rapaz, moça, senhor antes de escolher.",
-  "vezes": 1,
+  "vezes": 2,
   "de": "aviao-varig-longo d05b-1",
   "dia": "2026-12-28",
   "antes": {
@@ -1277,6 +1277,186 @@
      ]
     }
    ]
+  }
+ },
+ {
+  "id": 28,
+  "errado": "O guerreiro indígena da lenda foi desenhado como um bandeirante.",
+  "certo": "Povo indígena é sempre representado por personagem indígena (indigena, b_tupi, c_guapo). Bandeirante era quem atacava os povos indígenas: nunca serve para esse papel.",
+  "vezes": 1,
+  "de": "mapinguari-longo c04-3",
+  "dia": "2026-12-28",
+  "antes": {
+   "em": "guerreiro",
+   "lugar": "mata",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 4.8
+   },
+   "gente": [
+    {
+     "quem": "b_bandeirante",
+     "x": 0,
+     "z": 0,
+     "faz": "ergue",
+     "cara": "orgulhoso"
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "GUARDIÃO",
+     "em": "guardar",
+     "cor": "verde",
+     "tam": 92
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "mata",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.2,
+     0
+    ]
+   },
+   "gente": [
+    {
+     "quem": "b_tupi",
+     "x": 0,
+     "z": 0,
+     "faz": "ergue",
+     "cara": "orgulhoso"
+    }
+   ],
+   "em": "guerreiro"
+  }
+ },
+ {
+  "id": 29,
+  "errado": "O couro peludo do animal virou um rolo de tecido colorido.",
+  "certo": "Se não existe o objeto principal da frase, não troque por outro parecido no nome. Avise que falta desenho e mostre a pessoa reagindo, até o objeto ser criado.",
+  "vezes": 1,
+  "de": "mapinguari-longo e01-2",
+  "dia": "2026-12-28",
+  "antes": {
+   "em": "Achou",
+   "lugar": "c_gruta",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "fixo": true,
+    "mira": [
+     0,
+     0.3,
+     0
+    ],
+    "dist": 4.2
+   },
+   "objetos": [
+    {
+     "tipo": "b_tecido",
+     "x": 0,
+     "y": 0.2,
+     "z": 0,
+     "esc": 1.1
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "b_toca",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 4.8,
+    "livre": true,
+    "fixo": true
+   },
+   "gente": [
+    {
+     "quem": "fazendeiro",
+     "x": 0,
+     "z": 0,
+     "faz": "espreita",
+     "cara": "assustado"
+    }
+   ],
+   "em": "caverna"
+  }
+ },
+ {
+  "id": 30,
+  "errado": "A piada tinha duas partes (tufo de pelo, depois cutia) e a cena mostrou só o cientista parado.",
+  "certo": "Piada de revelação pede duas cenas: primeiro a coisa misteriosa, depois a resposta, sozinha e grande, na palavra em que ela é dita.",
+  "vezes": 1,
+  "de": "mapinguari-longo i01-1",
+  "dia": "2026-12-28",
+  "antes": null,
+  "depois": null
+ },
+ {
+  "id": 31,
+  "errado": "A preguiça gigante, que anda no chão, foi desenhada como a preguicinha de hoje pendurada no galho.",
+  "certo": "Preguiça gigante é preguicao ou preguica, no chão. preguicinha é só a preguiça atual, na árvore.",
+  "vezes": 1,
+  "de": "mapinguari-longo e07-2",
+  "dia": "2026-12-28",
+  "antes": {
+   "em": "preguiças",
+   "lugar": "ilha",
+   "camera": {
+    "plano": "medio",
+    "mira": [
+     0,
+     1.4,
+     0
+    ],
+    "dist": 3.6
+   },
+   "objetos": [
+    {
+     "tipo": "preguicinha",
+     "x": 0,
+     "y": 0.5,
+     "z": 0,
+     "esc": 1.1
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "ilha",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.5,
+     0
+    ],
+    "dist": 5.6,
+    "livre": true,
+    "fixo": true
+   },
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "CARIBE",
+     "em": 0.2,
+     "cor": "azul",
+     "tam": 92
+    }
+   ],
+   "em": "ilhas"
   }
  }
 ]

@@ -756,5 +756,12 @@
   "falta": [],
   "titulo": "Máscaras de Chumbo: o bilhete que ninguém entendeu",
   "tipo": "longo"
+ },
+ "mapinguari-longo": {
+  "nota": 100,
+  "chave": "Mapinguari",
+  "falta": [],
+  "titulo": "Mapinguari: o cientista que foi atrás do monstro",
+  "tipo": "longo"
  }
 }

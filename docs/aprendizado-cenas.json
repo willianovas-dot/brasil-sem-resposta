@@ -34,5 +34,14 @@
   "falas_que_faltaram": 0,
   "certas": 75,
   "regras": 27
+ },
+ {
+  "ep": "mapinguari-longo",
+  "dia": "2026-12-28",
+  "cenas": 195,
+  "corrigidas": 157,
+  "falas_que_faltaram": 0,
+  "certas": 19,
+  "regras": 31
  }
 ]

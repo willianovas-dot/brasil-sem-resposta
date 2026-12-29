@@ -1,0 +1,55 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       -0.7,
+       1.86,
+       0
+      ],
+      "dist": 2.45,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0.28,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": -0.2,
+       "fora": true
+      },
+      {
+       "quem": "cientista",
+       "x": -2.0,
+       "z": -1.9,
+       "y": -0.1,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": 0.6,
+       "fora": true
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#0f7a5a",
+      "cor2": "#1b9a72"
+     }
+    }
+   ]
+  }
+ ]
+}
