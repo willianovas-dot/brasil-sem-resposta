@@ -469,5 +469,16 @@
   "pedido": 138,
   "aprovado": "2026-12-28T21:08:57-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "madeira-mamore",
+  "gravacao": 52060076023,
+  "lacre": "b83079d74849ae7d0064aefae4070fd5",
+  "video": "",
+  "titulo": "Madeira-Mamoré: a ferrovia do diabo na Amazônia #shorts",
+  "horario": "2027-01-11T18:00",
+  "pedido": 139,
+  "aprovado": "2026-12-28T21:09:02-03:00",
+  "estado": "valida"
  }
 ]
