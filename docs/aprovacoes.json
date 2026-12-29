@@ -414,5 +414,16 @@
   "pedido": 132,
   "aprovado": "2026-12-28T21:08:31-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "coronel-fawcett",
+  "gravacao": 52032887638,
+  "lacre": "e9a76752f69deaa9fa8284eb5ee7ee49",
+  "video": "",
+  "titulo": "Coronel Fawcett: ele sumiu atrás da cidade perdida #shorts",
+  "horario": "2027-01-10T07:00",
+  "pedido": 133,
+  "aprovado": "2026-12-28T21:08:35-03:00",
+  "estado": "valida"
  }
 ]
