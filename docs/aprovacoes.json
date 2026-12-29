@@ -216,7 +216,9 @@
   "horario": "2027-01-03T12:00",
   "pedido": 111,
   "aprovado": "2026-12-28T19:50:23-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/PpO4xyJc5RQ",
+  "fim": "2026-12-29T16:09:51-03:00"
  },
  {
   "ep": "curupira",
