@@ -4,7 +4,7 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "roubo-da-taca, taca-da-copa",
-  "nota": 28
+  "nota": 27
  },
  {
   "nome": "ET de Varginha",
@@ -56,7 +56,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 74,
+  "nota": 73,
   "pasta": "cesio-137"
  },
  {
@@ -91,7 +91,7 @@
   "resumo": "A cidade que o dono da Ford criou na Amazônia",
   "curto": "aprovado, esperando o YouTube",
   "longo": "na fila",
-  "nota": 50,
+  "nota": 49,
   "pasta": "fordlandia"
  },
  {
@@ -99,7 +99,7 @@
   "resumo": "O explorador que sumiu procurando uma cidade perdida",
   "curto": "aprovado, esperando o YouTube",
   "longo": "na fila",
-  "nota": 25,
+  "nota": 24,
   "pasta": "coronel-fawcett"
  },
  {
@@ -178,7 +178,7 @@
   "curto": "aprovado, esperando o YouTube",
   "longo": "na fila",
   "pasta": "ratanaba",
-  "nota": 43
+  "nota": 42
  },
  {
   "nome": "Pedra do Ingá",
@@ -186,7 +186,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-do-inga",
-  "nota": 35
+  "nota": 34
  },
  {
   "nome": "Macaco Tião",
@@ -200,7 +200,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "preguica-gigante",
-  "nota": 11
+  "nota": 10
  },
  {
   "nome": "O roubo do Banco Central",
@@ -265,7 +265,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 34
+  "nota": 33
  },
  {
   "nome": "A guerra da lagosta",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 33
+  "nota": 32
  },
  {
   "nome": "Império do Acre",
@@ -652,7 +652,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 11,
-  "nota": 47
+  "nota": 46
  },
  {
   "nome": "Furacão Catarina",
@@ -685,7 +685,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 7,
-  "nota": 37
+  "nota": 36
  },
  {
   "nome": "Negrinho do Pastoreio",
@@ -701,7 +701,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 5,
-  "nota": 33
+  "nota": 32
  },
  {
   "nome": "O bebê-diabo",
@@ -716,7 +716,7 @@
   "resumo": "A montanha de topo reto que inspirou um mundo perdido",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 64
+  "nota": 63
  },
  {
   "nome": "Matinta Pereira",
@@ -730,7 +730,7 @@
   "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 52
+  "nota": 51
  },
  {
   "nome": "Tiradentes: a cabeça que sumiu",
@@ -753,7 +753,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 51
+  "nota": 50
  },
  {
   "nome": "O milagre do Padre Cícero",
@@ -768,7 +768,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 50
+  "nota": 49
  },
  {
   "nome": "Ronald Biggs no Rio",
@@ -776,13 +776,13 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 49
+  "nota": 48
  },
  {
   "nome": "A pororoca",
   "resumo": "A onda que sobe o rio e derruba barranco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 46
+  "nota": 45
  }
 ]
