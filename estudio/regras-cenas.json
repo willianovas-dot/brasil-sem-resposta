@@ -1402,8 +1402,60 @@
   "vezes": 1,
   "de": "mapinguari-longo i01-1",
   "dia": "2026-12-28",
-  "antes": null,
-  "depois": null
+  "antes": {
+   "lugar": "laboratorio",
+   "camera": {
+    "plano": "medio",
+    "mira": [
+     0,
+     1.45,
+     0
+    ],
+    "dist": 3.2
+   },
+   "gente": [
+    {
+     "quem": "cientista",
+     "x": 0,
+     "z": 0,
+     "faz": "segura",
+     "cara": "confuso"
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "mata",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.15,
+     0
+    ],
+    "dist": 3.4,
+    "livre": true,
+    "fixo": true
+   },
+   "objetos": [
+    {
+     "tipo": "m_cutia",
+     "x": 0,
+     "y": 0.35,
+     "z": 0,
+     "esc": 1.5
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "CUTIA",
+     "em": "cutia",
+     "cor": "verde",
+     "tam": 92
+    }
+   ],
+   "em": "Era"
+  }
  },
  {
   "id": 31,
