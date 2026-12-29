@@ -13,7 +13,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q --disable-pip-version-check google-api-python-client google-auth
+      - run: pip install -q --disable-pip-version-check google-api-python-client google-auth numpy
       - run: python -m unittest discover -s testes -p "teste_*.py" -v
       - name: O programa abre sem erro de escrita
         run: |

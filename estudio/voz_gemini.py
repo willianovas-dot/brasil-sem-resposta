@@ -114,6 +114,30 @@ def alinha(frases, som, ouvidas):
     return pal, t, limites, certas / max(1, sum(map(bool, a)))
 
 
+def poda(textos, som, ouvidas):
+    """A voz às vezes inventa ou repete uma frase. Se ela disse 5 palavras seguidas ou mais que não estão no roteiro, com pausa antes e depois, corta só esse pedaço.
+    Não gasta outro pedido. Sem pausa clara dos dois lados, não corta: só avisa."""
+    a, b = [limpa(p) for t in textos for p in t.split()], [limpa(w[0]) for w in ouvidas]
+    pausas = pausas_de(som)
+    for g, _, _, k, l in reversed(difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes()):
+        if g != "insert" or l - k < 5 or k == 0:
+            continue
+        frase = " ".join(w[0] for w in ouvidas[k:l])
+        antes = [p for p in pausas if abs((p[0] + p[1]) / 2 - (ouvidas[k - 1][2] + ouvidas[k][1]) / 2) < .7]
+        fim = ouvidas[l][1] if l < len(ouvidas) else ouvidas[l - 1][2]
+        depois = [p for p in pausas if abs((p[0] + p[1]) / 2 - (ouvidas[l - 1][2] + fim) / 2) < .7]
+        if not antes or not depois:
+            print("ATENÇÃO: a voz disse uma frase que não está no roteiro, confira:", frase); continue
+        c, d = (sum(max(x, key=lambda p: p[1] - p[0])) / 2 for x in (antes, depois))
+        if d - c < 1:
+            continue
+        print(f"cortei uma frase que a voz inventou ({d - c:.1f} s):", frase)
+        som = np.concatenate([som[:int(c * SR)], som[int(d * SR):]])
+        ouvidas = ouvidas[:k] + [(w, x - (d - c), y - (d - c)) for w, x, y in ouvidas[l:]]
+        pausas = pausas_de(som)
+    return som, ouvidas
+
+
 def espalha(lista):
     """A transcrição às vezes não ouve um trecho: as palavras dele ficam espremidas num instante, a legenda some e uma palavra vizinha fica "comprida".
     Divide o tempo desse trecho entre as palavras, pelo tamanho delas. A voz não muda."""
@@ -149,7 +173,7 @@ def tudo(falas, voz):
             r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={v:.3f}", "-f", "f32le", "-"], input=som.tobytes(), capture_output=True, check=True)
             som = np.frombuffer(r.stdout, "float32").copy()
             print(f"acelerei {v:.2f}x para caber no Short")
-        ouvidas = escuta(som)
+        som, ouvidas = poda([f["texto"] for f in lote], som, escuta(som))
         dono = [(f["id"], s) for f in lote for s in frases_de(f["texto"])]
         pal, t, limites, nota = alinha([s for _, s in dono], som, ouvidas)
         for vez in range(2):  # às vezes a voz repete ou inventa uma frase: aí uma palavra fica "comprida" demais. Pede a leitura de novo.
@@ -157,7 +181,7 @@ def tudo(falas, voz):
             if not ruim or len(lotes) == 1:
                 break
             print("frase a mais perto de:", ruim, "- gravando este trecho de novo")
-            som = pede("\n\n".join(f["texto"] for f in lote), voz); ouvidas = escuta(som)
+            som = pede("\n\n".join(f["texto"] for f in lote), voz); som, ouvidas = poda([f["texto"] for f in lote], som, escuta(som))
             pal, t, limites, nota = alinha([s for _, s in dono], som, ouvidas)
         else:
             print("ATENÇÃO: confira o áudio, pode ter frase repetida.")
