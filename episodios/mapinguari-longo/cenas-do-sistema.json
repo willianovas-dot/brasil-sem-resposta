@@ -1,0 +1,7200 @@
+{
+ "titulo": "Mapinguari: o cientista que foi atrás do monstro",
+ "estilo": 2,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1895": "mil oitocentos e noventa e cinco",
+  "1898": "mil oitocentos e noventa e oito",
+  "1928": "mil novecentos e vinte e oito",
+  "1930": "mil novecentos e trinta",
+  "1975": "mil novecentos e setenta e cinco",
+  "1993": "mil novecentos e noventa e três",
+  "1999": "mil novecentos e noventa e nove",
+  "2010": "dois mil e dez",
+  "2023": "dois mil e vinte e três"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Um cientista entrou na Amazônia para procurar um monstro. Não era filme. Era um pesquisador de verdade, de um museu importante, gritando no meio da mata para ver se o bicho respondia.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AMAZÔNIA",
+       "em": 0.05,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "filme",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#2b5c4f",
+      "cor2": "#3e7d6c"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "pesquisador",
+     "lugar": "selva",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MUSEU",
+       "em": "museu",
+       "cor": "branco",
+       "tam": 90
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "gritando",
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "grito"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "ALÔ?!",
+       "em": "gritando",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "sons": [
+      {
+       "em": "gritando",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "texto": "O nome do bicho é Mapinguari. Peludo, fedorento, mais alto que um homem. E, em muitas histórias, com um olho só e uma boca enorme na barriga.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAPINGUARI",
+       "em": "Mapinguari",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "Mapinguari",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Peludo",
+     "lugar": "selva",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "olho",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       2.1,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM OLHO SÓ",
+       "em": "olho",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "boca",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto",
+       "para": [
+        0,
+        1.0,
+        0
+       ]
+      }
+     ],
+     "sons": [
+      {
+       "em": "barriga",
+       "som": "boing"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "texto": "Parece invenção. Só que ele tinha uma pista. E essa pista tinha ossos, garras e uma toca do tamanho de um túnel.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARECE INVENÇÃO",
+       "em": "invenção",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#3a5b6c",
+      "cor2": "#4f768d"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "pista",
+     "lugar": "a_cratera_seca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 2.8,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "osso",
+       "x": 0,
+       "y": 0.4,
+       "z": 0,
+       "esc": 1.6
+      },
+      {
+       "tipo": "b_pepita",
+       "x": 0.25,
+       "y": 0.3,
+       "z": -0.2,
+       "esc": 1.0
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Hoje a gente abre a pasta do Mapinguari. São quatro perguntas. O monstro de um olho só existe? Que animal de verdade poderia estar por trás dele? O cientista achou alguma prova? E de onde saiu essa história?",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.8,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_pastas",
+       "x": 0,
+       "y": 0.62,
+       "z": 0,
+       "nomes": [
+        "EXISTE?",
+        "ANIMAL?",
+        "PROVA?",
+        "ORIGEM?"
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "quatro",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "le",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 PERGUNTAS",
+       "em": "perguntas",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "olho",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.95,
+       0
+      ],
+      "dist": 2.8
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1. EXISTE?",
+       "em": "existe",
+       "cor": "amarelo",
+       "tam": 74
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "animal",
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2. QUAL ANIMAL?",
+       "em": "trás",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "prova",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3. ACHOU PROVA?",
+       "em": "prova",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "onde",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4. DE ONDE SAIU?",
+       "em": "saiu",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#3a5b6c",
+      "cor2": "#4f768d"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "texto": "Cada resposta ganha um carimbo: verdade, lenda ou sem resposta. E já aviso que uma delas divide os estudiosos até hoje. Escolha o seu carimbo antes de mim.",
+   "tom": [
+    "normal",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": -1.3,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "VERDADE",
+       "cor": "#2f8a4e",
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "LENDA",
+       "cor": "#d0453a",
+       "esc": 0.8
+      },
+      {
+       "tipo": "k_selo",
+       "x": 1.3,
+       "y": 0.75,
+       "z": 0.2,
+       "texto": "SEM RESPOSTA",
+       "cor": "#5a4a9a",
+       "esc": 0.8
+      }
+     ],
+     "sons": [
+      {
+       "em": "verdade",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "em": "aviso",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DIVIDE OPINIÕES",
+       "em": "estudiosos",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#6c3a3a",
+      "cor2": "#8d4f4f"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Escolha",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "desconfia",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ESCOLHA O SEU!",
+       "de": "narrador",
+       "em": 0.4
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "texto": "Vamos começar pela história que o povo conta. Acre, Amazonas, Pará. Fim de tarde, e você está sozinho na mata.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    1,
+    "O MONSTRO"
+   ],
+   "planos": [
+    {
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O MONSTRO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "Acre",
+       "som": "batida"
+      }
+     ],
+     "objetos": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "Fim",
+     "lugar": "morro_tarde",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "sozinho",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "SOZINHO!",
+       "em": "sozinho",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "sozinho",
+       "som": "passos"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "De repente, um grito. Parece gente. Parece um caçador perdido, chamando um amigo. Você vai responder?",
+   "tom": [
+    "suspense",
+    "suspense",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM GRITO!",
+       "em": "grito",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "grito",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Parece",
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUEM TÁ AÍ?",
+       "de": "a_cacador",
+       "em": "gente"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "perdido",
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAÇADOR PERDIDO",
+       "em": "perdido",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "responder",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VAI RESPONDER?",
+       "de": "narrador",
+       "em": "responder"
+      }
+     ],
+     "fundo": {
+      "cor": "#3a3a5b",
+      "cor2": "#4f4f76"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "texto": "Não responda. Na lenda, é assim que ele descobre onde você está. O grito vem de novo, e agora vem mais perto.",
+   "tom": [
+    "serio",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NÃO RESPONDA!",
+       "em": "responda",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "responda",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "descobre",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELE TE ACHOU",
+       "em": "está",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "texto": "Aí chega o cheiro. Dizem que é tão ruim que a pessoa fica tonta e perde o rumo. É um monstro que ataca primeiro pelo nariz.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "cheiro",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "tonta",
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "TONTO!",
+       "em": "tonta",
+       "y": 0.15,
+       "cor": "verde"
+      }
+     ],
+     "sons": [
+      {
+       "em": "tonta",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "texto": "Depois, os galhos quebram. E ele aparece, em pé. O pelo é comprido e avermelhado, e as garras são enormes. O pé, em muitas versões, é virado para trás, para você fugir justamente na direção dele.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "k_galho",
+       "x": 0,
+       "y": 1.0,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "CRACK!",
+       "em": "quebram",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "quebram",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "aparece",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "grito"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EM PÉ!",
+       "em": "pé",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "garras",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0.0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "virado",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "maroto",
+       "vira": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PÉ VIRADO",
+       "em": "trás",
+       "cor": "amarelo",
+       "tam": 59
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "texto": "Atirar não adianta. A bala bate no couro e não entra. Tem quem diga que ele usa um casco de tartaruga, como se fosse um colete. O ponto fraco, contam, é o umbigo.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "a_forca",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NÃO ADIANTA!",
+       "em": "adianta",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "adianta",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "couro",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0.0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COURO DURO",
+       "em": "couro",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "tartaruga",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.5
+     },
+     "objetos": [
+      {
+       "tipo": "tartaruga",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.2,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#3a5b4a",
+      "cor2": "#4f7661"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "texto": "Então pense na situação. Está escuro, você está tonto, um gigante vem correndo, e o seu plano é acertar o umbigo.",
+   "tom": [
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "E AGORA?",
+       "de": "a_cacador",
+       "em": "situação"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "um",
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "acertar",
+     "lugar": "a_mata_funda_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ACERTAR O UMBIGO",
+       "em": "umbigo",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "umbigo",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "texto": "Quem contava essa história? Principalmente os seringueiros, que passavam meses na floresta tirando borracha. E um desses contos saiu num livro de 1928.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    2,
+    "QUEM CONTOU"
+   ],
+   "planos": [
+    {
+     "lugar": "b_barracao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "seringueiro2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM CONTOU",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "borracha",
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": 0,
+       "z": 0,
+       "faz": "martela",
+       "cara": "normal"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "livro",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1928",
+       "em": "1928",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#5b4a3a",
+      "cor2": "#76614f"
+     },
+     "sons": [
+      {
+       "em": "1928",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "Nele, dois seringueiros dividem o mesmo rancho. Um deles resolve caçar no domingo. O outro avisa que domingo é dia santo, e ele responde que no domingo também se come. Os dois entram na mata e se separam.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_barracao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "normal",
+       "vira": 0.5
+      },
+      {
+       "quem": "seringueiro2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "normal",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "domingo",
+     "lugar": "selva",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAÇAR NO DOMINGO",
+       "em": "domingo",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "santo",
+     "lugar": "b_barracao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "seringueiro2",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É DIA SANTO!",
+       "de": "seringueiro2",
+       "em": "santo"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Os",
+     "lugar": "mata",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "texto": "O final é triste. O caçador encontra o companheiro sendo levado pelo Mapinguari.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_cacador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "triste",
+       "vira": 0.4
+      },
+      {
+       "quem": "mapinguari",
+       "x": 0.5,
+       "z": -0.3,
+       "faz": "segura",
+       "cara": "bravo",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FIM TRISTE",
+       "em": "triste",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "Mapinguari",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "texto": "Percebeu o recado? Respeite o dia de descanso. E respeite a floresta, porque em outras versões ele castiga quem caça demais e quem derruba árvore à toa.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "c_povoado_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "descanso",
+     "lugar": "fazenda",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "castiga",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CASTIGO!",
+       "em": "castiga",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "texto": "E de onde veio o monstro? Depende de quem conta. Pode ter sido um pajé que descobriu como não morrer, e pagou caro por isso. Pode ter sido um guerreiro valente, que renasceu para guardar a mata.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "folclorista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ORIGEM?",
+       "em": "monstro",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "pajé",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "indigena",
+       "x": 0,
+       "z": 0,
+       "faz": "b_reza",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "guerreiro",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_bandeirante",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "orgulhoso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUARDIÃO",
+       "em": "guardar",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "texto": "Para o povo Karitiana, de Rondônia, nem é lenda. É um ser que existe, e merece respeito. Isso faz parte do jeito deles de entender a floresta, e não cabe num carimbo meu.",
+   "tom": [
+    "normal",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_aldeia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "indigena",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "indigena2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "respeito",
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "indigena",
+       "x": 0,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXISTE",
+       "em": 0.4,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "e#4",
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": 0.25
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "texto": "Mas e o monstro das histórias, com um olho na testa e a boca na barriga? Nunca apareceu um osso, um dente, uma foto que resistisse a uma conferência. Para a ciência, esse bicho nunca foi encontrado. Carimbo: lenda.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "LENDA",
+     "lenda"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 2.8
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM OLHO SÓ",
+       "em": "olho",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "apareceu",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "ciência",
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true,
+      "livre": true,
+      "giro": 0
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LENDA",
+       "em": "lenda",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": "lenda",
+       "som": "batida"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.65,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "texto": "Só que aí alguém tirou da história o olho e a boca. E o que sobrou parecia um animal conhecido.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "preguica",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "sobrou",
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 5.3
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "anda": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM ANIMAL REAL",
+       "em": "conhecido",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "texto": "Esqueça a preguicinha pendurada na árvore. Imagine uma preguiça que anda no chão, fica em pé e tem garras do tamanho de facas. Ela existiu, bem aqui na América do Sul.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    3,
+    "O SUSPEITO"
+   ],
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "preguica",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O SUSPEITO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "chão",
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "anda": true
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "existiu",
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AMÉRICA DO SUL",
+       "em": "América",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Eram as preguiças gigantes, e havia muitos tipos. Algumas chegavam ao tamanho de um elefante. Outras eram mais baixas, da altura de uma pessoa.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 6.2
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.4
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "elefante",
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 6.8
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.8
+      },
+      {
+       "tipo": "elefante",
+       "x": -0.8,
+       "y": 0,
+       "z": -0.5,
+       "esc": 0.7,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TAMANHO DE ELEFANTE",
+       "em": "elefante",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "baixas",
+     "lugar": "savana",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "antigo",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "texto": "Agora compare. O Mapinguari tem garras, e ela tinha garras. O Mapinguari fica em pé, e ela também ficava. A bala não entra no Mapinguari, e algumas preguiças tinham pedrinhas de osso dentro da pele, como uma armadura.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AS SEMELHANÇAS",
+       "em": "compare",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "garras",
+     "lugar": "savana",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.0
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "A",
+     "lugar": "mata",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 2.2,
+      "giro": 0.3
+     },
+     "objetos": [
+      {
+       "tipo": "preguica",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "e#3",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.65,
+       0
+      ],
+      "dist": 2.8
+     },
+     "objetos": [
+      {
+       "tipo": "osso",
+       "x": 0,
+       "y": 0.3,
+       "z": 0
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "texto": "E o pé virado? Quando ela andava, as garras dobravam para dentro. A pegada devia ficar bem esquisita.",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "pegada",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PÉ VIRADO?",
+       "em": "virado",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "as",
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "anda": true
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "esquisita",
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 5.5
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "anda": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEGADA ESTRANHA",
+       "em": "esquisita",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "texto": "Ela também deixou casa. Em Rondônia, um geólogo chamado Amilcar Adamy entrou numa caverna estranha, em 2010. Não foi a água que abriu aquilo, foi bicho, cavando. Somando os corredores, são uns seiscentos metros de túnel.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "toca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "geologa",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RONDÔNIA, 2010",
+       "em": "Rondônia",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "geologa",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "em": "um",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "toca",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.0
+     },
+     "objetos": [],
+     "em": "em#2",
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "cavando",
+     "lugar": "toca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.5
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FOI BICHO",
+       "em": 0.4,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "seiscentos",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "600 METROS",
+       "em": "seiscentos",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "texto": "A principal suspeita é uma preguiça gigante, há mais de dez mil anos. Em alguns pontos, a toca passa de três metros de altura. Tem apartamento por aí que é bem menor.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.5
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "+ DE 10 MIL ANOS",
+       "em": "anos",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "toca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.9,
+      "giro": 0.3
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "em": "Em",
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "altura",
+     "lugar": "toca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.0
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 METROS",
+       "em": 0.4,
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "texto": "E gente chegou a ver esse animal vivo? Em Mato Grosso, acharam três ossinhos de preguiça gigante com furos feitos por mãos humanas. Pareciam pingentes de colar.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "antigo",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Mato",
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Pareciam",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 2.7,
+      "giro": 0.3
+     },
+     "objetos": [
+      {
+       "tipo": "colar",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PINGENTES DE OSSO",
+       "em": "pingentes",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "texto": "Um estudo de 2023 calculou que eles têm uns vinte e cinco mil anos. Tem pesquisador que discute essa idade. Mas que pessoas e preguiças gigantes viveram na mesma época, isso a ciência aceita.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "25 MIL ANOS",
+       "em": "vinte",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "arqueologo",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "em": "Tem#2",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "mesma",
+     "lugar": "savana",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "antigo",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "preguicao",
+       "x": 0.6,
+       "y": 0,
+       "z": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HOMEM E BICHO",
+       "em": "época",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "texto": "Então, segundo carimbo. Um gigante de garras que andou por aqui e cruzou com gente: verdade.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "VERDADE",
+     "verdade"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "textos": []
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6,
+      "giro": 0,
+      "fixo": true,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.65,
+       "z": 0.9,
+       "texto": "VERDADE",
+       "abre": "verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "verdade",
+       "som": "batida"
+      }
+     ],
+     "textos": [],
+     "em": "por"
+    }
+   ]
+  },
+  {
+   "id": "l01",
+   "texto": "Se você também não sabia que existia pingente de preguiça gigante, deixa o seu gostei, que ajuda muito o canal.",
+   "tom": [
+    "animado"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "objetos": [
+      {
+       "tipo": "preguicinha",
+       "x": 0,
+       "y": 0.1,
+       "z": 0
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEIXA O GOSTEI!",
+       "em": "gostei",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "deixa",
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "texto": "A dúvida agora é outra. Será que alguma sobrou? Essa pergunta já enganou muita gente boa.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    4,
+    "A PELE FRESCA"
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A PELE FRESCA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "entra": "cortina",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "savana",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "confuso"
+      }
+     ],
+     "em": "Essa",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "Em 1895, no sul do Chile, um fazendeiro alemão chamado Hermann Eberhard entrou numa caverna. Achou um pedaço de couro grosso e peludo, de um animal que ninguém reconhecia. E parecia fresco.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "fazendeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHILE, 1895",
+       "em": "Chile",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": "caverna",
+       "som": "passos"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Achou",
+     "lugar": "c_gruta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "b_tecido",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "de#2",
+     "lugar": "neve",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "fazendeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "texto": "Ele pendurou o couro numa árvore, perto de casa. E os cientistas começaram a aparecer.",
+   "tom": [
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "fazenda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "fazendeiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "b_pendura",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_tecido",
+       "x": 0.4,
+       "y": 1.2,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NA ÁRVORE",
+       "em": "árvore",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "cientistas",
+     "lugar": "fazenda",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "fazendeiro",
+       "x": -0.7,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "cientista",
+       "x": 0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "vira": -0.5
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "texto": "Na Argentina, o pesquisador Florentino Ameghino juntou esse tipo de pista com o relato de um viajante. E anunciou, em 1898, que a preguiça gigante ainda estava viva.",
+   "tom": [
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ARGENTINA, 1898",
+       "em": "Argentina",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso"
+      }
+     ],
+     "em": "tipo",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "anunciou",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.7
+     },
+     "objetos": [
+      {
+       "tipo": "preguicinha",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "ESTÁ VIVA!",
+       "em": "viva",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "texto": "Virou notícia. Um jornal de Londres pagou uma expedição para procurar o bicho. O explorador Hesketh Prichard rodou a Patagônia atrás da preguiça.",
+   "tom": [
+    "animado",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "jornalista"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LONDRES",
+       "em": "Londres",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "explorador",
+     "lugar": "neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "explorador",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "suave",
+         "x": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "rodou",
+       "som": "passos"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "texto": "E encontrou o quê? Nenhuma preguiça, e muito vento.",
+   "tom": [
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "neve",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "explorador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA!",
+       "em": "Nenhuma",
+       "cor": "vermelho",
+       "tam": 112
+      }
+     ],
+     "sons": [
+      {
+       "em": "vento",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "texto": "Décadas depois, a ciência aprendeu a medir a idade dessas coisas. O couro fresco tinha mais de dez mil anos. O frio e o ar seco da caverna tinham guardado tudo, como uma geladeira.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "10.000 ANOS",
+       "em": "dez",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "O",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "frio",
+     "lugar": "c_gruta",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "objetos": [
+      {
+       "tipo": "geladeira",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "texto": "Mas segure essa informação. Em ilhas do Caribe, preguiças do chão duraram muito mais. As últimas ainda estavam vivas há pouco mais de quatro mil anos. As pirâmides do Egito já estavam de pé, e tinha preguiça gigante passeando em Cuba.",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "ilha",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "maroto"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "preguiças",
+     "lugar": "ilha",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6
+     },
+     "objetos": [
+      {
+       "tipo": "preguicinha",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "quatro",
+     "lugar": "deserto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4
+     },
+     "objetos": [
+      {
+       "tipo": "c_piramide",
+       "x": -0.6,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4.000 ANOS",
+       "em": "quatro",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "e",
+     "lugar": "deserto",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "texto": "Agora, sim, o nosso cientista. David Oren nasceu nos Estados Unidos, estudou aves e trabalhava no Museu Goeldi, em Belém. Um homem de passarinho, não de monstro.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    5,
+    "A CAÇADA"
+   ],
+   "planos": [
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A CAÇADA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "em": "David",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Museu",
+     "lugar": "predio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "passaro",
+       "x": 0.6,
+       "y": 1.2,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MUSEU GOELDI",
+       "em": "Goeldi",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Viajando pela Amazônia, ele ouvia falar do Mapinguari. No começo, achou que era só lenda. Só que gente de lugares distantes, que nunca tinha se encontrado, contava quase a mesma coisa.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "confuso"
+      }
+     ],
+     "sons": [
+      {
+       "em": "ouvia",
+       "som": "passos"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "lugar": "selva",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "em": "No",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "lugares",
+     "lugar": "povo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "seringueiro",
+       "x": -0.6,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      },
+      {
+       "quem": "indigena",
+       "x": 0.6,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MESMA HISTÓRIA",
+       "em": "quase",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "texto": "Em 1993, ele publicou a ideia numa revista científica do museu. E se a lenda falasse de uma preguiça gigante? E se ela tivesse sobrevivido até pouco tempo atrás, ou até hoje?",
+   "tom": [
+    "normal",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1993",
+       "em": "1993",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "lenda",
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "preguiça",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.5
+     },
+     "objetos": [
+      {
+       "tipo": "preguica",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PREGUIÇA GIGANTE",
+       "em": "preguiça",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "gigante",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "texto": "Imagine a cara dos colegas. Uma pesquisadora disse que aquilo era uma farsa. Outros defenderam que valia a pena escutar quem mora na floresta.",
+   "tom": [
+    "ironico",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado"
+      },
+      {
+       "quem": "professora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FARSA!",
+       "em": "farsa",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Outros",
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "texto": "E ele foi. Até 1999, já eram seis expedições. Andava até nove horas por dia, com calor, chuva e mosquito.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.3,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "suave",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ATÉ 1999",
+       "em": "1999",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "seis",
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "orgulhoso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "6 EXPEDIÇÕES",
+       "em": "expedições",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "calor",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pernilongo",
+       "x": 0.5,
+       "y": 1.5,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "texto": "Várias vezes por dia, ele parava, punha as mãos em volta da boca e soltava o grito do Mapinguari. Lembra da regra número um? Não responda ao grito. O homem estava gritando primeiro.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "grito",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O GRITO",
+       "em": "grito",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "grito",
+       "som": "boing"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Não",
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "REGRA Nº 1",
+       "em": 0.4,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "texto": "Silêncio. Aí, lá do alto, alguém respondeu. Era um passarinho.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.6,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "...",
+       "em": "Silêncio",
+       "cor": "branco",
+       "tam": 120
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "passarinho",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.6
+     },
+     "objetos": [
+      {
+       "tipo": "passaro",
+       "x": 0,
+       "y": 1.35,
+       "z": 0,
+       "esc": 1.6,
+       "cor": "#8d8a97"
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "texto": "Ele também ouviu mais de cinquenta testemunhas. Um caçador contou que, em 1975, o bicho veio andando em pé na direção dele. O cheiro foi tão forte que ele passou dois meses mal, e nunca mais quis entrar na mata.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.5
+      },
+      {
+       "quem": "pescador",
+       "x": 0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "50 TESTEMUNHAS",
+       "em": "cinquenta",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "1975",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1975",
+       "em": "1975",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "cheiro",
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "nunca",
+     "lugar": "vila",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NUNCA MAIS",
+       "em": "nunca",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "texto": "Só que história não é prova. Prova é pelo, é osso, é pegada. E a equipe trouxe material para o laboratório.",
+   "tom": [
+    "normal",
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    6,
+    "O LABORATÓRIO"
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O LABORATÓRIO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "entra": "cortina",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "pelo",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "equipe",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO LABORATÓRIO",
+       "em": "laboratório",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Primeiro, um tufo de pelo. Seria do monstro? Era de cutia.",
+   "tom": [
+    "animado",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "texto": "Depois, cocô misterioso. Muito cocô, tratado como joia. O exame só reconheceu um dono, e era um tamanduá.",
+   "tom": [
+    "animado",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.1,
+        0
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "joia",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 2.5
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TRATADO COMO JOIA",
+       "em": "joia",
+       "cor": "verde",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "texto": "Sobraram os moldes de pegadas. E o próprio Oren avisou que eles não valiam como prova, porque pegada é fácil de falsificar.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 2.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.6,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pegada",
+       "x": 0.0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.4
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Oren",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO VALEM NADA",
+       "em": "prova",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "falsificar",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "maroto"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "texto": "E os caçadores que juravam ter matado um? Oren ouviu alguns. Disseram que jogaram tudo fora, por causa do fedor. É a desculpa mais azarada da história da ciência.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "orgulhoso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MATOU UM!",
+       "em": "matado",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Oren",
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "cacador",
+       "x": 0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "normal",
+       "vira": -0.4
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "fedor",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "cacador",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JOGOU FORA!",
+       "em": 0.35,
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "desculpa",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "texto": "Tem mais um problema. Um animal desse tamanho deixa rastro: osso, dente, filhote. Na Amazônia, ninguém nunca encontrou um resto recente de preguiça gigante.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FALTA O RASTRO",
+       "em": "rastro",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "osso",
+     "lugar": "a_cratera_seca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 2.8,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "osso",
+       "x": 0.0,
+       "y": 0.9,
+       "z": 0,
+       "esc": 1.5
+      },
+      {
+       "tipo": "b_pepita",
+       "x": 0.5,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "ninguém",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA RECENTE",
+       "em": "recente",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "texto": "Terceiro carimbo. O cientista achou prova de que ela está viva? Não achou, e essa preguiça escondida na mata, por enquanto, é lenda.",
+   "tom": [
+    "suspense",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "LENDA",
+     "lenda"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.5,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3º CARIMBO",
+       "em": "carimbo",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "achou",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "sons": [
+      {
+       "em": "achou",
+       "som": "batida"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "em": "e",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADE O BICHO?",
+       "em": "escondida",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "lenda",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.8,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "lenda",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "texto": "Mas cuidado antes de rir dele. Existe um porco-do-mato, o taguá, que a ciência só conhecia por fóssil. Foi descrito em 1930, e dado como extinto. Nos anos setenta, apareceu vivo, na região do Chaco.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "taguá",
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.85,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "anta",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O TAGUÁ",
+       "em": "taguá",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "1930",
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TAGUÁ EM 1930",
+       "em": "1930",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "anos",
+     "lugar": "selva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i08",
+   "texto": "E sabe quem não ficou surpreso? Os moradores, que conheciam o bicho desde sempre.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "pescador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "sempre",
+     "lugar": "selva",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "indigena",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "orgulhoso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JÁ CONHECIAM",
+       "em": "sempre",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "Falta a última pergunta, a mais bonita. De onde saiu o Mapinguari?",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    7,
+    "A MEMÓRIA"
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "7",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A MEMÓRIA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "entra": "cortina",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Mapinguari",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "j01",
+   "texto": "Uma ideia arrepia. Gente antiga viu a preguiça gigante, contou para os filhos, que contaram para os netos. Por milhares de anos, até virar monstro.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "antigo",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "preguica",
+       "x": 0.6,
+       "y": 0,
+       "z": -0.4,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MILHARES DE ANOS",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "contou",
+     "lugar": "b_casa_sertao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "antigo",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "normal",
+       "vira": 0.4
+      },
+      {
+       "quem": "moca1",
+       "x": 0.5,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "normal",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "milhares",
+     "lugar": "b_casa_sertao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "antigo",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "maroto"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIROU MONSTRO",
+       "em": "monstro",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "j02",
+   "texto": "O próprio Oren, anos depois, resumiu assim: a lenda deve ter nascido do contato das pessoas com as últimas preguiças gigantes. Se ainda existe alguma viva, ele disse que não dava para responder.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "lenda",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A LENDA NASCEU ASSIM",
+       "em": "lenda",
+       "cor": "amarelo",
+       "tam": 84
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "preguiças",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0
+     },
+     "objetos": [
+      {
+       "tipo": "preguica",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.95
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "viva",
+     "lugar": "mata",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO DÁ PARA SABER",
+       "em": "responder",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "j03",
+   "texto": "Do outro lado está Câmara Cascudo, um dos maiores estudiosos do nosso folclore. Ele achava que a lenda era nova. Os viajantes do tempo da colônia escreveram sobre tantos monstros, e nenhum falou do Mapinguari. Para ele, era uma mistura de bichos de outras histórias, contada pelos seringueiros.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "folclorista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "folclorista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "um"
+    },
+    {
+     "em": "nova",
+     "lugar": "redacao",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "antiga2",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LENDA NOVA",
+       "em": "nova",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "monstros",
+     "lugar": "b_biblioteca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "folclorista",
+       "x": -0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0.2,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.5
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "mistura",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.5
+     },
+     "fundo": {
+      "cor": "#4287f5",
+      "cor2": "#6cb2f7"
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MISTURA DE BICHOS",
+       "em": "mistura",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "j04",
+   "texto": "Lembrança de milhares de anos, ou história de cem anos atrás? As duas ideias têm bons argumentos, e nenhuma tem prova. Carimbo: sem resposta.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "musica": "suspense",
+   "selos": [
+    [
+     "RESPOSTA",
+     "sem"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.2,
+       "texto": "MILHARES DE ANOS|OU CEM ANOS?",
+       "esc": 0.8
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "As",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BONS ARGUMENTOS",
+       "em": "argumentos",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "fundo": {
+      "cor": "#5a4a9a",
+      "cor2": "#765ec4"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "nenhuma",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Carimbo",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.5,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.8,
+       "z": 0.9,
+       "texto": "SEM RESPOSTA",
+       "abre": "sem",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "Carimbo",
+       "som": "batida"
+      },
+      {
+       "em": "sem",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "z01",
+   "texto": "Vamos fechar a pasta. O monstro de um olho só: lenda. O gigante de garras que viveu com a gente: verdade. A preguiça escondida até hoje: lenda, até alguém trazer um osso. A origem da história: sem resposta.",
+   "tom": [
+    "serio",
+    "normal",
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.2,
+       "texto": "MONSTRO DE UM OLHO|LENDA",
+       "esc": 0.8,
+       "fundo": "#d0453a"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RESUMO",
+       "em": "pasta",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "gigante",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.2,
+       "texto": "GIGANTE DE GARRAS|VERDADE",
+       "esc": 0.8,
+       "fundo": "#2f8a4e"
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "escondida",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.5,
+      "giro": -0.2
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.2,
+       "texto": "PREGUIÇA VIVA|LENDA",
+       "esc": 0.8,
+       "fundo": "#d0453a"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ATÉ UM OSSO",
+       "em": "osso",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "origem",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8,
+      "giro": 0.2
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.5,
+       "z": -0.2,
+       "texto": "ORIGEM DA HISTÓRIA|SEM RESPOSTA",
+       "esc": 0.8,
+       "fundo": "#5a4a9a"
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z02",
+   "texto": "E tem uma coisa que ninguém discute. A mata que guarda essa história é real, e se ela sumir, some até o lugar de procurar.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.5
+     },
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.9,
+      "giro": 0.3
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A MATA É REAL",
+       "em": "real",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": [],
+     "em": "A"
+    },
+    {
+     "em": "sumir",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.6,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "fogueira",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "SOME TUDO!",
+       "em": "some",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z03",
+   "texto": "Agora é com você. Está escuro, você está na mata, e alguém grita o seu nome. Você responde, corre ou finge que não ouviu? Escreve aqui embaixo, e me conta se na sua família tem história de Mapinguari.",
+   "tom": [
+    "normal",
+    "suspense",
+    "ironico",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E AGORA?",
+       "em": "escuro",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "alguém",
+     "lugar": "mata_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "responde",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Escreve",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz"
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AQUI",
+       "em": 0.4,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z04",
+   "texto": "No próximo caso, a gente continua na mata. Um explorador inglês entrou no Mato Grosso atrás de uma cidade perdida, e nunca mais voltou. Se inscreve para não perder. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "explorador",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio"
+      }
+     ],
+     "sons": [
+      {
+       "em": "próximo",
+       "som": "batida"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "em": "Mato",
+     "lugar": "mata",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 2.8
+     },
+     "gente": [
+      {
+       "quem": "explorador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MATO GROSSO",
+       "em": "Grosso",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "inscreve",
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 2.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "acena",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Brasil",
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 9.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "mata",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.35
+      },
+      {
+       "quem": "mapinguari",
+       "x": 2.6,
+       "z": -0.4,
+       "faz": "acena",
+       "cara": "maroto",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  }
+ ]
+}
