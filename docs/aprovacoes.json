@@ -491,5 +491,16 @@
   "pedido": 140,
   "aprovado": "2026-12-28T21:09:06-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "guerra-da-lagosta",
+  "gravacao": 52033322775,
+  "lacre": "7b47e293f3733b91c3a900a6cf15e4f1",
+  "video": "",
+  "titulo": "Guerra da lagosta: Brasil e França quase brigaram #shorts",
+  "horario": "2027-01-12T12:00",
+  "pedido": 141,
+  "aprovado": "2026-12-28T21:09:11-03:00",
+  "estado": "valida"
  }
 ]
