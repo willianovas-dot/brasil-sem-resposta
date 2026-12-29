@@ -1,6 +1,19 @@
 {
- "quando": "2026-12-29T19:01-03:00",
+ "quando": "2026-12-29T20:44-03:00",
  "videos": {
+  "mascaras-de-chumbo-longo": {
+   "nota": 35,
+   "partes": [
+    32,
+    0,
+    3,
+    0
+   ],
+   "motivos": [
+    "2.997 leituras na Wikipédia no mês",
+    "procura subiu 100% na semana"
+   ]
+  },
   "serra-pelada": {
    "nota": 27,
    "partes": [
@@ -64,12 +77,12 @@
    ]
   },
   "villas-boas": {
-   "nota": 19,
+   "nota": 20,
    "partes": [
     15,
     0,
     5,
-    -1
+    0
    ],
    "motivos": [
     "514 leituras na Wikipédia no mês",
@@ -89,12 +102,12 @@
    ]
   },
   "disco-da-trindade": {
-   "nota": 18,
+   "nota": 19,
    "partes": [
     4,
     10,
     5,
-    -1
+    0
    ],
    "motivos": [
     "a data da história é daqui a 18 dias",
@@ -126,9 +139,9 @@
    ]
   },
   "meteorito-bendego": {
-   "nota": 17,
+   "nota": 18,
    "partes": [
-    12,
+    13,
     0,
     5,
     0
@@ -343,16 +356,6 @@
     "procura subiu 55% na semana"
    ]
   },
-  "mascaras-de-chumbo-longo": {
-   "nota": 8,
-   "partes": [
-    6,
-    0,
-    3,
-    -1
-   ],
-   "motivos": []
-  },
   "tunguska-brasileiro": {
    "nota": 8,
    "partes": [
@@ -390,9 +393,9 @@
    ]
   },
   "dia-virou-noite": {
-   "nota": 7,
+   "nota": 6,
    "partes": [
-    2,
+    1,
     0,
     5,
     0

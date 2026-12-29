@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-29T19:00-03:00",
+ "quando": "2026-12-29T20:43-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -98,7 +98,7 @@
   },
   {
    "nome": "Operação Prato",
-   "nota": 62,
+   "nota": 63,
    "motivos": [
     "1.873 leituras no mês",
     "muito buscado no YouTube"
@@ -112,6 +112,24 @@
     "operação prato ei nerd"
    ],
    "resumo": "Militares investigam luzes no céu do Pará, em 1977",
+   "categoria": "ovni"
+  },
+  {
+   "nome": "ET de Varginha",
+   "nota": 58,
+   "motivos": [
+    "muito buscado no YouTube",
+    "aniversário em 22 dias"
+   ],
+   "buscas": [
+    "et de varginha",
+    "et de varginha video",
+    "et de varginha musica",
+    "et de varginha documentário",
+    "et de varginha video original",
+    "et de varginha the noite"
+   ],
+   "resumo": "Três jovens e uma criatura em Minas, em 1996",
    "categoria": "ovni"
   },
   {
@@ -144,24 +162,6 @@
    ],
    "resumo": "A velha que assobia de noite e pede tabaco",
    "categoria": "lenda"
-  },
-  {
-   "nome": "ET de Varginha",
-   "nota": 57,
-   "motivos": [
-    "muito buscado no YouTube",
-    "aniversário em 22 dias"
-   ],
-   "buscas": [
-    "et de varginha",
-    "et de varginha video",
-    "et de varginha musica",
-    "et de varginha documentário",
-    "et de varginha video original",
-    "et de varginha the noite"
-   ],
-   "resumo": "Três jovens e uma criatura em Minas, em 1996",
-   "categoria": "ovni"
   },
   {
    "nome": "O padre dos balões",
@@ -561,8 +561,8 @@
     "pororoca rio amazonas",
     "pororoca richard",
     "pororoca melody",
-    "pororoca me leva",
-    "pororoca de chorume"
+    "pororocas parawaras",
+    "pororoca me leva"
    ],
    "resumo": "A onda que sobe o rio e derruba barranco",
    "categoria": "lugar misterioso"
@@ -609,8 +609,8 @@
     "purussaurus ark",
     "purussaurus mattel",
     "purussaurus vs titanoboa",
-    "purussaurus vs deinosuchus",
-    "purussaurus the isle"
+    "purussaurus the isle",
+    "purussaurus path of titans"
    ],
    "resumo": "O bicho do Acre maior que um ônibus",
    "categoria": "lugar misterioso"
@@ -661,6 +661,20 @@
    "categoria": "lenda"
   },
   {
+   "nome": "O disco voador da Ilha da Trindade",
+   "nota": 35,
+   "motivos": [
+    "172 leituras no mês",
+    "aniversário em 18 dias"
+   ],
+   "buscas": [
+    "ovni ilha da trindade",
+    "ovni que apareceu no brasil"
+   ],
+   "resumo": "A foto tirada de um navio da Marinha, em 1958",
+   "categoria": "ovni"
+  },
+  {
    "nome": "Pedra do Ingá",
    "nota": 35,
    "motivos": [
@@ -689,23 +703,6 @@
     "bebe diabolico"
    ],
    "resumo": "O jornal que inventou um monstro no ABC, em 1975",
-   "categoria": "lenda"
-  },
-  {
-   "nome": "A Cuca de verdade",
-   "nota": 35,
-   "motivos": [
-    "790 leituras no mês"
-   ],
-   "buscas": [
-    "cuca folclore",
-    "cuca folclore musica",
-    "cuca folclore desenho",
-    "cuca folclore sitio do picapáu amarelo",
-    "fantasia cuca folclore",
-    "apresentacao cuca folclore"
-   ],
-   "resumo": "De onde veio o monstro da canção de ninar",
    "categoria": "lenda"
   },
   {
@@ -744,18 +741,21 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "O disco voador da Ilha da Trindade",
+   "nome": "A Cuca de verdade",
    "nota": 34,
    "motivos": [
-    "172 leituras no mês",
-    "aniversário em 18 dias"
+    "790 leituras no mês"
    ],
    "buscas": [
-    "ovni ilha da trindade",
-    "ovni entrando no mar"
+    "cuca folclore",
+    "cuca folclore musica",
+    "cuca folclore desenho",
+    "cuca folclore sitio do picapáu amarelo",
+    "fantasia cuca folclore",
+    "apresentacao cuca folclore"
    ],
-   "resumo": "A foto tirada de um navio da Marinha, em 1958",
-   "categoria": "ovni"
+   "resumo": "De onde veio o monstro da canção de ninar",
+   "categoria": "lenda"
   },
   {
    "nome": "Capelobo",
@@ -801,29 +801,11 @@
    "buscas": [
     "caso villas boas",
     "caso glauco villas boas",
-    "caso antônio villas boas",
-    "caso antonio vilas boas"
+    "caso antônio villas boas"
    ],
    "resumo": "O agricultor que disse ter entrado numa nave, em 1957",
    "categoria": "ovni",
    "cuidado": "Só a parte da nave, sem detalhe sexual"
-  },
-  {
-   "nome": "O sequestro do voo 375",
-   "nota": 32,
-   "motivos": [
-    "918 leituras no mês"
-   ],
-   "buscas": [
-    "voo vasp 375",
-    "voo vasp 375 filme",
-    "voo vasp 375 filme completo",
-    "voo vasp sequestrado",
-    "voo vasp"
-   ],
-   "resumo": "O piloto virou o avião de cabeça para baixo, em 1988",
-   "categoria": "crime",
-   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "França Antártica",
@@ -888,6 +870,21 @@
    ],
    "resumo": "Um rei fugiu com a corte inteira de navio, em 1807",
    "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "O sequestro do voo 375",
+   "nota": 30,
+   "motivos": [
+    "918 leituras no mês"
+   ],
+   "buscas": [
+    "voo vasp 375",
+    "voo vasp 375 filme",
+    "voo vasp 375 filme completo"
+   ],
+   "resumo": "O piloto virou o avião de cabeça para baixo, em 1988",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "O castelinho da Rua Apa",
@@ -986,21 +983,6 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
-   "nome": "Igatu, a cidade de pedra",
-   "nota": 27,
-   "motivos": [
-    "295 leituras no mês"
-   ],
-   "buscas": [
-    "igatu bahia",
-    "cidade de igatu bahia",
-    "igatu chapada diamantina",
-    "igatu chapada diamantina luzes"
-   ],
-   "resumo": "O garimpo de diamante que virou ruína",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "Salamanca do Jarau",
    "nota": 26,
    "motivos": [
@@ -1014,6 +996,20 @@
    ],
    "resumo": "A princesa lagartixa que guarda um tesouro no Sul",
    "categoria": "lenda"
+  },
+  {
+   "nome": "Igatu, a cidade de pedra",
+   "nota": 26,
+   "motivos": [
+    "295 leituras no mês"
+   ],
+   "buscas": [
+    "igatu bahia",
+    "cidade de igatu bahia",
+    "igatu chapada diamantina"
+   ],
+   "resumo": "O garimpo de diamante que virou ruína",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "O Plano Cohen",
@@ -1081,20 +1077,6 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Pedra da Gávea",
-   "nota": 24,
-   "motivos": [
-    "613 leituras no mês"
-   ],
-   "buscas": [
-    "mistério da pedra da gávea",
-    "pedra da gávea carrasqueira",
-    "pedra da gavea trilha"
-   ],
-   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "A perna cabeluda",
    "nota": 24,
    "motivos": [
@@ -1122,6 +1104,19 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "Pedra da Gávea",
+   "nota": 23,
+   "motivos": [
+    "613 leituras no mês"
+   ],
+   "buscas": [
+    "mistério da pedra da gávea",
+    "pedra da gávea carrasqueira"
+   ],
+   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "Terremoto de João Câmara",
    "nota": 22,
    "motivos": [
@@ -1139,7 +1134,7 @@
   },
   {
    "nome": "Noite dos Discos Voadores",
-   "nota": 20,
+   "nota": 21,
    "motivos": [
     "351 leituras no mês"
    ],
@@ -1208,11 +1203,11 @@
   },
   {
    "nome": "Caso Barroso",
-   "nota": 16,
+   "nota": 17,
    "motivos": [],
    "buscas": [
-    "caso de abdução no brasil",
-    "caso de ovnis no brasil"
+    "caso barroso",
+    "caso de abdução no brasil"
    ],
    "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
    "categoria": "ovni"
@@ -1245,6 +1240,14 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "Voo VASP 169 e o OVNI",
+   "nota": 15,
+   "motivos": [],
+   "buscas": [],
+   "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
+   "categoria": "ovni"
+  },
+  {
    "nome": "A fotografia inventada em Campinas",
    "nota": 15,
    "motivos": [
@@ -1275,14 +1278,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Voo VASP 169 e o OVNI",
-   "nota": 14,
-   "motivos": [],
-   "buscas": [],
-   "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
-   "categoria": "ovni"
-  },
-  {
    "nome": "O navio Bahia",
    "nota": 13,
    "motivos": [
@@ -1296,6 +1291,19 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "A preguiça gigante",
+   "nota": 11,
+   "motivos": [
+    "160 leituras no mês"
+   ],
+   "buscas": [
+    "preguiça gigante encontrada no brasil",
+    "preguiça gigante"
+   ],
+   "resumo": "O bicho de 6 metros que andava pelo Brasil",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "Sete Cidades do Piauí",
    "nota": 11,
    "motivos": [
@@ -1306,18 +1314,6 @@
     "sete cidades legião urbana"
    ],
    "resumo": "Pedras que parecem ruínas de um povo perdido",
-   "categoria": "lugar misterioso"
-  },
-  {
-   "nome": "A preguiça gigante",
-   "nota": 10,
-   "motivos": [
-    "160 leituras no mês"
-   ],
-   "buscas": [
-    "preguiça gigante encontrada no brasil"
-   ],
-   "resumo": "O bicho de 6 metros que andava pelo Brasil",
    "categoria": "lugar misterioso"
   },
   {
@@ -1346,15 +1342,15 @@
   }
  ],
  "alta": [
-  "insolação",
-  "brkm5",
-  "burnley",
-  "neo química arena",
-  "departamento de polícia federal",
-  "michael schumacher",
-  "vitor bueno",
-  "linha 7-rubi",
-  "davi brito",
-  "papa"
+  "resumo da novela por você",
+  "hornets x magic",
+  "pis",
+  "apple martin",
+  "advogado",
+  "pacers x clippers",
+  "mogi x brasília basquete",
+  "mar-a-lago",
+  "corinthians x caxias do sul",
+  "sergio rochet"
  ]
 }
