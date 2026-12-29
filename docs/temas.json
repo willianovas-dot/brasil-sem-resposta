@@ -4,7 +4,7 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "roubo-da-taca, taca-da-copa",
-  "nota": 27
+  "nota": 29
  },
  {
   "nome": "ET de Varginha",
@@ -37,7 +37,7 @@
   "curto": "agendado",
   "longo": "pronto para gravar",
   "cuidado": "É lenda: deixar isso bem claro",
-  "nota": 44,
+  "nota": 43,
   "escolhido": 2,
   "pasta": "mapinguari, mapinguari-longo"
  },
@@ -46,7 +46,7 @@
   "resumo": "A ilha de São Paulo onde ninguém pode morar",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 49,
+  "nota": 50,
   "escolhido": 1,
   "pasta": "ilha-das-cobras, ilha-das-cobras-longo"
  },
@@ -56,7 +56,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 73,
+  "nota": 77,
   "pasta": "cesio-137"
  },
  {
@@ -65,7 +65,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 70,
+  "nota": 73,
   "pasta": "bateau-mouche"
  },
  {
@@ -83,7 +83,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 63,
+  "nota": 64,
   "pasta": "edificio-joelma"
  },
  {
@@ -91,7 +91,7 @@
   "resumo": "A cidade que o dono da Ford criou na Amazônia",
   "curto": "aprovado, esperando o YouTube",
   "longo": "na fila",
-  "nota": 49,
+  "nota": 51,
   "pasta": "fordlandia"
  },
  {
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 22,
+  "nota": 21,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -133,7 +133,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-da-gavea",
-  "nota": 22
+  "nota": 23
  },
  {
   "nome": "Serra Pelada",
@@ -142,7 +142,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "serra-pelada",
-  "nota": 53
+  "nota": 55
  },
  {
   "nome": "O Titanic brasileiro",
@@ -169,7 +169,7 @@
   "curto": "esperando aprovação",
   "longo": "pronto para gravar",
   "pasta": "aviao-varig, aviao-varig-longo",
-  "nota": 23
+  "nota": 27
  },
  {
   "nome": "Ratanabá",
@@ -178,7 +178,7 @@
   "curto": "aprovado, esperando o YouTube",
   "longo": "na fila",
   "pasta": "ratanaba",
-  "nota": 42
+  "nota": 41
  },
  {
   "nome": "Pedra do Ingá",
@@ -186,7 +186,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-do-inga",
-  "nota": 34
+  "nota": 35
  },
  {
   "nome": "Macaco Tião",
@@ -200,7 +200,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "preguica-gigante",
-  "nota": 10
+  "nota": 11
  },
  {
   "nome": "O roubo do Banco Central",
@@ -265,7 +265,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 33
+  "nota": 36
  },
  {
   "nome": "A guerra da lagosta",
@@ -310,7 +310,7 @@
   "curto": "aprovado, esperando o YouTube",
   "longo": "na fila",
   "pasta": "voo-varig-254",
-  "nota": 49
+  "nota": 51
  },
  {
   "nome": "Lampião e o filme",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 32
+  "nota": 34
  },
  {
   "nome": "Império do Acre",
@@ -652,7 +652,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 11,
-  "nota": 46
+  "nota": 47
  },
  {
   "nome": "Furacão Catarina",
@@ -669,7 +669,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 9,
-  "nota": 41
+  "nota": 42
  },
  {
   "nome": "Caipora",
@@ -677,7 +677,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 8,
-  "nota": 41
+  "nota": 43
  },
  {
   "nome": "Iara, a mãe d'água",
@@ -693,7 +693,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 6,
-  "nota": 38
+  "nota": 36
  },
  {
   "nome": "Capelobo",
@@ -701,7 +701,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 5,
-  "nota": 32
+  "nota": 34
  },
  {
   "nome": "O bebê-diabo",
@@ -709,28 +709,35 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 4,
-  "nota": 32
+  "nota": 35
  },
  {
   "nome": "Monte Roraima",
   "resumo": "A montanha de topo reto que inspirou um mundo perdido",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 63
+  "nota": 64
  },
  {
   "nome": "Matinta Pereira",
   "resumo": "A velha que assobia de noite e pede tabaco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 57
+  "nota": 58
+ },
+ {
+  "nome": "Lençóis Maranhenses",
+  "resumo": "O deserto que enche de lagoa",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 53
  },
  {
   "nome": "Revolta dos Malês",
   "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 51
+  "nota": 52
  },
  {
   "nome": "Tiradentes: a cabeça que sumiu",
@@ -741,26 +748,12 @@
   "nota": 51
  },
  {
-  "nome": "Lençóis Maranhenses",
-  "resumo": "O deserto que enche de lagoa",
-  "curto": "na fila",
-  "longo": "na fila",
-  "nota": 51
- },
- {
   "nome": "A fuga de helicóptero do Escadinha",
   "resumo": "Saiu do presídio pelo ar, em 1985",
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 50
- },
- {
-  "nome": "O milagre do Padre Cícero",
-  "resumo": "A hóstia que teria virado sangue, em 1889",
-  "curto": "na fila",
-  "longo": "na fila",
-  "nota": 50
+  "nota": 51
  },
  {
   "nome": "A tragédia do circo de Niterói",
@@ -771,18 +764,25 @@
   "nota": 49
  },
  {
+  "nome": "O milagre do Padre Cícero",
+  "resumo": "A hóstia que teria virado sangue, em 1889",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 48
+ },
+ {
   "nome": "Ronald Biggs no Rio",
   "resumo": "O ladrão do trem inglês que se escondeu no Brasil",
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 48
+  "nota": 47
  },
  {
   "nome": "A pororoca",
   "resumo": "A onda que sobe o rio e derruba barranco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 45
+  "nota": 40
  }
 ]
