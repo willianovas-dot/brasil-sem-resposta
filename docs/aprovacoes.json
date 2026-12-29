@@ -403,5 +403,16 @@
   "pedido": 131,
   "aprovado": "2026-12-28T21:08:27-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "revolta-da-chibata",
+  "gravacao": 52088557296,
+  "lacre": "c31749ddb08aec9b22e7c944f1e31e1f",
+  "video": "",
+  "titulo": "Revolta da Chibata: os canhões apontados para o Rio #shorts",
+  "horario": "2027-01-09T18:00",
+  "pedido": 132,
+  "aprovado": "2026-12-28T21:08:31-03:00",
+  "estado": "valida"
  }
 ]
