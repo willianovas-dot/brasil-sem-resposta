@@ -425,5 +425,16 @@
   "pedido": 133,
   "aprovado": "2026-12-28T21:08:35-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "padre-landell",
+  "gravacao": 52058519435,
+  "lacre": "9e29aebbb11e3c2942044df7bb9aec3a",
+  "video": "",
+  "titulo": "Padre Landell: o brasileiro que falou pelo ar em 1900 #shorts",
+  "horario": "2027-01-10T12:00",
+  "pedido": 134,
+  "aprovado": "2026-12-28T21:08:40-03:00",
+  "estado": "valida"
  }
 ]
