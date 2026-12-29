@@ -447,5 +447,16 @@
   "pedido": 135,
   "aprovado": "2026-12-28T21:08:45-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "manuscrito-512",
+  "gravacao": 52032904725,
+  "lacre": "f8bc40cccdaa44da0ac997fb7ec6aee1",
+  "video": "",
+  "titulo": "Manuscrito 512: a cidade perdida no sertão da Bahia #shorts",
+  "horario": "2027-01-11T07:00",
+  "pedido": 136,
+  "aprovado": "2026-12-28T21:08:50-03:00",
+  "estado": "valida"
  }
 ]
