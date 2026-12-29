@@ -546,5 +546,16 @@
   "pedido": 145,
   "aprovado": "2026-12-28T21:09:30-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "jogo-do-bicho",
+  "gravacao": 52032782800,
+  "lacre": "6d5525b6ccadc75a0da3dadee7381d21",
+  "video": "",
+  "titulo": "Jogo do bicho: ele nasceu dentro de um zoológico #shorts",
+  "horario": "2026-12-29T01:19",
+  "pedido": 147,
+  "aprovado": "2026-12-29T00:07:01-03:00",
+  "estado": "valida"
  }
 ]
