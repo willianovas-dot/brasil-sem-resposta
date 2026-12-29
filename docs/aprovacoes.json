@@ -480,5 +480,16 @@
   "pedido": 139,
   "aprovado": "2026-12-28T21:09:02-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "hans-staden",
+  "gravacao": 52053630561,
+  "lacre": "bbd445c3db7ddbfd4162f6c1ebe9341c",
+  "video": "",
+  "titulo": "Hans Staden: o prisioneiro que se salvou na conversa #shorts",
+  "horario": "2027-01-12T07:00",
+  "pedido": 140,
+  "aprovado": "2026-12-28T21:09:06-03:00",
+  "estado": "valida"
  }
 ]
