@@ -376,5 +376,19 @@
   "para": "2027-01-10T07:00",
   "aprovado": "2026-12-28T21:08:37-03:00",
   "tentou": "2026-12-28T21:06:09-03:00"
+ },
+ {
+  "ep": "padre-landell",
+  "gravacao": 52058519435,
+  "titulo": "Padre Landell: o brasileiro que falou pelo ar em 1900",
+  "descricao": "Padre Landell de Moura: em 3 de junho de 1900, em São Paulo, ele transmitiu a voz sem fio, meses antes do americano Fessenden. Chamaram de bruxo e quebraram os aparelhos dele.\n\nQuem merece o título de pai do rádio? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nRevista Khronos, USP: https://revistas.usp.br/khronos/article/download/206421/191256/605402\nAgência FAPESP: https://agencia.fapesp.br/quem-inventou-o-radio/5636\nSesc São Paulo: https://portal.sescsp.org.br/online/artigo/compartilhar/4861_TRISTE+HISTORIA+DE+UM+HEROI+SEM+GLORIA\nWikipedia: https://en.wikipedia.org/wiki/Roberto_Landell_de_Moura\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#padrelandell #radio #inventorbrasileiro #historiadobrasil #ciencia",
+  "tipo": "curto",
+  "segundos": 73,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/padre-landell-52058519435.mp4",
+  "quando": "2026-12-27T02:05:38-03:00",
+  "lacre": "9e29aebbb11e3c2942044df7bb9aec3a",
+  "para": "2027-01-10T12:00",
+  "aprovado": "2026-12-28T21:08:41-03:00",
+  "tentou": "2026-12-28T21:06:09-03:00"
  }
 ]
