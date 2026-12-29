@@ -229,7 +229,9 @@
   "horario": "2027-01-03T18:00",
   "pedido": 112,
   "aprovado": "2026-12-28T19:50:27-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/BdB-lGj5MMQ",
+  "fim": "2026-12-29T16:09:57-03:00"
  },
  {
   "ep": "roubo-do-banco-central",
