@@ -392,5 +392,16 @@
   "pedido": 130,
   "aprovado": "2026-12-28T21:08:22-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "ilha-da-trindade-tesouro",
+  "gravacao": 52033106420,
+  "lacre": "18c43a9d632efc9ec5b974e0752e967f",
+  "video": "",
+  "titulo": "Tesouro da Ilha da Trindade: ouro pirata no Brasil? #shorts",
+  "horario": "2027-01-09T12:00",
+  "pedido": 131,
+  "aprovado": "2026-12-28T21:08:27-03:00",
+  "estado": "valida"
  }
 ]
