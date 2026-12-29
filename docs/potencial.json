@@ -1,6 +1,19 @@
 {
- "quando": "2026-12-29T14:15-03:00",
+ "quando": "2026-12-29T14:21-03:00",
  "videos": {
+  "mascaras-de-chumbo-longo": {
+   "nota": 35,
+   "partes": [
+    32,
+    0,
+    3,
+    0
+   ],
+   "motivos": [
+    "2.997 leituras na Wikipédia no mês",
+    "procura subiu 100% na semana"
+   ]
+  },
   "serra-pelada": {
    "nota": 27,
    "partes": [
@@ -234,6 +247,18 @@
     "640 leituras na Wikipédia no mês"
    ]
   },
+  "cassinos-1946": {
+   "nota": 15,
+   "partes": [
+    10,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "335 leituras na Wikipédia no mês"
+   ]
+  },
   "imperio-do-acre": {
    "nota": 13,
    "partes": [
@@ -247,9 +272,9 @@
    ]
   },
   "submarinos-1942": {
-   "nota": 13,
+   "nota": 12,
    "partes": [
-    8,
+    7,
     0,
     5,
     0
@@ -281,16 +306,6 @@
    "motivos": [
     "12 leituras na Wikipédia no mês"
    ]
-  },
-  "mascaras-de-chumbo-longo": {
-   "nota": 10,
-   "partes": [
-    7,
-    0,
-    3,
-    0
-   ],
-   "motivos": []
   },
   "dinossauros-uberaba": {
    "nota": 10,
@@ -377,16 +392,6 @@
     "procura subiu 31% na semana"
    ]
   },
-  "cassinos-1946": {
-   "nota": 7,
-   "partes": [
-    2,
-    0,
-    5,
-    0
-   ],
-   "motivos": []
-  },
   "dia-virou-noite": {
    "nota": 7,
    "partes": [
@@ -398,9 +403,9 @@
    "motivos": []
   },
   "lobisomem-de-joanopolis": {
-   "nota": 7,
+   "nota": 6,
    "partes": [
-    2,
+    1,
     0,
     5,
     0

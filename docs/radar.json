@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-29T14:14-03:00",
+ "quando": "2026-12-29T14:20-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -54,7 +54,7 @@
     "bateau mouche naufrágio",
     "bateau mouche o naufrágio da justiça",
     "bateau mouche canal 90",
-    "bateau mouche filme"
+    "bateau mouche beto ribeiro"
    ],
    "resumo": "O barco que afundou na noite de Ano-Novo, em 1988",
    "categoria": "tragédia",
@@ -62,7 +62,7 @@
   },
   {
    "nome": "Máscaras de Chumbo",
-   "nota": 66,
+   "nota": 65,
    "motivos": [
     "2.997 leituras no mês",
     "subiu 100% nesta semana"
@@ -91,7 +91,7 @@
     "edifício joelma assombrado",
     "edifício joelma 13 almas",
     "edifício joelma beto ribeiro",
-    "edifício joelma atualmente"
+    "edifício joelma podcast"
    ],
    "resumo": "O incêndio de 1974 e as histórias que ficaram",
    "categoria": "tragédia",
@@ -155,11 +155,11 @@
    ],
    "buscas": [
     "matinta pereira",
-    "matinta pereira lenda",
     "matinta pereira musica",
     "matinta pereira assobio",
     "matinta pereira canto",
-    "matinta pereira cidade invisível"
+    "matinta pereira cidade invisível",
+    "matinta pereira dpa"
    ],
    "resumo": "A velha que assobia de noite e pede tabaco",
    "categoria": "lenda"
@@ -287,6 +287,40 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "A fuga de helicóptero do Escadinha",
+   "nota": 51,
+   "motivos": [
+    "1.432 leituras no mês",
+    "aniversário em 2 dias"
+   ],
+   "buscas": [
+    "escadinha fuga helicóptero",
+    "escadinha fuga",
+    "fuga escadinha helicoptero",
+    "escadinha fuga cinematográfica"
+   ],
+   "resumo": "Saiu do presídio pelo ar, em 1985",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Fordlândia",
+   "nota": 50,
+   "motivos": [
+    "1.436 leituras no mês"
+   ],
+   "buscas": [
+    "fordlândia",
+    "fordlândia no pará",
+    "fordlândia hoje",
+    "fordlândia a cidade esquecida de henry ford",
+    "fordlândia documentário",
+    "fordlândia cidade fantasma"
+   ],
+   "resumo": "A cidade que o dono da Ford criou na Amazônia",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "Ilha das Cobras",
    "nota": 50,
    "motivos": [
@@ -301,39 +335,6 @@
     "ilha da queimada grande discovery channel"
    ],
    "resumo": "A ilha de São Paulo onde ninguém pode morar",
-   "categoria": "lugar misterioso"
-  },
-  {
-   "nome": "A fuga de helicóptero do Escadinha",
-   "nota": 50,
-   "motivos": [
-    "1.432 leituras no mês",
-    "aniversário em 2 dias"
-   ],
-   "buscas": [
-    "escadinha fuga helicóptero",
-    "escadinha fuga",
-    "escadinha fuga cinematográfica"
-   ],
-   "resumo": "Saiu do presídio pelo ar, em 1985",
-   "categoria": "crime",
-   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "Fordlândia",
-   "nota": 49,
-   "motivos": [
-    "1.436 leituras no mês"
-   ],
-   "buscas": [
-    "fordlândia",
-    "fordlândia no pará",
-    "fordlândia hoje",
-    "fordlândia a cidade esquecida de henry ford",
-    "fordlândia documentário",
-    "fordlândia cidade fantasma"
-   ],
-   "resumo": "A cidade que o dono da Ford criou na Amazônia",
    "categoria": "lugar misterioso"
   },
   {
@@ -628,6 +629,21 @@
    "cuidado": "É lenda: deixar isso bem claro"
   },
   {
+   "nome": "O disco voador da Ilha da Trindade",
+   "nota": 36,
+   "motivos": [
+    "172 leituras no mês",
+    "aniversário em 18 dias"
+   ],
+   "buscas": [
+    "ovni ilha da trindade",
+    "ovni que apareceu no brasil",
+    "ovni entrando no mar"
+   ],
+   "resumo": "A foto tirada de um navio da Marinha, em 1958",
+   "categoria": "ovni"
+  },
+  {
    "nome": "Iara, a mãe d'água",
    "nota": 36,
    "motivos": [
@@ -661,20 +677,6 @@
    "categoria": "lenda"
   },
   {
-   "nome": "O disco voador da Ilha da Trindade",
-   "nota": 35,
-   "motivos": [
-    "172 leituras no mês",
-    "aniversário em 18 dias"
-   ],
-   "buscas": [
-    "ovni ilha da trindade",
-    "ovni que apareceu no brasil"
-   ],
-   "resumo": "A foto tirada de um navio da Marinha, em 1958",
-   "categoria": "ovni"
-  },
-  {
    "nome": "Pedra do Ingá",
    "nota": 35,
    "motivos": [
@@ -703,6 +705,23 @@
     "bebe diabolico"
    ],
    "resumo": "O jornal que inventou um monstro no ABC, em 1975",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "A Cuca de verdade",
+   "nota": 35,
+   "motivos": [
+    "790 leituras no mês"
+   ],
+   "buscas": [
+    "cuca folclore",
+    "cuca folclore musica",
+    "cuca folclore desenho",
+    "cuca folclore sitio do picapáu amarelo",
+    "fantasia cuca folclore",
+    "apresentacao cuca folclore"
+   ],
+   "resumo": "De onde veio o monstro da canção de ninar",
    "categoria": "lenda"
   },
   {
@@ -758,23 +777,6 @@
    "cuidado": "Só a parte da nave, sem detalhe sexual"
   },
   {
-   "nome": "A Cuca de verdade",
-   "nota": 34,
-   "motivos": [
-    "790 leituras no mês"
-   ],
-   "buscas": [
-    "cuca folclore",
-    "cuca folclore musica",
-    "cuca folclore desenho",
-    "cuca folclore sitio do picapáu amarelo",
-    "fantasia cuca folclore",
-    "apresentacao cuca folclore"
-   ],
-   "resumo": "De onde veio o monstro da canção de ninar",
-   "categoria": "lenda"
-  },
-  {
    "nome": "Capelobo",
    "nota": 34,
    "motivos": [
@@ -785,8 +787,8 @@
     "capelobo o filme",
     "capelobo lenda",
     "capelobo reggae",
-    "capelobo vs lobisomem",
-    "capelobo na vida real"
+    "capelobo capelobo",
+    "capelobo vs lobisomem"
    ],
    "resumo": "Focinho de tamanduá e corpo de gente",
    "categoria": "lenda"
@@ -986,6 +988,21 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
+   "nome": "Igatu, a cidade de pedra",
+   "nota": 27,
+   "motivos": [
+    "295 leituras no mês"
+   ],
+   "buscas": [
+    "igatu bahia",
+    "cidade de igatu bahia",
+    "igatu chapada diamantina",
+    "igatu chapada diamantina luzes"
+   ],
+   "resumo": "O garimpo de diamante que virou ruína",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "Salamanca do Jarau",
    "nota": 26,
    "motivos": [
@@ -999,20 +1016,6 @@
    ],
    "resumo": "A princesa lagartixa que guarda um tesouro no Sul",
    "categoria": "lenda"
-  },
-  {
-   "nome": "Igatu, a cidade de pedra",
-   "nota": 26,
-   "motivos": [
-    "295 leituras no mês"
-   ],
-   "buscas": [
-    "igatu bahia",
-    "cidade de igatu bahia",
-    "igatu chapada diamantina"
-   ],
-   "resumo": "O garimpo de diamante que virou ruína",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "O Plano Cohen",
@@ -1080,6 +1083,20 @@
    "categoria": "lugar misterioso"
   },
   {
+   "nome": "Pedra da Gávea",
+   "nota": 24,
+   "motivos": [
+    "613 leituras no mês"
+   ],
+   "buscas": [
+    "mistério da pedra da gávea",
+    "pedra da gávea carrasqueira",
+    "pedra da gavea trilha"
+   ],
+   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "A perna cabeluda",
    "nota": 24,
    "motivos": [
@@ -1105,19 +1122,6 @@
    "resumo": "Foram para a guerra com facão e enxada, em 1823",
    "categoria": "tragédia",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "Pedra da Gávea",
-   "nota": 23,
-   "motivos": [
-    "613 leituras no mês"
-   ],
-   "buscas": [
-    "mistério da pedra da gávea",
-    "pedra da gávea carrasqueira"
-   ],
-   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "Terremoto de João Câmara",
@@ -1205,6 +1209,17 @@
    "categoria": "lenda"
   },
   {
+   "nome": "Caso Barroso",
+   "nota": 17,
+   "motivos": [],
+   "buscas": [
+    "caso barroso",
+    "caso de abdução no brasil"
+   ],
+   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
+   "categoria": "ovni"
+  },
+  {
    "nome": "O cofre do Adhemar",
    "nota": 15,
    "motivos": [],
@@ -1237,14 +1252,6 @@
    "motivos": [],
    "buscas": [],
    "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
-   "categoria": "ovni"
-  },
-  {
-   "nome": "Caso Barroso",
-   "nota": 15,
-   "motivos": [],
-   "buscas": [],
-   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
    "categoria": "ovni"
   },
   {
@@ -1342,6 +1349,8 @@
   }
  ],
  "alta": [
+  "jakarta",
+  "vg notícias - vgn",
   "jon jones",
   "wadi degla",
   "luighi",
@@ -1349,8 +1358,6 @@
   "ghost of yotei pc",
   "caixão",
   "minha casa, minha vida",
-  "gasolina",
-  "rodovia presidente dutra",
-  "al ain"
+  "gasolina"
  ]
 }
