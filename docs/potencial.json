@@ -1,19 +1,6 @@
 {
- "quando": "2026-12-29T08:15-03:00",
+ "quando": "2026-12-29T14:15-03:00",
  "videos": {
-  "mascaras-de-chumbo-longo": {
-   "nota": 35,
-   "partes": [
-    32,
-    0,
-    3,
-    0
-   ],
-   "motivos": [
-    "2.997 leituras na Wikipédia no mês",
-    "procura subiu 100% na semana"
-   ]
-  },
   "serra-pelada": {
    "nota": 27,
    "partes": [
@@ -74,18 +61,6 @@
    ],
    "motivos": [
     "1.212 leituras na Wikipédia no mês"
-   ]
-  },
-  "preguica-gigante": {
-   "nota": 20,
-   "partes": [
-    15,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "301 leituras na Wikipédia no mês"
    ]
   },
   "villas-boas": {
@@ -162,6 +137,18 @@
     "613 leituras na Wikipédia no mês"
    ]
   },
+  "preguica-gigante": {
+   "nota": 17,
+   "partes": [
+    12,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "301 leituras na Wikipédia no mês"
+   ]
+  },
   "aviao-varig": {
    "nota": 17,
    "partes": [
@@ -235,18 +222,6 @@
     "449 leituras na Wikipédia no mês"
    ]
   },
-  "cassinos-1946": {
-   "nota": 15,
-   "partes": [
-    10,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "335 leituras na Wikipédia no mês"
-   ]
-  },
   "aviao-varig-longo": {
    "nota": 15,
    "partes": [
@@ -306,6 +281,16 @@
    "motivos": [
     "12 leituras na Wikipédia no mês"
    ]
+  },
+  "mascaras-de-chumbo-longo": {
+   "nota": 10,
+   "partes": [
+    7,
+    0,
+    3,
+    0
+   ],
+   "motivos": []
   },
   "dinossauros-uberaba": {
    "nota": 10,
@@ -392,6 +377,16 @@
     "procura subiu 31% na semana"
    ]
   },
+  "cassinos-1946": {
+   "nota": 7,
+   "partes": [
+    2,
+    0,
+    5,
+    0
+   ],
+   "motivos": []
+  },
   "dia-virou-noite": {
    "nota": 7,
    "partes": [
@@ -403,9 +398,9 @@
    "motivos": []
   },
   "lobisomem-de-joanopolis": {
-   "nota": 6,
+   "nota": 7,
    "partes": [
-    1,
+    2,
     0,
     5,
     0

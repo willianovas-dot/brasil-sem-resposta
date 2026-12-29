@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-29T08:14-03:00",
+ "quando": "2026-12-29T14:14-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -15,7 +15,7 @@
     "césio 137 goiânia",
     "césio 137 filme",
     "césio 137 história",
-    "césio 137 na argentina"
+    "césio 137 documentario"
    ],
    "resumo": "O pó azul que brilhava em Goiânia, em 1987",
    "categoria": "tragédia",
@@ -33,9 +33,9 @@
     "et de varginha",
     "et de varginha video",
     "et de varginha musica",
+    "et de varginha documentário",
     "et de varginha the noite",
-    "et de varginha podcast",
-    "et de varginha globo"
+    "et de varginha podcast"
    ],
    "resumo": "Três jovens e uma criatura em Minas, em 1996",
    "categoria": "ovni"
@@ -51,10 +51,10 @@
    "buscas": [
     "bateau mouche",
     "bateau mouche iv",
-    "bateau mouche o naufrágio da justiça",
     "bateau mouche naufrágio",
+    "bateau mouche o naufrágio da justiça",
     "bateau mouche canal 90",
-    "bateau mouche beto ribeiro"
+    "bateau mouche filme"
    ],
    "resumo": "O barco que afundou na noite de Ano-Novo, em 1988",
    "categoria": "tragédia",
@@ -62,7 +62,7 @@
   },
   {
    "nome": "Máscaras de Chumbo",
-   "nota": 65,
+   "nota": 66,
    "motivos": [
     "2.997 leituras no mês",
     "subiu 100% nesta semana"
@@ -91,7 +91,7 @@
     "edifício joelma assombrado",
     "edifício joelma 13 almas",
     "edifício joelma beto ribeiro",
-    "edifício joelma podcast"
+    "edifício joelma atualmente"
    ],
    "resumo": "O incêndio de 1974 e as histórias que ficaram",
    "categoria": "tragédia",
@@ -109,8 +109,8 @@
     "monte roraima ao vivo",
     "monte roraima expedição",
     "monte roraima fc",
-    "monte roraima x guapore",
-    "monte roraima visto de cima"
+    "monte roraima visto de cima",
+    "monte roraima copinha"
    ],
    "resumo": "A montanha de topo reto que inspirou um mundo perdido",
    "categoria": "lugar misterioso"
@@ -127,8 +127,8 @@
     "operação prato linha direta",
     "operação prato documentário",
     "operação prato ei nerd",
-    "operação prato podcast",
-    "operação prato colares"
+    "operação prato colares",
+    "operação prato podcast"
    ],
    "resumo": "Militares investigam luzes no céu do Pará, em 1977",
    "categoria": "ovni"
@@ -155,11 +155,11 @@
    ],
    "buscas": [
     "matinta pereira",
+    "matinta pereira lenda",
     "matinta pereira musica",
     "matinta pereira assobio",
     "matinta pereira canto",
-    "matinta pereira cidade invisível",
-    "matinta pereira dpa"
+    "matinta pereira cidade invisível"
    ],
    "resumo": "A velha que assobia de noite e pede tabaco",
    "categoria": "lenda"
@@ -277,48 +277,14 @@
    "buscas": [
     "tiradentes mg",
     "tiradentes",
-    "tiradentes online",
     "tiradentes ao vivo",
-    "tiradentes minas gerais",
-    "tiradentes historia"
+    "tiradentes concurso",
+    "tiradentes historia",
+    "tiradentes minas gerais"
    ],
    "resumo": "Expuseram a cabeça num poste, e ela desapareceu",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "A fuga de helicóptero do Escadinha",
-   "nota": 51,
-   "motivos": [
-    "1.432 leituras no mês",
-    "aniversário em 2 dias"
-   ],
-   "buscas": [
-    "escadinha fuga helicóptero",
-    "escadinha fuga",
-    "fuga escadinha helicoptero",
-    "escadinha fuga cinematográfica"
-   ],
-   "resumo": "Saiu do presídio pelo ar, em 1985",
-   "categoria": "crime",
-   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "Fordlândia",
-   "nota": 50,
-   "motivos": [
-    "1.436 leituras no mês"
-   ],
-   "buscas": [
-    "fordlândia",
-    "fordlândia no pará",
-    "fordlândia hoje",
-    "fordlândia a cidade esquecida de henry ford",
-    "fordlândia cidade fantasma",
-    "fordlândia documentário"
-   ],
-   "resumo": "A cidade que o dono da Ford criou na Amazônia",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "Ilha das Cobras",
@@ -332,9 +298,42 @@
     "ilha da queimada grande (brasil)",
     "ilha da queimada grande ilha das cobras",
     "ilha da queimada grande documentario",
-    "ilha da queimada grande são paulo"
+    "ilha da queimada grande discovery channel"
    ],
    "resumo": "A ilha de São Paulo onde ninguém pode morar",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "A fuga de helicóptero do Escadinha",
+   "nota": 50,
+   "motivos": [
+    "1.432 leituras no mês",
+    "aniversário em 2 dias"
+   ],
+   "buscas": [
+    "escadinha fuga helicóptero",
+    "escadinha fuga",
+    "escadinha fuga cinematográfica"
+   ],
+   "resumo": "Saiu do presídio pelo ar, em 1985",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Fordlândia",
+   "nota": 49,
+   "motivos": [
+    "1.436 leituras no mês"
+   ],
+   "buscas": [
+    "fordlândia",
+    "fordlândia no pará",
+    "fordlândia hoje",
+    "fordlândia a cidade esquecida de henry ford",
+    "fordlândia documentário",
+    "fordlândia cidade fantasma"
+   ],
+   "resumo": "A cidade que o dono da Ford criou na Amazônia",
    "categoria": "lugar misterioso"
   },
   {
@@ -352,6 +351,24 @@
    ],
    "resumo": "O incêndio que mudou a medicina no Brasil, em 1961",
    "categoria": "tragédia",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Ronald Biggs no Rio",
+   "nota": 48,
+   "motivos": [
+    "5.290 leituras no mês"
+   ],
+   "buscas": [
+    "ronald biggs",
+    "ronald biggs entrevista",
+    "ronald biggs filho",
+    "ronald biggs documentario",
+    "ronald biggs jo soares",
+    "ronald biggs the noite"
+   ],
+   "resumo": "O ladrão do trem inglês que se escondeu no Brasil",
+   "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
@@ -385,24 +402,6 @@
    ],
    "resumo": "A história real por trás da novela",
    "categoria": "lugar misterioso"
-  },
-  {
-   "nome": "Ronald Biggs no Rio",
-   "nota": 47,
-   "motivos": [
-    "5.290 leituras no mês"
-   ],
-   "buscas": [
-    "ronald biggs",
-    "ronald biggs entrevista",
-    "ronald biggs filho",
-    "ronald biggs documentario",
-    "ronald biggs the noite",
-    "ronald biggs documentary"
-   ],
-   "resumo": "O ladrão do trem inglês que se escondeu no Brasil",
-   "categoria": "crime",
-   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "Fernando de Noronha, a ilha-prisão",
@@ -441,8 +440,8 @@
    "buscas": [
     "mapinguari",
     "mapinguari amazonas",
-    "mapinguari filmado",
     "mapinguari musica",
+    "mapinguari filmado",
     "mapinguari a lenda",
     "mapinguari catalendas"
    ],
@@ -562,8 +561,8 @@
     "pororoca rio amazonas",
     "pororoca richard",
     "pororoca melody",
-    "pororoca me leva",
-    "pororoca de chorume"
+    "pororocas parawaras",
+    "pororoca me leva"
    ],
    "resumo": "A onda que sobe o rio e derruba barranco",
    "categoria": "lugar misterioso"
@@ -629,21 +628,6 @@
    "cuidado": "É lenda: deixar isso bem claro"
   },
   {
-   "nome": "O disco voador da Ilha da Trindade",
-   "nota": 36,
-   "motivos": [
-    "172 leituras no mês",
-    "aniversário em 18 dias"
-   ],
-   "buscas": [
-    "ovni ilha da trindade",
-    "ovni que apareceu no brasil",
-    "ovni entrando no mar"
-   ],
-   "resumo": "A foto tirada de um navio da Marinha, em 1958",
-   "categoria": "ovni"
-  },
-  {
    "nome": "Iara, a mãe d'água",
    "nota": 36,
    "motivos": [
@@ -677,21 +661,18 @@
    "categoria": "lenda"
   },
   {
-   "nome": "A Cuca de verdade",
-   "nota": 36,
+   "nome": "O disco voador da Ilha da Trindade",
+   "nota": 35,
    "motivos": [
-    "790 leituras no mês"
+    "172 leituras no mês",
+    "aniversário em 18 dias"
    ],
    "buscas": [
-    "cuca folclore",
-    "cuca folclore musica",
-    "cuca folclore desenho",
-    "cuca folclore sitio do picapáu amarelo",
-    "fantasia cuca folclore",
-    "apresentacao cuca folclore"
+    "ovni ilha da trindade",
+    "ovni que apareceu no brasil"
    ],
-   "resumo": "De onde veio o monstro da canção de ninar",
-   "categoria": "lenda"
+   "resumo": "A foto tirada de um navio da Marinha, em 1958",
+   "categoria": "ovni"
   },
   {
    "nome": "Pedra do Ingá",
@@ -751,8 +732,8 @@
     "maracanazo",
     "maracanazo 1950",
     "maracanazo gol",
-    "maracanazo 1950 jogo completo",
     "maracanazo vs 7x1",
+    "maracanazo 1950 jogo completo",
     "maracanazo flamengo"
    ],
    "resumo": "O silêncio de quase 200 mil pessoas, em 1950",
@@ -777,6 +758,23 @@
    "cuidado": "Só a parte da nave, sem detalhe sexual"
   },
   {
+   "nome": "A Cuca de verdade",
+   "nota": 34,
+   "motivos": [
+    "790 leituras no mês"
+   ],
+   "buscas": [
+    "cuca folclore",
+    "cuca folclore musica",
+    "cuca folclore desenho",
+    "cuca folclore sitio do picapáu amarelo",
+    "fantasia cuca folclore",
+    "apresentacao cuca folclore"
+   ],
+   "resumo": "De onde veio o monstro da canção de ninar",
+   "categoria": "lenda"
+  },
+  {
    "nome": "Capelobo",
    "nota": 34,
    "motivos": [
@@ -787,8 +785,8 @@
     "capelobo o filme",
     "capelobo lenda",
     "capelobo reggae",
-    "capelobo capelobo",
-    "capelobo vs lobisomem"
+    "capelobo vs lobisomem",
+    "capelobo na vida real"
    ],
    "resumo": "Focinho de tamanduá e corpo de gente",
    "categoria": "lenda"
@@ -809,6 +807,23 @@
    ],
    "resumo": "Esperavam um rei morto há séculos voltar, em 1838",
    "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "O sequestro do voo 375",
+   "nota": 32,
+   "motivos": [
+    "918 leituras no mês"
+   ],
+   "buscas": [
+    "voo vasp 375",
+    "voo vasp 375 filme",
+    "voo vasp 375 filme completo",
+    "voo vasp sequestrado",
+    "voo vasp"
+   ],
+   "resumo": "O piloto virou o avião de cabeça para baixo, em 1988",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "França Antártica",
@@ -833,29 +848,13 @@
    "buscas": [
     "candiru",
     "candiru rio madeira",
-    "candiru studio",
     "candiru açu",
+    "candiru studio",
     "candiru atacando",
     "candiru fish"
    ],
    "resumo": "O peixinho mais temido da Amazônia: o que é verdade?",
    "categoria": "lenda"
-  },
-  {
-   "nome": "O sequestro do voo 375",
-   "nota": 31,
-   "motivos": [
-    "918 leituras no mês"
-   ],
-   "buscas": [
-    "voo vasp 375",
-    "voo vasp 375 filme",
-    "voo vasp sequestrado",
-    "voo vasp"
-   ],
-   "resumo": "O piloto virou o avião de cabeça para baixo, em 1988",
-   "categoria": "crime",
-   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "Edifício Andraus",
@@ -918,9 +917,9 @@
     "jules rimet",
     "jules rimet trophy",
     "jules rimet trophy replica",
+    "jules rimet trophy history",
     "jules rimet cup",
-    "jules rimet quem foi",
-    "jules rimet trophy history"
+    "jules rimet trophy diy"
    ],
    "resumo": "A taça que sumiu do Rio, em 1983",
    "categoria": "crime"
@@ -987,21 +986,6 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
-   "nome": "Igatu, a cidade de pedra",
-   "nota": 27,
-   "motivos": [
-    "295 leituras no mês"
-   ],
-   "buscas": [
-    "igatu bahia",
-    "cidade de igatu bahia",
-    "igatu chapada diamantina",
-    "igatu chapada diamantina luzes"
-   ],
-   "resumo": "O garimpo de diamante que virou ruína",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "Salamanca do Jarau",
    "nota": 26,
    "motivos": [
@@ -1015,6 +999,20 @@
    ],
    "resumo": "A princesa lagartixa que guarda um tesouro no Sul",
    "categoria": "lenda"
+  },
+  {
+   "nome": "Igatu, a cidade de pedra",
+   "nota": 26,
+   "motivos": [
+    "295 leituras no mês"
+   ],
+   "buscas": [
+    "igatu bahia",
+    "cidade de igatu bahia",
+    "igatu chapada diamantina"
+   ],
+   "resumo": "O garimpo de diamante que virou ruína",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "O Plano Cohen",
@@ -1071,28 +1069,14 @@
     "855 leituras no mês"
    ],
    "buscas": [
-    "percy fawcett documentario",
-    "percy fawcett anaconda",
-    "percy fawcett joe rogan",
-    "percy fawcett documentary",
     "percy fawcett",
-    "percy fawcett disappearance"
+    "percy fawcett anaconda",
+    "percy fawcett lost city of z",
+    "percy fawcett documentario",
+    "percy fawcett joe rogan",
+    "percy fawcett documentary"
    ],
    "resumo": "O explorador que sumiu procurando uma cidade perdida",
-   "categoria": "lugar misterioso"
-  },
-  {
-   "nome": "Pedra da Gávea",
-   "nota": 24,
-   "motivos": [
-    "613 leituras no mês"
-   ],
-   "buscas": [
-    "mistério da pedra da gávea",
-    "pedra da gávea carrasqueira",
-    "pedra da gavea trilha"
-   ],
-   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
    "categoria": "lugar misterioso"
   },
   {
@@ -1121,6 +1105,19 @@
    "resumo": "Foram para a guerra com facão e enxada, em 1823",
    "categoria": "tragédia",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Pedra da Gávea",
+   "nota": 23,
+   "motivos": [
+    "613 leituras no mês"
+   ],
+   "buscas": [
+    "mistério da pedra da gávea",
+    "pedra da gávea carrasqueira"
+   ],
+   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Terremoto de João Câmara",
@@ -1208,17 +1205,6 @@
    "categoria": "lenda"
   },
   {
-   "nome": "Caso Barroso",
-   "nota": 17,
-   "motivos": [],
-   "buscas": [
-    "caso barroso",
-    "caso de abdução no brasil"
-   ],
-   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
-   "categoria": "ovni"
-  },
-  {
    "nome": "O cofre do Adhemar",
    "nota": 15,
    "motivos": [],
@@ -1251,6 +1237,14 @@
    "motivos": [],
    "buscas": [],
    "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
+   "categoria": "ovni"
+  },
+  {
+   "nome": "Caso Barroso",
+   "nota": 15,
+   "motivos": [],
+   "buscas": [],
+   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
    "categoria": "ovni"
   },
   {
@@ -1348,15 +1342,15 @@
   }
  ],
  "alta": [
-  "sada cruzeiro vôlei",
-  "pix empréstimo",
-  "renata nobrega",
-  "ministério da previdência social",
-  "previsão do tempo florianopolis",
-  "previsão do tempo salvador",
-  "nio",
-  "tribunal de contas do distrito federal",
-  "melbourne victory x wellington phoenix",
-  "temperaturas brasil"
+  "jon jones",
+  "wadi degla",
+  "luighi",
+  "rio atmosférico",
+  "ghost of yotei pc",
+  "caixão",
+  "minha casa, minha vida",
+  "gasolina",
+  "rodovia presidente dutra",
+  "al ain"
  ]
 }
