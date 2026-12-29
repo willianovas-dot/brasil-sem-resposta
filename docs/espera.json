@@ -292,5 +292,19 @@
   "para": "2027-01-08T07:00",
   "aprovado": "2026-12-28T21:08:10-03:00",
   "tentou": "2026-12-28T21:06:09-03:00"
+ },
+ {
+  "ep": "comadre-fulozinha",
+  "gravacao": 52093331293,
+  "titulo": "Comadre Fulozinha: a lenda que dá surra de cabelo",
+  "descricao": "Comadre Fulozinha: a lenda da Zona da Mata de Pernambuco e da Paraíba. Cabelo que vira chicote, assobio que engana, trança na crina dos cavalos e um mingau que não pode ter pimenta.\n\nVocê entraria na mata sem levar o mingau? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nUniversidade Federal da Paraíba: https://repositorio.ufpb.br/jspui/handle/123456789/696\nToda Matéria: https://www.todamateria.com.br/lendas-da-regiao-nordeste/\nEncontro Estadual de História da Paraíba: https://bdtd.ufcg.edu.br/bitstream/riufcg/37147/1/AS%20MEM%c3%93RIAS%20DO%20MITO%20DE%20COMADRE%20FUL%c3%94ZINHA%20NA%20CIDADE%20DE%20ITAPOROROCA%20-%20ANAIS%20XIV%20ENCONTRO%20EST.%20DE%20HIST%c3%93RIA%20DA%20ANPUHPB%202010.pdf\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#comadrefulozinha #folclore #lenda #nordeste #misterio",
+  "tipo": "curto",
+  "segundos": 67,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/comadre-fulozinha-52093331293.mp4",
+  "quando": "2026-12-27T07:20:18-03:00",
+  "lacre": "e2e16604e95d513bb404c8701190d7b0",
+  "para": "2027-01-08T12:00",
+  "aprovado": "2026-12-28T21:08:15-03:00",
+  "tentou": "2026-12-28T21:06:09-03:00"
  }
 ]
