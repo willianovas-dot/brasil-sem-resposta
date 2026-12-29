@@ -1,19 +1,6 @@
 {
- "quando": "2026-12-29T14:21-03:00",
+ "quando": "2026-12-29T19:01-03:00",
  "videos": {
-  "mascaras-de-chumbo-longo": {
-   "nota": 35,
-   "partes": [
-    32,
-    0,
-    3,
-    0
-   ],
-   "motivos": [
-    "2.997 leituras na Wikipédia no mês",
-    "procura subiu 100% na semana"
-   ]
-  },
   "serra-pelada": {
    "nota": 27,
    "partes": [
@@ -77,12 +64,12 @@
    ]
   },
   "villas-boas": {
-   "nota": 20,
+   "nota": 19,
    "partes": [
     15,
     0,
     5,
-    0
+    -1
    ],
    "motivos": [
     "514 leituras na Wikipédia no mês",
@@ -102,12 +89,12 @@
    ]
   },
   "disco-da-trindade": {
-   "nota": 19,
+   "nota": 18,
    "partes": [
     4,
     10,
     5,
-    0
+    -1
    ],
    "motivos": [
     "a data da história é daqui a 18 dias",
@@ -126,18 +113,6 @@
     "240 leituras na Wikipédia no mês"
    ]
   },
-  "meteorito-bendego": {
-   "nota": 18,
-   "partes": [
-    13,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "670 leituras na Wikipédia no mês"
-   ]
-  },
   "pedra-da-gavea": {
    "nota": 18,
    "partes": [
@@ -148,6 +123,18 @@
    ],
    "motivos": [
     "613 leituras na Wikipédia no mês"
+   ]
+  },
+  "meteorito-bendego": {
+   "nota": 17,
+   "partes": [
+    12,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "670 leituras na Wikipédia no mês"
    ]
   },
   "preguica-gigante": {
@@ -355,6 +342,16 @@
     "109 leituras na Wikipédia no mês",
     "procura subiu 55% na semana"
    ]
+  },
+  "mascaras-de-chumbo-longo": {
+   "nota": 8,
+   "partes": [
+    6,
+    0,
+    3,
+    -1
+   ],
+   "motivos": []
   },
   "tunguska-brasileiro": {
    "nota": 8,

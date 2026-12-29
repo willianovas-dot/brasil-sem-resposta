@@ -11,7 +11,7 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "et-de-varginha",
-  "nota": 75
+  "nota": 57
  },
  {
   "nome": "Operação Prato",
@@ -19,7 +19,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 63
+  "nota": 62
  },
  {
   "nome": "O padre dos balões",
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 21,
+  "nota": 20,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -200,7 +200,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "preguica-gigante",
-  "nota": 11
+  "nota": 10
  },
  {
   "nome": "O roubo do Banco Central",
@@ -265,7 +265,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 36
+  "nota": 34
  },
  {
   "nome": "A guerra da lagosta",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 34
+  "nota": 33
  },
  {
   "nome": "Império do Acre",

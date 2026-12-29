@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-29T14:20-03:00",
+ "quando": "2026-12-29T19:00-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -22,25 +22,6 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
-   "nome": "ET de Varginha",
-   "nota": 75,
-   "motivos": [
-    "1.522 leituras no mês",
-    "muito buscado no YouTube",
-    "aniversário em 22 dias"
-   ],
-   "buscas": [
-    "et de varginha",
-    "et de varginha video",
-    "et de varginha musica",
-    "et de varginha documentário",
-    "et de varginha the noite",
-    "et de varginha podcast"
-   ],
-   "resumo": "Três jovens e uma criatura em Minas, em 1996",
-   "categoria": "ovni"
-  },
-  {
    "nome": "Bateau Mouche",
    "nota": 73,
    "motivos": [
@@ -54,7 +35,7 @@
     "bateau mouche naufrágio",
     "bateau mouche o naufrágio da justiça",
     "bateau mouche canal 90",
-    "bateau mouche beto ribeiro"
+    "bateau mouche filme"
    ],
    "resumo": "O barco que afundou na noite de Ano-Novo, em 1988",
    "categoria": "tragédia",
@@ -91,7 +72,7 @@
     "edifício joelma assombrado",
     "edifício joelma 13 almas",
     "edifício joelma beto ribeiro",
-    "edifício joelma podcast"
+    "edifício joelma atualmente"
    ],
    "resumo": "O incêndio de 1974 e as histórias que ficaram",
    "categoria": "tragédia",
@@ -109,15 +90,15 @@
     "monte roraima ao vivo",
     "monte roraima expedição",
     "monte roraima fc",
-    "monte roraima visto de cima",
-    "monte roraima copinha"
+    "monte roraima era uma arvore",
+    "monte roraima visto de cima"
    ],
    "resumo": "A montanha de topo reto que inspirou um mundo perdido",
    "categoria": "lugar misterioso"
   },
   {
    "nome": "Operação Prato",
-   "nota": 63,
+   "nota": 62,
    "motivos": [
     "1.873 leituras no mês",
     "muito buscado no YouTube"
@@ -126,9 +107,9 @@
     "operação prato",
     "operação prato linha direta",
     "operação prato documentário",
-    "operação prato ei nerd",
     "operação prato colares",
-    "operação prato podcast"
+    "operação prato podcast",
+    "operação prato ei nerd"
    ],
    "resumo": "Militares investigam luzes no céu do Pará, em 1977",
    "categoria": "ovni"
@@ -163,6 +144,24 @@
    ],
    "resumo": "A velha que assobia de noite e pede tabaco",
    "categoria": "lenda"
+  },
+  {
+   "nome": "ET de Varginha",
+   "nota": 57,
+   "motivos": [
+    "muito buscado no YouTube",
+    "aniversário em 22 dias"
+   ],
+   "buscas": [
+    "et de varginha",
+    "et de varginha video",
+    "et de varginha musica",
+    "et de varginha documentário",
+    "et de varginha video original",
+    "et de varginha the noite"
+   ],
+   "resumo": "Três jovens e uma criatura em Minas, em 1996",
+   "categoria": "ovni"
   },
   {
    "nome": "O padre dos balões",
@@ -279,8 +278,8 @@
     "tiradentes",
     "tiradentes ao vivo",
     "tiradentes concurso",
-    "tiradentes historia",
-    "tiradentes minas gerais"
+    "tiradentes online",
+    "tiradentes historia"
    ],
    "resumo": "Expuseram a cabeça num poste, e ela desapareceu",
    "categoria": "crime",
@@ -545,7 +544,7 @@
     "serra da capivara documentario",
     "serra da capivara ao vivo",
     "serra da capivara pinturas rupestres",
-    "serra da capivara unesco"
+    "serra da capivara radio"
    ],
    "resumo": "Desenhos que podem mudar a história da América",
    "categoria": "lugar misterioso"
@@ -562,8 +561,8 @@
     "pororoca rio amazonas",
     "pororoca richard",
     "pororoca melody",
-    "pororocas parawaras",
-    "pororoca me leva"
+    "pororoca me leva",
+    "pororoca de chorume"
    ],
    "resumo": "A onda que sobe o rio e derruba barranco",
    "categoria": "lugar misterioso"
@@ -591,8 +590,8 @@
    "buscas": [
     "sambaqui",
     "sambaquis",
-    "sambaquis santa catarina",
     "sambaqui florianopolis",
+    "sambaquis santa catarina",
     "sambaquieiros",
     "sambaqui suvinil"
    ],
@@ -607,11 +606,11 @@
    ],
    "buscas": [
     "purussaurus",
-    "purussaurus vs deinosuchus",
     "purussaurus ark",
     "purussaurus mattel",
     "purussaurus vs titanoboa",
-    "purussaurus path of titans"
+    "purussaurus vs deinosuchus",
+    "purussaurus the isle"
    ],
    "resumo": "O bicho do Acre maior que um ônibus",
    "categoria": "lugar misterioso"
@@ -627,21 +626,6 @@
    "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
    "categoria": "lenda",
    "cuidado": "É lenda: deixar isso bem claro"
-  },
-  {
-   "nome": "O disco voador da Ilha da Trindade",
-   "nota": 36,
-   "motivos": [
-    "172 leituras no mês",
-    "aniversário em 18 dias"
-   ],
-   "buscas": [
-    "ovni ilha da trindade",
-    "ovni que apareceu no brasil",
-    "ovni entrando no mar"
-   ],
-   "resumo": "A foto tirada de um navio da Marinha, em 1958",
-   "categoria": "ovni"
   },
   {
    "nome": "Iara, a mãe d'água",
@@ -760,21 +744,18 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Caso Villas Boas",
+   "nome": "O disco voador da Ilha da Trindade",
    "nota": 34,
    "motivos": [
-    "514 leituras no mês",
-    "subiu 28% nesta semana"
+    "172 leituras no mês",
+    "aniversário em 18 dias"
    ],
    "buscas": [
-    "caso villas boas",
-    "caso glauco villas boas",
-    "caso antônio villas boas",
-    "caso antonio vilas boas"
+    "ovni ilha da trindade",
+    "ovni entrando no mar"
    ],
-   "resumo": "O agricultor que disse ter entrado numa nave, em 1957",
-   "categoria": "ovni",
-   "cuidado": "Só a parte da nave, sem detalhe sexual"
+   "resumo": "A foto tirada de um navio da Marinha, em 1958",
+   "categoria": "ovni"
   },
   {
    "nome": "Capelobo",
@@ -787,8 +768,8 @@
     "capelobo o filme",
     "capelobo lenda",
     "capelobo reggae",
-    "capelobo capelobo",
-    "capelobo vs lobisomem"
+    "capelobo vs lobisomem",
+    "capelobo na vida real"
    ],
    "resumo": "Focinho de tamanduá e corpo de gente",
    "categoria": "lenda"
@@ -809,6 +790,23 @@
    ],
    "resumo": "Esperavam um rei morto há séculos voltar, em 1838",
    "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Caso Villas Boas",
+   "nota": 33,
+   "motivos": [
+    "514 leituras no mês",
+    "subiu 28% nesta semana"
+   ],
+   "buscas": [
+    "caso villas boas",
+    "caso glauco villas boas",
+    "caso antônio villas boas",
+    "caso antonio vilas boas"
+   ],
+   "resumo": "O agricultor que disse ter entrado numa nave, em 1957",
+   "categoria": "ovni",
+   "cuidado": "Só a parte da nave, sem detalhe sexual"
   },
   {
    "nome": "O sequestro do voo 375",
@@ -918,10 +916,10 @@
    "buscas": [
     "jules rimet",
     "jules rimet trophy",
-    "jules rimet trophy replica",
-    "jules rimet trophy history",
     "jules rimet cup",
-    "jules rimet trophy diy"
+    "jules rimet trophy replica",
+    "jules rimet trophy diy",
+    "jules rimet cardboard"
    ],
    "resumo": "A taça que sumiu do Rio, em 1983",
    "categoria": "crime"
@@ -1072,12 +1070,12 @@
     "855 leituras no mês"
    ],
    "buscas": [
-    "percy fawcett",
     "percy fawcett anaconda",
     "percy fawcett lost city of z",
     "percy fawcett documentario",
     "percy fawcett joe rogan",
-    "percy fawcett documentary"
+    "percy fawcett documentary",
+    "percy fawcett"
    ],
    "resumo": "O explorador que sumiu procurando uma cidade perdida",
    "categoria": "lugar misterioso"
@@ -1141,7 +1139,7 @@
   },
   {
    "nome": "Noite dos Discos Voadores",
-   "nota": 21,
+   "nota": 20,
    "motivos": [
     "351 leituras no mês"
    ],
@@ -1210,11 +1208,11 @@
   },
   {
    "nome": "Caso Barroso",
-   "nota": 17,
+   "nota": 16,
    "motivos": [],
    "buscas": [
-    "caso barroso",
-    "caso de abdução no brasil"
+    "caso de abdução no brasil",
+    "caso de ovnis no brasil"
    ],
    "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
    "categoria": "ovni"
@@ -1247,14 +1245,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Voo VASP 169 e o OVNI",
-   "nota": 15,
-   "motivos": [],
-   "buscas": [],
-   "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
-   "categoria": "ovni"
-  },
-  {
    "nome": "A fotografia inventada em Campinas",
    "nota": 15,
    "motivos": [
@@ -1273,16 +1263,24 @@
     "71 leituras no mês"
    ],
    "buscas": [
+    "ilha anchieta ubatuba",
     "ilha anchieta",
     "ilha anchieta ubatuba presidio",
     "ilha anchieta ubatuba história",
-    "ilha anchieta em ubatuba",
     "ilha anchieta ubatuba como chegar",
     "ilha anchieta sbc"
    ],
    "resumo": "A rebelião que esvaziou uma ilha-presídio, em 1952",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Voo VASP 169 e o OVNI",
+   "nota": 14,
+   "motivos": [],
+   "buscas": [],
+   "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
+   "categoria": "ovni"
   },
   {
    "nome": "O navio Bahia",
@@ -1298,19 +1296,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "A preguiça gigante",
-   "nota": 11,
-   "motivos": [
-    "160 leituras no mês"
-   ],
-   "buscas": [
-    "preguiça gigante encontrada no brasil",
-    "preguiça gigante"
-   ],
-   "resumo": "O bicho de 6 metros que andava pelo Brasil",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "Sete Cidades do Piauí",
    "nota": 11,
    "motivos": [
@@ -1321,6 +1306,18 @@
     "sete cidades legião urbana"
    ],
    "resumo": "Pedras que parecem ruínas de um povo perdido",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "A preguiça gigante",
+   "nota": 10,
+   "motivos": [
+    "160 leituras no mês"
+   ],
+   "buscas": [
+    "preguiça gigante encontrada no brasil"
+   ],
+   "resumo": "O bicho de 6 metros que andava pelo Brasil",
    "categoria": "lugar misterioso"
   },
   {
@@ -1349,15 +1346,15 @@
   }
  ],
  "alta": [
-  "jakarta",
-  "vg notícias - vgn",
-  "jon jones",
-  "wadi degla",
-  "luighi",
-  "rio atmosférico",
-  "ghost of yotei pc",
-  "caixão",
-  "minha casa, minha vida",
-  "gasolina"
+  "insolação",
+  "brkm5",
+  "burnley",
+  "neo química arena",
+  "departamento de polícia federal",
+  "michael schumacher",
+  "vitor bueno",
+  "linha 7-rubi",
+  "davi brito",
+  "papa"
  ]
 }
