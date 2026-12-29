@@ -381,5 +381,16 @@
   "pedido": 129,
   "aprovado": "2026-12-28T21:08:18-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "macaco-tiao",
+  "gravacao": 52033506661,
+  "lacre": "b1dc7e2beccb71617cc5ef1f91e086f4",
+  "video": "",
+  "titulo": "Macaco Tião: o chimpanzé com 400 mil votos #shorts",
+  "horario": "2027-01-09T07:00",
+  "pedido": 130,
+  "aprovado": "2026-12-28T21:08:22-03:00",
+  "estado": "valida"
  }
 ]
