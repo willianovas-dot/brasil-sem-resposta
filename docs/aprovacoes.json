@@ -190,7 +190,9 @@
   "horario": "2027-01-02T18:00",
   "pedido": 109,
   "aprovado": "2026-12-28T19:50:13-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/rYSSAl9D9tY",
+  "fim": "2026-12-29T16:09:37-03:00"
  },
  {
   "ep": "maria-quiteria",
