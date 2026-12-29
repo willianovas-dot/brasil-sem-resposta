@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-29T04:15-03:00",
+ "quando": "2026-12-29T08:14-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -13,9 +13,9 @@
     "césio 137",
     "césio 137 filme completo",
     "césio 137 goiânia",
-    "césio 137 – o pesadelo de goiânia",
     "césio 137 filme",
-    "césio 137 história"
+    "césio 137 história",
+    "césio 137 na argentina"
    ],
    "resumo": "O pó azul que brilhava em Goiânia, em 1987",
    "categoria": "tragédia",
@@ -250,23 +250,6 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Fordlândia",
-   "nota": 51,
-   "motivos": [
-    "1.436 leituras no mês"
-   ],
-   "buscas": [
-    "fordlândia",
-    "fordlândia no pará",
-    "fordlândia hoje",
-    "fordlândia a cidade esquecida de henry ford",
-    "fordlândia cidade fantasma",
-    "fordlândia documentário"
-   ],
-   "resumo": "A cidade que o dono da Ford criou na Amazônia",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "Voo Varig 254",
    "nota": 51,
    "motivos": [
@@ -294,8 +277,8 @@
    "buscas": [
     "tiradentes mg",
     "tiradentes",
+    "tiradentes online",
     "tiradentes ao vivo",
-    "tiradentes concurso",
     "tiradentes minas gerais",
     "tiradentes historia"
    ],
@@ -319,6 +302,23 @@
    "resumo": "Saiu do presídio pelo ar, em 1985",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Fordlândia",
+   "nota": 50,
+   "motivos": [
+    "1.436 leituras no mês"
+   ],
+   "buscas": [
+    "fordlândia",
+    "fordlândia no pará",
+    "fordlândia hoje",
+    "fordlândia a cidade esquecida de henry ford",
+    "fordlândia cidade fantasma",
+    "fordlândia documentário"
+   ],
+   "resumo": "A cidade que o dono da Ford criou na Amazônia",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Ilha das Cobras",
@@ -606,12 +606,12 @@
     "590 leituras no mês"
    ],
    "buscas": [
-    "purussaurus brasiliensis",
     "purussaurus",
     "purussaurus vs deinosuchus",
     "purussaurus ark",
     "purussaurus mattel",
-    "purussaurus vs titanoboa"
+    "purussaurus vs titanoboa",
+    "purussaurus path of titans"
    ],
    "resumo": "O bicho do Acre maior que um ônibus",
    "categoria": "lugar misterioso"
@@ -987,6 +987,21 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
+   "nome": "Igatu, a cidade de pedra",
+   "nota": 27,
+   "motivos": [
+    "295 leituras no mês"
+   ],
+   "buscas": [
+    "igatu bahia",
+    "cidade de igatu bahia",
+    "igatu chapada diamantina",
+    "igatu chapada diamantina luzes"
+   ],
+   "resumo": "O garimpo de diamante que virou ruína",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "Salamanca do Jarau",
    "nota": 26,
    "motivos": [
@@ -1000,37 +1015,6 @@
    ],
    "resumo": "A princesa lagartixa que guarda um tesouro no Sul",
    "categoria": "lenda"
-  },
-  {
-   "nome": "Igatu, a cidade de pedra",
-   "nota": 26,
-   "motivos": [
-    "295 leituras no mês"
-   ],
-   "buscas": [
-    "igatu bahia",
-    "cidade de igatu bahia",
-    "igatu chapada diamantina"
-   ],
-   "resumo": "O garimpo de diamante que virou ruína",
-   "categoria": "lugar misterioso"
-  },
-  {
-   "nome": "Dom Obá, o príncipe das ruas",
-   "nota": 26,
-   "motivos": [
-    "270 leituras no mês"
-   ],
-   "buscas": [
-    "dom obá",
-    "dom oba mangueira",
-    "dom oba ii",
-    "dom oba 2",
-    "dom oba femi",
-    "dom buya"
-   ],
-   "resumo": "O príncipe africano que visitava Dom Pedro II",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "O Plano Cohen",
@@ -1065,6 +1049,22 @@
    "categoria": "lenda"
   },
   {
+   "nome": "Dom Obá, o príncipe das ruas",
+   "nota": 25,
+   "motivos": [
+    "270 leituras no mês"
+   ],
+   "buscas": [
+    "dom obá",
+    "dom oba mangueira",
+    "dom oba ii",
+    "dom oba 2",
+    "dom oba femi"
+   ],
+   "resumo": "O príncipe africano que visitava Dom Pedro II",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "Coronel Fawcett",
    "nota": 24,
    "motivos": [
@@ -1079,6 +1079,20 @@
     "percy fawcett disappearance"
    ],
    "resumo": "O explorador que sumiu procurando uma cidade perdida",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Pedra da Gávea",
+   "nota": 24,
+   "motivos": [
+    "613 leituras no mês"
+   ],
+   "buscas": [
+    "mistério da pedra da gávea",
+    "pedra da gávea carrasqueira",
+    "pedra da gavea trilha"
+   ],
+   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
    "categoria": "lugar misterioso"
   },
   {
@@ -1107,19 +1121,6 @@
    "resumo": "Foram para a guerra com facão e enxada, em 1823",
    "categoria": "tragédia",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "Pedra da Gávea",
-   "nota": 23,
-   "motivos": [
-    "613 leituras no mês"
-   ],
-   "buscas": [
-    "mistério da pedra da gávea",
-    "pedra da gávea carrasqueira"
-   ],
-   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "Terremoto de João Câmara",
@@ -1347,15 +1348,15 @@
   }
  ],
  "alta": [
-  "apple tv",
-  "morgan eastwood",
-  "garnacho",
-  "georges niang",
-  "betano",
-  "denver nuggets",
-  "yaxel lendeborg",
-  "brandin podziemski",
-  "james harden",
-  "dejounte murray"
+  "sada cruzeiro vôlei",
+  "pix empréstimo",
+  "renata nobrega",
+  "ministério da previdência social",
+  "previsão do tempo florianopolis",
+  "previsão do tempo salvador",
+  "nio",
+  "tribunal de contas do distrito federal",
+  "melbourne victory x wellington phoenix",
+  "temperaturas brasil"
  ]
 }
