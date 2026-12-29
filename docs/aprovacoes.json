@@ -337,5 +337,16 @@
   "pedido": 125,
   "aprovado": "2026-12-28T21:07:59-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "cobra-grande",
+  "gravacao": 52052719729,
+  "lacre": "6447163723aafbc613630c4dff72477d",
+  "video": "",
+  "titulo": "Cobra Grande: o monstro que dorme debaixo de Belém #shorts",
+  "horario": "2027-01-07T18:00",
+  "pedido": 126,
+  "aprovado": "2026-12-28T21:08:05-03:00",
+  "estado": "valida"
  }
 ]
