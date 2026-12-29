@@ -151,7 +151,9 @@
   "horario": "2027-01-01T18:00",
   "pedido": 106,
   "aprovado": "2026-12-28T19:50:00-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/YYLQhqI3wM8",
+  "fim": "2026-12-29T16:09:18-03:00"
  },
  {
   "ep": "aleijadinho",
