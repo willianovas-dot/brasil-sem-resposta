@@ -489,5 +489,19 @@
   "para": "2027-01-12T18:00",
   "aprovado": "2026-12-28T21:09:18-03:00",
   "tentou": "2026-12-28T21:06:09-03:00"
+ },
+ {
+  "ep": "balao-de-gusmao",
+  "gravacao": 52090102933,
+  "titulo": "Bartolomeu de Gusmão: o padre que quase queimou o palácio",
+  "descricao": "Bartolomeu de Gusmão, padre nascido em Santos, fez subir um balão de ar quente em Lisboa, em 1709. Foi na frente do rei, e quase pegou fogo nas cortinas. Os franceses ficaram com a fama 74 anos depois.\n\nQuem inventou o balão: o brasileiro ou os franceses? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nPesquisa Fapesp: https://revistapesquisa.fapesp.br/proezas-de-um-padre-voador/\nRevista Brasileira de Ensino de Física: https://www.scielo.br/j/rbef/a/RKMWHMRsjG3CH8vfzp4XZ9v/?lang=pt\nInfopédia: https://www.infopedia.pt/$passarola-voadora\nWikipedia: https://en.wikipedia.org/wiki/Bartolomeu_de_Gusm%C3%A3o\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#bartolomeudegusmao #balao #aviacao #santos #historiadobrasil",
+  "tipo": "curto",
+  "segundos": 74,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/balao-de-gusmao-52090102933.mp4",
+  "quando": "2026-12-27T06:51:39-03:00",
+  "lacre": "7986a297d18e9079d1ef7edff9f03067",
+  "para": "2027-01-13T07:00",
+  "aprovado": "2026-12-28T21:09:23-03:00",
+  "tentou": "2026-12-28T21:06:09-03:00"
  }
 ]
