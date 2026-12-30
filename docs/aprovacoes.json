@@ -528,7 +528,9 @@
   "horario": "2027-01-11T12:00",
   "pedido": 138,
   "aprovado": "2026-12-28T21:08:57-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/0E3kXeLKcZI",
+  "fim": "2026-12-30T00:42:54-03:00"
  },
  {
   "ep": "madeira-mamore",
