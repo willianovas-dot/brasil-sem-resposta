@@ -450,7 +450,9 @@
   "horario": "2027-01-09T12:00",
   "pedido": 131,
   "aprovado": "2026-12-28T21:08:27-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/aQZYwTdkvQM",
+  "fim": "2026-12-30T00:42:21-03:00"
  },
  {
   "ep": "revolta-da-chibata",
