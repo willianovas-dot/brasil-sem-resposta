@@ -398,7 +398,9 @@
   "horario": "2027-01-08T07:00",
   "pedido": 127,
   "aprovado": "2026-12-28T21:08:09-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/am90A7f_j6c",
+  "fim": "2026-12-30T00:41:58-03:00"
  },
  {
   "ep": "comadre-fulozinha",
