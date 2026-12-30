@@ -390,5 +390,18 @@
   "lacre": "bc995cf96046225defd64133560c5206",
   "video": "9129ab894ea9dfa2109eb01bd903519a6d01876cf3570b5237d6b95cfb7fc1cd",
   "quando": "2026-12-30T00:16:42-03:00"
+ },
+ {
+  "ep": "mapinguari-longo",
+  "gravacao": 52713920810,
+  "titulo": "Mapinguari: o cientista que foi atrás do monstro",
+  "descricao": "Mapinguari: a lenda da Amazônia fala de um gigante peludo, fedorento, com um olho só e a boca na barriga. Nos anos 90, um cientista de verdade entrou na mata para procurar o bicho.\n\nNeste vídeo a gente abre a pasta do caso: quem contava essa história, a preguiça gigante que viveu na América do Sul, a toca de 600 metros em Rondônia, o couro que parecia fresco e o que deu no laboratório. Cada resposta ganha um carimbo: verdade, lenda ou sem resposta.\n\nSe alguém gritasse o seu nome no meio da mata, você responderia? Escreve nos comentários!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nCapítulos:\n0:00 A história\n\nFontes:\nDiscover Magazine (inglês): https://www.discovermagazine.com/environment/beasts-in-the-mist\nWikipédia (inglês): https://en.wikipedia.org/wiki/Mapinguari\nSkeptoid (inglês): https://skeptoid.com/episodes/888\nBoletim do Museu Goeldi, sobre os Karitiana: https://www.redalyc.org/pdf/3940/394054352011.pdf\nPortal Amazônia, a lenda: https://portalamazonia.com/amazonia-az/letra-m/lenda-do-mapinguari\nAgência Brasil, a toca de Rondônia: https://agenciabrasil.ebc.com.br/pesquisa-e-inovacao/noticia/2015-08/abrir-na-terca-geologos-descobrem-tunel-de-animais-extintos-na\nPesquisa Fapesp, os pingentes: https://revistapesquisa.fapesp.br/colar-de-ossos-de-preguica-gigante-de-25-mil-anos-e-pista-de-interacao-com-humanos/\nDeposits, o couro do Chile (inglês): https://depositsmag.com/2024/06/15/does-the-ground-sloth-imylodon-darwinii-istill-survive-in-south-america/\nNational Geographic, as últimas preguiças (inglês): https://www.nationalgeographic.com/science/article/you-just-missed-the-last-ground-sloths\nWikipédia, o taguá (inglês): https://en.wikipedia.org/wiki/Chacoan_peccary\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#mapinguari #amazonia #lendas #folclore #misterio",
+  "tipo": "longo",
+  "voz": "gemini-gacrux",
+  "segundos": 722,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/mapinguari-longo-52713920810.mp4",
+  "lacre": "b578f725b7a2ca9b1be4debcf35e2d11",
+  "video": "fdf041cb436f1010ef51acf64051f353bffec6cd02d37203a2e485b118db4a6a",
+  "quando": "2026-12-30T05:55:54-03:00"
  }
 ]

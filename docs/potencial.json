@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-30T03:38-03:00",
+ "quando": "2026-12-30T05:55-03:00",
  "videos": {
   "mascaras-de-chumbo-longo": {
    "nota": 36,
@@ -12,6 +12,18 @@
    "motivos": [
     "2.989 leituras na Wikipédia no mês",
     "procura subiu 99% na semana"
+   ]
+  },
+  "mapinguari-longo": {
+   "nota": 30,
+   "partes": [
+    25,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "1.708 leituras na Wikipédia no mês"
    ]
   },
   "serra-pelada": {
