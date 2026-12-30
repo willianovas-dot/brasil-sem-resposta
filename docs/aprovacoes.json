@@ -333,7 +333,9 @@
   "horario": "2027-01-06T12:00",
   "pedido": 120,
   "aprovado": "2026-12-28T19:51:03-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/dladQhbird4",
+  "fim": "2026-12-30T00:41:28-03:00"
  },
  {
   "ep": "cachorro-de-1962",
