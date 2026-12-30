@@ -437,7 +437,9 @@
   "horario": "2027-01-09T07:00",
   "pedido": 130,
   "aprovado": "2026-12-28T21:08:22-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/0svlwWzaxZg",
+  "fim": "2026-12-30T00:42:15-03:00"
  },
  {
   "ep": "ilha-da-trindade-tesouro",
