@@ -424,7 +424,9 @@
   "horario": "2027-01-08T18:00",
   "pedido": 129,
   "aprovado": "2026-12-28T21:08:18-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/F4IDPytPk5k",
+  "fim": "2026-12-30T00:42:09-03:00"
  },
  {
   "ep": "macaco-tiao",
