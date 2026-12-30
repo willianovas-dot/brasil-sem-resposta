@@ -541,7 +541,9 @@
   "horario": "2027-01-11T18:00",
   "pedido": 139,
   "aprovado": "2026-12-28T21:09:02-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/rY7fXGQjy3U",
+  "fim": "2026-12-30T00:42:59-03:00"
  },
  {
   "ep": "hans-staden",
