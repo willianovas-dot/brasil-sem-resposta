@@ -619,7 +619,9 @@
   "horario": "2027-01-13T18:00",
   "pedido": 145,
   "aprovado": "2026-12-28T21:09:30-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/bw7r4EqrfcU",
+  "fim": "2026-12-30T00:43:33-03:00"
  },
  {
   "ep": "jogo-do-bicho",
