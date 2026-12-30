@@ -37,6 +37,8 @@ jobs:
           echo "vozes=$v" >> "$GITHUB_OUTPUT"
       - name: Nenhum personagem pode entrar no corpo do outro
         run: if [ -f "episodios/$EP/roteiro.json" ]; then python3 estudio/cenas.py "episodios/$EP" "$FORMATO" so-batidas; fi
+      - name: Capa, título e começo dentro das regras # antes de gastar voz e máquina
+        run: if [ -f "episodios/$EP/publicar.json" ] && [ -f "episodios/$EP/roteiro.json" ]; then python3 estudio/embalagem.py "episodios/$EP" "$FORMATO"; fi
   falas:
     needs: plano
     if: needs.plano.outputs.vozes != '[]'

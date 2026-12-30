@@ -1,4 +1,4 @@
-"""Faz a capa pronta (desenho + texto + seta) numa chamada só. Uso: python3 estudio/faz_capa.py capa-NOME NOME-DO-EPISODIO
+"""Faz a capa pronta (desenho + texto + seta) numa chamada só. Uso: python3 estudio/faz_capa.py capa-NOME NOME-DO-EPISODIO [arquivo de saída, padrão capa.jpg]
 Em episodios/capa-NOME ficam o roteiro.json (uma cena sem texto) e o textos.json:
 {"linhas": [["ELE MOROU", 34, 0, 130, "#ffffff"], ...], "setas": [[[x, y], [curva x, y], [ponta x, y]], ...], "circulos": [[x0, y0, x1, y1]]}  medidas em 1280x720
 Regras que funcionam: uma coisa enorme na tela, fundo simples de cor forte, até 3 palavras com um fato, seta ou círculo mostrando onde olhar."""
@@ -43,4 +43,4 @@ d = ImageDraw.Draw(im)
 for c in T.get("circulos", []): d.ellipse(c, outline="#ffffff", width=22); d.ellipse([c[0] + 5, c[1] + 5, c[2] - 5, c[3] - 5], outline="#ffd23d", width=13)
 for s, x, y, tam, cor in T["linhas"]: d.text((x, y), s, font=ImageFont.truetype("motor/Anton-Regular.ttf", tam), fill=cor, stroke_width=round(tam * .1), stroke_fill="#17120f")
 for a, c, b in T.get("setas", []): seta(a, c, b)
-im.save(ep / "capa.jpg", quality=93); print("Capa pronta:", ep / "capa.jpg")
+saida = ep / (sys.argv[3] if len(sys.argv) > 3 else "capa.jpg"); im.save(saida, quality=93); print("Capa pronta:", saida)

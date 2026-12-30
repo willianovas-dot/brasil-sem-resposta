@@ -2,7 +2,7 @@
  {
   "ep": "mascaras-de-chumbo-longo",
   "dia": "2026-12-30",
-  "nota": 10,
+  "nota": 6.0,
   "desenho": 10,
   "som": 10.0,
   "volume": -14.3,
@@ -12,13 +12,20 @@
    -13.0
   ],
   "segundos": 612,
-  "melhorar": [],
-  "nota_anterior": 9.0
+  "melhorar": [
+   "a vinheta só entra em 32 s; o máximo é 18 s",
+   "a história só começa em 0:59; o máximo é 0:22. Corte a explicação do que o vídeo vai mostrar",
+   "só há 1 opção de capa; faça 3 e escolha a mais forte",
+   "faltam as 3 opções de título (docs/titulos.json)",
+   "falta o exame da capa (exame.json): quem nunca ouviu falar do caso entende em 1 segundo? o vídeo entrega a promessa?"
+  ],
+  "nota_anterior": 10,
+  "clique_e_comeco": 0
  },
  {
   "ep": "cratera-de-colonia",
   "dia": "2026-12-30",
-  "nota": 10,
+  "nota": 10.0,
   "desenho": 10,
   "som": 10.0,
   "volume": -14.4,
@@ -28,12 +35,14 @@
    -14.3
   ],
   "segundos": 85,
-  "melhorar": []
+  "melhorar": [],
+  "clique_e_comeco": 10,
+  "nota_anterior": 10
  },
  {
   "ep": "mapinguari-longo",
   "dia": "2026-12-30",
-  "nota": 10,
+  "nota": 6.0,
   "desenho": 10,
   "som": 10.0,
   "volume": -14.2,
@@ -43,7 +52,14 @@
    -13.8
   ],
   "segundos": 722,
-  "melhorar": [],
-  "nota_anterior": 10
+  "melhorar": [
+   "a vinheta só entra em 35 s; o máximo é 18 s",
+   "a história só começa em 1:07; o máximo é 0:22. Corte a explicação do que o vídeo vai mostrar",
+   "só há 1 opção de capa; faça 3 e escolha a mais forte",
+   "falta o exame da capa (exame.json): quem nunca ouviu falar do caso entende em 1 segundo? o vídeo entrega a promessa?",
+   "a capa \"ELE FOI ATRÁS\" fala de alguém sem dizer quem (\"ele\"); quem não conhece o caso não entende"
+  ],
+  "nota_anterior": 10,
+  "clique_e_comeco": 0
  }
 ]

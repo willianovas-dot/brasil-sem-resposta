@@ -25,7 +25,7 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Corte a cada 2 ou 3 segundos. Balões curtos. Legenda em blocos de 3 ou 4 palavras.
 
 ## Vinheta e capa
-- Todo vídeo longo tem a vinheta do canal, uns 15 segundos depois do começo, logo após o gancho (`estudio/poe_vinheta.py`). Short nunca tem vinheta. O sistema recusa a gravação se essa regra não for seguida.
+- Todo vídeo longo tem a vinheta do canal, até 18 segundos depois do começo, logo após o gancho (`estudio/poe_vinheta.py`). Short nunca tem vinheta. O sistema recusa a gravação se essa regra não for seguida.
 - Todo vídeo longo tem `capa.jpg` (1280x720): um personagem grande, a cena do absurdo e no máximo 4 palavras.
 
 ## Duração
@@ -63,7 +63,7 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Copie a técnica, nunca a imagem nem o texto dos outros.
 
 ## Modelo de vídeo longo aprovado pelo William (28/12/2026): `episodios/ilha-das-cobras-longo`
-- Abertura de 30 segundos com a parte mais forte, vinheta, e a promessa em perguntas.
+- (Mudou em 30/12/2026: a abertura de 30 segundos e a promessa em perguntas saíram. Agora a história começa até 0:22.)
 - 7 partes curtas; quase todas terminam puxando a próxima. A pergunta mais forte fica para o fim.
 - Cada pergunta ganha um carimbo (`k_selo`): VERDADE, LENDA ou SEM RESPOSTA. É a marca da série.
 - Fala como amigo: pergunta, resposta curta, piada na situação. Final com pergunta fácil de comentar e a chamada do próximo caso.
@@ -80,3 +80,9 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Entrada andando no máximo uma a cada três cenas: repetir cansa.
 - O clima `@tarde` deixa roupa branca com cor de pele: não use com quem veste branco (o cientista, por exemplo).
 - Depois que a voz real chega, rode de novo `estudio/cenas.py`: com o tempo verdadeiro, uma cena pode ficar curta demais (Mapinguari, 0,6 s). Regravar com a voz aprovada na pasta não gasta cota.
+
+## Capa e começo: onde o canal perde gente (plano do William, 30/12/2026)
+- Longos: 12,9 mil vezes que a capa apareceu e só 1,4% de cliques. Quem abre fica 1:57, e a história só começava perto de 1:00.
+- Capa entendida em 1 segundo por quem não conhece o caso. "MANDARAM PARAR!", "ELE MOROU LÁ!", "ELE FOI ATRÁS" e "O SINAL NÃO VEIO?" são exemplos ruins: dependem de saber a história.
+- Sempre 3 capas e 3 títulos. A história começa até 0:22. Conferência: `estudio/embalagem.py`.
+- Uma pergunta só por vídeo, fácil e pessoal ("Como era o ritual na sua escola?").

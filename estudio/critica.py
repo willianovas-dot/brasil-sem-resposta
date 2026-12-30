@@ -1,10 +1,10 @@
 """O crítico: dá nota ao vídeo pronto e diz o que melhorar. Roda na nuvem depois de cada gravação e guarda em docs/qualidade.json.
-Olha o som (começo, meio e fim), picos, tela parada, tela preta e a nota do desenho. Uso: python3 estudio/critica.py episodios/NOME video.mp4"""
+Olha a capa, o título e o começo (estudio/embalagem.py), o som (começo, meio e fim), picos, tela parada, tela preta e a nota do desenho. Uso: python3 estudio/critica.py episodios/NOME video.mp4"""
 import json, re, subprocess, sys
 from datetime import date
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-import cenas
+import cenas, embalagem
 
 LISTA = Path("docs/qualidade.json")
 
@@ -28,8 +28,9 @@ def critica(ep, video):
     if par: nota -= min(2, len(par) * .5); dicas.append(f"{len(par)} trechos com a tela parada (o maior tem {max(par):.0f} s).")
     if preto: nota -= 2; dicas.append(f"{len(preto)} trechos de tela preta.")
     if desenho < 8: dicas.append(frase)
-    final = round(max(0, min(10, nota * .5 + desenho * .5)), 1)
-    return {"ep": ep.name, "dia": str(date.today()), "nota": final, "desenho": desenho, "som": round(max(0, nota), 1), "volume": round(geral, 1), "comeco_meio_fim": partes, "segundos": round(D), "melhorar": dicas}
+    clique, P = embalagem.confere(ep, "longo" if any(f["id"] == "vinheta" for f in R["falas"]) else "curto"); dicas += [m for g, m in P if g]
+    nota = max(0, nota); final = round(nota * .25 + desenho * .35 + clique * .4, 1)  # clique e começo pesam mais: é onde o canal perde gente
+    return {"ep": ep.name, "dia": str(date.today()), "nota": final, "clique_e_comeco": clique, "desenho": desenho, "som": round(max(0, nota), 1), "volume": round(geral, 1), "comeco_meio_fim": partes, "segundos": round(D), "melhorar": dicas}
 
 
 if __name__ == "__main__":

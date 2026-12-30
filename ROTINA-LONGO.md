@@ -17,7 +17,7 @@ Valem todas as regras de `ROTINA-DIARIA.md`, `APRENDIZADO.md`, `LICOES.md` e `GU
 ## Roteiro
 - Pasta `episodios/NOME-longo`, `"estilo": 2`, voz `gemini-gacrux`, `velocidade` 1.0 (a que o William escolheu; a faber foi recusada por soar robótica).
 - **Mínimo 10 minutos e 15 segundos de vídeo pronto.** São uns 1.500 a 1.650 palavras. Não estique: se faltar história, traga contexto, personagens e versões com fonte. Se ainda assim não der, escolha outro tema.
-- A história começa do zero, em 5 a 7 partes com cartela de abertura (`"entra": "cortina"`). O gancho tem uns 15 segundos e já conta o absurdo. Depois do gancho entra a vinheta: `python estudio/poe_vinheta.py episodios/NOME-longo ID_DA_FALA`.
+- A história começa do zero, em 5 a 7 partes com cartela de abertura (`"entra": "cortina"`). **De 0 a 5 s, a cena mais forte. De 5 a 15 s, a pergunta que só este vídeo responde. Vinheta até 18 s, e a parte 1 começa até 22 s**, sem explicar o que o vídeo vai mostrar (nada de "hoje a gente vai ver quatro perguntas"). A primeira frase nunca é data nem introdução. A cada 60 s, uma pergunta nova ou uma virada. A vinheta entra assim: `python estudio/poe_vinheta.py episodios/NOME-longo ID_DA_FALA`.
 - Humor nas situações e nos erros, nunca nas vítimas. Morte real: tom sério.
 - Cada fato em pelo menos 2 fontes. O que não é certo entra como dúvida. Não reaproveite frases das fontes.
 - Pelo menos 130 planos variados, no máximo 2 seguidos em fundo `liso`. Falta desenho? Crie em `motor/`, sem rosto real nem marca.
@@ -43,7 +43,11 @@ Valem todas as regras de `ROTINA-DIARIA.md`, `APRENDIZADO.md`, `LICOES.md` e `GU
 
 ## Conferir, gravar e entregar
 1. Ensaio: grave a voz com `RAPIDO=1` só para medir o tempo e olhar os planos. Olhe fotos de todos os planos e conserte texto em cima de rosto, gente cortada e cena que não combina com a fala. Não envie a voz do ensaio ao repositório.
-2. Capa: faça `episodios/capa-NOME` (modelo `capa-cobras`: `roteiro.json` com a cena e `textos.json`) e rode `python3 estudio/faz_capa.py capa-NOME NOME-longo`. Olhe a capa também em tamanho pequeno.
+2. Capa: faça **3 opções**, com ideias diferentes, em `episodios/capa-NOME`, `capa-NOME-2` e `capa-NOME-3` (cada uma com `index.html`, `roteiro.json` com a cena e `textos.json`), e **3 títulos** (um em `publicar.json`, dois em `docs/titulos.json`). Rode `python3 estudio/embalagem.py episodios/NOME-longo opcoes` e olhe `opcoes.jpg`, que mostra as capas do tamanho do celular.
+   - Quem nunca ouviu falar do caso tem que entender em 1 segundo. Um personagem ou objeto grande, emoção clara, até 4 palavras. Nada de "ele" ou "isso" sem dizer quem.
+   - O título completa a capa, sem repetir. Evite a fórmula "Tema: pergunta".
+   - Escreva `exame.json` na pasta `capa-NOME` (o formato está no começo de `estudio/embalagem.py`). Seja duro: se a frase só faz sentido para quem já viu o vídeo, troque.
+   - Gere a escolhida: `python3 estudio/faz_capa.py PASTA NOME-longo`. Depois `python3 estudio/embalagem.py episodios/NOME-longo longo`: nenhum GRAVE. A nuvem recusa a gravação se sobrar algum.
 3. `publicar.json`: `"tipo": "longo"`, `"chave"`, título com a chave no começo, descrição com fontes e hashtags, tags. `python estudio/seo.py episodios/NOME-longo` precisa dar 85 ou mais.
 4. Envie tudo ao repositório e rode "Gravar vídeo" (`gravar.yml`, 18 máquinas, formato `longo`). Espere terminar.
 5. Leia no registro da gravação as linhas "ouvi:" e confira se a voz não repetiu nem inventou frase. A nuvem guarda a voz no ramo `voz-NOME-longo`. Traga `voz-aprovada.flac` e `tempos-aprovados.json` desse ramo para a `main`. Com os tempos de verdade, escreva os capítulos na descrição (o primeiro é `0:00`) e atualize também a `descricao` em `docs/prontos.json`.

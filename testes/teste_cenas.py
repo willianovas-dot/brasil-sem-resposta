@@ -3,7 +3,7 @@ import copy, json, sys, unittest
 from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "estudio"))
-import cenas, montador
+import cenas, embalagem, montador
 N = {"lugar": ["praca", "liso"], "objeto": ["livro"], "gente": ["narrador", "chefe"], "faz": ["fala"], "cara": ["feliz"]}
 BOA = {"falas": [{"id": "f1", "texto": "O chefe chegou cedo na praça. Depois ele abriu o livro velho.", "planos": [
     {"lugar": "praca", "camera": {"plano": "geral"}, "gente": [{"quem": "chefe", "x": 0, "faz": "fala", "cara": "feliz"}], "objetos": [], "textos": [{"tipo": "balao", "de": "chefe", "texto": "OI", "em": "cedo"}]},
@@ -22,6 +22,11 @@ class Cenas(unittest.TestCase):
     def test_um_entra_no_outro(self):
         dois = lambda fim: (lambda p: p[0].update(textos=[], gente=[{"quem": "chefe", "x": -1, "faz": "fala", "cara": "feliz", "mov": [{"em": 0, "dur": 1, "x": fim}]}, {"quem": "narrador", "x": .6, "faz": "fala", "cara": "feliz"}]))
         self.assertIn("entrar no corpo", self.ve(dois(.4))); self.assertNotIn("entrar no corpo", self.ve(dois(-.4)))
+    def test_comeco(self):
+        def ve(texto, ini, fm="longo"):
+            anda = {"lugar": "praca", "gente": [{"quem": "chefe", "faz": "corre"}]}; F = [{"id": "g", "texto": texto, "planos": [anda]}, {"id": "p1", "texto": "Era uma vez?", "capitulo": [1, "A"], "planos": [anda]}]
+            return " ".join(m for g, m in embalagem.comeco({"falas": F}, [{"id": "g", "ini": 0, "fim": ini, "pal": []}, {"id": "p1", "ini": ini, "fim": ini + 5, "pal": []}], fm) if g)
+        self.assertEqual(ve("Um boi voou no Recife!", 20), ""); self.assertIn("só começa em 1:07", ve("Um boi voou no Recife!", 67)); self.assertIn("data ou introdução", ve("Em 1644, um boi voou.", 20)); self.assertIn("data ou introdução", ve("Hoje a gente vai ver um caso.", 20, "curto"))
     def test_segunda_vez(self): self.assertIsNone(cenas.quando("chefe#2", cenas.ensaio(BOA["falas"])[0], 0))
     def test_conserta_posicao(self):
         R = copy.deepcopy(BOA); g = R["falas"][0]["planos"][0]["gente"][0]; g["x"] = 2

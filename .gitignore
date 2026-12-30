@@ -4,6 +4,8 @@ voz-partes/
 *.wav
 *.mp4
 tempos.json
+episodios/*/opcao-*.jpg
+episodios/*/opcoes.jpg
 __pycache__/
 # nunca subir chaves
 credenciais/
