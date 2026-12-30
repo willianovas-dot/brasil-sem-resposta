@@ -489,7 +489,9 @@
   "horario": "2027-01-10T12:00",
   "pedido": 134,
   "aprovado": "2026-12-28T21:08:40-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/0FCegPvwBwc",
+  "fim": "2026-12-30T00:42:37-03:00"
  },
  {
   "ep": "cratera-de-colonia",
