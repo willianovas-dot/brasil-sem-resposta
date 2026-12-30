@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-30T12:28-03:00",
+ "quando": "2026-12-30T14:04-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -424,9 +424,9 @@
    ],
    "buscas": [
     "mapinguari",
+    "mapinguari da amazônia",
     "mapinguari musica",
     "mapinguari filmado",
-    "mapinguari da amazônia",
     "mapinguari a lenda",
     "mapinguari catalendas"
    ],
@@ -580,8 +580,8 @@
     "purussaurus ark",
     "purussaurus mattel",
     "purussaurus vs titanoboa",
-    "purussaurus the isle",
-    "purussaurus path of titans"
+    "purussaurus vs deinosuchus",
+    "purussaurus the isle"
    ],
    "resumo": "O bicho do Acre maior que um ônibus",
    "categoria": "lugar misterioso"
@@ -701,23 +701,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "A Cuca de verdade",
-   "nota": 37,
-   "motivos": [
-    "785 leituras no mês"
-   ],
-   "buscas": [
-    "cuca folclore",
-    "cuca folclore musica",
-    "cuca folclore desenho",
-    "cuca folclore sitio do picapáu amarelo",
-    "fantasia cuca folclore",
-    "apresentacao cuca folclore"
-   ],
-   "resumo": "De onde veio o monstro da canção de ninar",
-   "categoria": "lenda"
-  },
-  {
    "nome": "Iara, a mãe d'água",
    "nota": 36,
    "motivos": [
@@ -731,6 +714,23 @@
     "iara lenda infantil"
    ],
    "resumo": "A sereia que canta no fundo do rio",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "A Cuca de verdade",
+   "nota": 36,
+   "motivos": [
+    "785 leituras no mês"
+   ],
+   "buscas": [
+    "cuca folclore",
+    "cuca folclore musica",
+    "cuca folclore desenho",
+    "cuca folclore sitio do picapáu amarelo",
+    "fantasia cuca folclore",
+    "apresentacao cuca folclore"
+   ],
+   "resumo": "De onde veio o monstro da canção de ninar",
    "categoria": "lenda"
   },
   {
@@ -965,12 +965,13 @@
   },
   {
    "nome": "Assalto ao trem pagador",
-   "nota": 28,
+   "nota": 29,
    "motivos": [
     "790 leituras no mês"
    ],
    "buscas": [
     "assalto ao trem pagador",
+    "assalto ao trem pagador filme completo",
     "assalto ao trem pagador filme",
     "assalto ao trem pagador trailer",
     "assalto ao trem pagador cena",
@@ -1358,15 +1359,15 @@
   }
  ],
  "alta": [
-  "padrasto",
-  "rafael câmara",
-  "dalai-lama",
-  "embaixador",
-  "afogamento",
-  "playstation 5",
-  "ita",
-  "piracema",
-  "penitenciária",
-  "riquelme felipe"
+  "concurso público",
+  "quem ama cuida novela",
+  "jebtsundamba khutuktu",
+  "jason statham",
+  "sao silvestre 2026",
+  "imposto",
+  "feriado",
+  "thayane smith",
+  "bombeiro",
+  "alan patrick"
  ]
 }
