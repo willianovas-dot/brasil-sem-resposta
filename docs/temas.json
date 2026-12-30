@@ -4,14 +4,14 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "roubo-da-taca, taca-da-copa",
-  "nota": 29
+  "nota": 30
  },
  {
   "nome": "ET de Varginha",
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "et-de-varginha",
-  "nota": 58
+  "nota": 57
  },
  {
   "nome": "Operação Prato",
@@ -19,7 +19,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 63
+  "nota": 60
  },
  {
   "nome": "O padre dos balões",
@@ -46,7 +46,7 @@
   "resumo": "A ilha de São Paulo onde ninguém pode morar",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 50,
+  "nota": 52,
   "escolhido": 1,
   "pasta": "ilha-das-cobras, ilha-das-cobras-longo"
  },
@@ -56,7 +56,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 77,
+  "nota": 79,
   "pasta": "cesio-137"
  },
  {
@@ -65,7 +65,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 73,
+  "nota": 74,
   "pasta": "bateau-mouche"
  },
  {
@@ -74,7 +74,7 @@
   "cuidado": "Morte real: tom sério, sem piada com as vítimas",
   "curto": "agendado",
   "longo": "esperando aprovação",
-  "nota": 65,
+  "nota": 64,
   "pasta": "mascaras-de-chumbo, mascaras-de-chumbo-longo"
  },
  {
@@ -83,7 +83,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 64,
+  "nota": 67,
   "pasta": "edificio-joelma"
  },
  {
@@ -91,7 +91,7 @@
   "resumo": "A cidade que o dono da Ford criou na Amazônia",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 50,
+  "nota": 48,
   "pasta": "fordlandia"
  },
  {
@@ -99,7 +99,7 @@
   "resumo": "O explorador que sumiu procurando uma cidade perdida",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 24,
+  "nota": 23,
   "pasta": "coronel-fawcett"
  },
  {
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 21,
+  "nota": 24,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -117,7 +117,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "loira-do-banheiro, loira-do-banheiro-longo",
-  "nota": 58
+  "nota": 57
  },
  {
   "nome": "Manuscrito 512",
@@ -125,7 +125,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "manuscrito-512",
-  "nota": 28
+  "nota": 27
  },
  {
   "nome": "Pedra da Gávea",
@@ -133,7 +133,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-da-gavea",
-  "nota": 23
+  "nota": 22
  },
  {
   "nome": "Serra Pelada",
@@ -142,7 +142,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "serra-pelada",
-  "nota": 55
+  "nota": 58
  },
  {
   "nome": "O Titanic brasileiro",
@@ -151,7 +151,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "titanic-brasileiro",
-  "nota": 27
+  "nota": 26
  },
  {
   "nome": "Chupacabra",
@@ -169,7 +169,7 @@
   "curto": "esperando aprovação",
   "longo": "agendado",
   "pasta": "aviao-varig, aviao-varig-longo",
-  "nota": 27
+  "nota": 28
  },
  {
   "nome": "Ratanabá",
@@ -178,7 +178,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "ratanaba",
-  "nota": 41
+  "nota": 57
  },
  {
   "nome": "Pedra do Ingá",
@@ -186,7 +186,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-do-inga",
-  "nota": 35
+  "nota": 38
  },
  {
   "nome": "Macaco Tião",
@@ -265,7 +265,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 35
+  "nota": 38
  },
  {
   "nome": "A guerra da lagosta",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 33
+  "nota": 32
  },
  {
   "nome": "Império do Acre",
@@ -652,7 +652,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 11,
-  "nota": 47
+  "nota": 48
  },
  {
   "nome": "Furacão Catarina",
@@ -661,7 +661,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 10,
-  "nota": 44
+  "nota": 43
  },
  {
   "nome": "A noiva de Paranapiacaba",
@@ -669,7 +669,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 9,
-  "nota": 42
+  "nota": 43
  },
  {
   "nome": "Caipora",
@@ -677,7 +677,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 8,
-  "nota": 43
+  "nota": 42
  },
  {
   "nome": "Iara, a mãe d'água",
@@ -685,7 +685,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 7,
-  "nota": 36
+  "nota": 34
  },
  {
   "nome": "Negrinho do Pastoreio",
@@ -693,7 +693,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 6,
-  "nota": 36
+  "nota": 38
  },
  {
   "nome": "Capelobo",
@@ -701,7 +701,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 5,
-  "nota": 34
+  "nota": 36
  },
  {
   "nome": "O bebê-diabo",
@@ -709,7 +709,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 4,
-  "nota": 35
+  "nota": 39
  },
  {
   "nome": "Monte Roraima",
@@ -733,23 +733,23 @@
   "nota": 53
  },
  {
+  "nome": "A fuga de helicóptero do Escadinha",
+  "resumo": "Saiu do presídio pelo ar, em 1985",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 52
+ },
+ {
   "nome": "Revolta dos Malês",
   "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 52
+  "nota": 51
  },
  {
   "nome": "Tiradentes: a cabeça que sumiu",
   "resumo": "Expuseram a cabeça num poste, e ela desapareceu",
-  "curto": "na fila",
-  "longo": "na fila",
-  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 51
- },
- {
-  "nome": "A fuga de helicóptero do Escadinha",
-  "resumo": "Saiu do presídio pelo ar, em 1985",
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
@@ -761,7 +761,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 49
+  "nota": 48
  },
  {
   "nome": "O milagre do Padre Cícero",
@@ -776,13 +776,13 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 48
+  "nota": 47
  },
  {
   "nome": "A pororoca",
   "resumo": "A onda que sobe o rio e derruba barranco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 40
+  "nota": 38
  }
 ]
