@@ -1,0 +1,19 @@
+[
+ {
+  "ep": "mascaras-de-chumbo-longo",
+  "dia": "2026-12-30",
+  "nota": 9.0,
+  "desenho": 10,
+  "som": 8.0,
+  "volume": -14.3,
+  "comeco_meio_fim": [
+   -14.2,
+   -14.0,
+   -13.1
+  ],
+  "segundos": 612,
+  "melhorar": [
+   "O som está estourando."
+  ]
+ }
+]
