@@ -14,7 +14,7 @@ curto = lambda p: {k: v for k, v in p.items() if v not in ([], None) and k != "s
 
 
 def cena(arq, fala, j):
-    pl = next((f.get("planos", []) for f in le(arq)["falas"] if f["id"] == fala), [])
+    pl = next((f.get("planos", []) for f in (le(arq) or {"falas": []})["falas"] if f["id"] == fala), [])
     return curto(pl[j]) if j < len(pl) else None
 
 

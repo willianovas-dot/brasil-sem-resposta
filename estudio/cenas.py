@@ -62,6 +62,32 @@ def quando(em, fala, base):
     return l[int(vez or 1) - 1] if len(l) >= int(vez or 1) else None
 
 
+def lugar_em(o, t, fala, base):
+    """Onde a pessoa está no instante t, seguindo os "mov"."""
+    v = {k: o.get(k) or 0 for k in "xyz"}
+    for m in o.get("mov") or []:
+        q0 = quando(m.get("em"), fala, base)
+        if q0 is None or t <= q0: continue
+        q = min(1, (t - q0) / (m.get("dur") or .4))
+        for k in v:
+            if k in m: v[k] += (m[k] - v[k]) * q
+    return v
+
+
+def batidas(p, fala, a, b, perto=.6):
+    """Pares de pessoas em que uma anda até entrar no corpo da outra."""
+    g, P = p.get("gente") or [], []
+    for i in range(len(g)):
+        for j in range(i + 1, len(g)):
+            if not (g[i].get("mov") or g[j].get("mov")): continue
+            d = []
+            for k in range(41):
+                u, w = (lugar_em(o, a + (b - a) * k / 40, fala, a) for o in (g[i], g[j]))
+                d.append(9 if abs(u["y"] - w["y"]) > 1 else ((u["x"] - w["x"]) ** 2 + (u["z"] - w["z"]) ** 2) ** .5)
+            if min(d) < perto and min(d) < d[0] - .05: P.append((g[i].get("id", g[i].get("quem")), g[j].get("id", g[j].get("quem"))))
+    return P
+
+
 def papel(R, T, N, formato="curto"):
     """O que dá para conferir só lendo. Devolve [(grave, fala, cena, texto)]."""
     P = []; diz = lambda g, f, j, m: P.append((g, f["id"], j, m)); lisos = 0; antes = None; rep = []
@@ -86,6 +112,7 @@ def papel(R, T, N, formato="curto"):
                 for q in [g, *g.get("muda", [])]:
                     if q.get("faz") and q["faz"] not in N["faz"]: diz(1, f, j, f'ação que não existe: "{q["faz"]}"')
                     if q.get("cara") and q["cara"] not in N["cara"]: diz(1, f, j, f'cara que não existe: "{q["cara"]}"')
+            for u, w in batidas(p, t, a, b): diz(1, f, j, f'"{u}" anda até entrar no corpo de "{w}"; deixe pelo menos 0.8 entre os dois no fim do "mov", ou faça os dois irem para o mesmo lado')
             for o in p.get("objetos", []):
                 if o.get("tipo") not in N["objeto"]: diz(1, f, j, f'objeto que não existe: "{o.get("tipo")}"')
                 if o.get("com") and o["com"] not in ids: diz(1, f, j, f'objeto na mão de quem não está na cena: "{o["com"]}"')

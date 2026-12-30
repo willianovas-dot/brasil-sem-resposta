@@ -276,13 +276,13 @@
          "em": 0,
          "dur": 2,
          "jeito": "reto",
-         "x": -0.5
+         "x": -0.6
         }
        ]
       },
       {
        "quem": "a_dama2",
-       "x": 0.05,
+       "x": 0.2,
        "z": 0,
        "faz": "anda",
        "cara": "festa",

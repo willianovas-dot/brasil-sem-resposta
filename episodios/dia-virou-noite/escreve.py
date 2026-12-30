@@ -2,7 +2,7 @@ from atalhos import *
 M, H = "c_meteoro_moca", "c_meteoro_moco"
 F = [
 fa("Três da tarde, e São Paulo apagou! Parecia que alguém tinha desligado o sol.", ["surpresa", "ironico"],
-  pl("c_sp_apaga", cam(y=1.5, dist=5.6), [ge("c_motoboy", -.45, "corre", "grito", vira=.9, mov=[mv(0, 2.2, "reto", x=.1)]), ge("moca2", .6, "susto", "assustado")], [], [et("APAGOU!", 0, "vermelho", 130)], sons=[so(0, "batida")]),
+  pl("c_sp_apaga", cam(y=1.5, dist=5.6), [ge("c_motoboy", -.45, "corre", "grito", vira=.9, mov=[mv(0, 2.2, "reto", x=-.2)]), ge("moca2", .6, "susto", "assustado")], [], [et("APAGOU!", 0, "vermelho", 130)], sons=[so(0, "batida")]),
   pl("c_altura", cam(y=.9, dist=4.4), [], [ob("c_sol_tampado", 0, .1, 0)], [et("CLIQUE!", "desligado", "amarelo", 110)], em="Parecia", sons=[so("desligado", "toc")])),
 fa("Foi em 19 de agosto de 2019. O céu fechou, e escureceu.", ["normal", "suspense"],
   pl("c_sp_dia", cam(y=1.35, dist=5), [ge("narrador", 0, "fala", "feliz")], [], [et("19/08/2019", .1, "amarelo", 104)]),

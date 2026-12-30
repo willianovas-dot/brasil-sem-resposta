@@ -68,3 +68,8 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Cada pergunta ganha um carimbo (`k_selo`): VERDADE, LENDA ou SEM RESPOSTA. É a marca da série.
 - Fala como amigo: pergunta, resposta curta, piada na situação. Final com pergunta fácil de comentar e a chamada do próximo caso.
 - Palavra repetida na mesma fala: `"lenda#2"` é a segunda vez que ela aparece.
+
+## Personagem não atravessa personagem (pedido do William, 29/12/2026)
+- No longo do Silvio, dois personagens correram um para o outro e um entrou no corpo do outro. Isso nunca mais pode sair.
+- O desenho (`motor/diretor.js`) agora para quem anda antes de encostar, e quem chegou para de mexer as pernas. O conferidor (`estudio/cenas.py`) marca GRAVE.
+- Ao montar: no fim do `mov`, deixe 0.8 ou mais entre as pessoas. Se correm juntas, vão para o mesmo lado. Olhe sempre o começo, o meio e o fim de toda cena com movimento, não só uma foto.

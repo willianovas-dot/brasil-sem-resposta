@@ -1510,5 +1510,68 @@
    ],
    "em": "ilhas"
   }
+ },
+ {
+  "id": 32,
+  "errado": "Dois personagens correram um para o outro e um entrou no corpo do outro.",
+  "certo": "No fim do mov, deixe 0.8 ou mais entre as pessoas. Multidão correndo vai para o mesmo lado, ou cada um sai por um lado da tela.",
+  "vezes": 1,
+  "de": "silvio-madrugada-longo j04-1",
+  "dia": "2026-12-29",
+  "antes": null,
+  "depois": {
+   "lugar": "rua_antiga",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.25,
+     0
+    ]
+   },
+   "gente": [
+    {
+     "quem": "moradora",
+     "x": -0.9,
+     "z": 0,
+     "faz": "corre",
+     "cara": "grito",
+     "vira": 1.0,
+     "mov": [
+      {
+       "em": 0,
+       "dur": 3,
+       "jeito": "reto",
+       "x": -0.1
+      }
+     ]
+    },
+    {
+     "quem": "pescador",
+     "x": 0.9,
+     "z": 0,
+     "faz": "corre",
+     "cara": "grito",
+     "vira": -1.0,
+     "mov": [
+      {
+       "em": 0,
+       "dur": 3,
+       "jeito": "reto",
+       "x": 0.2
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "FECHA TUDO!",
+     "em": "fechou",
+     "cor": "vermelho",
+     "tam": 108
+    }
+   ]
+  }
  }
 ]

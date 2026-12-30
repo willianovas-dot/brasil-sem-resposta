@@ -1933,7 +1933,7 @@
      "gente": [
       {
        "quem": "policial",
-       "x": -0.4,
+       "x": -1.3,
        "z": 0,
        "faz": "anda",
        "cara": "serio",
@@ -1941,19 +1941,27 @@
        "mov": [
         {
          "em": 0,
-         "dur": 2.5,
+         "dur": 3.4,
          "jeito": "reto",
-         "x": 0.1
+         "x": -0.1
         }
        ]
       },
       {
        "quem": "delegado",
-       "x": 0.3,
+       "x": -0.4,
        "z": -0.2,
        "faz": "anda",
        "cara": "serio",
-       "vira": 0.6
+       "vira": 0.6,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.4,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
       }
      ],
      "objetos": [],

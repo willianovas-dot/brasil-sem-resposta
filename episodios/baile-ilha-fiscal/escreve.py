@@ -9,7 +9,7 @@ fa("Nove de novembro de 1889, Rio de Janeiro. O castelinho da Ilha Fiscal brilha
   pl(B, cam(y=1.3, dist=5), [ge("sinha", -.62, "bate_palma", "festa", z=.8), ge("visitante", .62, "aponta", "festa", z=.8, para=[0, 1.7, -1])], [ob("a_castelo", 0, 1.0, -2.6, fora=True)], [et("LUZ ELÉTRICA!", "luz", "branco", 92)], em="brilha")),
 fa("A festa era para os oficiais de um navio do Chile. Foram uns três mil convites. E apareceu gente a mais, claro.", ["normal", "normal", "ironico"],
   pl(S, cam(y=1.3, dist=4.8), [ge("a_oficial", -.4, "continencia", "orgulhoso"), ge("a_dama1", .5, "acena", "feliz")], [], [et("VISITA DO CHILE", "Chile", "branco", 88)]),
-  pl(S, cam(y=1.3, dist=5.2), [ge("a_casaca", -.75, "corre", "festa", vira=.9, mov=[mv(0, 2, "reto", x=-.5)]), ge("a_dama2", .05, "anda", "festa", vira=.6), ge("barao", .75, "corre", "festa", vira=.9, z=-.4)], [], [et("3 MIL CONVITES", "três", "amarelo", 92)], em="Foram", sons=[so("apareceu", "passos")])),
+  pl(S, cam(y=1.3, dist=5.2), [ge("a_casaca", -.75, "corre", "festa", vira=.9, mov=[mv(0, 2, "reto", x=-.6)]), ge("a_dama2", .2, "anda", "festa", vira=.6), ge("barao", .75, "corre", "festa", vira=.9, z=-.4)], [], [et("3 MIL CONVITES", "três", "amarelo", 92)], em="Foram", sons=[so("apareceu", "passos")])),
 fa("E a comida? Oitocentos quilos de camarão. Quinhentos perus. Dez mil litros de cerveja. Parece a tia que exagera no churrasco!", ["animado", "surpresa", "surpresa", "surpresa", "ironico"],
   pl(S, cam(y=1.1, dist=4.6), [ge("barao", -.6, "bate_palma", "festa")], [ob("a_camaroes", .4, 0, 0, esc=1.05)], [et("800 kg DE CAMARÃO", "Oitocentos", "vermelho", 80)]),
   pl("liso", cam(y=.85, dist=3.7), [], [ob("a_peru", 0, .3, 0, esc=1.15)], [et("500 PERUS", .1, "amarelo", 112)], em="Quinhentos", fundo=CORAL),

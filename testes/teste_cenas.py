@@ -19,6 +19,9 @@ class Cenas(unittest.TestCase):
     def test_texto_fora_da_cena(self): self.assertIn("fora desta cena", self.ve(lambda p: p[0]["textos"][0].update(em="livro")))
     def test_balao_sem_dono(self): self.assertIn("balão de quem não está", self.ve(lambda p: p[0]["textos"][0].update(de="narrador")))
     def test_vazia(self): self.assertIn("cena vazia", self.ve(lambda p: p[1].update(lugar="liso", objetos=[])))
+    def test_um_entra_no_outro(self):
+        dois = lambda fim: (lambda p: p[0].update(textos=[], gente=[{"quem": "chefe", "x": -1, "faz": "fala", "cara": "feliz", "mov": [{"em": 0, "dur": 1, "x": fim}]}, {"quem": "narrador", "x": .6, "faz": "fala", "cara": "feliz"}]))
+        self.assertIn("entrar no corpo", self.ve(dois(.4))); self.assertNotIn("entrar no corpo", self.ve(dois(-.4)))
     def test_segunda_vez(self): self.assertIsNone(cenas.quando("chefe#2", cenas.ensaio(BOA["falas"])[0], 0))
     def test_conserta_posicao(self):
         R = copy.deepcopy(BOA); g = R["falas"][0]["planos"][0]["gente"][0]; g["x"] = 2
