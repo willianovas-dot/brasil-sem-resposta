@@ -16,21 +16,6 @@
   "nota_anterior": 9.0
  },
  {
-  "ep": "mapinguari-longo",
-  "dia": "2026-12-30",
-  "nota": 10,
-  "desenho": 10,
-  "som": 10.0,
-  "volume": -14.2,
-  "comeco_meio_fim": [
-   -15.3,
-   -13.3,
-   -13.8
-  ],
-  "segundos": 722,
-  "melhorar": []
- },
- {
   "ep": "cratera-de-colonia",
   "dia": "2026-12-30",
   "nota": 10,
@@ -44,5 +29,21 @@
   ],
   "segundos": 85,
   "melhorar": []
+ },
+ {
+  "ep": "mapinguari-longo",
+  "dia": "2026-12-30",
+  "nota": 10,
+  "desenho": 10,
+  "som": 10.0,
+  "volume": -14.2,
+  "comeco_meio_fim": [
+   -15.3,
+   -13.3,
+   -13.8
+  ],
+  "segundos": 722,
+  "melhorar": [],
+  "nota_anterior": 10
  }
 ]
