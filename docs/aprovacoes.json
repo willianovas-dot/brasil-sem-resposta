@@ -320,7 +320,9 @@
   "horario": "2027-01-06T07:00",
   "pedido": 119,
   "aprovado": "2026-12-28T19:50:59-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/RhsEwVa_BFw",
+  "fim": "2026-12-30T00:41:22-03:00"
  },
  {
   "ep": "boitata",
