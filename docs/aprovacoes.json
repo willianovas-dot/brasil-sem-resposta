@@ -268,7 +268,9 @@
   "horario": "2027-01-04T18:00",
   "pedido": 115,
   "aprovado": "2026-12-28T19:50:41-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/6wU8j78Sul8",
+  "fim": "2026-12-30T00:40:59-03:00"
  },
  {
   "ep": "fordlandia",
