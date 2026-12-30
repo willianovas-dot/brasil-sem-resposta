@@ -1,13 +1,26 @@
 {
- "quando": "2026-12-30T08:19-03:00",
+ "quando": "2026-12-30T12:28-03:00",
  "videos": {
+  "mascaras-de-chumbo-longo": {
+   "nota": 37,
+   "partes": [
+    32,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "2.989 leituras na Wikipédia no mês",
+    "procura subiu 99% na semana"
+   ]
+  },
   "mapinguari-longo": {
-   "nota": 30,
+   "nota": 32,
    "partes": [
     25,
     0,
     5,
-    0
+    2
    ],
    "motivos": [
     "1.708 leituras na Wikipédia no mês"
@@ -77,16 +90,17 @@
     "1.210 leituras na Wikipédia no mês"
    ]
   },
-  "titanic-brasileiro": {
+  "villas-boas": {
    "nota": 19,
    "partes": [
-    16,
+    14,
     0,
-    3,
+    5,
     0
    ],
    "motivos": [
-    "370 leituras na Wikipédia no mês"
+    "521 leituras na Wikipédia no mês",
+    "procura subiu 25% na semana"
    ]
   },
   "mae-do-ouro": {
@@ -125,19 +139,6 @@
     "596 leituras na Wikipédia no mês"
    ]
   },
-  "villas-boas": {
-   "nota": 17,
-   "partes": [
-    14,
-    0,
-    5,
-    -2
-   ],
-   "motivos": [
-    "521 leituras na Wikipédia no mês",
-    "procura subiu 25% na semana"
-   ]
-  },
   "preguica-gigante": {
    "nota": 17,
    "partes": [
@@ -148,18 +149,6 @@
    ],
    "motivos": [
     "306 leituras na Wikipédia no mês"
-   ]
-  },
-  "aviao-varig": {
-   "nota": 17,
-   "partes": [
-    12,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "651 leituras na Wikipédia no mês"
    ]
   },
   "zeppelin-no-brasil": {
@@ -248,6 +237,19 @@
     "procura subiu 34% na semana"
    ]
   },
+  "titanic-brasileiro": {
+   "nota": 14,
+   "partes": [
+    16,
+    0,
+    3,
+    -5
+   ],
+   "motivos": [
+    "370 leituras na Wikipédia no mês",
+    "assunto que rende pouco no canal"
+   ]
+  },
   "submarinos-1942": {
    "nota": 13,
    "partes": [
@@ -270,6 +272,19 @@
    ],
    "motivos": [
     "203 leituras na Wikipédia no mês"
+   ]
+  },
+  "aviao-varig": {
+   "nota": 12,
+   "partes": [
+    12,
+    0,
+    5,
+    -5
+   ],
+   "motivos": [
+    "651 leituras na Wikipédia no mês",
+    "assunto que rende pouco no canal"
    ]
   },
   "pisadeira": {
@@ -307,16 +322,6 @@
    "motivos": [
     "205 leituras na Wikipédia no mês"
    ]
-  },
-  "mascaras-de-chumbo-longo": {
-   "nota": 9,
-   "partes": [
-    6,
-    0,
-    5,
-    -2
-   ],
-   "motivos": []
   },
   "santo-do-pau-oco": {
    "nota": 9,

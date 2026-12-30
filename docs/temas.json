@@ -11,7 +11,7 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "et-de-varginha",
-  "nota": 56
+  "nota": 58
  },
  {
   "nome": "Operação Prato",
@@ -19,7 +19,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 59
+  "nota": 61
  },
  {
   "nome": "O padre dos balões",
@@ -27,7 +27,7 @@
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com a vítima",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 57,
+  "nota": 52,
   "escolhido": 3,
   "pasta": "padre-dos-baloes, padre-dos-baloes-longo"
  },
@@ -37,7 +37,7 @@
   "curto": "agendado",
   "longo": "esperando aprovação",
   "cuidado": "É lenda: deixar isso bem claro",
-  "nota": 43,
+  "nota": 45,
   "escolhido": 2,
   "pasta": "mapinguari, mapinguari-longo"
  },
@@ -56,7 +56,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 79,
+  "nota": 74,
   "pasta": "cesio-137"
  },
  {
@@ -65,7 +65,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 74,
+  "nota": 69,
   "pasta": "bateau-mouche"
  },
  {
@@ -74,7 +74,7 @@
   "cuidado": "Morte real: tom sério, sem piada com as vítimas",
   "curto": "agendado",
   "longo": "esperando aprovação",
-  "nota": 63,
+  "nota": 65,
   "pasta": "mascaras-de-chumbo, mascaras-de-chumbo-longo"
  },
  {
@@ -83,7 +83,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 67,
+  "nota": 62,
   "pasta": "edificio-joelma"
  },
  {
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 23,
+  "nota": 25,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -117,7 +117,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "loira-do-banheiro, loira-do-banheiro-longo",
-  "nota": 57
+  "nota": 59
  },
  {
   "nome": "Manuscrito 512",
@@ -151,7 +151,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "titanic-brasileiro",
-  "nota": 27
+  "nota": 22
  },
  {
   "nome": "Chupacabra",
@@ -160,7 +160,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "chupacabra",
-  "nota": 37
+  "nota": 39
  },
  {
   "nome": "O avião da Varig que sumiu",
@@ -169,7 +169,7 @@
   "curto": "esperando aprovação",
   "longo": "agendado",
   "pasta": "aviao-varig, aviao-varig-longo",
-  "nota": 29
+  "nota": 23
  },
  {
   "nome": "Ratanabá",
@@ -178,7 +178,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "ratanaba",
-  "nota": 57
+  "nota": 59
  },
  {
   "nome": "Pedra do Ingá",
@@ -200,7 +200,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "preguica-gigante",
-  "nota": 12
+  "nota": 11
  },
  {
   "nome": "O roubo do Banco Central",
@@ -265,7 +265,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 37
+  "nota": 39
  },
  {
   "nome": "A guerra da lagosta",
@@ -310,7 +310,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "voo-varig-254",
-  "nota": 51
+  "nota": 46
  },
  {
   "nome": "Lampião e o filme",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 31
+  "nota": 33
  },
  {
   "nome": "Império do Acre",
@@ -661,7 +661,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 10,
-  "nota": 43
+  "nota": 38
  },
  {
   "nome": "A noiva de Paranapiacaba",
@@ -677,7 +677,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 8,
-  "nota": 42
+  "nota": 44
  },
  {
   "nome": "Iara, a mãe d'água",
@@ -685,7 +685,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 7,
-  "nota": 34
+  "nota": 36
  },
  {
   "nome": "Negrinho do Pastoreio",
@@ -693,7 +693,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 6,
-  "nota": 38
+  "nota": 40
  },
  {
   "nome": "Capelobo",
@@ -701,7 +701,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 5,
-  "nota": 36
+  "nota": 38
  },
  {
   "nome": "O bebê-diabo",
@@ -709,7 +709,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 4,
-  "nota": 39
+  "nota": 41
  },
  {
   "nome": "Monte Roraima",
@@ -723,7 +723,7 @@
   "resumo": "A velha que assobia de noite e pede tabaco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 58
+  "nota": 60
  },
  {
   "nome": "Lençóis Maranhenses",
@@ -756,14 +756,6 @@
   "nota": 51
  },
  {
-  "nome": "A tragédia do circo de Niterói",
-  "resumo": "O incêndio que mudou a medicina no Brasil, em 1961",
-  "curto": "na fila",
-  "longo": "na fila",
-  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 48
- },
- {
   "nome": "O milagre do Padre Cícero",
   "resumo": "A hóstia que teria virado sangue, em 1889",
   "curto": "na fila",
@@ -777,6 +769,14 @@
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
   "nota": 47
+ },
+ {
+  "nome": "A tragédia do circo de Niterói",
+  "resumo": "O incêndio que mudou a medicina no Brasil, em 1961",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 43
  },
  {
   "nome": "A pororoca",
