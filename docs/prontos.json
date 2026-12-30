@@ -242,17 +242,6 @@
   "lacre": "f5e5dae59a39faf257b59a312f0c0b96"
  },
  {
-  "ep": "dia-virou-noite",
-  "gravacao": 52087190699,
-  "titulo": "Dia virou noite em São Paulo: o que apagou o sol?",
-  "descricao": "Dia virou noite em São Paulo: em 19 de agosto de 2019, às três da tarde, o céu escureceu e caiu uma chuva cor de cinza. Nuvens grossas ou fumaça de queimadas? Veja o que os meteorologistas disseram.\n\nOnde você estava nesse dia? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nAgência FAPESP: https://agencia.fapesp.br/31280/\nCanaltech: https://canaltech.com.br/meio-ambiente/entenda-como-foi-e-por-que-o-dia-virou-noite-em-sao-paulo-na-segunda-19-147291/\nGazeta do Povo: https://www.gazetadopovo.com.br/ideias/a-fumaca-nao-apagou-o-sol-de-sao-paulo/\nJovem Pan: https://jovempan.com.br/brasil/porque-o-dia-virou-noite-em-sao-paulo/\nAccuWeather: https://www.accuweather.com/en/weather-news/brazils-largest-city-plunged-into-night-like-darkness-in-middle-of-the-day/519031\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#saopaulo #diavirounoite #2019 #meteorologia #historiareal",
-  "tipo": "curto",
-  "segundos": 70,
-  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/dia-virou-noite-52087190699.mp4",
-  "quando": "2026-12-27T06:25:18-03:00",
-  "lacre": "89a0e0e1e2507144a57f361ebbbf9188"
- },
- {
   "ep": "submarinos-1942",
   "gravacao": 52087274203,
   "titulo": "Submarinos na costa do Brasil: 5 navios em 3 dias",
@@ -388,5 +377,18 @@
   "lacre": "03052468c77348a6d5e94f6032a76cbc",
   "video": "894c7fca3ca49f4838dcda10d46b937a2f76851f971a0bdf5a66a0ac0b4be850",
   "quando": "2026-12-29T23:13:14-03:00"
+ },
+ {
+  "ep": "dia-virou-noite",
+  "gravacao": 52660392337,
+  "titulo": "Dia virou noite em São Paulo: o que apagou o sol?",
+  "descricao": "Dia virou noite em São Paulo: em 19 de agosto de 2019, às três da tarde, o céu escureceu e caiu uma chuva cor de cinza. Nuvens grossas ou fumaça de queimadas? Veja o que os meteorologistas disseram.\n\nOnde você estava nesse dia? Comenta aqui!\n\nInscreva-se no Brasil sem resposta para ver mais histórias reais que ninguém conseguiu explicar.\n\nFontes:\nAgência FAPESP: https://agencia.fapesp.br/31280/\nCanaltech: https://canaltech.com.br/meio-ambiente/entenda-como-foi-e-por-que-o-dia-virou-noite-em-sao-paulo-na-segunda-19-147291/\nGazeta do Povo: https://www.gazetadopovo.com.br/ideias/a-fumaca-nao-apagou-o-sol-de-sao-paulo/\nJovem Pan: https://jovempan.com.br/brasil/porque-o-dia-virou-noite-em-sao-paulo/\nAccuWeather: https://www.accuweather.com/en/weather-news/brazils-largest-city-plunged-into-night-like-darkness-in-middle-of-the-day/519031\n\nAnimação com personagens inventados. Narração feita com voz de computador.\n\n#saopaulo #diavirounoite #2019 #meteorologia #historiareal",
+  "tipo": "curto",
+  "voz": "faber",
+  "segundos": 70,
+  "previa": "https://github.com/willianovas-dot/brasil-sem-resposta/releases/download/previas/dia-virou-noite-52660392337.mp4",
+  "lacre": "89a0e0e1e2507144a57f361ebbbf9188",
+  "video": "8956244633568979a482de16a2ea0ee8b2c27ebf6bab1faf9f62fde7ad1c4f0d",
+  "quando": "2026-12-29T23:14:49-03:00"
  }
 ]
