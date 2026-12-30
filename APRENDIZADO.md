@@ -79,3 +79,4 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Meta do desenho: movimento em 45% das cenas ou mais, no máximo 15% com alguém sozinho e parado, nenhum lugar em mais de 16% das cenas.
 - Entrada andando no máximo uma a cada três cenas: repetir cansa.
 - O clima `@tarde` deixa roupa branca com cor de pele: não use com quem veste branco (o cientista, por exemplo).
+- Depois que a voz real chega, rode de novo `estudio/cenas.py`: com o tempo verdadeiro, uma cena pode ficar curta demais (Mapinguari, 0,6 s). Regravar com a voz aprovada na pasta não gasta cota.
