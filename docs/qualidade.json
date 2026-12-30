@@ -29,5 +29,20 @@
   ],
   "segundos": 722,
   "melhorar": []
+ },
+ {
+  "ep": "cratera-de-colonia",
+  "dia": "2026-12-30",
+  "nota": 10,
+  "desenho": 10,
+  "som": 10.0,
+  "volume": -14.4,
+  "comeco_meio_fim": [
+   -16.1,
+   -13.0,
+   -14.3
+  ],
+  "segundos": 85,
+  "melhorar": []
  }
 ]
