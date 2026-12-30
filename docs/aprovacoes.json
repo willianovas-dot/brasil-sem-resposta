@@ -307,7 +307,9 @@
   "horario": "2027-01-05T18:00",
   "pedido": 118,
   "aprovado": "2026-12-28T19:50:55-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/WaRHqGsq3Qk",
+  "fim": "2026-12-30T00:41:17-03:00"
  },
  {
   "ep": "mula-sem-cabeca",
