@@ -6,6 +6,9 @@ from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 norma = lambda s: re.sub(r"[^a-z0-9 ]", "", "".join(c for c in unicodedata.normalize("NFD", str(s).lower()) if not unicodedata.combining(c))).strip()
+CLIMAS = {"tarde", "noite", "chuva", "neblina", "antigo"}  # "lugar@clima"
+base = lambda l: str(l or "").split("@")[0]
+existe = lambda l, N: base(l) in N["lugar"] and ("@" not in str(l) or str(l).split("@")[1] in CLIMAS)
 SONS = {"porta", "toc", "boing", "passos", "torcida", "batida", "chuva", "disco", "jingle"}
 CARIMBO = {"k_selo", "b_selo", "c_selo", "carimbo"}  # feitos para cobrir a cara; em outro objeto, ponha "cobre": true
 MODULOS = re.findall(r"import '/motor/([\w-]+)\.js'", (RAIZ / "motor/diretor.js").read_text(encoding="utf-8"))
@@ -88,6 +91,18 @@ def batidas(p, fala, a, b, perto=.6):
     return P
 
 
+def qualidade(R):
+    """Nota de 0 a 10 do desenho: movimento, gente sozinha e parada, lugar repetido. Abaixo de 8 o vídeo ainda não está bom para gravar."""
+    P = [p for f in R["falas"] if f.get("texto") for p in f.get("planos") or []]; n = len(P) or 1
+    mov = sum(any(o.get("mov") for o in (p.get("gente") or []) + (p.get("objetos") or [])) for p in P) / n
+    so = sum(len(p.get("gente") or []) == 1 and not p.get("objetos") and not p["gente"][0].get("mov") and not p["gente"][0].get("muda") for p in P) / n
+    L = {}
+    for p in P: L[p["lugar"]] = L.get(p["lugar"], 0) + 1
+    mais = max(L, key=L.get) if L else ""; rep = L.get(mais, 0) / n; teto = .16 if n > 60 else .3
+    nota = round(max(0, 10 - max(0, .45 - mov) * 12 - max(0, so - .15) * 12 - max(0, rep - teto) * 25), 1)
+    return nota, f"NOTA DO DESENHO: {nota} de 10 | com movimento {mov:.0%} (meta 45%) | sozinho e parado {so:.0%} (máximo 15%) | lugar mais usado: {mais} {rep:.0%} (máximo {teto:.0%})"
+
+
 def papel(R, T, N, formato="curto"):
     """O que dá para conferir só lendo. Devolve [(grave, fala, cena, texto)]."""
     P = []; diz = lambda g, f, j, m: P.append((g, f["id"], j, m)); lisos = 0; antes = None; rep = []
@@ -104,7 +119,7 @@ def papel(R, T, N, formato="curto"):
             a, b = ini[j], ini[j + 1] if j + 1 < len(ini) else t["fim"]
             if b - a < .7: diz(1, f, j, f"dura só {b - a:.1f} s ou está fora de ordem; junte com a cena vizinha ou mude a palavra de entrada")
             if b - a > (7 if formato == "longo" else 6) and "silencio" not in f: diz(0, f, j, f"dura {b - a:.1f} s; divida em duas cenas")
-            if p.get("lugar") not in N["lugar"]: diz(1, f, j, f'lugar que não existe: "{p.get("lugar")}"')
+            if not existe(p.get("lugar"), N): diz(1, f, j, f'lugar que não existe: "{p.get("lugar")}"')
             ids = {g.get("id", g.get("quem")) for g in p.get("gente", [])}
             if len(ids) < len(p.get("gente", [])): diz(1, f, j, "duas pessoas com o mesmo nome na cena; dê um id diferente para cada")
             for g in p.get("gente", []):
@@ -154,7 +169,7 @@ def olho(tela, ep, R, formato="curto", so=None):
         if so is not None and (fid, j) not in so: continue
         cena = next(f for f in R["falas"] if f["id"] == fid)["planos"][j]
         livre = {"objeto:" + str(o.get("id") or o["tipo"]) for o in cena.get("objetos", []) if o.get("cobre") or o["tipo"] in CARIMBO}
-        visto = {}; fotos = [.3, .6, .92]
+        anda = any(o.get("mov") for o in cena.get("gente", []) + cena.get("objetos", [])); visto = {}; fotos = [.25, .4, .55, .7, .85, .95] if anda else [.3, .6, .92]  # cena com movimento: olha mais momentos
         for k in fotos:
             e = tela.pag.evaluate("t => examina(t)", a + (b - a) * k); W, H = e["W"], e["H"]
             for g in e["gente"]:
@@ -178,7 +193,7 @@ def olho(tela, ep, R, formato="curto", so=None):
                 if not e["gente"] and len(e["coisas"]) == 1 and b0 > H * .57: visto.setdefault(("baixo", o["id"], ""), []).append(k)
                 if o["visto"] < .35: visto.setdefault(("sumiu", o["id"], ""), []).append(k)
         for (tipo, quem, por), ks in visto.items():
-            if len(ks) < 2: continue  # passou na frente por um instante: normal
+            if len(ks) < (3 if anda else 2): continue  # passou na frente por um instante: normal
             P.append((int(tipo not in ("sumiu", "tampa", "baixo")), fid, j, {"baixo": f'o objeto "{quem}" ficou embaixo, atrás da legenda; levante o objeto (y maior) ou desça a mira da câmera',
                                   "tampa": f'o texto "{por}" cobre o objeto "{quem}"; suba a mira da câmera ou afaste a câmera',
                                   "sumiu": f'o objeto "{quem}" quase não aparece na tela; ponha "fixo": true na câmera e o objeto mais perto do centro',
@@ -201,9 +216,14 @@ def confere(tela, ep, formato="curto", tempos=None):
 
 if __name__ == "__main__":
     ep = Path(sys.argv[1]); formato = sys.argv[2] if len(sys.argv) > 2 else "curto"
-    ap = ep / "tempos-aprovados.json"
+    ap = ep / "tempos-aprovados.json"; R = json.loads((ep / "roteiro.json").read_text(encoding="utf-8")); T = json.loads(ap.read_text(encoding="utf-8")) if ap.exists() else ensaio(R["falas"])
+    if "so-batidas" in sys.argv:  # rápido, sem navegador: a nuvem roda antes de gastar voz e máquina
+        ruim = [(f["id"], j + 1, u, w) for f, t in zip(R["falas"], T) if f.get("planos") for i in [[t["ini"]] + [quando(p.get("em"), t, t["ini"]) or t["fim"] for p in f["planos"][1:]] + [t["fim"]]] for j, p in enumerate(f["planos"]) for u, w in batidas(p, t, i[j], i[j + 1])]
+        for q in ruim: print("GRAVE: na fala %s, cena %s, %s entra no corpo de %s" % q)
+        print(qualidade(R)[1]); raise SystemExit(1 if ruim else 0)
     with Tela() as t:
         P = confere(t, ep, formato, json.loads(ap.read_text(encoding="utf-8")) if ap.exists() else None)
     for g, f, j, m in P: print("GRAVE" if g else "aviso", f, f"cena {j + 1}:", m)
     print(f"{ep.name}: {sum(g for g, *_ in P)} graves, {sum(not g for g, *_ in P)} avisos")
+    print(qualidade(R)[1])
     raise SystemExit(1 if any(g for g, *_ in P) else 0)

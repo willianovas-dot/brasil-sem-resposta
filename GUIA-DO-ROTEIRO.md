@@ -14,6 +14,9 @@ Nomes disponíveis: lugares e objetos em `motor/cenario.js`; personagens, açõe
 
 Regras: personagens inventados, sem rosto de pessoa real; taça com desenho próprio; nenhuma marca, logotipo, música ou imagem de terceiros; fatos com fonte.
 
+- Clima: qualquer lugar aceita `@tarde`, `@noite`, `@chuva`, `@neblina` e `@antigo` (lembrança do passado). Ex.: `"lugar": "vila@chuva"`.
+- Cenários gerais novos: `motor/cenarios-n.js` (nomes com `n_`: feira, padaria, boteco, delegacia, estação, aeroporto, cachoeira, mangue, caatinga, teatro, metrô...).
+
 ## Voz e música
 - `tom` na fala: um nome, ou uma lista com um tom por frase: normal, animado, ironico, suspense, serio, surpresa.
 - `respira`: pausa entre as frases da fala. `pausa`: silêncio no fim da fala.

@@ -35,6 +35,8 @@ jobs:
           [[ "$EP" =~ ^[a-z0-9-]+$ ]] || { echo "episódio inválido"; exit 1; }
           if [ -f "episodios/$EP/voz-aprovada.flac" ] || [ ! -f "episodios/$EP/roteiro.json" ]; then v='[]'; elif [ "$FORMATO" = longo ]; then v='[0,1,2,3,4,5,6,7,8,9]'; else v='[0,1,2,3]'; fi
           echo "vozes=$v" >> "$GITHUB_OUTPUT"
+      - name: Nenhum personagem pode entrar no corpo do outro
+        run: if [ -f "episodios/$EP/roteiro.json" ]; then python3 estudio/cenas.py "episodios/$EP" "$FORMATO" so-batidas; fi
   falas:
     needs: plano
     if: needs.plano.outputs.vozes != '[]'
@@ -202,6 +204,7 @@ jobs:
             python3 estudio/app.py pronto "$EP" "$RUN" "$FORMATO" "$seg" "https://github.com/$GITHUB_REPOSITORY/releases/download/previas/$EP-$RUN.mp4" "$(sha256sum video.mp4 | cut -d" " -f1)"
             python3 estudio/seo.py "episodios/$EP"
             timeout 90 python3 estudio/potencial.py "$EP" || true
+            timeout 400 python3 estudio/critica.py "episodios/$EP" "$EP-$RUN.mp4" || true
             mkdir -p docs/capas; cp /tmp/capa.jpg "docs/capas/$EP.jpg"
             git add docs; git diff --cached --quiet && exit 0
             git commit -qm "App: $EP esperando aprovação"; git push -q origin HEAD:main && exit 0; sleep 3; done; exit 1

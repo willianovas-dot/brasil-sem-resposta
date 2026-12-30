@@ -15,6 +15,7 @@ import '/motor/longo-baloes.js';
 import '/motor/longo-cobras.js';
 import '/motor/longo-semana.js';
 import '/motor/longo-mapinguari.js';
+import '/motor/cenarios-n.js';
 const S = Math.sin, Q = new URLSearchParams(location.search), longo = Q.get('formato') === 'longo';
 const W = longo ? 1920 : 1080, H = longo ? 1080 : 1920, U = longo ? .78 : 1;
 const [R, tempos] = await Promise.all(['roteiro.json', 'tempos.json'].map(u => fetch(u).then(r => r.json())));
@@ -38,7 +39,7 @@ function separa(gente, d) { const L = Object.values(gente).map(q => q.o), pos = 
   for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) { const a = L[i], b = L[j]; if (!a.movs.length && !b.movs.length) continue; let antes = longe(pos(a, 0), pos(b, 0)); if (antes < PERTO) continue;
     for (let t = .04; t < d; t += .04) { const q = longe(pos(a, t), pos(b, t)); if (q < PERTO && q < antes) { for (const o of [a, b]) if (o.movs.some(m => t > m.t && t < m.t + (m.dur ?? .4) + .05)) o.freio = Math.min(o.freio ?? 1e9, t - .04); break; } antes = q; } } }
 function monta(p) {
-  const L = lugares[p.lugar]; if (!L) throw Error('lugar desconhecido: ' + p.lugar); const l = L.luz, c = new T.Scene(); c.fog = new T.Fog(l.nevoa, L.perto ?? 8, L.longe ?? 30); c.background = new T.Color(l.ceu); c.nevoa = l.nevoa;
+  const [nomeL, climaL] = p.lugar.split('@'), L = lugares[nomeL]; if (!L || climaL && !CLIMAS[climaL]) throw Error('lugar desconhecido: ' + p.lugar); const l = L.luz, c = new T.Scene(); c.fog = new T.Fog(l.nevoa, L.perto ?? 8, L.longe ?? 30); c.background = new T.Color(l.ceu); c.nevoa = l.nevoa;
   c.add(new T.HemisphereLight('#ffffff', new T.Color(l.chao).lerp(new T.Color('#ffffff'), .35), l.amb)); const s = new T.DirectionalLight(l.sol, l.fs); s.position.set(3.2, 8, 5.5); s.castShadow = true; s.shadow.mapSize.set(1024, 1024); Object.assign(s.shadow.camera, { left: -5, right: 5, top: 7, bottom: -5, near: .5, far: 24 }); s.shadow.bias = -.0012; s.shadow.normalBias = .02; c.add(s);
   const m = { c, anima: L.monta(c, p.fundo ?? {})?.anima, gente: {}, coisas: {}, coisa: [] }; const mv = o => (o.mov ?? []).map(q => ({ ...q, t: instante(q.em, p.fala, p.ini) - p.ini }));
   for (const o of p.gente ?? []) { const a = ator(o.quem); c.add(a); m.gente[o.id ?? o.quem] = { a, o: { ...o, movs: mv(o) }, fases: [{ t: -1, faz: o.faz, cara: o.cara }, ...(o.muda ?? []).map(q => ({ ...q, t: instante(q.em, p.fala, p.ini) - p.ini }))] }; }
@@ -93,8 +94,18 @@ function escreve(p, m, t) { let y = longo ? 100 : 235, ant = 0; for (const o of 
 planos.forEach(p => (p.textos ?? []).forEach(o => { o.t = instante(o.em ?? .08, p.fala, p.ini) - p.ini; if (o.t < 0) o.t = 0; o.f = o.ate === undefined ? 99 : instante(o.ate, p.fala, p.ini) - p.ini; }));
 const marcas = []; planos.forEach(p => { marcas.push([p.ini, 'corte']); (p.textos ?? []).forEach(o => marcas.push([p.ini + o.t, o.tipo])); (p.sons ?? []).forEach(o => marcas.push([instante(o.em, p.fala, p.ini), o.som])); });
 let pronto = null;
+// qualquer lugar muda de clima: "vila@noite", "praca@chuva", "mar@neblina", "rua@tarde", "escola@antigo" (lembrança do passado)
+const cobre = (cor, modo = 'multiply', a = 1) => { x.save(); x.globalCompositeOperation = modo; x.globalAlpha = a; x.fillStyle = cor; x.fillRect(0, 0, W, H); x.restore(); };
+const pingos = Array.from({ length: 170 }, (_, i) => [(i * 73.13) % 1, (i * 37.77) % 1, .6 + (i * 11.9) % 1 * .8]);
+const CLIMAS = {
+  tarde() { cobre('#ffc08a'); const g1 = x.createLinearGradient(0, 0, 0, H * .7); g1.addColorStop(0, 'rgba(255,120,70,.30)'); g1.addColorStop(1, 'rgba(255,190,90,0)'); x.fillStyle = g1; x.fillRect(0, 0, W, H); },
+  noite() { cobre('#7f92d6'); cobre('#1b2350', 'source-over', .12); },
+  chuva(t) { cobre('#9fb0cc'); x.save(); x.strokeStyle = 'rgba(225,236,255,.6)'; x.lineCap = 'round'; for (const [a, b, v] of pingos) { const y = ((b + t * 1.5 * v) % 1.1) * H, k = (a * 1.15 - (y / H) * .1) * W; x.lineWidth = 2.6 * v; x.beginPath(); x.moveTo(k, y); x.lineTo(k - 9 * v, y + 46 * v); x.stroke(); } x.restore(); },
+  neblina(t) { cobre('#dfe6ea', 'source-over', .16); x.save(); for (let i = 0; i < 7; i++) { const k = ((i * .19 + t * .02 * (i % 2 ? 1 : -1)) % 1.2 + 1.2) % 1.2 * W - W * .1, y = H * (.42 + i % 3 * .16), r = Math.max(W, H) * .3, g1 = x.createRadialGradient(k, y, 0, k, y, r); g1.addColorStop(0, 'rgba(236,242,245,.34)'); g1.addColorStop(1, 'rgba(236,242,245,0)'); x.fillStyle = g1; x.fillRect(0, 0, W, H); } x.restore(); },
+  antigo() { cobre('#8a8a8a', 'saturation', .78); cobre('#f2d7a4'); },
+};
 window.quadro = t => { const p = planos.find(q => t < q.fim) ?? planos.at(-1); if (pronto?.p !== p) { pronto?.m.c.traverse(o => { if (o.isMesh && o.material.map) o.material.map.dispose(); if (o.isLight) o.dispose?.(); }); pronto = { p, m: monta(p) }; pronto.m.quadro = enquadra(p, pronto.m, p.fim - p.ini); re.renderLists.dispose(); } const m = pronto.m, l = t - p.ini; mexe(p, m, l, p.fim - p.ini);
-  uni.nevoa.value.set(m.c.nevoa); uni.perto.value = m.c.fog?.near ?? 90; uni.longe.value = m.c.fog?.far ?? 99; re.render(m.c, cam); x.drawImage(re.domElement, 0, 0, W, H);
+  uni.nevoa.value.set(m.c.nevoa); uni.perto.value = m.c.fog?.near ?? 90; uni.longe.value = m.c.fog?.far ?? 99; re.render(m.c, cam); x.drawImage(re.domElement, 0, 0, W, H); CLIMAS[p.lugar.split('@')[1]]?.(l);
   const v = x.createRadialGradient(W / 2, H * .48, Math.max(W, H) * .34, W / 2, H * .48, Math.max(W, H) * .68); v.addColorStop(0, 'rgba(20,10,30,0)'); v.addColorStop(1, 'rgba(20,10,30,.38)'); x.fillStyle = v; x.fillRect(0, 0, W, H); escreve(p, m, l); legenda(t); if (p.entra === 'cortina' && l < .5) cortina(l / .5); };
 window.pega = async (t, q = .93) => { window.quadro(t); const b = await new Promise(r => tela.toBlob(r, 'image/jpeg', q)); const u = new Uint8Array(await b.arrayBuffer()); let s = ''; for (let i = 0; i < u.length; i += 32768) s += String.fromCharCode.apply(null, u.subarray(i, i + 32768)); return btoa(s); };
 // Exame: o que dá para medir sem olhar. Rosto coberto por coisa, por gente ou por texto; gente cortada; cena vazia.

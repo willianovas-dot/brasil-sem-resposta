@@ -1,7 +1,7 @@
 {
  "titulo": "Cratera de Colônia",
  "estilo": 2,
- "voz": "faber",
+ "voz": "gemini-gacrux",
  "velocidade": 1.0,
  "pronuncia": {},
  "falas": [
@@ -88,10 +88,32 @@
      "gente": [
       {
        "quem": "moradora",
-       "x": 0,
+       "x": 0.71,
        "z": 0,
-       "faz": "acena",
-       "cara": "festa"
+       "faz": "anda",
+       "cara": "festa",
+       "muda": [
+        {
+         "em": 0.6,
+         "faz": "acena",
+         "cara": "festa"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.6,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.6,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
       }
      ],
      "objetos": [],
@@ -137,7 +159,7 @@
      "gente": [
       {
        "quem": "menino_pipa",
-       "x": -0.5,
+       "x": -1.0,
        "z": 0,
        "faz": "corre",
        "cara": "festa",
@@ -145,15 +167,22 @@
        "mov": [
         {
          "em": 0,
-         "dur": 3,
+         "dur": 1.6,
          "jeito": "reto",
-         "x": 0.2
+         "x": -0.42
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.6,
+         "faz": "comemora",
+         "cara": "festa"
         }
        ]
       },
       {
        "quem": "idoso",
-       "x": 0.55,
+       "x": 0.42,
        "z": 0,
        "faz": "acena",
        "cara": "feliz"
@@ -225,7 +254,15 @@
        "x": 0,
        "y": 0,
        "z": -0.6,
-       "esc": 0.8
+       "esc": 0.4,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 0.8
+        }
+       ]
       }
      ],
      "textos": [
@@ -341,7 +378,15 @@
        "x": 0,
        "y": 0,
        "z": 0,
-       "esc": 0.95
+       "esc": 0.47,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 0.95
+        }
+       ]
       }
      ],
      "textos": [
@@ -419,7 +464,15 @@
        "x": 0,
        "y": 0,
        "z": 0,
-       "esc": 0.95
+       "esc": 0.47,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 0.95
+        }
+       ]
       }
      ],
      "textos": [
@@ -532,11 +585,32 @@
      "gente": [
       {
        "quem": "geologa",
-       "x": -0.5,
+       "x": -1.21,
        "z": 0,
-       "faz": "susto",
+       "faz": "anda",
        "cara": "assustado",
-       "vira": 0.4
+       "vira": 1.2,
+       "muda": [
+        {
+         "em": 0.6,
+         "faz": "susto",
+         "cara": "assustado"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.6,
+         "jeito": "reto",
+         "x": -0.5
+        },
+        {
+         "em": 0.6,
+         "dur": 0.22,
+         "vira": 0.4
+        }
+       ]
       }
      ],
      "objetos": [
@@ -592,7 +666,15 @@
        "x": 0.42,
        "z": 0,
        "faz": "nega",
-       "cara": "maroto"
+       "cara": "maroto",
+       "mov": [
+        {
+         "em": 0.45,
+         "dur": 0.34,
+         "y": 0,
+         "arco": 0.16
+        }
+       ]
       }
      ],
      "objetos": [],
@@ -624,7 +706,19 @@
        "z": 0,
        "faz": "desconfia",
        "cara": "serio",
-       "vira": 0.5
+       "vira": 0.5,
+       "mov": [
+        {
+         "em": 0.94,
+         "dur": 0.45,
+         "vira": 0.88
+        },
+        {
+         "em": 2.82,
+         "dur": 0.45,
+         "vira": 0.5
+        }
+       ]
       }
      ],
      "objetos": [
@@ -687,10 +781,32 @@
       },
       {
        "quem": "moradora",
-       "x": 0.5,
+       "x": 1.21,
        "z": 0,
-       "faz": "b_carrega",
-       "cara": "feliz"
+       "faz": "anda",
+       "cara": "feliz",
+       "muda": [
+        {
+         "em": 0.6,
+         "faz": "b_carrega",
+         "cara": "feliz"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.6,
+         "jeito": "reto",
+         "x": 0.5
+        },
+        {
+         "em": 0.6,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
       }
      ],
      "objetos": [
@@ -766,7 +882,15 @@
        "x": 0,
        "y": 0.25,
        "z": 0,
-       "esc": 0.95
+       "esc": 0.47,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 0.95
+        }
+       ]
       }
      ],
      "textos": [
@@ -805,19 +929,41 @@
      "gente": [
       {
        "quem": "cientista",
-       "x": 0,
+       "x": -1.06,
        "z": 0,
-       "faz": "agachado",
-       "cara": "serio"
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "muda": [
+        {
+         "em": 0.6,
+         "faz": "binoculo",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.6,
+         "jeito": "reto",
+         "x": -0.35
+        },
+        {
+         "em": 0.6,
+         "dur": 0.22,
+         "vira": 0.4
+        }
+       ]
       }
      ],
      "objetos": [
       {
-       "tipo": "vaso_barro",
+       "tipo": "b_saco_terra",
        "x": 0.5,
        "y": 0,
-       "z": 0.1,
-       "esc": 0.7
+       "z": 0,
+       "esc": 1.1
       }
      ],
      "textos": [
@@ -848,7 +994,15 @@
        "x": 0,
        "y": 0.3,
        "z": 0,
-       "esc": 1.0
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
       }
      ],
      "textos": [
@@ -905,7 +1059,21 @@
        "x": 0.42,
        "z": 0,
        "faz": "b_pula",
-       "cara": "festa"
+       "cara": "festa",
+       "mov": [
+        {
+         "em": 0.45,
+         "dur": 0.34,
+         "y": 0,
+         "arco": 0.16
+        },
+        {
+         "em": 3.34,
+         "dur": 0.34,
+         "y": 0,
+         "arco": 0.12
+        }
+       ]
       }
      ],
      "objetos": [],
@@ -951,10 +1119,32 @@
      "gente": [
       {
        "quem": "torcedor",
-       "x": 0,
+       "x": 0.71,
        "z": 0,
-       "faz": "a_revira",
-       "cara": "assustado"
+       "faz": "anda",
+       "cara": "assustado",
+       "muda": [
+        {
+         "em": 0.6,
+         "faz": "a_revira",
+         "cara": "assustado"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.6,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.6,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
       }
      ],
      "objetos": [],
@@ -990,6 +1180,18 @@
         0.3,
         2.2,
         0.5
+       ],
+       "mov": [
+        {
+         "em": 0.69,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 2.07,
+         "dur": 0.45,
+         "vira": 0
+        }
        ]
       }
      ],
@@ -1035,8 +1237,16 @@
        "x": 0.1,
        "y": 1.2,
        "z": 0,
-       "esc": 1.1,
-       "boia": 1
+       "esc": 0.55,
+       "boia": 1,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.1
+        }
+       ]
       }
      ],
      "textos": [
@@ -1050,7 +1260,7 @@
      ]
     },
     {
-     "lugar": "laboratorio",
+     "lugar": "n_observatorio",
      "camera": {
       "plano": "geral",
       "mira": [
@@ -1102,10 +1312,32 @@
       },
       {
        "quem": "moradora",
-       "x": 0.45,
+       "x": 1.16,
        "z": 0,
-       "faz": "acena",
-       "cara": "festa"
+       "faz": "anda",
+       "cara": "festa",
+       "muda": [
+        {
+         "em": 0.6,
+         "faz": "acena",
+         "cara": "festa"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.6,
+         "jeito": "reto",
+         "x": 0.45
+        },
+        {
+         "em": 0.6,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
       }
      ],
      "objetos": [],

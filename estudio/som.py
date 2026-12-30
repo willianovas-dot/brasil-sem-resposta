@@ -65,11 +65,20 @@ t = t_(D-fim); poe(m, fim, sum(np.sin(2*pi*nota(n)*t) for n in (45, 52, 57, 60))
 for f, x in zip(R['falas'], T):
     for j, p in enumerate(f['planos']):
         ini = quando(p['em'], x, 0)-.06 if j else x['ini']
-        if ini > .1: poe(e, ini-.1, vento(), .4)
+        if ini > .1: poe(e, ini-.1, vento(), .2)  # o corte é discreto: num longo são mais de 200
         for i, o in enumerate(p.get('textos', [])):
             q = quando(o.get('em', .08), x, ini); poe(e, q, *( (batida(), .4) if o['tipo'] == 'estouro' else (plop(), 0) if o['tipo'] == 'vinheta' else (plop(420+70*(i % 4)), .28)))
         for o in p.get('sons', []): g, v = SONS[o['som']]; poe(e, quando(o['em'], x, ini), g(), v)
 v, s = sf.read(ep/'voz.wav'); v = np.interp(np.arange(N)/SR, np.arange(len(v))/s, v); v *= .82/max(np.abs(v).max(), 1e-9)
 env = np.convolve(np.abs(v), np.ones(4800)/4800, 'same') if N < 5e6 else np.interp(np.arange(N), np.arange(0, N, 480), np.convolve(np.abs(v)[::480], np.ones(10)/10, 'same'))
-x = v+m/max(np.abs(m).max(), 1e-9)*.17*(1-.45*np.clip(env/.08, 0, 1))+e*.75; x *= min(1, .95/np.abs(x).max())
+fala = np.clip(env/.08, 0, 1); x = v+m/max(np.abs(m).max(), 1e-9)*.17*(1-.5*fala)+e*.7*(1-.4*fala)  # quando tem voz, a música e os efeitos abaixam
+def volume(x):  # volume percebido (LUFS), do jeito que o YouTube mede
+    n = int(.4*SR); f = np.fft.rfftfreq(n, 1/SR); w = (f/(f+45))**2*(1+1.5*f**2/(f**2+1500**2)); q = []
+    for i in range(0, len(x)-n, n): X = np.abs(np.fft.rfft(x[i:i+n]))**2*w; q.append(2*2*X.sum()/n**2)
+    q = np.array(q or [1e-9]); db = -.691+10*np.log10(q+1e-12); q = q[db > -70]; lim = -.691+10*np.log10(q.mean()+1e-12)-10; return -.691+10*np.log10(q[-.691+10*np.log10(q+1e-12) > lim].mean()+1e-12)
+def segura(x, teto=.84):  # nenhum pico estoura: abaixa só o instante do pico, sem distorcer
+    B = 240; k = -(-len(x)//B); p = np.array([np.abs(x[i*B:(i+1)*B]).max() for i in range(k)]); a = np.minimum(1, teto/np.maximum(p, 1e-9)); a = np.pad(a, 8, mode='edge')
+    a = np.lib.stride_tricks.sliding_window_view(a, 9).min(1); a = np.lib.stride_tricks.sliding_window_view(a, 9).mean(1)[:k]; return np.clip(x*np.interp(np.arange(len(x)), np.arange(k)*B+B/2, a), -teto, teto)
+for _ in range(3): x = segura(x*10**((-15-volume(x))/20))  # todo vídeo sai com o mesmo volume
+print(f'volume: {volume(x):.1f} LUFS')
 sf.write(ep/'mix.wav', np.stack([x, x], 1), SR); print(f'Som pronto: {D:.1f} s')

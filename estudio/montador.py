@@ -69,7 +69,7 @@ def catalogo(N, A):
     for p, f, _ in A:
         geral.update(p)
         for c in f["planos"]:
-            uso["lugar"][c["lugar"]].update(p)
+            uso["lugar"][cenas.base(c["lugar"])].update(p)
             for g in c.get("gente", []): uso["gente"][g["quem"]].update(p)
             for o in c.get("objetos", []): uso["objeto"][o["tipo"]].update(p)
     linha = lambda k, n: n + (f" ({' '.join(w for w, _ in sorted(uso[k][n].items(), key=lambda x: -x[1] ** 1.5 / geral[x[0]])[:4])})" if uso[k][n] else "")
@@ -95,6 +95,7 @@ COMO É UMA CENA (JSON)
 - "em" da cena: a palavra da fala em que ela começa. A primeira cena da fala não tem "em". Dentro da cena, "em" é uma palavra dita DURANTE a cena ou os segundos desde o começo dela. Escreva a palavra igual à da fala, sem pontuação; "ilha#2" é a segunda vez que ela aparece.
 - x: esquerda negativo, direita positivo; {'cabe de -1.6 a 1.6' if formato == 'longo' else 'cabe de -0.7 a 0.7, com até 3 pessoas'}. z: positivo vem para a frente, negativo vai para o fundo. y: altura (0 é o chão; mesa e pedestal ficam em 0, coisa voando em 1.5 a 2.2).
 - câmera: "geral" (corpo inteiro) ou "medio" (cintura para cima, mira y 1.45) se ajustam sozinhas para caber todo mundo. Só objeto na cena: use "mira": [0, 1, 0] e "dist" de 3 a 6.
+- Qualquer lugar ao ar livre pode mudar de clima: escreva o nome com @tarde, @noite, @chuva ou @neblina ("vila@chuva"). Para lembrança do passado, @antigo. Use quando a história pedir e para não repetir o mesmo lugar igual.
 - "vira": 0.5 olha para a direita, -0.5 para a esquerda. Quem conversa fica virado um para o outro.
 - cores de texto: amarelo, branco, vermelho, azul, verde. Texto na tela em MAIÚSCULAS e curto. Em "liso", ponha "fundo": {{"cor": "#4fb3a5", "cor2": "#6cc7b8"}}.
 - Use só nomes que estão nas listas. Os nomes entre parênteses dizem em que assunto a peça já apareceu.
@@ -152,7 +153,7 @@ def encaixa(falas, N, formato="curto"):
                     if o.get(tipo) not in nomes: o[tipo] = (difflib.get_close_matches(str(o.get(tipo)), nomes, 1, .8) or [None])[0]
                     if o[tipo]: bons.append(o)
                 p[k] = bons
-            if p.get("lugar") not in N["lugar"]: p["lugar"] = (difflib.get_close_matches(str(p.get("lugar")), N["lugar"], 1, .7) or ["liso"])[0]
+            if not cenas.existe(p.get("lugar"), N): p["lugar"] = (difflib.get_close_matches(str(p.get("lugar")), N["lugar"], 1, .7) or ["liso"])[0]
             ids = {g.get("id", g["quem"]) for g in p["gente"]}
             if str(p["lugar"]).startswith("banheiro"): p["objetos"] = [o for o in p["objetos"] if o["tipo"] != "espelho"]  # esse lugar já tem espelho
             p["textos"] = [x for x in p.get("textos", []) if x.get("tipo") != "balao" or x.get("de") in ids]; p["sons"] = [s for s in p.get("sons", []) if s.get("som") in cenas.SONS]

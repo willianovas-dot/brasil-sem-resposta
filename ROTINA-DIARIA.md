@@ -16,6 +16,7 @@ Meta: 1 Short novo por dia, pronto para o William aprovar. **Nunca publicar sem 
 10. Não deixe a voz `RAPIDO=1` no vídeo final. Cenas variadas: no máximo 2 planos seguidos em fundo liso (`liso`).
 
 ## Cenas
+Vale também a seção "Qualidade" de `ROTINA-LONGO.md`, com formato `curto`. A voz de vídeo novo é sempre `gemini-gacrux`.
 O sistema monta as cenas, você confere e ensina. Siga a seção "Cenas" de `ROTINA-LONGO.md`, com formato `curto`.
 
 ## Pedidos do app

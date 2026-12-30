@@ -73,3 +73,9 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - No longo do Silvio, dois personagens correram um para o outro e um entrou no corpo do outro. Isso nunca mais pode sair.
 - O desenho (`motor/diretor.js`) agora para quem anda antes de encostar, e quem chegou para de mexer as pernas. O conferidor (`estudio/cenas.py`) marca GRAVE.
 - Ao montar: no fim do `mov`, deixe 0.8 ou mais entre as pessoas. Se correm juntas, vão para o mesmo lado. Olhe sempre o começo, o meio e o fim de toda cena com movimento, não só uma foto.
+
+## Som, movimento e cenário (29/12/2026)
+- Todo vídeo sai em -15 de volume, igual no começo, no meio e no fim. A música e os efeitos abaixam quando tem voz, e o barulho de troca de cena é bem leve.
+- Meta do desenho: movimento em 45% das cenas ou mais, no máximo 15% com alguém sozinho e parado, nenhum lugar em mais de 16% das cenas.
+- Entrada andando no máximo uma a cada três cenas: repetir cansa.
+- O clima `@tarde` deixa roupa branca com cor de pele: não use com quem veste branco (o cientista, por exemplo).

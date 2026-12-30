@@ -33,6 +33,14 @@ Valem todas as regras de `ROTINA-DIARIA.md`, `APRENDIZADO.md`, `LICOES.md` e `GU
 6. Confira de novo: `python3 estudio/cenas.py episodios/NOME longo`. Nenhum "GRAVE" pode sobrar. Traga para a `main` o `roteiro.json` e o `cenas-do-sistema.json`, sem as folhas.
 7. Se a cota grátis do Gemini acabar no meio, as falas já montadas ficam salvas no ramo. Monte à mão só as que faltarem e avise.
 
+## Qualidade (obrigatório, pedido do William em 29/12/2026: "não quero um vídeo bom, quero perfeito")
+1. `python3 estudio/anima.py episodios/NOME longo` dá vida às cenas paradas. Caso com morte: ponha `"calmo": true` no roteiro antes.
+2. `python3 estudio/cenas.py episodios/NOME longo` mostra a NOTA DO DESENHO. Só grave com 8 ou mais e nenhum GRAVE.
+3. `python3 estudio/tiras.py episodios/NOME PASTA longo` mostra cada cena com movimento em 4 momentos. Olhe todas as folhas: ninguém atravessa ninguém, ninguém desliza parado, nada some.
+4. **Crie pelo menos 2 cenários novos por vídeo** em `motor/cenarios-n.js`, próprios da história. Varie os que já existem com clima: `vila@noite`, `praca@chuva`, `mata@neblina`, `rua@tarde`, `escola@antigo`.
+5. Depois de gravar, leia a crítica do vídeo em `docs/qualidade.json`. Nota abaixo de 8,5: conserte o que está em `melhorar` e grave de novo (com `voz-aprovada.flac` na pasta não gasta cota). No máximo 3 voltas.
+6. Escreva no `APRENDIZADO.md` uma lição por vídeo: o que mais tirou nota e como evitar. Se dá para medir, vire conferência em `estudio/cenas.py`.
+
 ## Conferir, gravar e entregar
 1. Ensaio: grave a voz com `RAPIDO=1` só para medir o tempo e olhar os planos. Olhe fotos de todos os planos e conserte texto em cima de rosto, gente cortada e cena que não combina com a fala. Não envie a voz do ensaio ao repositório.
 2. Capa: faça `episodios/capa-NOME` (modelo `capa-cobras`: `roteiro.json` com a cena e `textos.json`) e rode `python3 estudio/faz_capa.py capa-NOME NOME-longo`. Olhe a capa também em tamanho pequeno.
