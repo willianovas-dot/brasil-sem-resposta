@@ -281,7 +281,9 @@
   "horario": "2027-01-05T07:00",
   "pedido": 116,
   "aprovado": "2026-12-28T19:50:46-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/d8KxbtHtXrg",
+  "fim": "2026-12-30T00:41:06-03:00"
  },
  {
   "ep": "caramuru",
