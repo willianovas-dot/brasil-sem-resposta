@@ -294,7 +294,9 @@
   "horario": "2027-01-05T12:00",
   "pedido": 117,
   "aprovado": "2026-12-28T19:50:50-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/x2s4LdvAvsE",
+  "fim": "2026-12-30T00:41:11-03:00"
  },
  {
   "ep": "gripe-espanhola",
