@@ -588,5 +588,16 @@
   "pedido": 160,
   "aprovado": "2026-12-29T21:41:38-03:00",
   "estado": "valida"
+ },
+ {
+  "ep": "disco-da-trindade",
+  "gravacao": 52033218298,
+  "lacre": "b11099f9d8b6a4d06216719974e13636",
+  "video": "",
+  "titulo": "Disco voador da Ilha da Trindade: a Marinha viu? #shorts",
+  "horario": "2026-12-29T22:30",
+  "pedido": 161,
+  "aprovado": "2026-12-29T21:42:29-03:00",
+  "estado": "valida"
  }
 ]
