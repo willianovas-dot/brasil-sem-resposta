@@ -1,17 +1,18 @@
 {
- "quando": "2026-12-30T14:05-03:00",
+ "quando": "2026-12-30T18:57-03:00",
  "videos": {
   "mascaras-de-chumbo-longo": {
-   "nota": 37,
+   "nota": 33,
    "partes": [
     32,
     0,
     5,
-    0
+    -4
    ],
    "motivos": [
     "2.989 leituras na Wikipédia no mês",
-    "procura subiu 99% na semana"
+    "procura subiu 99% na semana",
+    "assunto que rende pouco no canal"
    ]
   },
   "mapinguari-longo": {
@@ -88,19 +89,6 @@
    ],
    "motivos": [
     "1.210 leituras na Wikipédia no mês"
-   ]
-  },
-  "villas-boas": {
-   "nota": 19,
-   "partes": [
-    14,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "521 leituras na Wikipédia no mês",
-    "procura subiu 25% na semana"
    ]
   },
   "mae-do-ouro": {
@@ -188,6 +176,33 @@
     "procura subiu 25% na semana"
    ]
   },
+  "titanic-brasileiro": {
+   "nota": 16,
+   "partes": [
+    16,
+    0,
+    3,
+    -3
+   ],
+   "motivos": [
+    "370 leituras na Wikipédia no mês",
+    "assunto que rende pouco no canal"
+   ]
+  },
+  "villas-boas": {
+   "nota": 15,
+   "partes": [
+    14,
+    0,
+    5,
+    -4
+   ],
+   "motivos": [
+    "521 leituras na Wikipédia no mês",
+    "procura subiu 25% na semana",
+    "assunto que rende pouco no canal"
+   ]
+  },
   "meneghetti": {
    "nota": 15,
    "partes": [
@@ -237,16 +252,16 @@
     "procura subiu 34% na semana"
    ]
   },
-  "titanic-brasileiro": {
+  "aviao-varig": {
    "nota": 14,
    "partes": [
-    16,
+    12,
     0,
-    3,
-    -5
+    5,
+    -3
    ],
    "motivos": [
-    "370 leituras na Wikipédia no mês",
+    "651 leituras na Wikipédia no mês",
     "assunto que rende pouco no canal"
    ]
   },
@@ -272,19 +287,6 @@
    ],
    "motivos": [
     "203 leituras na Wikipédia no mês"
-   ]
-  },
-  "aviao-varig": {
-   "nota": 12,
-   "partes": [
-    12,
-    0,
-    5,
-    -5
-   ],
-   "motivos": [
-    "651 leituras na Wikipédia no mês",
-    "assunto que rende pouco no canal"
    ]
   },
   "pisadeira": {

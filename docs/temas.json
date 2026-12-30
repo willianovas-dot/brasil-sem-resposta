@@ -4,14 +4,14 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "roubo-da-taca, taca-da-copa",
-  "nota": 30
+  "nota": 31
  },
  {
   "nome": "ET de Varginha",
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "et-de-varginha",
-  "nota": 58
+  "nota": 54
  },
  {
   "nome": "Operação Prato",
@@ -19,7 +19,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 61
+  "nota": 57
  },
  {
   "nome": "O padre dos balões",
@@ -27,7 +27,7 @@
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com a vítima",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 52,
+  "nota": 54,
   "escolhido": 3,
   "pasta": "padre-dos-baloes, padre-dos-baloes-longo"
  },
@@ -56,7 +56,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 74,
+  "nota": 76,
   "pasta": "cesio-137"
  },
  {
@@ -65,7 +65,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 69,
+  "nota": 71,
   "pasta": "bateau-mouche"
  },
  {
@@ -74,7 +74,7 @@
   "cuidado": "Morte real: tom sério, sem piada com as vítimas",
   "curto": "agendado",
   "longo": "esperando aprovação",
-  "nota": 65,
+  "nota": 61,
   "pasta": "mascaras-de-chumbo, mascaras-de-chumbo-longo"
  },
  {
@@ -83,7 +83,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 62,
+  "nota": 64,
   "pasta": "edificio-joelma"
  },
  {
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 25,
+  "nota": 21,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -151,7 +151,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "titanic-brasileiro",
-  "nota": 22
+  "nota": 24
  },
  {
   "nome": "Chupacabra",
@@ -169,7 +169,7 @@
   "curto": "esperando aprovação",
   "longo": "agendado",
   "pasta": "aviao-varig, aviao-varig-longo",
-  "nota": 23
+  "nota": 25
  },
  {
   "nome": "Ratanabá",
@@ -209,7 +209,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "roubo-do-banco-central",
-  "nota": 42
+  "nota": 43
  },
  {
   "nome": "Meteorito do Bendegó",
@@ -265,7 +265,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 39
+  "nota": 35
  },
  {
   "nome": "A guerra da lagosta",
@@ -310,7 +310,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "voo-varig-254",
-  "nota": 46
+  "nota": 48
  },
  {
   "nome": "Lampião e o filme",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 33
+  "nota": 29
  },
  {
   "nome": "Império do Acre",
@@ -661,7 +661,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 10,
-  "nota": 38
+  "nota": 40
  },
  {
   "nome": "A noiva de Paranapiacaba",
@@ -738,14 +738,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 52
- },
- {
-  "nome": "Revolta dos Malês",
-  "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
-  "curto": "na fila",
-  "longo": "na fila",
-  "nota": 51
+  "nota": 53
  },
  {
   "nome": "Tiradentes: a cabeça que sumiu",
@@ -753,6 +746,13 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 52
+ },
+ {
+  "nome": "Revolta dos Malês",
+  "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
+  "curto": "na fila",
+  "longo": "na fila",
   "nota": 51
  },
  {
@@ -768,7 +768,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 47
+  "nota": 48
  },
  {
   "nome": "A tragédia do circo de Niterói",
@@ -776,7 +776,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 43
+  "nota": 45
  },
  {
   "nome": "A pororoca",
