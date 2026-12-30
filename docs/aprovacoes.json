@@ -567,7 +567,9 @@
   "horario": "2027-01-12T12:00",
   "pedido": 141,
   "aprovado": "2026-12-28T21:09:11-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/z7WzR-CT2eA",
+  "fim": "2026-12-30T00:43:11-03:00"
  },
  {
   "ep": "chico-rei",
