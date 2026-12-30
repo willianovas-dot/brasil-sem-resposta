@@ -359,7 +359,9 @@
   "horario": "2027-01-07T07:00",
   "pedido": 122,
   "aprovado": "2026-12-28T19:51:12-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/JfVB7iomEjQ",
+  "fim": "2026-12-30T00:41:41-03:00"
  },
  {
   "ep": "revolta-da-vacina",
