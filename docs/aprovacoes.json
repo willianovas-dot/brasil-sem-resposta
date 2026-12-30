@@ -385,7 +385,9 @@
   "horario": "2027-01-07T18:00",
   "pedido": 126,
   "aprovado": "2026-12-28T21:08:05-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/K9b_EUtzxLQ",
+  "fim": "2026-12-30T00:41:52-03:00"
  },
  {
   "ep": "ratanaba",
