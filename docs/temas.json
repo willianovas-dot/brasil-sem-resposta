@@ -11,7 +11,7 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "et-de-varginha",
-  "nota": 57
+  "nota": 56
  },
  {
   "nome": "Operação Prato",
@@ -19,7 +19,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 60
+  "nota": 59
  },
  {
   "nome": "O padre dos balões",
@@ -74,7 +74,7 @@
   "cuidado": "Morte real: tom sério, sem piada com as vítimas",
   "curto": "agendado",
   "longo": "esperando aprovação",
-  "nota": 64,
+  "nota": 63,
   "pasta": "mascaras-de-chumbo, mascaras-de-chumbo-longo"
  },
  {
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 24,
+  "nota": 23,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -133,7 +133,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-da-gavea",
-  "nota": 22
+  "nota": 23
  },
  {
   "nome": "Serra Pelada",
@@ -151,7 +151,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "titanic-brasileiro",
-  "nota": 26
+  "nota": 27
  },
  {
   "nome": "Chupacabra",
@@ -169,7 +169,7 @@
   "curto": "esperando aprovação",
   "longo": "agendado",
   "pasta": "aviao-varig, aviao-varig-longo",
-  "nota": 28
+  "nota": 29
  },
  {
   "nome": "Ratanabá",
@@ -200,7 +200,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "preguica-gigante",
-  "nota": 11
+  "nota": 12
  },
  {
   "nome": "O roubo do Banco Central",
@@ -265,7 +265,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 38
+  "nota": 37
  },
  {
   "nome": "A guerra da lagosta",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 32
+  "nota": 31
  },
  {
   "nome": "Império do Acre",

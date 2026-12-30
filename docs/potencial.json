@@ -1,19 +1,6 @@
 {
- "quando": "2026-12-30T06:11-03:00",
+ "quando": "2026-12-30T08:19-03:00",
  "videos": {
-  "mascaras-de-chumbo-longo": {
-   "nota": 36,
-   "partes": [
-    32,
-    0,
-    5,
-    -1
-   ],
-   "motivos": [
-    "2.989 leituras na Wikipédia no mês",
-    "procura subiu 99% na semana"
-   ]
-  },
   "mapinguari-longo": {
    "nota": 30,
    "partes": [
@@ -102,19 +89,6 @@
     "370 leituras na Wikipédia no mês"
    ]
   },
-  "villas-boas": {
-   "nota": 18,
-   "partes": [
-    14,
-    0,
-    5,
-    -1
-   ],
-   "motivos": [
-    "521 leituras na Wikipédia no mês",
-    "procura subiu 25% na semana"
-   ]
-  },
   "mae-do-ouro": {
    "nota": 18,
    "partes": [
@@ -140,15 +114,28 @@
    ]
   },
   "pedra-da-gavea": {
-   "nota": 17,
+   "nota": 18,
    "partes": [
-    12,
+    13,
     0,
     5,
     0
    ],
    "motivos": [
     "596 leituras na Wikipédia no mês"
+   ]
+  },
+  "villas-boas": {
+   "nota": 17,
+   "partes": [
+    14,
+    0,
+    5,
+    -2
+   ],
+   "motivos": [
+    "521 leituras na Wikipédia no mês",
+    "procura subiu 25% na semana"
    ]
   },
   "preguica-gigante": {
@@ -321,6 +308,16 @@
     "205 leituras na Wikipédia no mês"
    ]
   },
+  "mascaras-de-chumbo-longo": {
+   "nota": 9,
+   "partes": [
+    6,
+    0,
+    5,
+    -2
+   ],
+   "motivos": []
+  },
   "santo-do-pau-oco": {
    "nota": 9,
    "partes": [
@@ -383,9 +380,9 @@
    ]
   },
   "dia-virou-noite": {
-   "nota": 6,
+   "nota": 7,
    "partes": [
-    1,
+    2,
     0,
     5,
     0

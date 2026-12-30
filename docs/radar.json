@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-30T03:38-03:00",
+ "quando": "2026-12-30T08:18-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -60,25 +60,6 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
-   "nome": "Máscaras de Chumbo",
-   "nota": 64,
-   "motivos": [
-    "2.989 leituras no mês",
-    "subiu 99% nesta semana"
-   ],
-   "buscas": [
-    "máscaras de chumbo",
-    "máscaras de chumbo linha direta",
-    "mascaras de chumbo fatos desconhecidos",
-    "caso mascaras de chumbo",
-    "misterio mascaras de chumbo",
-    "documentario mascaras de chumbo"
-   ],
-   "resumo": "Dois homens achados num morro em Niterói, em 1966",
-   "categoria": "ovni",
-   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
-  },
-  {
    "nome": "Monte Roraima",
    "nota": 64,
    "motivos": [
@@ -97,8 +78,27 @@
    "categoria": "lugar misterioso"
   },
   {
+   "nome": "Máscaras de Chumbo",
+   "nota": 63,
+   "motivos": [
+    "2.989 leituras no mês",
+    "subiu 99% nesta semana"
+   ],
+   "buscas": [
+    "máscaras de chumbo",
+    "máscaras de chumbo linha direta",
+    "mascaras de chumbo fatos desconhecidos",
+    "caso mascaras de chumbo",
+    "misterio mascaras de chumbo",
+    "documentario mascaras de chumbo"
+   ],
+   "resumo": "Dois homens achados num morro em Niterói, em 1966",
+   "categoria": "ovni",
+   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
    "nome": "Operação Prato",
-   "nota": 60,
+   "nota": 59,
    "motivos": [
     "1.834 leituras no mês",
     "muito buscado no YouTube"
@@ -144,24 +144,6 @@
    ],
    "resumo": "A velha que assobia de noite e pede tabaco",
    "categoria": "lenda"
-  },
-  {
-   "nome": "ET de Varginha",
-   "nota": 57,
-   "motivos": [
-    "muito buscado no YouTube",
-    "aniversário em 21 dias"
-   ],
-   "buscas": [
-    "et de varginha",
-    "et de varginha video",
-    "et de varginha musica",
-    "et de varginha documentário",
-    "et de varginha video original",
-    "et de varginha the noite"
-   ],
-   "resumo": "Três jovens e uma criatura em Minas, em 1996",
-   "categoria": "ovni"
   },
   {
    "nome": "Loira do Banheiro",
@@ -211,6 +193,24 @@
    "resumo": "A cidade secreta da Amazônia que a internet inventou",
    "categoria": "lenda",
    "cuidado": "É boato: explicar por que é falso"
+  },
+  {
+   "nome": "ET de Varginha",
+   "nota": 56,
+   "motivos": [
+    "muito buscado no YouTube",
+    "aniversário em 21 dias"
+   ],
+   "buscas": [
+    "et de varginha",
+    "et de varginha video",
+    "et de varginha musica",
+    "et de varginha documentário",
+    "et de varginha video original",
+    "et de varginha the noite"
+   ],
+   "resumo": "Três jovens e uma criatura em Minas, em 1996",
+   "categoria": "ovni"
   },
   {
    "nome": "Bandido da Luz Vermelha",
@@ -310,8 +310,8 @@
     "4.044 leituras no mês"
    ],
    "buscas": [
-    "tiradentes mg",
     "tiradentes",
+    "tiradentes mg",
     "tiradentes online",
     "tiradentes ao vivo",
     "tiradentes concurso",
@@ -524,10 +524,10 @@
    ],
    "buscas": [
     "caipora",
-    "caipora na mata",
     "caipora caipora",
     "caipora assobiando",
     "caipora na vida real",
+    "caipora do mato",
     "caipora musica"
    ],
    "resumo": "O dono da mata que engana o caçador",
@@ -599,22 +599,6 @@
    "resumo": "A comunidade destruída no Ceará, em 1937",
    "categoria": "tragédia",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "O disco voador da Ilha da Trindade",
-   "nota": 38,
-   "motivos": [
-    "172 leituras no mês",
-    "subiu 33% nesta semana",
-    "aniversário em 17 dias"
-   ],
-   "buscas": [
-    "ovni ilha da trindade",
-    "ovni que apareceu no brasil",
-    "ovni entrando no mar"
-   ],
-   "resumo": "A foto tirada de um navio da Marinha, em 1958",
-   "categoria": "ovni"
   },
   {
    "nome": "Pedra do Ingá",
@@ -697,6 +681,22 @@
    "cuidado": "É lenda: deixar isso bem claro"
   },
   {
+   "nome": "O disco voador da Ilha da Trindade",
+   "nota": 37,
+   "motivos": [
+    "172 leituras no mês",
+    "subiu 33% nesta semana",
+    "aniversário em 17 dias"
+   ],
+   "buscas": [
+    "ovni ilha da trindade",
+    "ovni que apareceu no brasil",
+    "ovni entrando no mar"
+   ],
+   "resumo": "A foto tirada de um navio da Marinha, em 1958",
+   "categoria": "ovni"
+  },
+  {
    "nome": "Edifício Andraus",
    "nota": 37,
    "motivos": [
@@ -734,6 +734,23 @@
    "categoria": "lenda"
   },
   {
+   "nome": "A Cuca de verdade",
+   "nota": 35,
+   "motivos": [
+    "785 leituras no mês"
+   ],
+   "buscas": [
+    "cuca folclore",
+    "cuca folclore musica",
+    "cuca folclore desenho",
+    "cuca folclore sitio do picapáu amarelo",
+    "fantasia cuca folclore",
+    "apresentacao cuca folclore"
+   ],
+   "resumo": "De onde veio o monstro da canção de ninar",
+   "categoria": "lenda"
+  },
+  {
    "nome": "O Maracanazo",
    "nota": 35,
    "motivos": [
@@ -765,23 +782,6 @@
     "iara lenda infantil"
    ],
    "resumo": "A sereia que canta no fundo do rio",
-   "categoria": "lenda"
-  },
-  {
-   "nome": "A Cuca de verdade",
-   "nota": 34,
-   "motivos": [
-    "785 leituras no mês"
-   ],
-   "buscas": [
-    "cuca folclore",
-    "cuca folclore musica",
-    "cuca folclore desenho",
-    "cuca folclore sitio do picapáu amarelo",
-    "fantasia cuca folclore",
-    "apresentacao cuca folclore"
-   ],
-   "resumo": "De onde veio o monstro da canção de ninar",
    "categoria": "lenda"
   },
   {
@@ -851,7 +851,7 @@
   },
   {
    "nome": "Caso Villas Boas",
-   "nota": 32,
+   "nota": 31,
    "motivos": [
     "521 leituras no mês",
     "subiu 25% nesta semana"
@@ -949,14 +949,27 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Assalto ao trem pagador",
+   "nome": "O avião da Varig que sumiu",
    "nota": 29,
+   "motivos": [
+    "651 leituras no mês"
+   ],
+   "buscas": [
+    "voo varig 967",
+    "o desaparecimento do voo varig 967"
+   ],
+   "resumo": "Um cargueiro cheio de quadros sumiu no Pacífico, em 1979",
+   "categoria": "tragédia",
+   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
+   "nome": "Assalto ao trem pagador",
+   "nota": 28,
    "motivos": [
     "790 leituras no mês"
    ],
    "buscas": [
     "assalto ao trem pagador",
-    "assalto ao trem pagador filme completo",
     "assalto ao trem pagador filme",
     "assalto ao trem pagador trailer",
     "assalto ao trem pagador cena",
@@ -965,19 +978,6 @@
    "resumo": "O roubo que parou o Rio, em 1960",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "O avião da Varig que sumiu",
-   "nota": 28,
-   "motivos": [
-    "651 leituras no mês"
-   ],
-   "buscas": [
-    "voo varig 967"
-   ],
-   "resumo": "Um cargueiro cheio de quadros sumiu no Pacífico, em 1979",
-   "categoria": "tragédia",
-   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
    "nome": "Salamanca do Jarau",
@@ -993,6 +993,20 @@
    ],
    "resumo": "A princesa lagartixa que guarda um tesouro no Sul",
    "categoria": "lenda"
+  },
+  {
+   "nome": "O Titanic brasileiro",
+   "nota": 27,
+   "motivos": [
+    "370 leituras no mês"
+   ],
+   "buscas": [
+    "navio principe de asturias",
+    "príncipe de astúrias naufrágio"
+   ],
+   "resumo": "O navio de luxo que afundou em Ilhabela, em 1916",
+   "categoria": "tragédia",
+   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
    "nome": "Manuscrito 512",
@@ -1026,19 +1040,6 @@
    ],
    "resumo": "O príncipe africano que visitava Dom Pedro II",
    "categoria": "lugar misterioso"
-  },
-  {
-   "nome": "O Titanic brasileiro",
-   "nota": 26,
-   "motivos": [
-    "370 leituras no mês"
-   ],
-   "buscas": [
-    "navio principe de asturias"
-   ],
-   "resumo": "O navio de luxo que afundou em Ilhabela, em 1916",
-   "categoria": "tragédia",
-   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
    "nome": "A perna cabeluda",
@@ -1101,18 +1102,6 @@
    "categoria": "lenda"
   },
   {
-   "nome": "Noite dos Discos Voadores",
-   "nota": 24,
-   "motivos": [
-    "369 leituras no mês"
-   ],
-   "buscas": [
-    "noite dos discos voadores"
-   ],
-   "resumo": "Caças atrás de luzes no céu, em 1986",
-   "categoria": "ovni"
-  },
-  {
    "nome": "Dana de Teffé",
    "nota": 24,
    "motivos": [
@@ -1126,6 +1115,18 @@
    "resumo": "A milionária que sumiu na estrada, em 1961",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Noite dos Discos Voadores",
+   "nota": 23,
+   "motivos": [
+    "369 leituras no mês"
+   ],
+   "buscas": [
+    "noite dos discos voadores"
+   ],
+   "resumo": "Caças atrás de luzes no céu, em 1986",
+   "categoria": "ovni"
   },
   {
    "nome": "Coronel Fawcett",
@@ -1146,13 +1147,14 @@
   },
   {
    "nome": "Pedra da Gávea",
-   "nota": 22,
+   "nota": 23,
    "motivos": [
     "596 leituras no mês"
    ],
    "buscas": [
     "mistério da pedra da gávea",
-    "pedra da gávea carrasqueira"
+    "pedra da gávea carrasqueira",
+    "pedra da gavea trilha"
    ],
    "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
    "categoria": "lugar misterioso"
@@ -1216,17 +1218,6 @@
    "categoria": "lenda"
   },
   {
-   "nome": "Caso Barroso",
-   "nota": 16,
-   "motivos": [],
-   "buscas": [
-    "caso barroso",
-    "caso de abdução no brasil"
-   ],
-   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
-   "categoria": "ovni"
-  },
-  {
    "nome": "A fotografia inventada em Campinas",
    "nota": 16,
    "motivos": [
@@ -1279,6 +1270,17 @@
    "categoria": "lugar misterioso"
   },
   {
+   "nome": "Caso Barroso",
+   "nota": 15,
+   "motivos": [],
+   "buscas": [
+    "caso barroso",
+    "caso de abdução no brasil"
+   ],
+   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
+   "categoria": "ovni"
+  },
+  {
    "nome": "O motim da Ilha Anchieta",
    "nota": 14,
    "motivos": [
@@ -1310,14 +1312,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Voo VASP 169 e o OVNI",
-   "nota": 14,
-   "motivos": [],
-   "buscas": [],
-   "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
-   "categoria": "ovni"
-  },
-  {
    "nome": "A máquina do Padre Azevedo",
    "nota": 14,
    "motivos": [
@@ -1329,14 +1323,23 @@
    "categoria": "lugar misterioso"
   },
   {
+   "nome": "Voo VASP 169 e o OVNI",
+   "nota": 13,
+   "motivos": [],
+   "buscas": [],
+   "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
+   "categoria": "ovni"
+  },
+  {
    "nome": "A preguiça gigante",
-   "nota": 11,
+   "nota": 12,
    "motivos": [
     "154 leituras no mês"
    ],
    "buscas": [
     "preguiça gigante encontrada no brasil",
-    "preguiça gigante"
+    "preguiça gigante",
+    "preguiças gigantes do brasil"
    ],
    "resumo": "O bicho de 6 metros que andava pelo Brasil",
    "categoria": "lugar misterioso"
@@ -1357,15 +1360,15 @@
   }
  ],
  "alta": [
-  "calendário",
-  "lakers",
-  "kevin durant",
-  "dominick barlow",
-  "resultado quina hoje",
-  "one ui 9.5",
-  "alerta severo de tempestade",
-  "larissa góes",
-  "filme vingadores doutor destino",
-  "santi aldama"
+  "helena rizzo",
+  "wanderlei barbosa",
+  "sistema cantareira",
+  "aberto da austrália",
+  "superior tribunal de justiça",
+  "dou",
+  "previsão do tempo florianopolis",
+  "polymarket",
+  "rafaela silva",
+  "ipva 2027 rs"
  ]
 }
