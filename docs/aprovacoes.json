@@ -577,5 +577,16 @@
   "estado": "enviada",
   "link": "https://youtu.be/WqYndxSZqRM",
   "fim": "2026-12-29T16:09:04-03:00"
+ },
+ {
+  "ep": "aviao-varig-longo",
+  "gravacao": 52487474585,
+  "lacre": "ebacf8ff01fe83ec6021ad9fefc886c5",
+  "video": "7ccffcfbce4869d284bfa1bdc807afefb878ae3e39c08773fce37084338f2729",
+  "titulo": "Voo 967 da Varig: o avião que sumiu com um tesouro",
+  "horario": "2026-12-30T10:00",
+  "pedido": 160,
+  "aprovado": "2026-12-29T21:41:38-03:00",
+  "estado": "valida"
  }
 ]
