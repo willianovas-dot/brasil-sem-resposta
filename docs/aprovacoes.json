@@ -463,7 +463,9 @@
   "horario": "2027-01-09T18:00",
   "pedido": 132,
   "aprovado": "2026-12-28T21:08:31-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/wnnzSgYfIH4",
+  "fim": "2026-12-30T00:42:26-03:00"
  },
  {
   "ep": "coronel-fawcett",
