@@ -411,7 +411,9 @@
   "horario": "2027-01-08T12:00",
   "pedido": 128,
   "aprovado": "2026-12-28T21:08:13-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/celzV7MnBFs",
+  "fim": "2026-12-30T00:42:04-03:00"
  },
  {
   "ep": "transamazonica",
