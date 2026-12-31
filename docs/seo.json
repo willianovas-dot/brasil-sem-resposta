@@ -763,5 +763,12 @@
   "falta": [],
   "titulo": "Mapinguari: o cientista que foi atrás do monstro",
   "tipo": "longo"
+ },
+ "cesio-137-longo": {
+  "nota": 100,
+  "chave": "Césio 137",
+  "falta": [],
+  "titulo": "Césio 137: o brilho azul que enganou uma cidade inteira",
+  "tipo": "longo"
  }
 }

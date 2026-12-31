@@ -1,0 +1,60 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "textos": [],
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0.55,
+       "z": 0,
+       "faz": "segura",
+       "cara": "assustado",
+       "vira": -0.3,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0.4,
+       "y": 0.85,
+       "z": 0.1,
+       "raio": 1.0,
+       "cor": "#5fb8ff",
+       "fora": true
+      },
+      {
+       "tipo": "y_saco",
+       "x": 0.4,
+       "y": 0.6,
+       "z": 0.5,
+       "esc": 0.95,
+       "brilha": true,
+       "fora": true
+      }
+     ],
+     "lugar": "n_onibus_dentro",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       -0.15,
+       1.5,
+       0
+      ],
+      "dist": 2.7
+     }
+    }
+   ]
+  }
+ ]
+}

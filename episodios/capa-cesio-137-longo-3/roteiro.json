@@ -1,0 +1,46 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "textos": [],
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "y_cadeira",
+       "x": 0.35,
+       "y": 0.1,
+       "z": 0,
+       "esc": 1.35,
+       "saco": true,
+       "brilha": true,
+       "fora": true
+      }
+     ],
+     "lugar": "liso",
+     "fundo": {
+      "cor": "#c9a227",
+      "cor2": "#ddb63a"
+     },
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       -0.75,
+       1.0,
+       0
+      ],
+      "dist": 3.1
+     }
+    }
+   ]
+  }
+ ]
+}

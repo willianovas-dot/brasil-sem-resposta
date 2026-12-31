@@ -1,0 +1,50 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "textos": [],
+     "gente": [
+      {
+       "quem": "y_dono",
+       "x": 0.75,
+       "z": -0.2,
+       "faz": "susto",
+       "cara": "feliz",
+       "vira": -0.4,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_po",
+       "x": -0.45,
+       "y": 0.55,
+       "z": 0.4,
+       "esc": 1.7,
+       "fora": true
+      }
+     ],
+     "lugar": "y_ferro@noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       -0.35,
+       1.35,
+       0
+      ],
+      "dist": 2.9
+     }
+    }
+   ]
+  }
+ ]
+}
