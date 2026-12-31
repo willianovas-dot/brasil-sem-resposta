@@ -739,5 +739,16 @@
   "estado": "enviada",
   "link": "https://youtu.be/fT_Yz-NCY4E",
   "fim": "2026-12-30T21:40:56-03:00"
+ },
+ {
+  "ep": "titanic-brasileiro",
+  "gravacao": 52032915757,
+  "lacre": "7c000fb804122b1d2b0aac688da5708a",
+  "video": "",
+  "titulo": "Titanic brasileiro: o navio que afundou em 5 minutos #shorts",
+  "horario": "2027-01-16T07:00",
+  "pedido": 175,
+  "aprovado": "2026-12-30T21:40:59-03:00",
+  "estado": "valida"
  }
 ]
