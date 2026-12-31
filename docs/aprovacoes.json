@@ -765,5 +765,16 @@
   "estado": "enviada",
   "link": "https://youtu.be/MaeT8eZ7Zns",
   "fim": "2026-12-30T21:41:13-03:00"
+ },
+ {
+  "ep": "cassinos-1946",
+  "gravacao": 52087994645,
+  "lacre": "f49af8fd6bdc25f6c1ad6680b12a46bf",
+  "video": "",
+  "titulo": "Cassinos no Brasil: a noite em que a roleta parou #shorts",
+  "horario": "2027-01-16T18:00",
+  "pedido": 177,
+  "aprovado": "2026-12-30T21:41:16-03:00",
+  "estado": "valida"
  }
 ]
