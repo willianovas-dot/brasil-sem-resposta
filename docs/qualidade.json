@@ -99,8 +99,8 @@
  {
   "ep": "ratanaba-longo",
   "dia": "2026-12-31",
-  "nota": 10.0,
-  "clique_e_comeco": 10,
+  "nota": 9.8,
+  "clique_e_comeco": 9.5,
   "desenho": 10,
   "som": 10.0,
   "volume": -14.4,
@@ -110,6 +110,7 @@
    -12.8
   ],
   "segundos": 659,
-  "melhorar": []
+  "melhorar": [],
+  "nota_anterior": 10.0
  }
 ]
