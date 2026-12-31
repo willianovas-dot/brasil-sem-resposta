@@ -1,28 +1,13 @@
 {
- "quando": "2026-12-31T14:17-03:00",
+ "quando": "2026-12-31T17:29-03:00",
  "videos": {
-  "bateau-mouche-longo": {
-   "nota": 60,
-   "partes": [
-    35,
-    25,
-    5,
-    -5
-   ],
-   "motivos": [
-    "a data da história é hoje",
-    "3.330 leituras na Wikipédia no mês",
-    "procura subiu 446% na semana",
-    "assunto que rende pouco no canal"
-   ]
-  },
   "cesio-137-longo": {
-   "nota": 41,
+   "nota": 40,
    "partes": [
     43,
     0,
     3,
-    -5
+    -6
    ],
    "motivos": [
     "6.493 leituras na Wikipédia no mês",
@@ -32,16 +17,17 @@
    ]
   },
   "ratanaba-longo": {
-   "nota": 35,
+   "nota": 36,
    "partes": [
     30,
     0,
     3,
-    2
+    3
    ],
    "motivos": [
     "1.395 leituras na Wikipédia no mês",
-    "procura subiu 134% na semana"
+    "procura subiu 134% na semana",
+    "assunto que já rende no canal"
    ]
   },
   "cabeca-de-cuia": {
@@ -58,12 +44,12 @@
    ]
   },
   "aviao-varig": {
-   "nota": 22,
+   "nota": 21,
    "partes": [
     12,
     10,
     5,
-    -5
+    -6
    ],
    "motivos": [
     "a data da história é daqui a 30 dias",
@@ -84,29 +70,27 @@
    ]
   },
   "pedra-da-gavea": {
-   "nota": 20,
+   "nota": 19,
    "partes": [
     12,
     0,
     5,
-    3
+    2
    ],
    "motivos": [
-    "592 leituras na Wikipédia no mês",
-    "assunto que já rende no canal"
+    "592 leituras na Wikipédia no mês"
    ]
   },
   "preguica-gigante": {
-   "nota": 20,
+   "nota": 19,
    "partes": [
     12,
     0,
     5,
-    3
+    2
    ],
    "motivos": [
-    "298 leituras na Wikipédia no mês",
-    "assunto que já rende no canal"
+    "298 leituras na Wikipédia no mês"
    ]
   },
   "mae-do-ouro": {
@@ -158,12 +142,12 @@
    ]
   },
   "villas-boas": {
-   "nota": 16,
+   "nota": 15,
    "partes": [
     14,
     0,
     5,
-    -3
+    -4
    ],
    "motivos": [
     "525 leituras na Wikipédia no mês",

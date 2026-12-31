@@ -4,14 +4,14 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "roubo-da-taca, taca-da-copa",
-  "nota": 28
+  "nota": 27
  },
  {
   "nome": "ET de Varginha",
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "et-de-varginha",
-  "nota": 55
+  "nota": 54
  },
  {
   "nome": "Operação Prato",
@@ -19,7 +19,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 59
+  "nota": 58
  },
  {
   "nome": "O padre dos balões",
@@ -27,7 +27,7 @@
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com a vítima",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 53,
+  "nota": 52,
   "escolhido": 3,
   "pasta": "padre-dos-baloes, padre-dos-baloes-longo"
  },
@@ -37,7 +37,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "cuidado": "É lenda: deixar isso bem claro",
-  "nota": 43,
+  "nota": 44,
   "escolhido": 2,
   "pasta": "mapinguari, mapinguari-longo"
  },
@@ -46,7 +46,7 @@
   "resumo": "A ilha de São Paulo onde ninguém pode morar",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 58,
+  "nota": 57,
   "escolhido": 1,
   "pasta": "ilha-das-cobras, ilha-das-cobras-longo"
  },
@@ -56,7 +56,7 @@
   "curto": "agendado",
   "longo": "esperando aprovação",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 76,
+  "nota": 75,
   "pasta": "cesio-137, cesio-137-longo"
  },
  {
@@ -65,7 +65,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 75,
+  "nota": 74,
   "pasta": "bateau-mouche, bateau-mouche-longo"
  },
  {
@@ -74,7 +74,7 @@
   "cuidado": "Morte real: tom sério, sem piada com as vítimas",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 62,
+  "nota": 60,
   "pasta": "mascaras-de-chumbo, mascaras-de-chumbo-longo"
  },
  {
@@ -83,7 +83,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 63,
+  "nota": 62,
   "pasta": "edificio-joelma"
  },
  {
@@ -91,7 +91,7 @@
   "resumo": "A cidade que o dono da Ford criou na Amazônia",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 52,
+  "nota": 51,
   "pasta": "fordlandia"
  },
  {
@@ -99,7 +99,7 @@
   "resumo": "O explorador que sumiu procurando uma cidade perdida",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 27,
+  "nota": 26,
   "pasta": "coronel-fawcett"
  },
  {
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 22,
+  "nota": 21,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -117,7 +117,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "loira-do-banheiro, loira-do-banheiro-longo",
-  "nota": 58
+  "nota": 59
  },
  {
   "nome": "Manuscrito 512",
@@ -125,7 +125,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "manuscrito-512",
-  "nota": 31
+  "nota": 30
  },
  {
   "nome": "Pedra da Gávea",
@@ -133,7 +133,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-da-gavea",
-  "nota": 28
+  "nota": 27
  },
  {
   "nome": "Serra Pelada",
@@ -142,7 +142,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "serra-pelada",
-  "nota": 63
+  "nota": 62
  },
  {
   "nome": "O Titanic brasileiro",
@@ -151,7 +151,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "titanic-brasileiro",
-  "nota": 30
+  "nota": 29
  },
  {
   "nome": "Chupacabra",
@@ -160,7 +160,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "chupacabra",
-  "nota": 39
+  "nota": 40
  },
  {
   "nome": "O avião da Varig que sumiu",
@@ -169,7 +169,7 @@
   "curto": "esperando aprovação",
   "longo": "agendado",
   "pasta": "aviao-varig, aviao-varig-longo",
-  "nota": 38
+  "nota": 37
  },
  {
   "nome": "Ratanabá",
@@ -178,7 +178,7 @@
   "curto": "agendado",
   "longo": "esperando aprovação",
   "pasta": "ratanaba, ratanaba-longo",
-  "nota": 60
+  "nota": 61
  },
  {
   "nome": "Pedra do Ingá",
@@ -186,7 +186,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "pedra-do-inga",
-  "nota": 42
+  "nota": 41
  },
  {
   "nome": "Macaco Tião",
@@ -200,7 +200,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "preguica-gigante",
-  "nota": 13
+  "nota": 12
  },
  {
   "nome": "O roubo do Banco Central",
@@ -265,7 +265,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 35
+  "nota": 34
  },
  {
   "nome": "A guerra da lagosta",
@@ -310,7 +310,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "voo-varig-254",
-  "nota": 45
+  "nota": 44
  },
  {
   "nome": "Lampião e o filme",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 29
+  "nota": 28
  },
  {
   "nome": "Império do Acre",
@@ -652,7 +652,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 11,
-  "nota": 54
+  "nota": 53
  },
  {
   "nome": "Furacão Catarina",
@@ -661,7 +661,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 10,
-  "nota": 42
+  "nota": 41
  },
  {
   "nome": "A noiva de Paranapiacaba",
@@ -669,7 +669,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 9,
-  "nota": 48
+  "nota": 47
  },
  {
   "nome": "Caipora",
@@ -677,7 +677,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 8,
-  "nota": 45
+  "nota": 46
  },
  {
   "nome": "Iara, a mãe d'água",
@@ -685,7 +685,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 7,
-  "nota": 35
+  "nota": 36
  },
  {
   "nome": "Negrinho do Pastoreio",
@@ -693,7 +693,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 6,
-  "nota": 38
+  "nota": 39
  },
  {
   "nome": "Capelobo",
@@ -701,7 +701,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 5,
-  "nota": 40
+  "nota": 41
  },
  {
   "nome": "O bebê-diabo",
@@ -709,35 +709,35 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 4,
-  "nota": 45
+  "nota": 46
  },
  {
   "nome": "Monte Roraima",
   "resumo": "A montanha de topo reto que inspirou um mundo perdido",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 67
+  "nota": 66
  },
  {
   "nome": "Matinta Pereira",
   "resumo": "A velha que assobia de noite e pede tabaco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 60
+  "nota": 61
  },
  {
   "nome": "Lençóis Maranhenses",
   "resumo": "O deserto que enche de lagoa",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 57
+  "nota": 56
  },
  {
   "nome": "Revolta dos Malês",
   "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 55
+  "nota": 54
  },
  {
   "nome": "A fuga de helicóptero do Escadinha",
@@ -745,7 +745,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 51
+  "nota": 50
  },
  {
   "nome": "Tiradentes: a cabeça que sumiu",
@@ -753,14 +753,14 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 51
+  "nota": 50
  },
  {
   "nome": "O milagre do Padre Cícero",
   "resumo": "A hóstia que teria virado sangue, em 1889",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 50
+  "nota": 49
  },
  {
   "nome": "Ronald Biggs no Rio",
@@ -768,7 +768,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 49
+  "nota": 48
  },
  {
   "nome": "A tragédia do circo de Niterói",
@@ -776,13 +776,13 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 42
+  "nota": 41
  },
  {
   "nome": "A pororoca",
   "resumo": "A onda que sobe o rio e derruba barranco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 41
+  "nota": 40
  }
 ]
