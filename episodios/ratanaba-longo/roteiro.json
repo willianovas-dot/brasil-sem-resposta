@@ -258,12 +258,12 @@
        "cara": "serio",
        "mov": [
         {
-         "em": 0.36,
+         "em": 0.37,
          "dur": 0.45,
          "vira": -0.38
         },
         {
-         "em": 1.09,
+         "em": 1.1,
          "dur": 0.45,
          "vira": 0
         }
@@ -309,12 +309,12 @@
        "vira": 0.4,
        "mov": [
         {
-         "em": 1.17,
+         "em": 1.23,
          "dur": 0.45,
          "vira": 0.78
         },
         {
-         "em": 3.5,
+         "em": 3.69,
          "dur": 0.45,
          "vira": 0.4
         }
@@ -606,12 +606,12 @@
        "vira": 0.4,
        "mov": [
         {
-         "em": 0.56,
+         "em": 0.62,
          "dur": 0.45,
          "vira": 0.78
         },
         {
-         "em": 1.69,
+         "em": 1.85,
          "dur": 0.45,
          "vira": 0.4
         }
@@ -784,12 +784,12 @@
        "cara": "confuso",
        "mov": [
         {
-         "em": 0.76,
+         "em": 0.73,
          "dur": 0.45,
          "vira": -0.38
         },
         {
-         "em": 2.29,
+         "em": 2.2,
          "dur": 0.45,
          "vira": 0
         }
@@ -937,12 +937,12 @@
        "cara": "confuso",
        "mov": [
         {
-         "em": 0.99,
+         "em": 0.9,
          "dur": 0.45,
          "vira": 0.38
         },
         {
-         "em": 2.98,
+         "em": 2.71,
          "dur": 0.45,
          "vira": 0
         }
@@ -986,12 +986,12 @@
        "cara": "serio",
        "mov": [
         {
-         "em": 1.25,
+         "em": 1.22,
          "dur": 0.45,
          "vira": -0.38
         },
         {
-         "em": 3.74,
+         "em": 3.66,
          "dur": 0.45,
          "vira": 0
         }
@@ -1438,34 +1438,24 @@
      "gente": [
       {
        "quem": "r_neves",
-       "x": 1.42,
+       "x": 0,
        "z": 0,
-       "faz": "anda",
+       "faz": "aponta",
        "cara": "orgulhoso",
        "para": [
         0,
         1.5,
         1
        ],
-       "muda": [
-        {
-         "em": 0.75,
-         "faz": "aponta",
-         "cara": "orgulhoso"
-        }
-       ],
-       "ritmo": 1.4,
-       "vira": -1.2,
        "mov": [
         {
-         "em": 0,
-         "dur": 0.75,
-         "jeito": "reto",
-         "x": 0
+         "em": 0.34,
+         "dur": 0.45,
+         "vira": -0.38
         },
         {
-         "em": 0.75,
-         "dur": 0.22,
+         "em": 1.03,
+         "dur": 0.45,
          "vira": 0
         }
        ]
@@ -1648,22 +1638,35 @@
      "gente": [
       {
        "quem": "narrador",
-       "x": -1.3,
+       "x": -2.72,
        "z": 0,
-       "faz": "aponta",
+       "faz": "anda",
        "cara": "feliz",
-       "vira": 0.4,
+       "vira": 1.2,
        "para": [
         1,
         1.4,
         0
        ],
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "aponta",
+         "cara": "feliz"
+        }
+       ],
+       "ritmo": 1.4,
        "mov": [
         {
-         "em": 0.45,
-         "dur": 0.34,
-         "y": 0,
-         "arco": 0.16
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": -1.3
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0.4
         }
        ]
       }
@@ -1757,30 +1760,17 @@
      "gente": [
       {
        "quem": "narrador",
-       "x": -2.02,
+       "x": -0.6,
        "z": 0,
-       "faz": "anda",
+       "faz": "susto",
        "cara": "assustado",
-       "vira": 1.2,
-       "muda": [
-        {
-         "em": 0.75,
-         "faz": "susto",
-         "cara": "assustado"
-        }
-       ],
-       "ritmo": 1.4,
+       "vira": 0.5,
        "mov": [
         {
-         "em": 0,
-         "dur": 0.75,
-         "jeito": "reto",
-         "x": -0.6
-        },
-        {
-         "em": 0.75,
-         "dur": 0.22,
-         "vira": 0.5
+         "em": 0.45,
+         "dur": 0.34,
+         "y": 0,
+         "arco": 0.16
         }
        ]
       }
@@ -1902,7 +1892,7 @@
      "gente": [
       {
        "quem": "narrador",
-       "x": 1.42,
+       "x": -1.42,
        "z": 0,
        "faz": "anda",
        "cara": "serio",
@@ -1914,7 +1904,7 @@
         }
        ],
        "ritmo": 1.4,
-       "vira": -1.2,
+       "vira": 1.2,
        "mov": [
         {
          "em": 0,
@@ -2017,19 +2007,7 @@
        "x": 0,
        "z": 0,
        "faz": "ombros",
-       "cara": "confuso",
-       "mov": [
-        {
-         "em": 0.51,
-         "dur": 0.45,
-         "vira": -0.38
-        },
-        {
-         "em": 1.52,
-         "dur": 0.45,
-         "vira": 0
-        }
-       ]
+       "cara": "confuso"
       }
      ],
      "textos": [
@@ -2067,57 +2045,64 @@
    ],
    "planos": [
     {
-     "lugar": "savana",
+     "lugar": "laboratorio",
      "camera": {
       "plano": "geral",
+      "livre": true,
       "mira": [
        0,
-       1.3,
+       1.2,
        0
       ],
-      "dist": 4.8
+      "dist": 4.4,
+      "zoom": 0.08,
+      "giro": 0.1
      },
      "gente": [
       {
-       "quem": "antigo",
-       "x": -1.42,
+       "quem": "r_arqueologa",
+       "x": -1.0,
        "z": 0,
-       "faz": "anda",
-       "cara": "confuso",
-       "muda": [
-        {
-         "em": 0.75,
-         "faz": "olha_relogio",
-         "cara": "confuso"
-        }
+       "faz": "aponta",
+       "cara": "normal",
+       "vira": 0.5,
+       "para": [
+        0.8,
+        0.8,
+        0
        ],
-       "ritmo": 1.4,
-       "vira": 1.2,
        "mov": [
         {
-         "em": 0,
-         "dur": 0.75,
-         "jeito": "reto",
-         "x": 0
+         "em": 1.37,
+         "dur": 0.45,
+         "vira": 0.12
         },
         {
-         "em": 0.75,
-         "dur": 0.22,
-         "vira": 0
+         "em": 4.12,
+         "dur": 0.45,
+         "vira": 0.5
         }
        ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "osso",
+       "x": 0.9,
+       "y": 0.35,
+       "z": 0.1,
+       "esc": 1.2
       }
      ],
      "textos": [
       {
        "tipo": "etiqueta",
-       "texto": "HUMANOS: 7 MILHÕES",
+       "texto": "7 MILHÕES DE ANOS",
        "em": "sete",
        "cor": "branco",
-       "tam": 96
+       "tam": 100
       }
      ],
-     "objetos": [],
      "sons": []
     },
     {
@@ -2241,12 +2226,12 @@
        "vira": 0.4,
        "mov": [
         {
-         "em": 0.46,
+         "em": 0.44,
          "dur": 0.45,
-         "vira": 0.02
+         "vira": 0.78
         },
         {
-         "em": 1.38,
+         "em": 1.32,
          "dur": 0.45,
          "vira": 0.4
         }
@@ -2481,12 +2466,12 @@
        ],
        "mov": [
         {
-         "em": 0.64,
+         "em": 0.54,
          "dur": 0.45,
-         "vira": -0.12
+         "vira": -0.88
         },
         {
-         "em": 1.92,
+         "em": 1.61,
          "dur": 0.45,
          "vira": -0.5
         }
@@ -2551,12 +2536,12 @@
        "vira": -0.2,
        "mov": [
         {
-         "em": 1.1,
+         "em": 1.3,
          "dur": 0.45,
-         "vira": -0.58
+         "vira": 0.18
         },
         {
-         "em": 3.29,
+         "em": 3.91,
          "dur": 0.45,
          "vira": -0.2
         }
@@ -2635,12 +2620,12 @@
        "cara": "triste",
        "mov": [
         {
-         "em": 1.08,
+         "em": 0.9,
          "dur": 0.45,
-         "vira": -0.38
+         "vira": 0.38
         },
         {
-         "em": 3.23,
+         "em": 2.7,
          "dur": 0.45,
          "vira": 0
         }
@@ -2775,12 +2760,12 @@
        ],
        "mov": [
         {
-         "em": 0.83,
+         "em": 0.76,
          "dur": 0.45,
-         "vira": 0.88
+         "vira": 0.12
         },
         {
-         "em": 2.5,
+         "em": 2.28,
          "dur": 0.45,
          "vira": 0.5
         }
@@ -2988,12 +2973,12 @@
        "vira": 0.5,
        "mov": [
         {
-         "em": 0.44,
+         "em": 0.42,
          "dur": 0.45,
-         "vira": 0.88
+         "vira": 0.12
         },
         {
-         "em": 1.32,
+         "em": 1.25,
          "dur": 0.45,
          "vira": 0.5
         }
@@ -3047,12 +3032,12 @@
        ],
        "mov": [
         {
-         "em": 1.11,
+         "em": 1.08,
          "dur": 0.45,
-         "vira": -0.88
+         "vira": -0.12
         },
         {
-         "em": 3.34,
+         "em": 3.23,
          "dur": 0.45,
          "vira": -0.5
         }
@@ -3093,12 +3078,12 @@
        "cara": "serio",
        "mov": [
         {
-         "em": 0.37,
+         "em": 0.38,
          "dur": 0.45,
-         "vira": 0.38
+         "vira": -0.38
         },
         {
-         "em": 1.12,
+         "em": 1.13,
          "dur": 0.45,
          "vira": 0
         }
@@ -3758,12 +3743,12 @@
        "cara": "serio",
        "mov": [
         {
-         "em": 1.02,
+         "em": 0.98,
          "dur": 0.45,
-         "vira": -0.38
+         "vira": 0.38
         },
         {
-         "em": 3.07,
+         "em": 2.94,
          "dur": 0.45,
          "vira": 0
         }
@@ -3990,12 +3975,12 @@
        "cara": "confuso",
        "mov": [
         {
-         "em": 0.45,
+         "em": 0.42,
          "dur": 0.45,
-         "vira": -0.38
+         "vira": 0.38
         },
         {
-         "em": 1.34,
+         "em": 1.27,
          "dur": 0.45,
          "vira": 0
         }
@@ -4694,10 +4679,10 @@
         {
          "em": 0.56,
          "dur": 0.45,
-         "vira": 0.38
+         "vira": -0.38
         },
         {
-         "em": 1.69,
+         "em": 1.67,
          "dur": 0.45,
          "vira": 0
         }
@@ -4738,7 +4723,19 @@
        "z": 0,
        "faz": "ombros",
        "cara": "triste",
-       "vira": 0
+       "vira": 0,
+       "mov": [
+        {
+         "em": 0.39,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 1.16,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
       }
      ],
      "objetos": [],
@@ -4782,19 +4779,29 @@
      "gente": [
       {
        "quem": "cientista",
-       "x": 0,
+       "x": -1.42,
        "z": 0,
-       "faz": "pensa",
+       "faz": "anda",
        "cara": "serio",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "pensa",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": 1.2,
        "mov": [
         {
-         "em": 0.93,
-         "dur": 0.45,
-         "vira": -0.38
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
         },
         {
-         "em": 2.79,
-         "dur": 0.45,
+         "em": 0.75,
+         "dur": 0.22,
          "vira": 0
         }
        ]
@@ -4819,29 +4826,19 @@
      "gente": [
       {
        "quem": "indigena",
-       "x": -1.42,
+       "x": 0,
        "z": 0,
-       "faz": "anda",
+       "faz": "ombros",
        "cara": "triste",
-       "muda": [
-        {
-         "em": 0.75,
-         "faz": "ombros",
-         "cara": "triste"
-        }
-       ],
-       "ritmo": 1.4,
-       "vira": 1.2,
        "mov": [
         {
-         "em": 0,
-         "dur": 0.75,
-         "jeito": "reto",
-         "x": 0
+         "em": 0.83,
+         "dur": 0.45,
+         "vira": 0.38
         },
         {
-         "em": 0.75,
-         "dur": 0.22,
+         "em": 2.49,
+         "dur": 0.45,
          "vira": 0
         }
        ]
@@ -4880,12 +4877,12 @@
        "cara": "triste",
        "mov": [
         {
-         "em": 0.71,
+         "em": 0.82,
          "dur": 0.45,
          "vira": -0.38
         },
         {
-         "em": 2.13,
+         "em": 2.47,
          "dur": 0.45,
          "vira": 0
         }
@@ -5177,12 +5174,12 @@
        "vira": -0.3,
        "mov": [
         {
-         "em": 0.76,
+         "em": 0.83,
          "dur": 0.45,
          "vira": -0.68
         },
         {
-         "em": 2.29,
+         "em": 2.48,
          "dur": 0.45,
          "vira": -0.3
         }
@@ -5232,12 +5229,12 @@
        ],
        "mov": [
         {
-         "em": 0.47,
+         "em": 0.5,
          "dur": 0.45,
          "vira": 0.58
         },
         {
-         "em": 1.41,
+         "em": 1.51,
          "dur": 0.45,
          "vira": 0.2
         }
@@ -5679,19 +5676,7 @@
        "z": 0,
        "faz": "b_carrega",
        "cara": "orgulhoso",
-       "vira": -0.3,
-       "mov": [
-        {
-         "em": 0.37,
-         "dur": 0.45,
-         "vira": -0.68
-        },
-        {
-         "em": 1.1,
-         "dur": 0.45,
-         "vira": -0.3
-        }
-       ]
+       "vira": -0.3
       }
      ],
      "objetos": [],
@@ -5800,49 +5785,32 @@
      "sons": []
     },
     {
-     "em": "Tem",
-     "lugar": "liso",
+     "lugar": "r_upano",
      "camera": {
       "plano": "geral",
+      "livre": true,
       "mira": [
        0,
-       1.1,
+       2.3,
        0
       ],
-      "dist": 4.5
+      "dist": 4,
+      "zoom": 0.2,
+      "giro": 0.1
      },
-     "objetos": [
-      {
-       "tipo": "r_linha_tempo",
-       "x": 0,
-       "y": 0.2,
-       "z": 0,
-       "esc": 0.4,
-       "mov": [
-        {
-         "em": 0.02,
-         "dur": 0.4,
-         "jeito": "pula",
-         "esc": 0.8
-        }
-       ]
-      }
-     ],
+     "gente": [],
+     "objetos": [],
      "textos": [
       {
        "tipo": "etiqueta",
        "texto": "2.500 ANOS",
-       "em": "quinhentos",
+       "em": 0.3,
        "cor": "amarelo",
-       "tam": 110
+       "tam": 100
       }
      ],
-     "fundo": {
-      "cor": "#3d5a80",
-      "cor2": "#293241"
-     },
-     "gente": [],
-     "sons": []
+     "sons": [],
+     "em": "Tem"
     }
    ]
   },
@@ -6281,12 +6249,12 @@
        ],
        "mov": [
         {
-         "em": 1.22,
+         "em": 1.32,
          "dur": 0.45,
-         "vira": 0.38
+         "vira": -0.38
         },
         {
-         "em": 3.65,
+         "em": 3.97,
          "dur": 0.45,
          "vira": 0
         }
@@ -6318,12 +6286,12 @@
        "cara": "confuso",
        "mov": [
         {
-         "em": 1.03,
+         "em": 0.76,
          "dur": 0.45,
-         "vira": -0.38
+         "vira": 0.38
         },
         {
-         "em": 3.09,
+         "em": 2.28,
          "dur": 0.45,
          "vira": 0
         }
@@ -6736,12 +6704,12 @@
        "vira": -0.4,
        "mov": [
         {
-         "em": 1.13,
+         "em": 1.18,
          "dur": 0.45,
-         "vira": -0.02
+         "vira": -0.78
         },
         {
-         "em": 3.39,
+         "em": 3.55,
          "dur": 0.45,
          "vira": -0.4
         }
@@ -6836,7 +6804,7 @@
        "id": "i4",
        "mov": [
         {
-         "em": 0.42,
+         "em": 0.43,
          "dur": 0.34,
          "y": 0,
          "arco": 0.16
@@ -6985,12 +6953,12 @@
        "cara": "triste",
        "mov": [
         {
-         "em": 0.89,
+         "em": 0.8,
          "dur": 0.45,
-         "vira": 0.38
+         "vira": -0.38
         },
         {
-         "em": 2.67,
+         "em": 2.41,
          "dur": 0.45,
          "vira": 0
         }
@@ -7021,12 +6989,12 @@
        "cara": "triste",
        "mov": [
         {
-         "em": 0.95,
+         "em": 0.84,
          "dur": 0.45,
-         "vira": -0.38
+         "vira": 0.38
         },
         {
-         "em": 2.85,
+         "em": 2.52,
          "dur": 0.45,
          "vira": 0
         }
@@ -7505,12 +7473,12 @@
        "vira": -0.2,
        "mov": [
         {
-         "em": 0.78,
+         "em": 0.67,
          "dur": 0.45,
-         "vira": -0.58
+         "vira": 0.18
         },
         {
-         "em": 2.35,
+         "em": 2.01,
          "dur": 0.45,
          "vira": -0.2
         }
@@ -8029,7 +7997,15 @@
        "z": -0.2,
        "texto": "TÚNEL|LENDA",
        "fundo": "#7a1f24",
-       "esc": 0.8
+       "esc": 0.4,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 0.8
+        }
+       ]
       }
      ],
      "gente": [],
@@ -8329,15 +8305,7 @@
        "x": 0,
        "z": -0.6,
        "faz": "acena",
-       "cara": "feliz",
-       "mov": [
-        {
-         "em": 0.45,
-         "dur": 0.34,
-         "y": 0,
-         "arco": 0.16
-        }
-       ]
+       "cara": "feliz"
       }
      ],
      "objetos": [],
@@ -8361,17 +8329,30 @@
      "gente": [
       {
        "quem": "narrador",
-       "x": 0,
+       "x": 1.42,
        "z": 0,
-       "faz": "acena",
+       "faz": "anda",
        "cara": "feliz",
-       "vira": 0,
+       "vira": -1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "acena",
+         "cara": "feliz"
+        }
+       ],
+       "ritmo": 1.4,
        "mov": [
         {
-         "em": 0.45,
-         "dur": 0.34,
-         "y": 0,
-         "arco": 0.16
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
         }
        ]
       }

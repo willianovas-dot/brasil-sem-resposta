@@ -99,3 +99,8 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - O erro novo foi pôr o barco em cima do convés e gente em pé na água. Explique em `"pecas"` onde cada coisa pode ficar.
 - Data de aniversário: comece o vídeo pelo menos um dia antes.
 - O longo saiu com 10:09: escreva 1.600 palavras ou mais. Se faltar pouco, abra pausas na voz aprovada em vez de gastar cota.
+
+## Ratanabá, o longo (31/12/2026)
+- O boato é o gancho, e a história verdadeira é o prêmio: conte as provas falsas primeiro e a descoberta real depois.
+- Nunca use personagem indígena para mostrar "homem antigo" ou parente distante do ser humano. Mostre osso, fóssil ou cientista.
+- Com `"pecas"` e as regras novas, o sistema acertou 53% das cenas (era 1% no Césio).
