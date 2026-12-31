@@ -78,5 +78,21 @@
   "segundos": 648,
   "melhorar": [],
   "nota_anterior": 10.0
+ },
+ {
+  "ep": "bateau-mouche-longo",
+  "dia": "2026-12-31",
+  "nota": 9.8,
+  "clique_e_comeco": 9.5,
+  "desenho": 10,
+  "som": 10.0,
+  "volume": -14.2,
+  "comeco_meio_fim": [
+   -14.3,
+   -14.8,
+   -12.3
+  ],
+  "segundos": 609,
+  "melhorar": []
  }
 ]
