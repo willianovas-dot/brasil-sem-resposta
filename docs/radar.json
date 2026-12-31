@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-31T10:17-03:00",
+ "quando": "2026-12-31T14:17-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -288,7 +288,7 @@
   },
   {
    "nome": "O padre dos balões",
-   "nota": 52,
+   "nota": 53,
    "motivos": [
     "5.442 leituras no mês",
     "muito buscado no YouTube"
@@ -297,7 +297,8 @@
     "padre dos balões",
     "padre dos balões foi encontrado",
     "padre dos baloes morreu",
-    "história do padre dos balões"
+    "história do padre dos balões",
+    "padre que voou em balões"
    ],
    "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
    "categoria": "tragédia",
@@ -766,7 +767,7 @@
   },
   {
    "nome": "A Cuca de verdade",
-   "nota": 36,
+   "nota": 37,
    "motivos": [
     "775 leituras no mês"
    ],
@@ -1018,21 +1019,6 @@
    "cuidado": "Só a parte da nave, sem detalhe sexual"
   },
   {
-   "nome": "Pedra da Gávea",
-   "nota": 29,
-   "motivos": [
-    "592 leituras no mês",
-    "assunto que rende no canal"
-   ],
-   "buscas": [
-    "mistério da pedra da gávea",
-    "pedra da gávea carrasqueira",
-    "pedra da gavea trilha"
-   ],
-   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "Assalto ao trem pagador",
    "nota": 29,
    "motivos": [
@@ -1077,6 +1063,20 @@
    "resumo": "O silêncio de quase 200 mil pessoas, em 1950",
    "categoria": "tragédia",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Pedra da Gávea",
+   "nota": 28,
+   "motivos": [
+    "592 leituras no mês",
+    "assunto que rende no canal"
+   ],
+   "buscas": [
+    "mistério da pedra da gávea",
+    "pedra da gávea carrasqueira"
+   ],
+   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Roubo da taça da Copa",
@@ -1354,7 +1354,7 @@
    "motivos": [],
    "buscas": [
     "caso barroso",
-    "caso de ovnis no brasil"
+    "caso de abdução no brasil"
    ],
    "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
    "categoria": "ovni"
@@ -1394,15 +1394,15 @@
   }
  ],
  "alta": [
-  "pyramids x national bank",
-  "receita de lentilha",
-  "pablo escobar",
-  "al-ettifaq x al feiha",
-  "kaio césar",
-  "rei da america 2026",
-  "posse do lula",
-  "nova zelandia",
-  "concurso unificado mg",
-  "acougue"
+  "ator",
+  "playstation plus jogos",
+  "hornets x spurs",
+  "irã",
+  "califórnia",
+  "charles leclerc",
+  "crunchyroll",
+  "corredor",
+  "danny morais",
+  "epicgames"
  ]
 }

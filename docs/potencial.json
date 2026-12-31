@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-31T10:17-03:00",
+ "quando": "2026-12-31T14:17-03:00",
  "videos": {
   "bateau-mouche-longo": {
    "nota": 60,
@@ -84,9 +84,9 @@
    ]
   },
   "pedra-da-gavea": {
-   "nota": 21,
+   "nota": 20,
    "partes": [
-    13,
+    12,
     0,
     5,
     3
