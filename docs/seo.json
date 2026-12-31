@@ -777,5 +777,12 @@
   "falta": [],
   "titulo": "Bateau Mouche: pararam o barco e depois deixaram sair",
   "tipo": "longo"
+ },
+ "ratanaba-longo": {
+  "nota": 100,
+  "chave": "Ratanabá",
+  "falta": [],
+  "titulo": "Ratanabá: a cidade falsa que escondia uma verdade",
+  "tipo": "longo"
  }
 }

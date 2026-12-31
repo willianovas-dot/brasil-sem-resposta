@@ -1,0 +1,41 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "textos": [],
+     "gente": [
+      {
+       "quem": "r_arqueologa",
+       "x": 1.75,
+       "z": 1.6,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": -0.4,
+       "fora": true
+      }
+     ],
+     "objetos": [],
+     "lugar": "r_piramide",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       0,
+       2.1,
+       0
+      ],
+      "dist": 4.8
+     }
+    }
+   ]
+  }
+ ]
+}

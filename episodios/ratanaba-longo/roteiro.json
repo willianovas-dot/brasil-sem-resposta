@@ -1,0 +1,863 @@
+{
+ "titulo": "Ratanabá, a cidade falsa e as cidades de verdade",
+ "estilo": 2,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1986": "mil novecentos e oitenta e seis",
+  "2022": "dois mil e vinte e dois",
+  "2014": "dois mil e catorze",
+  "2024": "dois mil e vinte e quatro",
+  "1542": "mil quinhentos e quarenta e dois",
+  "1925": "mil novecentos e vinte e cinco",
+  "Kuikuro": "Cuicuro",
+  "kuikuro": "cuicuro",
+  "Fawcett": "Fócet",
+  "Google": "Gúgou",
+  "drone": "drôni"
+ },
+ "pecas": {
+  "r_mar_antigo": "lugar: fundo do mar há 450 milhões de anos, com bichos antigos",
+  "r_sangrador": "lugar: a parede de pedra do forte com o buraco de 40 cm, que é só um ralo",
+  "r_alto": "lugar: a floresta vista do alto, com as linhas retas que se cruzam",
+  "r_aldeia": "lugar: aldeia redonda do Xingu, com praça e casas de palha; use com indigena e indigena2",
+  "r_piramide": "lugar: pirâmide de terra da Bolívia, com caminho reto",
+  "r_upano": "lugar: plataformas e ruas de terra do Equador, vistas de cima",
+  "r_rio1542": "lugar: rio Amazonas em 1542, margens com povoados",
+  "r_laser": "lugar: o avião com o laser; a floresta some e o terreno aparece",
+  "r_solo": "lugar: corte do chão com a terra preta e cerâmica",
+  "r_zap": "objeto: celular gigante com a mensagem do boato",
+  "r_cartaz": "objeto: o anúncio da falsa capital do mundo",
+  "r_regua": "objeto: buraco de 40 por 40 cm com fita métrica",
+  "r_linha_tempo": "objeto: régua do tempo de 450 milhões de anos",
+  "r_barco": "objeto: barco dos espanhóis; só em r_rio1542",
+  "r_racha": "objeto: rocha rachada em linhas retas",
+  "tia": "pessoa: a tia do grupo da família",
+  "r_frei": "pessoa: o frei Carvajal; em r_rio1542 ou com livro",
+  "r_neves": "pessoa: o arqueólogo de hoje",
+  "r_arqueologa": "pessoa: cientista do laser",
+  "cidade_ouro": "objeto: a cidade falsa de ouro; só dentro da mata, nunca com indígenas",
+  "forte": "objeto: o forte de Rondônia",
+  "indigena": "pessoa: morador da aldeia",
+  "indigena2": "pessoa: moradora da aldeia"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Uma cidade de ouro, maior que São Paulo, escondida embaixo da Amazônia. Milhões de brasileiros receberam essa mensagem.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.3,
+   "musica": "suspense"
+  },
+  {
+   "id": "g02",
+   "texto": "A cidade não existe. Só que, procurando a mentira, a gente achou uma verdade muito mais estranha.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "texto": "Junho de 2022. O celular apita. É a sua tia, no grupo da família.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    1,
+    "A MENSAGEM DA TIA"
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "A mensagem diz que descobriram Ratanabá, a capital do mundo. Teria esculturas de ouro, tecnologia avançada e túneis que atravessam o continente. E, claro, alguém poderoso estaria escondendo tudo.",
+   "tom": [
+    "surpresa",
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "a02",
+   "texto": "Em poucos dias, o nome estava em todo lugar. No fim daquele inverno, quem procurava Amazônia no Google encontrava uma coisa curiosa. O assunto mais buscado sobre a floresta não era a floresta. Era Ratanabá.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "a03",
+   "texto": "E de onde saiu essa história? De um grupo particular de pesquisa, sem ligação com universidade e sem nenhum estudo científico publicado sobre a tal cidade. O grupo defende a ideia até hoje.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "a03b",
+   "texto": "Por que uma história dessas pega tão fácil? Porque ela é velha. Há uns quinhentos anos, contavam para os espanhóis que existia por aqui um reino cheio de ouro, o Eldorado. Muita expedição foi atrás. Ninguém achou. Ratanabá é o Eldorado com internet.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.45
+  },
+  {
+   "id": "a04",
+   "texto": "Só que o boato não era preguiçoso. Ele trazia três provas. A idade da cidade. Um túnel. E linhas retas no meio da mata. Vamos olhar uma por uma.",
+   "tom": [
+    "ironico",
+    "suspense",
+    "normal",
+    "normal",
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense"
+  },
+  {
+   "id": "p2",
+   "texto": "Prova número um: a idade. Diziam que Ratanabá foi construída há quatrocentos e cinquenta milhões de anos.",
+   "tom": [
+    "normal",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    2,
+    "450 MILHÕES DE ANOS"
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "É muito tempo. Vamos voltar juntos. Dois mil anos atrás, Roma. Sessenta e seis milhões, o fim dos dinossauros. Duzentos e trinta milhões, os primeiros dinossauros. E a gente mal passou da metade do caminho.",
+   "tom": [
+    "normal",
+    "animado",
+    "normal",
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "b02",
+   "texto": "Quatrocentos e cinquenta milhões de anos atrás, quase toda a vida do planeta estava dentro do mar. Não tinha gente. Não tinha bicho grande em terra. Não tinha nem Amazônia.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "b03",
+   "texto": "Então, quem levantou a parede? Um peixe? Com que colher de pedreiro?",
+   "tom": [
+    "ironico",
+    "ironico",
+    "ironico"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "b04",
+   "texto": "Os parentes mais antigos do ser humano têm uns seis ou sete milhões de anos. A conta não fecha nem com muita boa vontade. Carimbo da idade: lenda.",
+   "tom": [
+    "normal",
+    "ironico",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "selos": [
+    [
+     "LENDA",
+     "lenda"
+    ]
+   ]
+  },
+  {
+   "id": "p3",
+   "texto": "Prova número dois: o túnel. E essa tinha até foto.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    3,
+    "O TÚNEL SECRETO"
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "As imagens mostravam uma passagem escura, de pedra, dentro de um forte antigo. O lugar existe. É o Forte Príncipe da Beira, em Rondônia, na beira do rio Guaporé.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "c02",
+   "texto": "Só que quem fez aquilo não foi uma civilização perdida. Foram os portugueses, no século dezoito. Eles brigavam com os espanhóis pela fronteira.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c02b",
+   "texto": "E quem carregou aquelas pedras foram, em grande parte, pessoas escravizadas. Os descendentes delas vivem ali até hoje, numa comunidade quilombola. Essa é a história de verdade do forte, e quase ninguém compartilhou.",
+   "tom": [
+    "serio",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.45
+  },
+  {
+   "id": "c03",
+   "texto": "E o túnel? Um historiador que estuda o forte há mais de vinte anos explicou. É um canal para escoar a água da chuva. Um ralo.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "c04",
+   "texto": "Ele mede uns quarenta centímetros de altura por quarenta de largura. Pegue uma caixa de micro-ondas. Agora tente passar por dentro dela, carregando o ouro da capital do mundo.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "c05",
+   "texto": "As fotos eram de verdade. Foram feitas numa vistoria, em 2014, para o projeto de restauração do forte. Mudaram só a legenda. Carimbo do túnel: lenda.",
+   "tom": [
+    "normal",
+    "normal",
+    "ironico",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "selos": [
+    [
+     "LENDA",
+     "lenda"
+    ]
+   ]
+  },
+  {
+   "id": "c06",
+   "texto": "E guarde esse forte na memória. Ele vai voltar no fim do vídeo, e com uma surpresa que ninguém do boato imaginava.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense"
+  },
+  {
+   "id": "p4",
+   "texto": "Prova número três: as linhas. Essa é a melhor delas.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    4,
+    "AS LINHAS NA MATA"
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "No norte de Mato Grosso, vistas do alto, existem mesmo umas linhas retas, que se cruzam no meio da floresta. Parecem ruas. Parecem quarteirões. Dá até para imaginar o semáforo.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "d02",
+   "texto": "A natureza faz linha reta? Faz. Quando uma rocha enorme racha, ela costuma rachar em linhas. A água entra pela rachadura, a planta cresce diferente, e o desenho aparece lá em cima.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "d03",
+   "texto": "O arqueólogo Eduardo Neves, da Universidade de São Paulo, estuda a Amazônia há décadas. Para ele, o mais provável é que aquilo seja rocha, obra da natureza.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d04",
+   "texto": "E ele disse outra coisa. Mesmo que fosse obra de gente, teria no máximo uns dois mil e quinhentos anos. Não quatrocentos e cinquenta milhões. Cidade secreta nas linhas? Lenda.",
+   "tom": [
+    "suspense",
+    "normal",
+    "ironico",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "selos": [
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ]
+  },
+  {
+   "id": "d05",
+   "texto": "Três provas, três lendas. O vídeo podia acabar aqui. Só que esse mesmo arqueólogo reclamou de uma coisa. O boato estava atrapalhando uma descoberta de verdade.",
+   "tom": [
+    "normal",
+    "ironico",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "d06",
+   "texto": "Se você já recebeu Ratanabá no grupo da família, deixa o gostei e manda este vídeo de volta para lá. Com carinho.",
+   "tom": [
+    "animado",
+    "ironico"
+   ],
+   "pausa": 0.6
+  },
+  {
+   "id": "p5",
+   "texto": "Agora esqueça o ouro. Vamos para 1542, quando um barco de espanhóis descia um rio que nenhum europeu tinha descido inteiro.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    5,
+    "O FREI QUE NINGUÉM ACREDITOU"
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "Eles estavam perdidos, com fome, e a correnteza não deixava voltar. No barco ia um frei chamado Gaspar de Carvajal. E ele anotava tudo.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "e02",
+   "texto": "O frei escreveu que as margens do rio Amazonas eram cheias de gente. Povoados enormes, um atrás do outro. Estradas largas. Lugares fortificados.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "e03",
+   "texto": "Quando o relato chegou à Europa, muita gente achou que era invenção. E continuou achando por uns quatrocentos anos.",
+   "tom": [
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e04",
+   "texto": "A desculpa parecia científica. O solo da Amazônia é pobre. Sem terra boa, não tem roça grande. Sem roça grande, não tem cidade. Logo, o frei mentiu.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "e05",
+   "texto": "Só que tinha uma pista bem embaixo dos pés de todo mundo. Em muitos pontos da floresta, a terra não é pobre. É preta, fofa e cheia de vida.",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "e06",
+   "texto": "É a chamada terra preta. E ela não nasceu assim. Foi feita por gente, com séculos de restos de comida, cinza e pedaços de cerâmica. Os povos da floresta fabricaram o próprio chão.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.45
+  },
+  {
+   "id": "e07",
+   "texto": "Então o frei podia estar certo. Mas, se havia cidades, onde elas foram parar?",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense"
+  },
+  {
+   "id": "p6",
+   "texto": "A resposta veio do céu. Um avião passa por cima da mata, disparando milhares de tiros de laser.",
+   "tom": [
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    6,
+    "O LASER QUE TIRA A FLORESTA"
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Quase todos batem nas folhas. Alguns passam pelos buraquinhos e chegam ao chão. Aí o computador apaga as árvores do desenho. E sobra só o terreno, pelado.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "h02",
+   "texto": "Em 2022, o mesmo ano do boato, cientistas mostraram o que o laser encontrou na Amazônia da Bolívia. Povoados grandes, ligados por caminhos retos, e pirâmides de terra com mais de vinte metros de altura.",
+   "tom": [
+    "suspense",
+    "surpresa"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "h02b",
+   "texto": "Vinte metros. É um prédio de uns sete andares, feito de terra, sem trator nenhum.",
+   "tom": [
+    "surpresa",
+    "animado"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "h03",
+   "texto": "Em 2024, veio outra. No Equador, na beira da floresta, apareceram mais de seis mil plataformas de terra, em pelo menos quinze povoados. Com estradas largas, que se cruzam em ângulo reto. Tem uns dois mil e quinhentos anos.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "h03b",
+   "texto": "No Acre, os desenhos são enormes. Quadrados e círculos cavados no chão, alguns tão grandes que caberia um Maracanã dentro. O primeiro foi visto da janela de um avião, em 1986. Hoje já são centenas. E, no chão, muita gente passava por cima sem notar.",
+   "tom": [
+    "animado",
+    "surpresa",
+    "normal",
+    "surpresa",
+    "suspense"
+   ],
+   "pausa": 0.45
+  },
+  {
+   "id": "h04",
+   "texto": "E no Brasil? No Alto Xingu, em Mato Grosso, existiu uma rede de aldeias com praças redondas, valas de defesa, pontes e estradas de até cinquenta metros de largura. Podem ter vivido ali umas cinquenta mil pessoas.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "surpresa"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "h05",
+   "texto": "Cinquenta metros é mais larga que muita avenida de capital. E por que tão larga, se ninguém tinha carro nem cavalo? Os pesquisadores acham que era para festa, encontro e cerimônia.",
+   "tom": [
+    "ironico",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.45
+  },
+  {
+   "id": "h06",
+   "texto": "Uma curiosidade. Em 1925, um explorador inglês, o coronel Fawcett, sumiu naquela mesma região, procurando uma cidade perdida. Ele queria pedra e tesouro. Pode ter passado por cima das cidades de terra sem perceber.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "h07",
+   "texto": "Então, houve cidades na Amazônia? Carimbo novo: verdade.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.6,
+   "selos": [
+    [
+     "VERDADE",
+     "verdade"
+    ]
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "Falta saber quem construiu. E é aqui que o boato fica feio.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    7,
+    "QUEM CONSTRUIU?"
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Foram os povos indígenas. Eles vivem na Amazônia há uns doze mil anos. Os cientistas calculam que chegaram a ser de oito a dez milhões de pessoas.",
+   "tom": [
+    "serio",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "i02",
+   "texto": "E não moravam só na floresta. Eles ajudaram a plantar a floresta. A castanha, o açaí e o cacau se espalharam com a ajuda de mãos humanas.",
+   "tom": [
+    "normal",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i03",
+   "texto": "E para onde foi tanta gente? Com a chegada dos europeus, vieram as doenças e as guerras. A maior parte morreu. As casas eram de madeira e palha, e o mato cobriu o resto.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "suspense"
+  },
+  {
+   "id": "i04",
+   "texto": "No Xingu, vive até hoje o povo Kuikuro. As aldeias deles ainda são redondas, com a praça no meio e o caminho reto. Alguns kuikuro assinaram as pesquisas junto com os cientistas. E um deles pilota o drone do laser.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.45
+  },
+  {
+   "id": "i05",
+   "texto": "Agora repare no truque do boato. Ele olha para tudo isso e diz que foi um povo misterioso, com tecnologia secreta. Qualquer um, menos quem estava lá.",
+   "tom": [
+    "suspense",
+    "ironico",
+    "serio"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "i05b",
+   "texto": "E tem um detalhe que muda tudo. O lugar apontado como Ratanabá fica dentro de uma terra indígena. Quando a internet inventa ouro ali, quem mora ali corre perigo de verdade, com gente querendo entrar para procurar.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "i06",
+   "texto": "E lembra do forte, aquele do ralo? Pesquisadores passaram o laser por ali. Perto dele, acharam os restos de uma vila portuguesa que só existia num mapa antigo. E, em volta, valas, cerâmica e terra preta, sinais de gente muito mais antiga.",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa",
+    "surpresa"
+   ],
+   "pausa": 0.45
+  },
+  {
+   "id": "i07",
+   "texto": "Ou seja: tinha mesmo uma coisa escondida perto do forte. Só não era a que estava na mensagem.",
+   "tom": [
+    "ironico",
+    "suspense",
+    "ironico"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "z01",
+   "texto": "E quantos lugares assim ainda estão embaixo da mata? Um estudo calcula que podem ser de dez mil a vinte e quatro mil construções de terra. Quase todas, ninguém nunca viu. Carimbo final: sem resposta.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.6,
+   "musica": "suspense",
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ]
+  },
+  {
+   "id": "z01b",
+   "texto": "Fechando a pasta. A cidade de quatrocentos e cinquenta milhões de anos, lenda. O túnel, lenda. As ruas na mata, lenda. As grandes cidades de terra, com praça, estrada e pirâmide: verdade.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "z02",
+   "texto": "Ratanabá era uma cidade falsa. E ela fez muita gente olhar para o lado errado da floresta certa.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "z03",
+   "texto": "Agora é com você. Qual foi a mensagem mais absurda que já chegou no grupo da sua família? Escreve aqui, eu quero rir junto.",
+   "tom": [
+    "animado",
+    "animado",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z04",
+   "texto": "Se inscreve para não perder o próximo caso. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.8
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "r_aldeia",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.35
+      },
+      {
+       "quem": "tia",
+       "x": 2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "lugar": "r_laser",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       0,
+       2.4,
+       0
+      ],
+      "dist": 5.0
+     }
+    }
+   ]
+  }
+ ]
+}

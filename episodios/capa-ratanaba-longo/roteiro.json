@@ -1,0 +1,50 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "textos": [],
+     "gente": [
+      {
+       "quem": "tia",
+       "x": 1.35,
+       "z": 0.3,
+       "faz": "susto",
+       "cara": "festa",
+       "vira": -0.35,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "cidade_ouro",
+       "x": -0.75,
+       "y": 0,
+       "z": -1.0,
+       "esc": 1.15,
+       "fora": true
+      }
+     ],
+     "lugar": "mata",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6
+     }
+    }
+   ]
+  }
+ ]
+}
