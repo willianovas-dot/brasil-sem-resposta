@@ -791,5 +791,16 @@
   "estado": "enviada",
   "link": "https://youtu.be/TdzL8v5pCa8",
   "fim": "2026-12-30T21:41:32-03:00"
+ },
+ {
+  "ep": "bateau-mouche-longo",
+  "gravacao": 52933086225,
+  "lacre": "668e3a90db77f2cac11932b933b1f6db",
+  "video": "3f9195ec5ffdf324b859f2c227b8bf7775d8f05b553d1f337dd5d681dcf82502",
+  "titulo": "Bateau Mouche: os 20 minutos que decidiram aquela noite",
+  "horario": "2026-12-31T20:00",
+  "pedido": 187,
+  "aprovado": "2026-12-31T16:13:51-03:00",
+  "estado": "valida"
  }
 ]
