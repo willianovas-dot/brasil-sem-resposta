@@ -8819,6 +8819,26 @@
      "sons": []
     },
     {
+     "em": "afundou",
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.5,
+      "zoom": 0.15,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
      "lugar": "mar_calmo_noite",
      "camera": {
       "plano": "geral",

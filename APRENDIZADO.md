@@ -98,3 +98,4 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - A lista `"pecas"` no roteiro funcionou: o sistema passou a usar todos os cenários da história. Faça sempre.
 - O erro novo foi pôr o barco em cima do convés e gente em pé na água. Explique em `"pecas"` onde cada coisa pode ficar.
 - Data de aniversário: comece o vídeo pelo menos um dia antes.
+- O longo saiu com 10:09: escreva 1.600 palavras ou mais. Se faltar pouco, abra pausas na voz aprovada em vez de gastar cota.
