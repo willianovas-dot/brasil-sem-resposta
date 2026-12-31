@@ -54,7 +54,130 @@
     "serio"
    ],
    "pausa": 0.3,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 5.6,
+      "zoom": 0.2,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": -1.2,
+       "esc": 1,
+       "cheio": true,
+       "balanco": 0.14,
+       "deita": 0.08,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "suave",
+         "x": 0.5,
+         "deita": 0.16
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FALTAVAM 10 MINUTOS",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "em": "água",
+     "lugar": "z_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "convidada",
+       "x": 1.92,
+       "z": 0,
+       "faz": "anda",
+       "cara": "grito",
+       "vira": -1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "desespero",
+         "cara": "grito"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0.5
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": -0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ENTRANDO",
+       "em": 0.4,
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0.4,
+       "som": "chuva"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "g02",
@@ -64,7 +187,159 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 0.65,
+       "cheio": true,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "POUCO ANTES",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "parado",
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.4,
+        -1
+       ],
+       "mov": [
+        {
+         "em": 0.44,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 1.32,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VOLTA!",
+       "de": "marinheiro",
+       "em": "volta"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Quem",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "confuso",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "pensa",
+         "cara": "confuso"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM LIBEROU?",
+       "em": "deixou",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#2b3b4c",
+      "cor2": "#3b516b"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "vinheta",
@@ -143,6 +418,113 @@
    "capitulo": [
     1,
     "O CONVITE"
+   ],
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidada",
+       "x": -0.6,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.5
+      },
+      {
+       "quem": "convidado",
+       "x": 0.6,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa",
+       "vira": -0.5,
+       "mov": [
+        {
+         "em": 0.98,
+         "dur": 0.45,
+         "vira": -0.12
+        },
+        {
+         "em": 2.94,
+         "dur": 0.45,
+         "vira": -0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O CONVITE",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "Era",
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "mov": [
+        {
+         "em": 0.54,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 1.61,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "31 DE DEZEMBRO",
+       "em": "dezembro",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -153,7 +535,134 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -0.4,
+       "z": 0,
+       "faz": "danca",
+       "cara": "festa"
+      },
+      {
+       "quem": "convidada",
+       "x": 1.82,
+       "z": 0,
+       "faz": "anda",
+       "cara": "festa",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "bate_palma",
+         "cara": "festa"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0.4
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "melhor",
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "fogos",
+       "x": 0,
+       "y": 2.8,
+       "z": -2,
+       "esc": 0.6,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FOGOS DO MAR",
+       "em": "fogos",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": [
+      {
+       "em": "fogos",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "Direto",
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0.05,
+       "z": -0.2,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "a01b",
@@ -163,7 +672,79 @@
     "normal",
     "suspense"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "normal",
+       "mov": [
+        {
+         "em": 0.96,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 2.87,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "150 MIL CRUZADOS",
+       "em": "cento",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "normal"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": [],
+     "em": "o#2"
+    }
+   ]
   },
   {
    "id": "a02",
@@ -173,7 +754,118 @@
     "normal",
     "serio"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 0.65,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BATEAU MOUCHE IV",
+       "em": "Bateau",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Embarcaram",
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz"
+      },
+      {
+       "quem": "convidada",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz"
+      },
+      {
+       "quem": "tia",
+       "x": 0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "n_teatro",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.9,
+       0
+      ],
+      "dist": 6,
+      "zoom": 0.2,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "YARA AMARAL, ATRIZ",
+       "em": "Yara",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [],
+     "em": "Entre"
+    }
+   ]
   },
   {
    "id": "a03",
@@ -184,7 +876,84 @@
     "suspense"
    ],
    "pausa": 0.34,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_conves_torto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "textos": [],
+     "sons": [
+      {
+       "em": "chuva",
+       "som": "chuva"
+      }
+     ],
+     "gente": [],
+     "objetos": []
+    },
+    {
+     "em": "E",
+     "lugar": "z_conves_torto",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "assustado",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "pensa",
+         "cara": "assustado"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BARCO PEQUENO...",
+       "de": "convidado",
+       "em": "tamanho"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "a04",
@@ -194,7 +963,150 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "fotografo",
+       "x": -2.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "confuso",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "reto",
+         "x": -0.9
+        },
+        {
+         "em": 1.6,
+         "dur": 0.25,
+         "vira": 0.6
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.6,
+         "faz": "desconfia",
+         "cara": "confuso"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 1,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 1.3,
+       "cheio": true
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "fotografo",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio",
+       "vira": 0.1,
+       "mov": [
+        {
+         "em": 0.6,
+         "dur": 0.45,
+         "vira": -0.28
+        },
+        {
+         "em": 1.8,
+         "dur": 0.45,
+         "vira": 0.1
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "viu#2"
+    },
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "fotografo",
+       "x": 0.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.6,
+         "jeito": "reto",
+         "x": -2.6
+        }
+       ],
+       "fora": true
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ],
+     "em": "Foi"
+    }
+   ]
   },
   {
    "id": "a05",
@@ -205,7 +1117,91 @@
     "serio"
    ],
    "pausa": 0.55,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 1.3,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 3.9,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#424242",
+      "cor2": "#212121"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "A",
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "suave",
+         "x": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM CONSEGUIU DESCER",
+       "em": "descer",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "p2",
@@ -218,13 +1214,181 @@
    "capitulo": [
     2,
     "O BARCO QUE MUDOU"
+   ],
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.42,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 1.27,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O BARCO QUE MUDOU",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "Para",
+     "lugar": "z_estaleiro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FORTALEZA, 18 ANOS ANTES",
+       "em": "Fortaleza",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
    "id": "b01",
    "texto": "Foi lá que ele nasceu, no começo dos anos setenta, com outro nome: Kamaloka. Era um barco de madeira, feito para umas vinte pessoas.",
    "tom": "normal",
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": -0.3,
+       "esc": 0.4,
+       "antes": true,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 0.8
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Era",
+     "lugar": "z_estaleiro",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "pedreiro",
+       "x": 1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "parado",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PARA 20 PESSOAS",
+       "em": "vinte",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "b02",
@@ -233,7 +1397,92 @@
     "normal",
     "suspense"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": -0.3,
+       "esc": 0.42,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 0.85
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "E,",
+     "lugar": "z_estaleiro",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "pedreiro",
+       "x": 0,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 1.25,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 3.74,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "REFORMA",
+       "em": "reforma",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "reforma",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "b03",
@@ -245,7 +1494,132 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": -0.3,
+       "esc": 0.45,
+       "piso": true,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 0.9
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       -0.4,
+       1.75,
+       0
+      ],
+      "dist": 3.6,
+      "zoom": 0.15,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": -0.3,
+       "esc": 0.5,
+       "piso": true,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "Lá"
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.4,
+      "zoom": 0.08,
+      "giro": 0,
+      "fixo": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": -0.3,
+       "esc": 0.5,
+       "piso": true,
+       "balanco": 0.12,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 TONELADAS",
+       "em": 0.3,
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "teto",
+       "som": "batida"
+      }
+     ],
+     "em": "Somando"
+    }
+   ]
   },
   {
    "id": "b04",
@@ -256,7 +1630,186 @@
     "suspense",
     "serio"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "para": [
+        0,
+        1.5,
+        1
+       ],
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "aponta",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.6,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_vassoura",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "em": "Segure"
+    },
+    {
+     "lugar": "q_quintal",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5,
+      "zoom": 0.08,
+      "giro": 0,
+      "fixo": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_vassoura",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.5,
+       "tijolo": true,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "Agora"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5,
+      "zoom": 0.08,
+      "giro": 0,
+      "fixo": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_vassoura",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.5,
+       "tijolo": true,
+       "cai": 1.0,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 1.6,
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#8f2a24",
+      "cor2": "#a5352d"
+     },
+     "em": "Qualquer"
+    }
+   ]
   },
   {
    "id": "b05",
@@ -267,7 +1820,124 @@
     "suspense"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.45,
+       "balanco": 0.1,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 0.9
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COM O BARCO",
+       "em": "barco",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "O",
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": -0.3,
+       "esc": 0.4,
+       "piso": true,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 0.8
+        }
+       ]
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.4,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": -1.2,
+       "esc": 0.5,
+       "piso": true,
+       "cheio": true,
+       "balanco": 0.2,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "Com#2"
+    }
+   ]
   },
   {
    "id": "b06",
@@ -280,7 +1950,209 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_estaleiro",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": 1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "confuso",
+       "para": [
+        0,
+        1.5,
+        1
+       ],
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "aponta",
+         "cara": "confuso"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUANTOS?",
+       "em": "entrar",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_estaleiro",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "b_operario",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "normal",
+       "vira": 0.2,
+       "para": [
+        2,
+        1.6,
+        -3
+       ],
+       "mov": [
+        {
+         "em": 0.86,
+         "dur": 0.45,
+         "vira": 0.58
+        },
+        {
+         "em": 2.57,
+         "dur": 0.45,
+         "vira": 0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 PESSOAS",
+       "em": "vinte",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "Quem"
+    },
+    {
+     "lugar": "z_estaleiro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "objetos": [
+      {
+       "tipo": "z_prancheta",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 0.55,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "153 PESSOAS",
+       "em": "cinquenta",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "papel",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.4,
+      "zoom": 0.08,
+      "giro": 0,
+      "fixo": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": -0.3,
+       "esc": 0.5,
+       "cheio": true,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIMITE: 62",
+       "em": "sessenta",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "laudo"
+    }
+   ]
   },
   {
    "id": "b07",
@@ -298,6 +2170,179 @@
      "LENDA",
      "Lenda"
     ]
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.5,
+        1
+       ],
+       "mov": [
+        {
+         "em": 0.41,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 1.23,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1º CARIMBO",
+       "em": "carimbo",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -1.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.2
+      },
+      {
+       "quem": "convidada",
+       "x": -0.9,
+       "z": 0,
+       "faz": "parado",
+       "cara": "confuso",
+       "vira": 0
+      },
+      {
+       "quem": "tia",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0
+      },
+      {
+       "quem": "moca3",
+       "x": 0.9,
+       "z": 0,
+       "faz": "parado",
+       "cara": "confuso",
+       "vira": 0
+      },
+      {
+       "quem": "torcedor",
+       "x": 3.22,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": -1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "parado",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 1.8
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": -0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "Cabiam"
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "em": "Lenda",
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    }
    ]
   },
   {
@@ -306,7 +2351,120 @@
    "tom": [
     "normal"
    ],
-   "pausa": 0.5
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.4,
+        1
+       ],
+       "mov": [
+        {
+         "em": 1.02,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 3.06,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OLHE A LOTAÇÃO",
+       "em": "lotação",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": -1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "acena",
+         "cara": "normal"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEIXA O GOSTEI",
+       "em": 0.3,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "fundo": {
+      "cor": "#2f7a5a",
+      "cor2": "#3b8c69"
+     },
+     "em": "gostei"
+    }
+   ]
   },
   {
    "id": "p3",
@@ -321,6 +2479,134 @@
    "capitulo": [
     3,
     "PAROU. E SEGUIU."
+   ],
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 0.5,
+       "cheio": true,
+       "balanco": 0.06,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "PAROU. E SEGUIU.",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 0.47,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 1.4,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "22h15",
+       "em": "quinze",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "em": "São",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "objetos": [
+      {
+       "tipo": "z_lancha",
+       "x": 0.8,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "suave",
+         "x": -0.2
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "aparece",
+     "gente": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -332,7 +2618,158 @@
     "surpresa"
    ],
    "pausa": 0.34,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "objetos": [
+      {
+       "tipo": "z_lancha",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MARINHA",
+       "em": "lancha",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.2,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.6,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "z_mestre",
+       "x": 2.12,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": -1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "parado",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0.7
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": -0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.5,
+       "com": "marinheiro"
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "Um"
+    },
+    {
+     "em": "E",
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "z_mestre",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        0,
+        1.4,
+        -1
+       ],
+       "mov": [
+        {
+         "em": 1.13,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 3.38,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TEM GENTE DEMAIS!",
+       "de": "z_mestre",
+       "em": "excesso"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c02",
@@ -344,7 +2781,155 @@
     "normal"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.4,
+        1
+       ],
+       "mov": [
+        {
+         "em": 0.59,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 1.78,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OLHA ISSO",
+       "em": "acontecer",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "z_mestre",
+       "x": 1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "fala",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "AVISEI!",
+       "de": "z_mestre",
+       "em": "avisou"
+      }
+     ],
+     "em": "pessoa",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 0.65,
+       "cheio": true,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOLTAR AO CAIS",
+       "em": "cais",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "Voltar",
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c03",
@@ -354,7 +2939,110 @@
     "ironico",
     "serio"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -2,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "reto",
+         "x": -0.4
+        },
+        {
+         "em": 1.4,
+         "dur": 0.25,
+         "vira": 0
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.4,
+         "faz": "segura",
+         "cara": "serio"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "z_prancheta",
+       "x": 1.1,
+       "y": 0,
+       "z": -0.2,
+       "esc": 0.8,
+       "vazia": true
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 1.09,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 3.26,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PARECE FÁCIL...",
+       "de": "narrador",
+       "em": "simples"
+      }
+     ],
+     "em": "Parece",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c04",
@@ -367,7 +3055,166 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -3.02,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "para": [
+        1,
+        1.5,
+        -1
+       ],
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "aponta",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": -1.6
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 1,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 1.3,
+       "cheio": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "145",
+       "em": "cinco",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.05,
+       0
+      ],
+      "dist": 3.4,
+      "zoom": 0.08,
+      "giro": 0,
+      "fixo": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_prancheta",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.05,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "149",
+       "em": "nove",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "sons": [],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "em": "Contaram#2"
+    },
+    {
+     "em": "Até",
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.66,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 1.99,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c05",
@@ -378,7 +3225,130 @@
     "suspense"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -0.6,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "suave",
+         "x": 0.8
+        }
+       ]
+      },
+      {
+       "quem": "convidada",
+       "x": -0.2,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "suave",
+         "x": 1.2
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "E,",
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "mov": [
+        {
+         "em": 0.74,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 2.23,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "E#2",
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 1.8,
+      "giro": 0.3
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 MINUTOS",
+       "em": "minutos",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c06",
@@ -388,7 +3358,56 @@
     "serio"
    ],
    "pausa": 0.6,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 1.3,
+       "cheio": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "suave",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIBERADO",
+       "em": "Liberado",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "Liberado",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
   },
   {
    "id": "c06b",
@@ -400,7 +3419,189 @@
     "suspense"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "para": [
+        0,
+        1.4,
+        1
+       ],
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "aponta",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 MINUTOS",
+       "em": "minutos",
+       "cor": "amarelo",
+       "tam": 116
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Foi",
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 0.65,
+       "cheio": true,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.3
+        }
+       ]
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "e",
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 6.4,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0.4,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 1.3,
+       "cheio": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": 1.5
+        }
+       ],
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DE VOLTA AO MAR",
+       "em": "embora",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Daqui",
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "cheio": true,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS 20 MINUTOS",
+       "em": 0.4,
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c07",
@@ -412,7 +3613,137 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "n_delegacia",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "confuso",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "pensa",
+         "cara": "confuso"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "n_delegacia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 0.62,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 1.87,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NUNCA PROVADO",
+       "em": "provado",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "em": "Mas",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "n_delegacia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.89,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 2.68,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "Os",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c08",
@@ -429,6 +3760,106 @@
      "RESPOSTA",
      "resposta"
     ]
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 1.42,
+       "faz": "anda",
+       "cara": "serio",
+       "para": [
+        0,
+        1.5,
+        1
+       ],
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "aponta",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CARIMBO",
+       "em": "carimbo",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.85,
+       "z": 0.9,
+       "texto": "SEM RESPOSTA",
+       "abre": "resposta",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "em": "resposta",
+     "sons": [
+      {
+       "em": "resposta",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    }
    ]
   },
   {
@@ -444,6 +3875,149 @@
    "capitulo": [
     4,
     "DEZ PARA MEIA-NOITE"
+   ],
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.5
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": -0.8,
+       "y": 0,
+       "z": 0,
+       "cheio": true,
+       "piso": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.0,
+         "jeito": "reto",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "DEZ PARA MEIA-NOITE",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "mar",
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.8,
+      "treme": 0.6
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0.05,
+       "z": -0.2,
+       "cheio": true,
+       "piso": true,
+       "balanco": 0.14,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "mar",
+       "som": "chuva"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "ondas",
+     "lugar": "z_conves_torto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "treme": 0.7,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidada",
+       "x": -0.5,
+       "z": 0,
+       "faz": "a_equilibra",
+       "cara": "assustado",
+       "vira": 0.3
+      },
+      {
+       "quem": "convidado",
+       "x": 0.5,
+       "z": 0,
+       "faz": "segura",
+       "cara": "assustado",
+       "vira": -0.3,
+       "mov": [
+        {
+         "em": 0.42,
+         "dur": 0.45,
+         "vira": 0.08
+        },
+        {
+         "em": 1.25,
+         "dur": 0.45,
+         "vira": -0.3
+        }
+       ]
+      }
+     ],
+     "sons": [
+      {
+       "em": "lado",
+       "som": "batida"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    }
    ]
   },
   {
@@ -456,7 +4030,254 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_banheiro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "z_jornalista",
+       "x": -1.72,
+       "z": 0,
+       "faz": "anda",
+       "cara": "assustado",
+       "vira": 1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "susto",
+         "cara": "assustado"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": -0.3
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "A",
+     "lugar": "z_banheiro",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.3,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "z_jornalista",
+       "x": -0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "grito",
+       "para": [
+        0,
+        0.2,
+        0
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ÁGUA SUBINDO",
+       "em": "mar",
+       "cor": "azul",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "voltando",
+     "lugar": "z_banheiro",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "z_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado",
+       "mov": [
+        {
+         "em": 0.4,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 1.21,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "sons": [
+      {
+       "em": "vasos",
+       "som": "batida"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "em": "sobe",
+     "lugar": "z_conves_torto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "z_jornalista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "bravo",
+       "vira": 0.5
+      },
+      {
+       "quem": "a_garcom",
+       "x": 1.92,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": -1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "calma",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0.5
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": -0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUERO DESCER!",
+       "de": "z_jornalista",
+       "em": "descer"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Não",
+     "lugar": "z_conves_torto",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "a_garcom",
+       "x": 0.35,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio",
+       "vira": -0.4
+      },
+      {
+       "quem": "z_jornalista",
+       "x": -0.45,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado",
+       "vira": 0.4,
+       "mov": [
+        {
+         "em": 0.36,
+         "dur": 0.45,
+         "vira": 0.02
+        },
+        {
+         "em": 1.08,
+         "dur": 0.45,
+         "vira": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NEGADO",
+       "em": "atendida",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d02",
@@ -468,7 +4289,169 @@
     "suspense"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6,
+      "treme": 0.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "tia",
+       "x": -0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "convidado",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio",
+       "vira": -0.4,
+       "mov": [
+        {
+         "em": 1.29,
+         "dur": 0.45,
+         "vira": -0.02
+        },
+        {
+         "em": 3.88,
+         "dur": 0.45,
+         "vira": -0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_salao",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidada",
+       "x": -0.8,
+       "z": 0,
+       "faz": "a_equilibra",
+       "cara": "assustado",
+       "vira": 0.3
+      },
+      {
+       "quem": "convidado",
+       "x": 2.22,
+       "z": 0,
+       "faz": "anda",
+       "cara": "assustado",
+       "vira": -1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "a_equilibra",
+         "cara": "assustado"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0.8
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": -0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "mesas"
+    },
+    {
+     "em": "seguravam",
+     "lugar": "z_conves_torto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "treme": 0.9,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "assustado",
+       "vira": 0.5,
+       "mov": [
+        {
+         "em": 0.38,
+         "dur": 0.45,
+         "vira": 0.88
+        },
+        {
+         "em": 1.14,
+         "dur": 0.45,
+         "vira": 0.5
+        }
+       ]
+      },
+      {
+       "quem": "tia",
+       "x": 0.45,
+       "z": 0,
+       "faz": "b_treme",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SEGURA FIRME!",
+       "de": "convidado",
+       "em": "seguravam"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d03",
@@ -479,7 +4462,152 @@
     "suspense"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_furos",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 0.6,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ÁGUA ENTRANDO",
+       "em": "entrava",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#1d2547",
+      "cor2": "#27315c"
+     },
+     "sons": [
+      {
+       "em": "aberturas",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "pesado",
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 6.5,
+      "treme": 0.7
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0.05,
+       "z": -0.2,
+       "cheio": true,
+       "piso": true,
+       "balanco": 0.18,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "demora",
+     "lugar": "z_conves_torto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "treme": 1.0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidada",
+       "x": -0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito",
+       "vira": 0.4
+      },
+      {
+       "quem": "convidado",
+       "x": 1.82,
+       "z": 0,
+       "faz": "anda",
+       "cara": "assustado",
+       "vira": -1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "a_equilibra",
+         "cara": "assustado"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0.4
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": -0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d04",
@@ -489,7 +4617,57 @@
     "serio"
    ],
    "pausa": 0.7,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.6,
+      "treme": 0.9
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "cheio": true,
+       "piso": true,
+       "mov": [
+        {
+         "em": "inclinou",
+         "dur": 1.8,
+         "jeito": "suave",
+         "deita": 0.35,
+         "y": -0.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "23H50",
+       "em": 0.1,
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "sons": [
+      {
+       "em": "inclinou",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
   },
   {
    "id": "d05",
@@ -500,7 +4678,105 @@
     "serio"
    ],
    "pausa": 0.6,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.4,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "boia",
+       "x": -1.3,
+       "y": -0.15,
+       "z": -1.3,
+       "esc": 1.1
+      },
+      {
+       "tipo": "y_cadeira",
+       "x": 0.4,
+       "y": -0.45,
+       "z": -1.4,
+       "esc": 0.9
+      },
+      {
+       "tipo": "boia",
+       "x": 1.7,
+       "y": -0.15,
+       "z": -1.5,
+       "esc": 0.9,
+       "id": "b2"
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_salao@noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5,
+      "zoom": 0.35,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "salão"
+    },
+    {
+     "em": "poucos",
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 6.8,
+      "treme": 0.7
+     },
+     "objetos": [
+      {
+       "tipo": "z_casco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d05b",
@@ -511,7 +4787,140 @@
     "serio"
    ],
    "pausa": 0.7,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 6.2,
+      "treme": 0.6
+     },
+     "objetos": [
+      {
+       "tipo": "z_casco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.0,
+         "jeito": "suave",
+         "y": -0.05
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20 MINUTOS BOIANDO",
+       "em": "vinte",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "agarrada",
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.0,
+      "treme": 0.7,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "assustado",
+       "y": 0.1
+      },
+      {
+       "quem": "convidada",
+       "x": 0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "assustado",
+       "y": 0.1
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "z_casco",
+       "x": 0,
+       "y": -0.2,
+       "z": -0.2,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "sumiu",
+     "lugar": "z_mar@noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 5.8
+     },
+     "objetos": [
+      {
+       "tipo": "boia",
+       "x": 0.2,
+       "y": -0.1,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHEGOU 1989",
+       "em": "1989",
+       "cor": "branco",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "sumiu",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
   },
   {
    "id": "d06",
@@ -520,7 +4929,81 @@
     "serio"
    ],
    "pausa": 0.7,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "z_praia",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2,
+       0
+      ],
+      "dist": 6.4,
+      "zoom": 0.15,
+      "giro": 0.15
+     },
+     "gente": [],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "esperando",
+     "lugar": "z_praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "feliz"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.4,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "feliz",
+       "mov": [
+        {
+         "em": 0.43,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 1.28,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTAGEM REGRESSIVA",
+       "em": "contagem",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "p5",
@@ -533,6 +5016,76 @@
    "capitulo": [
     5,
     "O BARCO DE PESCA"
+   ],
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": -1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "binoculo",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O BARCO DE PESCA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    }
    ]
   },
   {
@@ -543,7 +5096,150 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 0.91,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 2.73,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JORGE VIANA (28 ANOS)",
+       "em": "Jorge",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 5.2,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": 0.35,
+       "z": -1.35,
+       "faz": "parado",
+       "cara": "normal",
+       "vira": 0.3,
+       "y": 0.5,
+       "esc": 0.8,
+       "fora": true
+      },
+      {
+       "quem": "moradora",
+       "x": 1.0,
+       "z": -1.4,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.2,
+       "y": 0.55,
+       "esc": 0.75,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": 0,
+       "y": 0,
+       "z": -1.1,
+       "esc": 1.15
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "pescador"
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 6.2,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": -2.2,
+       "y": 0,
+       "z": -0.6,
+       "esc": 1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 4.6,
+         "jeito": "reto",
+         "x": 1.6
+        }
+       ],
+       "fora": true
+      },
+      {
+       "tipo": "fogos",
+       "x": 1.8,
+       "y": 3.6,
+       "z": -6,
+       "esc": 0.6,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "levava"
+    }
+   ]
   },
   {
    "id": "e02",
@@ -555,7 +5251,171 @@
     "animado"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.8,
+      "treme": 0.8
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "cheio": true,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "suave",
+         "deita": 0.4,
+         "y": -0.25
+        }
+       ]
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "e",
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "z_casco",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "sons": [
+      {
+       "em": "sumir",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.5,
+       1.6,
+       0
+      ],
+      "dist": 3.4,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": 0.7,
+       "z": -1.35,
+       "faz": "binoculo",
+       "cara": "assustado",
+       "vira": 0.3,
+       "y": 0.5,
+       "esc": 0.8,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": 0,
+       "y": 0,
+       "z": -1.1,
+       "esc": 1.15
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "faria"
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": -2.6,
+       "y": 0,
+       "z": -1.2,
+       "esc": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.6
+        }
+       ],
+       "fora": true
+      },
+      {
+       "tipo": "z_casco",
+       "x": 3.2,
+       "y": 0.1,
+       "z": -3.2,
+       "esc": 0.6,
+       "fora": true
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ],
+     "em": "virou"
+    }
+   ]
   },
   {
    "id": "e03",
@@ -568,7 +5428,172 @@
     "suspense"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": 0.6,
+       "z": -1.35,
+       "faz": "b_joga",
+       "cara": "grito",
+       "vira": 0.3,
+       "y": 0.5,
+       "esc": 0.8,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": -0.5,
+       "y": 0,
+       "z": -1.1,
+       "esc": 1.15
+      },
+      {
+       "tipo": "boia",
+       "x": 1.2,
+       "y": 1.1,
+       "z": -0.9,
+       "esc": 0.9,
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.9,
+         "jeito": "reto",
+         "x": 2.4,
+         "y": -0.1,
+         "arco": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.2,
+       1.25,
+       0
+      ],
+      "dist": 4.4,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": 0.7,
+       "z": -1.35,
+       "faz": "agachado",
+       "cara": "bravo",
+       "vira": 0.3,
+       "y": 0.5,
+       "esc": 0.8,
+       "fora": true
+      },
+      {
+       "quem": "convidado",
+       "x": 1.75,
+       "z": -1.4,
+       "faz": "calma",
+       "cara": "assustado",
+       "vira": -0.5,
+       "y": -0.85
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": -0.5,
+       "y": 0,
+       "z": -1.1,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PEGA A MÃO!",
+       "de": "z_jorge",
+       "em": 0.4
+      }
+     ],
+     "sons": [],
+     "em": "puxaram"
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0.2,
+       1.25,
+       0
+      ],
+      "dist": 4.4,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": 0.7,
+       "z": -1.35,
+       "faz": "agachado",
+       "cara": "bravo",
+       "vira": 0.3,
+       "y": 0.5,
+       "esc": 0.8,
+       "fora": true
+      },
+      {
+       "quem": "convidada",
+       "x": 1.75,
+       "z": -1.4,
+       "faz": "calma",
+       "cara": "assustado",
+       "vira": -0.5,
+       "y": -0.85
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": -0.5,
+       "y": 0,
+       "z": -1.1,
+       "esc": 1.15
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "Mais"
+    }
+   ]
   },
   {
    "id": "e04",
@@ -577,7 +5602,148 @@
     "serio",
     "serio"
    ],
-   "pausa": 0.6
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 5.2,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": 0.35,
+       "z": -1.35,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.3,
+       "y": 0.5,
+       "esc": 0.8,
+       "fora": true
+      },
+      {
+       "quem": "convidado",
+       "x": 0.9,
+       "z": -1.4,
+       "faz": "segura",
+       "cara": "triste",
+       "vira": 0,
+       "y": 0.55,
+       "esc": 0.75,
+       "fora": true
+      },
+      {
+       "quem": "convidada",
+       "x": 1.35,
+       "z": -1.45,
+       "faz": "segura",
+       "cara": "triste",
+       "vira": -0.2,
+       "y": 0.6,
+       "esc": 0.75,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": 0,
+       "y": 0,
+       "z": -1.1,
+       "esc": 1.15
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS DE 30 SALVOS",
+       "em": "trinta",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.4,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "aluna",
+       "x": -0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0.2,
+       "esc": 0.7
+      },
+      {
+       "quem": "aluno",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0,
+       "esc": 0.66
+      },
+      {
+       "quem": "aluno2",
+       "x": 0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.2,
+       "esc": 0.72,
+       "mov": [
+        {
+         "em": 0.4,
+         "dur": 0.45,
+         "vira": -0.58
+        },
+        {
+         "em": 1.2,
+         "dur": 0.45,
+         "vira": -0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "7 CRIANÇAS",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "Sete"
+    }
+   ]
   },
   {
    "id": "e04b",
@@ -589,7 +5755,246 @@
     "serio",
     "serio"
    ],
-   "pausa": 0.5
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.4,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "z_jornalista",
+       "x": -0.5,
+       "z": -1.4,
+       "faz": "calma",
+       "cara": "assustado",
+       "vira": 0,
+       "y": -0.85
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_cadeira",
+       "x": 0.55,
+       "y": -0.45,
+       "z": -1.25,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 3.6,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "z_jornalista",
+       "x": -0.25,
+       "z": -1.4,
+       "faz": "segura",
+       "cara": "assustado",
+       "vira": 0,
+       "y": -0.85
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_cadeira",
+       "x": 0.4,
+       "y": -0.45,
+       "z": -1.25,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "bateu"
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 4.6,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "z_jornalista",
+       "x": -1.1,
+       "z": -1.4,
+       "faz": "aponta",
+       "cara": "assustado",
+       "vira": 0,
+       "y": -0.85,
+       "para": [
+        2,
+        0.6,
+        -1.4
+       ]
+      },
+      {
+       "quem": "aluna",
+       "x": 1.3,
+       "z": -1.4,
+       "faz": "calma",
+       "cara": "assustado",
+       "vira": -0.4,
+       "y": -0.55,
+       "esc": 0.75
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_cadeira",
+       "x": -0.2,
+       "y": -0.45,
+       "z": -1.25,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "menina"
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 4,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "z_jornalista",
+       "x": -0.5,
+       "z": -1.4,
+       "faz": "segura",
+       "cara": "serio",
+       "vira": 0.3,
+       "y": -0.85
+      },
+      {
+       "quem": "aluna",
+       "x": 0.35,
+       "z": -1.4,
+       "faz": "segura",
+       "cara": "triste",
+       "vira": -0.3,
+       "y": -0.5,
+       "esc": 0.75
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_cadeira",
+       "x": 1.1,
+       "y": -0.45,
+       "z": -1.25,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "segurou"
+    },
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "z_jornalista",
+       "x": -0.45,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz",
+       "vira": 0.3
+      },
+      {
+       "quem": "aluna",
+       "x": 0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz",
+       "vira": -0.3,
+       "esc": 0.75,
+       "mov": [
+        {
+         "em": 0.37,
+         "dur": 0.45,
+         "vira": 0.08
+        },
+        {
+         "em": 1.12,
+         "dur": 0.45,
+         "vira": -0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AS DUAS VIVERAM",
+       "em": 0.2,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "duas"
+    }
+   ]
   },
   {
    "id": "e05",
@@ -598,7 +6003,156 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "objetos": [
+      {
+       "tipo": "z_iate",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UM IATE",
+       "em": 0.4,
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.6,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "a_garcom",
+       "x": -0.4,
+       "z": -1.4,
+       "faz": "calma",
+       "cara": "serio",
+       "vira": 0.4,
+       "y": -0.85
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "boia",
+       "x": 1.0,
+       "y": -0.2,
+       "z": -1.3,
+       "esc": 1
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "E"
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.6,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "a_garcom",
+       "x": -0.9,
+       "z": -1.4,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": 0.4,
+       "y": -0.85,
+       "para": [
+        2,
+        0.6,
+        -1.4
+       ]
+      },
+      {
+       "quem": "convidada",
+       "x": 0.3,
+       "z": -1.4,
+       "faz": "segura",
+       "cara": "triste",
+       "vira": 0,
+       "y": -0.85
+      },
+      {
+       "quem": "convidado",
+       "x": 1.3,
+       "z": -1.4,
+       "faz": "segura",
+       "cara": "triste",
+       "vira": -0.2,
+       "y": -0.85
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "boia",
+       "x": -0.3,
+       "y": -0.2,
+       "z": -1.25,
+       "esc": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "3 PESSOAS",
+       "em": 0.3,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "tirou"
+    }
+   ]
   },
   {
    "id": "e06",
@@ -608,7 +6162,112 @@
     "serio",
     "serio"
    ],
-   "pausa": 0.6
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "reporter",
+       "x": -0.5,
+       "z": 0,
+       "faz": "entrevista",
+       "cara": "serio",
+       "vira": 0.5
+      },
+      {
+       "quem": "z_jorge",
+       "x": 1.92,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": -1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "parado",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0.5
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": -0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Ele",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 1.17,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 3.52,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EU NÃO...",
+       "de": "z_jorge",
+       "em": "ninguém"
+      }
+     ],
+     "fundo": {
+      "cor": "#2b3a4a",
+      "cor2": "#3b4d61"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e06b",
@@ -618,7 +6277,152 @@
     "suspense",
     "normal"
    ],
-   "pausa": 0.55
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.46,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 1.38,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Em",
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.0,
+      "treme": 0.5
+     },
+     "objetos": [
+      {
+       "tipo": "traineira",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.8,
+         "jeito": "reto",
+         "y": -0.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2012",
+       "em": "2012",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 4.8,
+      "zoom": 0.08,
+      "giro": 0,
+      "fixo": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "boia",
+       "x": 0,
+       "y": -0.15,
+       "z": -1.3,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "10 A BORDO",
+       "em": 0.2,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "com"
+    },
+    {
+     "em": "Ele",
+     "lugar": "p_praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "z_jorge",
+       "x": 0,
+       "z": 0,
+       "faz": "b_reza",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e07",
@@ -629,7 +6433,159 @@
     "serio"
    ],
    "pausa": 0.8,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "z_praia",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "fogos",
+       "x": -0.6,
+       "y": 2.5,
+       "z": -1,
+       "esc": 1.2
+      },
+      {
+       "tipo": "fogos",
+       "x": 0.6,
+       "y": 3.0,
+       "z": -1.2,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "00:00",
+       "em": 0.2,
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "sons": [
+      {
+       "em": "subiram",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.2,
+      "zoom": 0.08,
+      "giro": 0,
+      "fixo": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -1.8,
+       "y": 0.05,
+       "z": -0.2,
+       "esc": 1,
+       "id": "v1"
+      },
+      {
+       "tipo": "vela_flor",
+       "x": -0.9,
+       "y": 0.05,
+       "z": 0.1,
+       "esc": 1,
+       "id": "v2"
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0,
+       "y": 0.05,
+       "z": -0.1,
+       "esc": 1,
+       "id": "v3"
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.9,
+       "y": 0.05,
+       "z": 0.1,
+       "esc": 1,
+       "id": "v4"
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 1.8,
+       "y": 0.05,
+       "z": -0.2,
+       "esc": 1,
+       "id": "v5"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "55 VÍTIMAS",
+       "em": "Cinquenta",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "Cinquenta"
+    },
+    {
+     "lugar": "n_teatro",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.2,
+      "zoom": 0.15,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -0.6,
+       "y": 0.1,
+       "z": 0.4,
+       "esc": 1.3
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.6,
+       "y": 0.1,
+       "z": 0.4,
+       "esc": 1.3,
+       "id": "v2"
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "Entre"
+    }
+   ]
   },
   {
    "id": "p6",
@@ -643,6 +6599,154 @@
    "capitulo": [
     6,
     "O QUE O BARCO CONTOU"
+   ],
+   "planos": [
+    {
+     "lugar": "fundo_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0.1,
+       "z": -0.6,
+       "esc": 1,
+       "apagado": true,
+       "deita": -0.18,
+       "mov": [
+        {
+         "em": 1.2,
+         "dur": 2,
+         "jeito": "suave",
+         "y": 0.8,
+         "deita": -0.05
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O QUE O BARCO CONTOU",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "z_vistoria",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": -0.2,
+       "z": -2.6,
+       "esc": 1,
+       "apagado": true,
+       "piso": true,
+       "balanco": 0.02
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "fundo"
+    },
+    {
+     "em": "E",
+     "lugar": "z_vistoria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fotografa",
+       "cara": "serio"
+      },
+      {
+       "quem": "marinheiro",
+       "x": 1.92,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "escreve",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0.5
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A PERÍCIA",
+       "em": "contar",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -655,7 +6759,131 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 4.4,
+      "zoom": 0.08,
+      "giro": 0,
+      "fixo": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_furos",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "fundo": {
+      "cor": "#1d2547",
+      "cor2": "#27315c"
+     }
+    },
+    {
+     "em": "Coletes",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "colete",
+       "x": 0,
+       "y": 0.45,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VENCIDOS",
+       "em": "vencidos",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#34495e",
+      "cor2": "#415b76"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0,
+       "z": -0.3,
+       "piso": true,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 TONELADAS NO TETO",
+       "em": "peso",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h02",
@@ -665,7 +6893,124 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "z_bomba",
+       "x": 0,
+       "y": 0.9,
+       "z": 0,
+       "esc": 0.55,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ENGUIÇADA",
+       "em": "funcionavam",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#2c3e50",
+      "cor2": "#34495e"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_vistoria",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -2.62,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "para": [
+        1,
+        1.2,
+        0
+       ],
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "aponta",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": -1.2
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "z_prancheta",
+       "x": 0.8,
+       "y": 0,
+       "z": 0,
+       "esc": 1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIMITE: 62",
+       "em": "dobro",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "E"
+    }
+   ]
   },
   {
    "id": "h06",
@@ -677,7 +7022,136 @@
     "serio"
    ],
    "pausa": 0.5,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "colete",
+       "x": 0,
+       "y": 0.45,
+       "z": 0,
+       "esc": 0.55,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#8a3324",
+      "cor2": "#a93e2c"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "no",
+     "lugar": "z_salao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -0.6,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado",
+       "mov": [
+        {
+         "em": 1.26,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 3.78,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "colete",
+       "x": 0.8,
+       "y": 0.3,
+       "z": 0.2,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO PORÃO",
+       "em": "baixo",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "ninguém",
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.2,
+      "treme": 0.6
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0.05,
+       "z": -0.2,
+       "cheio": true,
+       "balanco": 0.2,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h03",
@@ -689,7 +7163,146 @@
     "suspense"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "tempestade",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.8
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0.05,
+       "z": -0.2,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Foi",
+     "lugar": "z_estaleiro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "objetos": [
+      {
+       "tipo": "z_furos",
+       "x": 0,
+       "y": 1.0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Não#2",
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "nega",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO FOI AZAR",
+       "em": "azar",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "até",
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.2
+     },
+     "objetos": [
+      {
+       "tipo": "z_casco",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h04",
@@ -702,7 +7315,251 @@
     "suspense"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 0.76,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 2.27,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "fundo": {
+      "cor": "#34495e",
+      "cor2": "#415b76"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_estaleiro",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "b_operario",
+       "x": 0.3,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio",
+       "vira": -0.3,
+       "mov": [
+        {
+         "em": 0.39,
+         "dur": 0.45,
+         "vira": 0.08
+        },
+        {
+         "em": 1.18,
+         "dur": 0.45,
+         "vira": -0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "No"
+    },
+    {
+     "em": "Na",
+     "lugar": "z_vistoria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "z_mestre",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -2.2,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.6,
+         "jeito": "reto",
+         "x": 0.2
+        }
+       ],
+       "fora": true
+      },
+      {
+       "quem": "convidada",
+       "x": -3.1,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.6,
+         "jeito": "reto",
+         "x": -0.7
+        }
+       ],
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 1,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO EMBARQUE",
+       "em": 0.3,
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "No#2"
+    },
+    {
+     "em": "quando",
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "z_mestre",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "marinheiro",
+       "x": 1.92,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "parado",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0.5
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h05",
@@ -719,6 +7576,78 @@
      "VERDADE",
      "Verdade"
     ]
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "triste"
+      }
+     ],
+     "fundo": {
+      "cor": "#2c3e50",
+      "cor2": "#34495e"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Esse",
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 6.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "cheio": true
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.8,
+       "z": 0.9,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    }
    ]
   },
   {
@@ -733,6 +7662,103 @@
    "capitulo": [
     7,
     "QUEM PAGOU?"
+   ],
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "mov": [
+        {
+         "em": 0.8,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 2.4,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "7",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM PAGOU?",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "Quem",
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 0.42,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 1.25,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -743,7 +7769,257 @@
     "serio",
     "serio"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "a_burocrata",
+       "x": -1.1,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.2
+      },
+      {
+       "quem": "d_executivo",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0
+      },
+      {
+       "quem": "empresario",
+       "x": 2.52,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": -1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "parado",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 1.1
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": -0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ABSOLVIDOS",
+       "em": "absolvidos",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "As",
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": 0.4
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "vira": -0.4,
+       "para": [
+        -0.5,
+        1.4,
+        0
+       ],
+       "mov": [
+        {
+         "em": 0.42,
+         "dur": 0.45,
+         "vira": -0.02
+        },
+        {
+         "em": 1.25,
+         "dur": 0.45,
+         "vira": -0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO VAMOS PARAR!",
+       "de": "moradora",
+       "em": "desistiram"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Na",
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "empresario",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "a_burocrata",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      },
+      {
+       "quem": "d_executivo",
+       "x": 0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "mov": [
+        {
+         "em": 0.77,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 2.31,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONDENADOS",
+       "em": "condenados",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "a",
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "martela",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 ANOS",
+       "em": "quatro",
+       "cor": "vermelho",
+       "tam": 120
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i02",
@@ -754,7 +8030,144 @@
     "serio"
    ],
    "pausa": 0.5,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "empresario",
+       "x": -1.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 5.5,
+         "jeito": "reto",
+         "x": 1.8
+        }
+       ],
+       "fora": true
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "n_aeroporto",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "empresario",
+       "x": -1.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "x": 1.2
+        }
+       ],
+       "fora": true
+      },
+      {
+       "quem": "d_executivo",
+       "x": -2.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.4,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ],
+       "fora": true
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1994",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "Em"
+    },
+    {
+     "em": "E",
+     "lugar": "ceu",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "b_jato",
+       "x": -1.2,
+       "y": 1.5,
+       "z": 0,
+       "esc": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.0,
+         "jeito": "reto",
+         "x": 1.4
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i03",
@@ -763,7 +8176,114 @@
     "normal",
     "serio"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -1.1,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0.2
+      },
+      {
+       "quem": "militar",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0
+      },
+      {
+       "quem": "militar2",
+       "x": 1.1,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.2,
+       "mov": [
+        {
+         "em": 0.86,
+         "dur": 0.45,
+         "vira": -0.58
+        },
+        {
+         "em": 2.58,
+         "dur": 0.45,
+         "vira": -0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JUSTIÇA MILITAR",
+       "em": "Militar",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "condenados",
+       "som": "toc"
+      }
+     ]
+    },
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "penas",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i03b",
@@ -775,7 +8295,258 @@
     "suspense"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 0.53,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 1.6,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1,
+       "com": "juiz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "UNIÃO RESPONSÁVEL",
+       "em": "União",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "que",
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.4,
+        1
+       ],
+       "mov": [
+        {
+         "em": 0.85,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 2.56,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_vistoria",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -2.22,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "escreve",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": -0.8
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "z_prancheta",
+       "x": 0.8,
+       "y": 0,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAPITANIA DOS PORTOS",
+       "em": "Capitania",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [],
+     "em": "Capitania"
+    },
+    {
+     "em": "tinha",
+     "lugar": "z_vistoria",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 0.78,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 2.34,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.8
+     },
+     "objetos": [
+      {
+       "tipo": "z_lancha",
+       "x": -1.2,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "suave",
+         "x": -0.6
+        }
+       ]
+      },
+      {
+       "tipo": "z_barco",
+       "x": 1,
+       "y": 0.1,
+       "z": 0,
+       "cheio": true,
+       "piso": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JÁ TINHA PARADO",
+       "em": "própria",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "tinha#2",
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i04",
@@ -787,7 +8558,162 @@
     "serio"
    ],
    "pausa": 0.5,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "arquivo_geral",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_burocrata",
+       "x": 0,
+       "z": 0,
+       "faz": "a_revira",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 1.11,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 3.34,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": -1,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.1
+      },
+      {
+       "tipo": "pasta",
+       "x": 0.9,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DÉCADAS NA JUSTIÇA",
+       "em": "décadas",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    },
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "olha_relogio",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2012: ESPERANDO",
+       "em": "2012",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "2012",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "mov": [
+        {
+         "em": 0.59,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 1.78,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "em": "mãe",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i04b",
@@ -800,7 +8726,228 @@
     "suspense"
    ],
    "pausa": 0.6,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 0.85,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 2.54,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OUTRA HISTÓRIA",
+       "em": "quase",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#1d2547",
+      "cor2": "#27315c"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "rio_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6.8
+     },
+     "objetos": [
+      {
+       "tipo": "c_barco_rio",
+       "x": -0.8,
+       "y": 0,
+       "z": 0,
+       "esc": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1981: NOVO AMAPÁ",
+       "em": "Novo",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "Sete",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "mar_calmo_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.2,
+      "zoom": 0.08,
+      "giro": 0,
+      "fixo": true
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -1.8,
+       "y": 0.05,
+       "z": -0.2,
+       "esc": 1,
+       "id": "v1"
+      },
+      {
+       "tipo": "vela_flor",
+       "x": -0.9,
+       "y": 0.05,
+       "z": 0.1,
+       "esc": 1,
+       "id": "v2"
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0,
+       "y": 0.05,
+       "z": -0.1,
+       "esc": 1,
+       "id": "v3"
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.9,
+       "y": 0.05,
+       "z": 0.1,
+       "esc": 1,
+       "id": "v4"
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 1.8,
+       "y": 0.05,
+       "z": -0.2,
+       "esc": 1,
+       "id": "v5"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS DE 600",
+       "em": "seiscentas",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "em": "Eram"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "pensa",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "JÁ CONHECIA?",
+       "de": "narrador",
+       "em": "ouvido"
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "em": "Você",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i05",
@@ -809,7 +8956,103 @@
     "serio"
    ],
    "pausa": 0.6,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": -1.2,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.3
+      },
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0
+      },
+      {
+       "quem": "idoso",
+       "x": 1.2,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.3,
+       "mov": [
+        {
+         "em": 1.28,
+         "dur": 0.45,
+         "vira": 0.08
+        },
+        {
+         "em": 3.85,
+         "dur": 0.45,
+         "vira": -0.3
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.1
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BATEAU MOUCHE, NUNCA MAIS",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "sons": [],
+     "em": "Nunca"
+    }
+   ]
   },
   {
    "id": "z01",
@@ -820,7 +9063,249 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "z_vistoria",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "pescador",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz",
+       "vira": -0.4,
+       "mov": [
+        {
+         "em": 0.54,
+         "dur": 0.45,
+         "vira": -0.78
+        },
+        {
+         "em": 1.61,
+         "dur": 0.45,
+         "vira": -0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_vistoria",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.5,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VISTORIA OBRIGATÓRIA",
+       "em": "vistoria",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "em": "barco",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_vistoria",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6,
+      "zoom": 0.08,
+      "giro": 0.1,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "normal",
+       "vira": 0.4,
+       "para": [
+        1,
+        1.2,
+        0
+       ]
+      },
+      {
+       "quem": "pescador",
+       "x": 0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "vira": -0.4,
+       "mov": [
+        {
+         "em": 0.35,
+         "dur": 0.45,
+         "vira": -0.78
+        },
+        {
+         "em": 1.06,
+         "dur": 0.45,
+         "vira": -0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "Só"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.95,
+       0
+      ],
+      "dist": 4,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_passe",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.05,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "fundo": {
+      "cor": "#2f7a5a",
+      "cor2": "#3b8c69"
+     },
+     "em": "adesivo"
+    },
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -3.02,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.2,
+       "para": [
+        1,
+        1.5,
+        -1
+       ],
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "aponta",
+         "cara": "serio"
+        }
+       ],
+       "ritmo": 1.4,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": -1.6
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0.5
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 1,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 1.3
+      }
+     ],
+     "textos": [],
+     "sons": [],
+     "em": "contam"
+    }
+   ]
   },
   {
    "id": "z02",
@@ -831,7 +9316,139 @@
     "normal",
     "serio"
    ],
-   "pausa": 0.45
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "z_cais",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 6.4
+     },
+     "gente": [
+      {
+       "quem": "convidado",
+       "x": 0.2,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": -1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": -1
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 1.2,
+       "y": -0.45,
+       "z": -3.7,
+       "esc": 1.3,
+       "cheio": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO ENTRO!",
+       "de": "convidado",
+       "em": "desça"
+      }
+     ],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       0.8,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "colete",
+       "x": 0,
+       "y": 0.45,
+       "z": 0,
+       "esc": 0.6,
+       "mov": [
+        {
+         "em": 0.02,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CADÊ O COLETE?",
+       "em": "colete",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#ff9a3a",
+      "cor2": "#ffb36b"
+     },
+     "em": "Procure",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "z_conves",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "convidada",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FALE ALTO",
+       "em": "fale",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "fale",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "z03",
@@ -842,7 +9459,137 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.2,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 1.2,
+       "muda": [
+        {
+         "em": 0.8,
+         "faz": "fala",
+         "cara": "normal"
+        }
+       ],
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.8,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.8,
+         "dur": 0.25,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "normal",
+       "vira": 0
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "sentindo"
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "normal",
+       "vira": 0.1,
+       "mov": [
+        {
+         "em": 0.5,
+         "dur": 0.45,
+         "vira": 0.45
+        },
+        {
+         "em": 1.5,
+         "dur": 0.45,
+         "vira": 0.1
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONTA NOS COMENTÁRIOS",
+       "em": "Escreve",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#2f7a5a",
+      "cor2": "#3b8c69"
+     },
+     "em": "Escreve",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "z04",
@@ -851,7 +9598,108 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.8
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "z_praia",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.42,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "muda": [
+        {
+         "em": 0.75,
+         "faz": "acena",
+         "cara": "feliz"
+        }
+       ],
+       "ritmo": 1.4,
+       "vira": 1.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 0.75,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 0.75,
+         "dur": 0.22,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "mov": [
+        {
+         "em": 0.61,
+         "dur": 0.45,
+         "vira": 0.38
+        },
+        {
+         "em": 1.83,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASIL SEM RESPOSTA",
+       "em": "Brasil",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "em": "Este",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "tela-final",

@@ -93,3 +93,8 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - O sistema quase não usou os cenários novos da história e repetiu hospital, rua e muro. Crie os cenários antes de montar e confira se foram usados.
 - Caso com morte: velas, luzes e flores no lugar de corpo ou de rosto. Criança que morreu nunca é desenhada.
 - Coisa pequena no chão some atrás da legenda: abaixe a mira da câmera uns 0.25.
+
+## Bateau Mouche, o longo (31/12/2026)
+- A lista `"pecas"` no roteiro funcionou: o sistema passou a usar todos os cenários da história. Faça sempre.
+- O erro novo foi pôr o barco em cima do convés e gente em pé na água. Explique em `"pecas"` onde cada coisa pode ficar.
+- Data de aniversário: comece o vídeo pelo menos um dia antes.

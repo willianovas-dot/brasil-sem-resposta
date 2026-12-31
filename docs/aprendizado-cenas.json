@@ -52,5 +52,14 @@
   "falas_que_faltaram": 0,
   "certas": 1,
   "regras": 37
+ },
+ {
+  "ep": "bateau-mouche-longo",
+  "dia": "2026-12-31",
+  "cenas": 187,
+  "corrigidas": 95,
+  "falas_que_faltaram": 0,
+  "certas": 49,
+  "regras": 42
  }
 ]

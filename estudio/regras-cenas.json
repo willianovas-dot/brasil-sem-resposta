@@ -2042,5 +2042,458 @@
    ],
    "entra": "cortina"
   }
+ },
+ {
+  "id": 38,
+  "errado": "Barco, carro ou avião desenhado em cima do convés, da areia ou do cais, como se fosse brinquedo.",
+  "certo": "Veículo fica onde ele anda: barco só em lugar de água (z_mar, baia_noite, mar) ou atrás do cais com z -3.7. No convés e no salão, só gente e móveis.",
+  "vezes": 1,
+  "de": "bateau-mouche-longo g01-1",
+  "dia": "2026-12-31",
+  "antes": {
+   "lugar": "z_conves_torto",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 6.2,
+    "treme": 0.8
+   },
+   "objetos": [
+    {
+     "tipo": "z_barco",
+     "x": 0,
+     "y": 0.1,
+     "z": 0,
+     "cheio": true,
+     "balanco": 0.18
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "FALTAVAM 10 MINUTOS",
+     "em": 0.1,
+     "cor": "vermelho",
+     "tam": 100
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "z_mar",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "mira": [
+     0,
+     1.45,
+     0
+    ],
+    "dist": 5.6,
+    "zoom": 0.2,
+    "giro": 0.1
+   },
+   "objetos": [
+    {
+     "tipo": "z_barco",
+     "x": 0,
+     "y": 0,
+     "z": -1.2,
+     "esc": 1,
+     "cheio": true,
+     "balanco": 0.14,
+     "deita": 0.08,
+     "mov": [
+      {
+       "em": 0,
+       "dur": 3,
+       "jeito": "suave",
+       "x": 0.5,
+       "deita": 0.16
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "FALTAVAM 10 MINUTOS",
+     "em": 0.1,
+     "cor": "vermelho",
+     "tam": 100
+    }
+   ]
+  }
+ },
+ {
+  "id": 39,
+  "errado": "Pessoas em pé, de corpo inteiro, em cima das ondas do mar aberto.",
+  "certo": "Quem está na água aparece só do peito para cima: z -1.4 e y perto de -0.85, para a onda cobrir o resto. Quem salva fica no barco, com y 0.5 e esc 0.8.",
+  "vezes": 1,
+  "de": "bateau-mouche-longo e03-2",
+  "dia": "2026-12-31",
+  "antes": {
+   "em": "puxaram",
+   "lugar": "z_mar",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 4.6
+   },
+   "gente": [
+    {
+     "quem": "z_jorge",
+     "x": -0.4,
+     "z": 0,
+     "faz": "a_puxa",
+     "cara": "serio",
+     "vira": 0.5
+    },
+    {
+     "quem": "convidado",
+     "x": 0.4,
+     "z": 0,
+     "faz": "segura",
+     "cara": "assustado",
+     "y": -0.3,
+     "vira": -0.5
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "balao",
+     "texto": "PEGA A MÃO!",
+     "de": "z_jorge",
+     "em": "mão"
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "z_mar",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "mira": [
+     0.2,
+     1.25,
+     0
+    ],
+    "dist": 4.4,
+    "zoom": 0.08,
+    "giro": 0.1,
+    "fixo": true
+   },
+   "gente": [
+    {
+     "quem": "z_jorge",
+     "x": 0.7,
+     "z": -1.35,
+     "faz": "agachado",
+     "cara": "bravo",
+     "vira": 0.3,
+     "y": 0.5,
+     "esc": 0.8,
+     "fora": true
+    },
+    {
+     "quem": "convidado",
+     "x": 1.75,
+     "z": -1.4,
+     "faz": "calma",
+     "cara": "assustado",
+     "vira": -0.5,
+     "y": -0.85
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "traineira",
+     "x": -0.5,
+     "y": 0,
+     "z": -1.1,
+     "esc": 1.15
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "balao",
+     "texto": "PEGA A MÃO!",
+     "de": "z_jorge",
+     "em": 0.4
+    }
+   ],
+   "em": "puxaram"
+  }
+ },
+ {
+  "id": 40,
+  "errado": "Desenhar a pessoa real que morreu, com o nome dela na etiqueta.",
+  "certo": "Vítima real nunca vira personagem. Use um lugar que lembre a vida dela, velas ou flores.",
+  "vezes": 1,
+  "de": "bateau-mouche-longo e07-3",
+  "dia": "2026-12-31",
+  "antes": {
+   "em": "Entre",
+   "lugar": "liso",
+   "camera": {
+    "plano": "medio",
+    "mira": [
+     0,
+     1.45,
+     0
+    ],
+    "dist": 3.5
+   },
+   "gente": [
+    {
+     "quem": "dama",
+     "x": -0.4,
+     "z": 0,
+     "faz": "parado",
+     "cara": "triste"
+    },
+    {
+     "quem": "senhora",
+     "x": 0.4,
+     "z": 0,
+     "faz": "parado",
+     "cara": "triste"
+    }
+   ],
+   "fundo": {
+    "cor": "#1f2430",
+    "cor2": "#2d3446"
+   }
+  },
+  "depois": {
+   "lugar": "n_teatro",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "mira": [
+     0,
+     1.1,
+     0
+    ],
+    "dist": 5.2,
+    "zoom": 0.15,
+    "giro": 0.1
+   },
+   "objetos": [
+    {
+     "tipo": "vela_flor",
+     "x": -0.6,
+     "y": 0.1,
+     "z": 0.4,
+     "esc": 1.3
+    },
+    {
+     "tipo": "vela_flor",
+     "x": 0.6,
+     "y": 0.1,
+     "z": 0.4,
+     "esc": 1.3,
+     "id": "v2"
+    }
+   ],
+   "em": "Entre"
+  }
+ },
+ {
+  "id": 41,
+  "errado": "Réu de braços erguidos, comemorando, em caso com mortes.",
+  "certo": "Absolvido ou condenado, o réu fica parado e sério. O fato vai na etiqueta.",
+  "vezes": 1,
+  "de": "bateau-mouche-longo i01-1",
+  "dia": "2026-12-31",
+  "antes": {
+   "lugar": "d_tribunal",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.35,
+     0
+    ],
+    "dist": 4.5
+   },
+   "gente": [
+    {
+     "quem": "empresario",
+     "x": 0,
+     "z": 0,
+     "faz": "comemora",
+     "cara": "feliz"
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "ABSOLVIDOS",
+     "em": "absolvidos",
+     "cor": "amarelo",
+     "tam": 110
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "d_tribunal",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "mira": [
+     0,
+     1.35,
+     0
+    ],
+    "dist": 4.6,
+    "zoom": 0.08,
+    "giro": 0.1,
+    "fixo": true
+   },
+   "gente": [
+    {
+     "quem": "a_burocrata",
+     "x": -1.1,
+     "z": 0,
+     "faz": "parado",
+     "cara": "serio",
+     "vira": 0.2
+    },
+    {
+     "quem": "d_executivo",
+     "x": 0,
+     "z": 0,
+     "faz": "parado",
+     "cara": "serio",
+     "vira": 0
+    },
+    {
+     "quem": "empresario",
+     "x": 2.52,
+     "z": 0,
+     "faz": "anda",
+     "cara": "serio",
+     "vira": -1.2,
+     "muda": [
+      {
+       "em": 0.75,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "ritmo": 1.4,
+     "mov": [
+      {
+       "em": 0,
+       "dur": 0.75,
+       "jeito": "reto",
+       "x": 1.1
+      },
+      {
+       "em": 0.75,
+       "dur": 0.22,
+       "vira": -0.2
+      }
+     ]
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "ABSOLVIDOS",
+     "em": "absolvidos",
+     "cor": "amarelo",
+     "tam": 100
+    }
+   ]
+  }
+ },
+ {
+  "id": 42,
+  "errado": "Objeto alto com a parte importante cortada no topo da tela.",
+  "certo": "Objeto com mais de 1.8 de altura pede câmera geral, mira no meio dele e dist de 4.6 ou mais, com fixo true.",
+  "vezes": 1,
+  "de": "bateau-mouche-longo b04-2",
+  "dia": "2026-12-31",
+  "antes": {
+   "em": "Segure",
+   "lugar": "liso",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.1,
+     0
+    ],
+    "dist": 3.4
+   },
+   "objetos": [
+    {
+     "tipo": "z_vassoura",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "esc": 1.2
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "VASSOURA EM PÉ",
+     "em": "vassoura",
+     "cor": "branco",
+     "tam": 92
+    }
+   ],
+   "fundo": {
+    "cor": "#4fb3a5",
+    "cor2": "#6cc7b8"
+   }
+  },
+  "depois": {
+   "lugar": "liso",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "mira": [
+     0,
+     1.15,
+     0
+    ],
+    "dist": 4.6,
+    "zoom": 0.08,
+    "giro": 0.1
+   },
+   "objetos": [
+    {
+     "tipo": "z_vassoura",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "esc": 0.5,
+     "mov": [
+      {
+       "em": 0.02,
+       "dur": 0.4,
+       "jeito": "pula",
+       "esc": 1
+      }
+     ]
+    }
+   ],
+   "fundo": {
+    "cor": "#33557a",
+    "cor2": "#416a94"
+   },
+   "em": "Segure"
+  }
  }
 ]
