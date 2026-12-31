@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-31T17:29-03:00",
+ "quando": "2026-12-31T20:41-03:00",
  "videos": {
   "cesio-137-longo": {
    "nota": 40,
@@ -240,9 +240,9 @@
    ]
   },
   "camisa-amarela": {
-   "nota": 8,
+   "nota": 9,
    "partes": [
-    3,
+    4,
     0,
     5,
     0
@@ -310,9 +310,9 @@
    "motivos": []
   },
   "lobisomem-de-joanopolis": {
-   "nota": 6,
+   "nota": 7,
    "partes": [
-    1,
+    2,
     0,
     5,
     0

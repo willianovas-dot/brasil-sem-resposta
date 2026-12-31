@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-31T17:29-03:00",
+ "quando": "2026-12-31T20:41-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -31,8 +31,8 @@
    ],
    "buscas": [
     "bateau mouche",
-    "bateau mouche naufrágio",
     "bateau mouche iv",
+    "bateau mouche naufrágio",
     "bateau mouche o naufrágio da justiça",
     "bateau mouche canal 90",
     "bateau mouche filme"
@@ -271,19 +271,6 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Fernando de Noronha, a ilha-prisão",
-   "nota": 53,
-   "motivos": [
-    "5.763 leituras no mês"
-   ],
-   "buscas": [
-    "fernando de noronha fica onde",
-    "fernando de noronha"
-   ],
-   "resumo": "O paraíso já foi cadeia",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "O padre dos balões",
    "nota": 52,
    "motivos": [
@@ -300,6 +287,18 @@
    "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
    "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
+   "nome": "Fernando de Noronha, a ilha-prisão",
+   "nota": 52,
+   "motivos": [
+    "5.763 leituras no mês"
+   ],
+   "buscas": [
+    "fernando de noronha fica onde"
+   ],
+   "resumo": "O paraíso já foi cadeia",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Fordlândia",
@@ -631,22 +630,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "A tragédia do circo de Niterói",
-   "nota": 41,
-   "motivos": [
-    "3.606 leituras no mês"
-   ],
-   "buscas": [
-    "gran circo norte americano",
-    "gran circo norte americano linha direta",
-    "tragedia do gran circo norte americano",
-    "gran circus norte americano"
-   ],
-   "resumo": "O incêndio que mudou a medicina no Brasil, em 1961",
-   "categoria": "tragédia",
-   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
    "nome": "Chupacabra",
    "nota": 40,
    "motivos": [
@@ -676,6 +659,21 @@
    ],
    "resumo": "A onda que sobe o rio e derruba barranco",
    "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "A tragédia do circo de Niterói",
+   "nota": 40,
+   "motivos": [
+    "3.606 leituras no mês"
+   ],
+   "buscas": [
+    "gran circo norte americano",
+    "gran circo norte americano linha direta",
+    "gran circus norte americano"
+   ],
+   "resumo": "O incêndio que mudou a medicina no Brasil, em 1961",
+   "categoria": "tragédia",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
    "nome": "Negrinho do Pastoreio",
@@ -802,11 +800,11 @@
    ],
    "buscas": [
     "candiru",
+    "candiru peixe",
     "candiru rio madeira",
     "candiru açu",
     "candiru studio",
-    "candiru atacando",
-    "candiru fish"
+    "candiru atacando"
    ],
    "resumo": "O peixinho mais temido da Amazônia: o que é verdade?",
    "categoria": "lenda"
@@ -1016,7 +1014,7 @@
     "caso villas boas",
     "caso glauco villas boas",
     "caso antônio villas boas",
-    "caso antonio vilas boas"
+    "caso antonio villas boa"
    ],
    "resumo": "O agricultor que disse ter entrado numa nave, em 1957",
    "categoria": "ovni",
@@ -1053,6 +1051,22 @@
     "primeiro assalto ao trem pagador"
    ],
    "resumo": "O roubo que parou o Rio, em 1960",
+   "categoria": "crime",
+   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "O Plano Cohen",
+   "nota": 28,
+   "motivos": [
+    "725 leituras no mês"
+   ],
+   "buscas": [
+    "plano cohen eduardo bueno",
+    "plano cohen",
+    "discurso vargas plano cohen",
+    "era vargas plano cohen"
+   ],
+   "resumo": "A notícia falsa que ajudou a virar uma ditadura, em 1937",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
@@ -1116,21 +1130,6 @@
     "dana de teffé linha direta"
    ],
    "resumo": "A milionária que sumiu na estrada, em 1961",
-   "categoria": "crime",
-   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "O Plano Cohen",
-   "nota": 27,
-   "motivos": [
-    "725 leituras no mês"
-   ],
-   "buscas": [
-    "plano cohen eduardo bueno",
-    "plano cohen",
-    "discurso vargas plano cohen"
-   ],
-   "resumo": "A notícia falsa que ajudou a virar uma ditadura, em 1937",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
@@ -1240,6 +1239,20 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "Sete Cidades do Piauí",
+   "nota": 18,
+   "motivos": [
+    "162 leituras no mês"
+   ],
+   "buscas": [
+    "sete cidades piauí",
+    "parque sete cidades piauí",
+    "sete cidades legião urbana"
+   ],
+   "resumo": "Pedras que parecem ruínas de um povo perdido",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "A fotografia inventada em Campinas",
    "nota": 18,
    "motivos": [
@@ -1268,19 +1281,6 @@
    "resumo": "A bagagem que assustou o porto de Santos, em 1928",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "Sete Cidades do Piauí",
-   "nota": 17,
-   "motivos": [
-    "162 leituras no mês"
-   ],
-   "buscas": [
-    "sete cidades piauí",
-    "sete cidades legião urbana"
-   ],
-   "resumo": "Pedras que parecem ruínas de um povo perdido",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "O cofre do Adhemar",
@@ -1381,15 +1381,15 @@
   }
  ],
  "alta": [
-  "timberwolves x nuggets",
-  "rwan cruz",
-  "orlando",
-  "sindicato",
-  "cristiano zanin",
-  "porta-aviões",
-  "dump",
-  "em família com eliana",
-  "rs-239",
-  "havana"
+  "delcy rodríguez",
+  "show da virada salvador",
+  "sertanejo",
+  "copacabana",
+  "claudio spinelli",
+  "cameron johnson",
+  "20:20",
+  "retrospectiva 2026",
+  "adson",
+  "o tempo"
  ]
 }
