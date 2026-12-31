@@ -61,5 +61,21 @@
   ],
   "nota_anterior": 10,
   "clique_e_comeco": 0
+ },
+ {
+  "ep": "cesio-137-longo",
+  "dia": "2026-12-31",
+  "nota": 10.0,
+  "clique_e_comeco": 10,
+  "desenho": 10,
+  "som": 10.0,
+  "volume": -14.2,
+  "comeco_meio_fim": [
+   -13.6,
+   -15.0,
+   -13.4
+  ],
+  "segundos": 648,
+  "melhorar": []
  }
 ]

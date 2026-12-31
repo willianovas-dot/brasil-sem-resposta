@@ -1,69 +1,19 @@
 {
- "quando": "2026-12-30T20:41-03:00",
+ "quando": "2026-12-30T22:45-03:00",
  "videos": {
-  "mascaras-de-chumbo-longo": {
-   "nota": 33,
+  "cesio-137-longo": {
+   "nota": 42,
    "partes": [
-    32,
-    0,
-    5,
-    -4
-   ],
-   "motivos": [
-    "2.989 leituras na Wikipédia no mês",
-    "procura subiu 99% na semana",
-    "assunto que rende pouco no canal"
-   ]
-  },
-  "mapinguari-longo": {
-   "nota": 32,
-   "partes": [
-    25,
-    0,
-    5,
-    2
-   ],
-   "motivos": [
-    "1.708 leituras na Wikipédia no mês"
-   ]
-  },
-  "serra-pelada": {
-   "nota": 28,
-   "partes": [
-    25,
+    42,
     0,
     3,
-    0
+    -3
    ],
    "motivos": [
-    "1.020 leituras na Wikipédia no mês",
-    "procura subiu 45% na semana",
-    "muito buscado no YouTube"
-   ]
-  },
-  "quilombo-do-quaritere": {
-   "nota": 23,
-   "partes": [
-    18,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "609 leituras na Wikipédia no mês"
-   ]
-  },
-  "pedra-do-inga": {
-   "nota": 23,
-   "partes": [
-    18,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "982 leituras na Wikipédia no mês",
-    "procura subiu 25% na semana"
+    "6.418 leituras na Wikipédia no mês",
+    "procura subiu 35% na semana",
+    "muito buscado no YouTube",
+    "assunto que rende pouco no canal"
    ]
   },
   "cabeca-de-cuia": {
@@ -163,32 +113,6 @@
     "160 leituras na Wikipédia no mês"
    ]
   },
-  "republica-de-cunani": {
-   "nota": 16,
-   "partes": [
-    11,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "423 leituras na Wikipédia no mês",
-    "procura subiu 25% na semana"
-   ]
-  },
-  "titanic-brasileiro": {
-   "nota": 16,
-   "partes": [
-    16,
-    0,
-    3,
-    -3
-   ],
-   "motivos": [
-    "370 leituras na Wikipédia no mês",
-    "assunto que rende pouco no canal"
-   ]
-  },
   "villas-boas": {
    "nota": 15,
    "partes": [
@@ -213,43 +137,6 @@
    ],
    "motivos": [
     "481 leituras na Wikipédia no mês"
-   ]
-  },
-  "baile-ilha-fiscal": {
-   "nota": 15,
-   "partes": [
-    10,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "452 leituras na Wikipédia no mês"
-   ]
-  },
-  "cassinos-1946": {
-   "nota": 15,
-   "partes": [
-    10,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "334 leituras na Wikipédia no mês"
-   ]
-  },
-  "imperio-do-acre": {
-   "nota": 15,
-   "partes": [
-    10,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "391 leituras na Wikipédia no mês",
-    "procura subiu 34% na semana"
    ]
   },
   "aviao-varig": {
