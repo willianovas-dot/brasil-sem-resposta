@@ -1,0 +1,857 @@
+{
+ "titulo": "Césio 137, a história completa",
+ "estilo": 2,
+ "calmo": true,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1997": "mil novecentos e noventa e sete",
+  "1985": "mil novecentos e oitenta e cinco",
+  "1987": "mil novecentos e oitenta e sete",
+  "1992": "mil novecentos e noventa e dois",
+  "2007": "dois mil e sete",
+  "137": "cento e trinta e sete",
+  "249": "duzentas e quarenta e nove",
+  "37": "trinta e sete",
+  "29": "vinte e nove",
+  "23": "vinte e três"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Uma mulher atravessa Goiânia de ônibus com um saco pesado. Dentro dele está a coisa que faz a família dela adoecer.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "musica": "suspense"
+  },
+  {
+   "id": "g02",
+   "texto": "Ela não sabe o nome daquilo. Como uma peça de hospital foi parar ali? E quem deixou?",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "texto": "Tudo começa num prédio vazio. Era uma clínica de tratamento de câncer, na região central da cidade.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    1,
+    "A CLÍNICA VAZIA"
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Em 1985, a clínica mudou de endereço. Levou quase tudo. Só que uma máquina ficou para trás. E não era uma máquina qualquer.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "a02",
+   "texto": "Lá dentro, protegida por muito chumbo, havia uma cápsula de metal, bem pequena. Nela, menos de cem gramas de um sal de césio 137.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "a03",
+   "texto": "Césio 137 é um material radioativo. Dentro da máquina, usado por quem entende, ele ajuda a tratar o câncer. Solto no mundo, ele machuca o corpo sem fazer barulho, sem ter cheiro e sem avisar.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "a04",
+   "texto": "A clínica tinha a obrigação de comunicar a mudança ao órgão que cuida da energia nuclear no Brasil. Segundo o relatório internacional sobre o caso, não comunicou. E ninguém foi conferir.",
+   "tom": [
+    "serio",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "a05",
+   "texto": "Enquanto isso, o terreno virou briga na Justiça. O prédio foi sendo desmontado, aos pedaços. Sem janela, sem controle, sem ninguém de olho. Durante uns dois anos, a máquina ficou ali, esperando alguém entrar.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense"
+  },
+  {
+   "id": "p2",
+   "texto": "E alguém entrou. Em setembro de 1987, dois catadores ouviram falar de uma máquina abandonada.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    2,
+    "O BRILHO AZUL"
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Para eles, aquilo era metal pesado, que dava para vender. Era trabalho. Eles soltaram a parte de cima e levaram para casa num carrinho de mão.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b02",
+   "texto": "Os dois começaram a passar mal logo depois. Vômito, tontura, a mão inchada. Um deles procurou um médico. E o que o médico disse? Alergia a comida.",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "b03",
+   "texto": "Não dá para culpar só o médico. Quem ia pensar em radiação, no meio da cidade, num homem que mexia com sucata?",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b04",
+   "texto": "Dias depois, com uma chave de fenda, a cápsula foi furada. E as peças foram vendidas para um ferro-velho.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "b05",
+   "texto": "Naquela noite, o dono do ferro-velho olhou para o depósito e viu uma luz azul. Saía de dentro da peça. Ele achou que era uma coisa preciosa. E levou para dentro de casa.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "b06",
+   "texto": "Agora pense com calma. Se você nunca tivesse ouvido falar de radiação, e achasse uma pedrinha que brilha sozinha no escuro, o que você faria? Pois é. Chamaria alguém para ver.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b07",
+   "texto": "Foi o que ele fez. Vieram parentes, amigos, vizinhos. Os pedacinhos viravam pó na mão. Teve gente que ganhou um pouco de presente. E teve gente que passou na pele, como se fosse purpurina.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "b08",
+   "texto": "Então, o primeiro carimbo. O pó brilhava mesmo no escuro? Verdade. E era isso que enganava. O perigo parecia um presente.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense",
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ]
+   ]
+  },
+  {
+   "id": "p3",
+   "texto": "Em poucos dias, a casa do ferro-velho virou um lugar de gente doente. E só uma pessoa ligou uma coisa na outra.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    3,
+    "A MULHER QUE DESCONFIOU"
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "O nome dela era Maria Gabriela. Tinha 37 anos e era casada com o dono do ferro-velho. Ela também estava doente. No hospital, ouviu a mesma resposta: alergia.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c02",
+   "texto": "Só que ela reparou num detalhe. Todo mundo que passava mal tinha chegado perto daquela peça. Vizinho, parente, funcionário. Alergia não faz isso.",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "c03",
+   "texto": "A peça já nem estava mais ali. Tinha sido vendida para outro ferro-velho. Maria Gabriela foi buscar. Colocou num saco e, com a ajuda de um funcionário, pegou um ônibus.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "c04",
+   "texto": "É a cena do começo do vídeo. Um ônibus comum, num dia comum. E, no meio dos passageiros, a coisa mais perigosa da cidade.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "c05",
+   "texto": "Ela chegou à Vigilância Sanitária, deixou o saco na mesa de um médico e disse que aquilo estava matando a família dela.",
+   "tom": [
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "c06",
+   "texto": "Ela não tinha diploma nem aparelho. Só prestou atenção. Se este caso tem uma heroína, é ela. Se você também acha, deixa o seu gostei por essa mulher.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "p4",
+   "texto": "E o que fizeram com o saco? Colocaram numa cadeira, do lado de fora. Ele passou cerca de um dia ali, esperando.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    4,
+    "O SACO NA CADEIRA"
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Na manhã seguinte, chamaram um físico que estava na cidade. Walter Mendes Ferreira, de 29 anos. Ele pegou emprestado um detector de radiação e foi ver o que era.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "d02",
+   "texto": "Só que, antes mesmo de chegar, o aparelho foi ao máximo. Ele virou para um lado. Máximo. Virou para o outro. Máximo.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "d03",
+   "texto": "E o que você pensa quando o aparelho enlouquece? Que ele quebrou. Walter voltou e trocou de detector. O segundo fez a mesma coisa.",
+   "tom": [
+    "normal",
+    "ironico",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "d04",
+   "texto": "O aparelho estava ótimo. O problema estava na rua.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "d05",
+   "texto": "E aí vem um dos momentos mais tensos dessa história. Quando ele chegou, os bombeiros já tinham uma solução para o saco. Jogar no rio.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "d06",
+   "texto": "No rio. Se aquilo caísse na água, a sujeira poderia ir para muito longe. Walter conseguiu impedir a tempo. O prédio foi esvaziado, e ele foi atrás do ferro-velho.",
+   "tom": [
+    "suspense",
+    "serio",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "d07",
+   "texto": "Já fazia mais de duas semanas que a máquina tinha saído da clínica. Por onde aquele pó tinha andado?",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense"
+  },
+  {
+   "id": "p5",
+   "texto": "Para descobrir, a cidade precisou de um lugar enorme. Escolheram um estádio.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    5,
+    "A FILA NO ESTÁDIO"
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "Em vez de torcida, fila. Um por um, cada morador parava, abria os braços, e alguém passava o detector. Se ficasse quieto, podia ir para casa. Se apitasse, não.",
+   "tom": [
+    "serio",
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "e02",
+   "texto": "Foram medidas mais de cento e doze mil pessoas. Duzentas e quarenta e nove estavam contaminadas. Em muitas delas, o pó estava só na roupa e no sapato.",
+   "tom": [
+    "normal",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e02b",
+   "texto": "Quem tinha engolido o pó precisava tirar aquilo de dentro do corpo. E aqui a história faz uma coisa estranha. O remédio também era azul. Azul da Prússia, um pigmento usado em tinta, que gruda no césio e ajuda o corpo a jogar fora.",
+   "tom": [
+    "normal",
+    "suspense",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense"
+  },
+  {
+   "id": "e03",
+   "texto": "Os casos mais graves foram levados para um hospital da Marinha, no Rio de Janeiro. Quatro pessoas morreram em outubro de 1987. Dois funcionários do ferro-velho, uma menina de seis anos e Maria Gabriela.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "e04",
+   "texto": "A mulher que ajudou a salvar tanta gente não conseguiu se salvar.",
+   "tom": [
+    "serio"
+   ],
+   "pausa": 0.8,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "e05",
+   "texto": "Hoje, em Goiânia, o dia 23 de outubro é dedicado a ela.",
+   "tom": [
+    "normal"
+   ],
+   "pausa": 0.5,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "e06",
+   "texto": "E o enterro? Deveria ser um momento de silêncio. Mas parte dos moradores achou que os caixões iam contaminar o cemitério. E jogaram pedras.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "e07",
+   "texto": "Os caixões eram revestidos de chumbo, justamente para proteger todo mundo. Mas o medo não lê explicação. E ele estava só começando.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense"
+  },
+  {
+   "id": "p6",
+   "texto": "O pó ficou em alguns pontos de Goiânia. O medo se espalhou pelo Brasil inteiro.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    6,
+    "O MEDO VAI MAIS LONGE"
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Quem dizia que era de Goiás era recusado em hotel. Era barrado em restaurante e em aeroporto. Produto do estado encalhava. Tinha gente que recusava até o dinheiro.",
+   "tom": [
+    "serio",
+    "serio",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h02",
+   "texto": "Pare um segundo nisso. A pessoa morava longe do acidente, nunca viu o pó e estava com a saúde perfeita. E mesmo assim era tratada como se fosse a doença.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "h03",
+   "texto": "Então, outro carimbo. Todo mundo de Goiás estava contaminado? Lenda. Foram 249 pessoas, numa cidade com perto de um milhão de moradores.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "selos": [
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ]
+  },
+  {
+   "id": "h04",
+   "texto": "Enquanto isso, começou uma limpeza que o país nunca tinha visto. Casas foram derrubadas. A terra dos quintais foi arrancada. Roupa, móvel, carro, árvore: o que não dava para limpar virava lixo radioativo.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h05",
+   "texto": "Imagine sair de casa com a roupa do corpo e saber que muita coisa não vai voltar. Nem o sofá, nem as cartas, nem o brinquedo preferido.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "h06",
+   "texto": "E onde se guarda uma cidade em pedaços? Foram cerca de seis mil toneladas, por causa de menos de cem gramas. Tudo foi para Abadia de Goiás, ali do lado.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "h06b",
+   "texto": "Só que ninguém queria aquele lixo por perto. Os tambores ficaram anos num lugar provisório. O depósito definitivo só foi inaugurado em 1997, dez anos depois do acidente.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "h07",
+   "texto": "Quem passa vê dois morros com grama, bem tranquilos. Embaixo da grama tem concreto. E, embaixo do concreto, está 1987. Vai precisar de vigia por uns trezentos anos.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "suspense"
+  },
+  {
+   "id": "p7",
+   "texto": "Falta a pergunta do começo. Quem deixou isso acontecer?",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "capitulo": [
+    7,
+    "QUEM DEIXOU?"
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Os catadores? O dono do ferro-velho? Eles não sabiam. Ninguém contou.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i02",
+   "texto": "A Justiça olhou para quem deveria saber. Em 1992, responsáveis ligados à clínica foram condenados por homicídio culposo, que é quando não existe intenção de matar. Eles se defenderam no processo, mas a Justiça manteve a condenação. A pena passou de três anos.",
+   "tom": [
+    "serio",
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i03",
+   "texto": "E sabe como ela foi cumprida? Trocaram a prisão por prestação de serviços. Poucos anos depois, veio o perdão, e o caso criminal foi encerrado.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "i04",
+   "texto": "O órgão que deveria fiscalizar também foi condenado, em outro processo. Teve que pagar indenização e garantir atendimento às vítimas.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i05",
+   "texto": "Agora, a parte que ninguém conseguiu fechar. Quantas pessoas o césio matou? O número oficial é quatro. A associação das vítimas fala em cerca de sessenta, contando quem adoeceu nos anos seguintes.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "i06",
+   "texto": "Quem está certo? Provar que uma doença de hoje veio daquele pó é muito difícil. E esse carimbo ninguém gosta de usar. Sem resposta.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.6,
+   "musica": "suspense",
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ]
+  },
+  {
+   "id": "i07",
+   "texto": "Até o brilho guarda um segredo. Os cientistas têm explicações para aquela luz azul, mas o que acontecia exatamente dentro do pó nunca foi esclarecido de vez.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "z01",
+   "texto": "Hoje, no lugar da clínica, existe um centro de convenções. No terreno da casa onde abriram a máquina, não existe nada. Só concreto, e a proibição de construir.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "z02",
+   "texto": "E lembra que ninguém sabia que aquilo era perigoso? Em 2007, o mundo ganhou um símbolo novo de radiação. Ele tem uma caveira e uma pessoa correndo. Foi testado com gente de onze países, incluindo o Brasil, para qualquer um entender: não toque, saia daqui.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "z03",
+   "texto": "Mais de mil pessoas ainda são acompanhadas pelos médicos em Goiânia. Para elas, 1987 não acabou.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "z04",
+   "texto": "Agora me conta. O que falavam do césio na sua casa? Escreve aqui, eu quero ler.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z05",
+   "texto": "Se inscreve para conhecer os outros casos. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.8
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "liso",
+     "entra": "cortina",
+     "fundo": {
+      "cor": "#1d3f6e",
+      "cor2": "#2b5c9a"
+     },
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "normal",
+       "vira": 0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
