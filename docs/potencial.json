@@ -1,44 +1,70 @@
 {
- "quando": "2026-12-30T23:07-03:00",
+ "quando": "2026-12-31T01:05-03:00",
  "videos": {
   "cesio-137-longo": {
-   "nota": 42,
+   "nota": 43,
    "partes": [
-    42,
+    43,
     0,
     3,
     -3
    ],
    "motivos": [
-    "6.418 leituras na Wikipédia no mês",
-    "procura subiu 35% na semana",
+    "6.493 leituras na Wikipédia no mês",
+    "procura subiu 46% na semana",
     "muito buscado no YouTube",
     "assunto que rende pouco no canal"
    ]
   },
-  "cabeca-de-cuia": {
-   "nota": 22,
+  "aviao-varig": {
+   "nota": 24,
    "partes": [
-    17,
+    12,
+    10,
+    5,
+    -3
+   ],
+   "motivos": [
+    "a data da história é daqui a 30 dias",
+    "631 leituras na Wikipédia no mês",
+    "assunto que rende pouco no canal"
+   ]
+  },
+  "cabeca-de-cuia": {
+   "nota": 23,
+   "partes": [
+    18,
     0,
     5,
     0
    ],
    "motivos": [
-    "363 leituras na Wikipédia no mês",
-    "procura subiu 22% na semana"
+    "375 leituras na Wikipédia no mês",
+    "procura subiu 32% na semana"
    ]
   },
   "luzia": {
-   "nota": 21,
+   "nota": 20,
    "partes": [
-    16,
+    15,
     0,
     5,
     0
    ],
    "motivos": [
-    "1.210 leituras na Wikipédia no mês"
+    "1.203 leituras na Wikipédia no mês"
+   ]
+  },
+  "pedra-da-gavea": {
+   "nota": 19,
+   "partes": [
+    13,
+    0,
+    5,
+    1
+   ],
+   "motivos": [
+    "592 leituras na Wikipédia no mês"
    ]
   },
   "mae-do-ouro": {
@@ -50,7 +76,7 @@
     0
    ],
    "motivos": [
-    "242 leituras na Wikipédia no mês"
+    "244 leituras na Wikipédia no mês"
    ]
   },
   "meteorito-bendego": {
@@ -62,31 +88,19 @@
     0
    ],
    "motivos": [
-    "664 leituras na Wikipédia no mês"
-   ]
-  },
-  "pedra-da-gavea": {
-   "nota": 18,
-   "partes": [
-    13,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "596 leituras na Wikipédia no mês"
+    "658 leituras na Wikipédia no mês"
    ]
   },
   "preguica-gigante": {
-   "nota": 17,
+   "nota": 18,
    "partes": [
     12,
     0,
     5,
-    0
+    1
    ],
    "motivos": [
-    "306 leituras na Wikipédia no mês"
+    "285 leituras na Wikipédia no mês"
    ]
   },
   "zeppelin-no-brasil": {
@@ -98,7 +112,7 @@
     0
    ],
    "motivos": [
-    "520 leituras na Wikipédia no mês"
+    "530 leituras na Wikipédia no mês"
    ]
   },
   "boi-voador": {
@@ -110,7 +124,7 @@
     0
    ],
    "motivos": [
-    "160 leituras na Wikipédia no mês"
+    "158 leituras na Wikipédia no mês"
    ]
   },
   "villas-boas": {
@@ -122,8 +136,8 @@
     -4
    ],
    "motivos": [
-    "521 leituras na Wikipédia no mês",
-    "procura subiu 25% na semana",
+    "525 leituras na Wikipédia no mês",
+    "procura subiu 20% na semana",
     "assunto que rende pouco no canal"
    ]
   },
@@ -136,44 +150,31 @@
     0
    ],
    "motivos": [
-    "481 leituras na Wikipédia no mês"
-   ]
-  },
-  "aviao-varig": {
-   "nota": 14,
-   "partes": [
-    12,
-    0,
-    5,
-    -3
-   ],
-   "motivos": [
-    "651 leituras na Wikipédia no mês",
-    "assunto que rende pouco no canal"
+    "439 leituras na Wikipédia no mês"
    ]
   },
   "submarinos-1942": {
-   "nota": 13,
+   "nota": 12,
    "partes": [
-    8,
+    7,
     0,
     5,
     0
    ],
    "motivos": [
-    "305 leituras na Wikipédia no mês"
+    "285 leituras na Wikipédia no mês"
    ]
   },
   "soldados-da-borracha": {
-   "nota": 13,
+   "nota": 12,
    "partes": [
-    8,
+    7,
     0,
     5,
     0
    ],
    "motivos": [
-    "203 leituras na Wikipédia no mês"
+    "200 leituras na Wikipédia no mês"
    ]
   },
   "pisadeira": {
@@ -185,19 +186,7 @@
     0
    ],
    "motivos": [
-    "13 leituras na Wikipédia no mês"
-   ]
-  },
-  "dinossauros-uberaba": {
-   "nota": 10,
-   "partes": [
-    5,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "186 leituras na Wikipédia no mês"
+    "14 leituras na Wikipédia no mês"
    ]
   },
   "cafe-contrabandeado": {
@@ -209,7 +198,19 @@
     0
    ],
    "motivos": [
-    "205 leituras na Wikipédia no mês"
+    "207 leituras na Wikipédia no mês"
+   ]
+  },
+  "dinossauros-uberaba": {
+   "nota": 9,
+   "partes": [
+    4,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "183 leituras na Wikipédia no mês"
    ]
   },
   "santo-do-pau-oco": {
@@ -221,23 +222,10 @@
     0
    ],
    "motivos": [
-    "207 leituras na Wikipédia no mês"
+    "205 leituras na Wikipédia no mês"
    ]
   },
   "camisa-amarela": {
-   "nota": 9,
-   "partes": [
-    4,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "109 leituras na Wikipédia no mês",
-    "procura subiu 62% na semana"
-   ]
-  },
-  "tunguska-brasileiro": {
    "nota": 8,
    "partes": [
     3,
@@ -246,8 +234,8 @@
     0
    ],
    "motivos": [
-    "94 leituras na Wikipédia no mês",
-    "procura subiu 24% na semana"
+    "110 leituras na Wikipédia no mês",
+    "procura subiu 35% na semana"
    ]
   },
   "proibido-morrer": {
@@ -260,23 +248,47 @@
    ],
    "motivos": []
   },
-  "sementes-de-borracha": {
-   "nota": 8,
+  "tunguska-brasileiro": {
+   "nota": 7,
    "partes": [
-    3,
+    2,
     0,
     5,
     0
    ],
    "motivos": [
-    "76 leituras na Wikipédia no mês",
-    "procura subiu 22% na semana"
+    "94 leituras na Wikipédia no mês"
    ]
   },
-  "dia-virou-noite": {
+  "sementes-de-borracha": {
    "nota": 7,
    "partes": [
     2,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "75 leituras na Wikipédia no mês"
+   ]
+  },
+  "eclipse-de-sobral": {
+   "nota": 7,
+   "partes": [
+    2,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "88 leituras na Wikipédia no mês",
+    "procura subiu 21% na semana"
+   ]
+  },
+  "dia-virou-noite": {
+   "nota": 6,
+   "partes": [
+    1,
     0,
     5,
     0
@@ -292,18 +304,6 @@
     0
    ],
    "motivos": []
-  },
-  "eclipse-de-sobral": {
-   "nota": 6,
-   "partes": [
-    1,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "73 leituras na Wikipédia no mês"
-   ]
   },
   "carnaval-1912": {
    "nota": 5,
@@ -324,7 +324,7 @@
     0
    ],
    "motivos": [
-    "113 leituras na Wikipédia no mês"
+    "114 leituras na Wikipédia no mês"
    ]
   }
  }
