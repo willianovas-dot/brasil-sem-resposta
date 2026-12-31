@@ -1,13 +1,13 @@
 {
- "quando": "2026-12-31T06:51-03:00",
+ "quando": "2026-12-31T10:17-03:00",
  "videos": {
   "bateau-mouche-longo": {
-   "nota": 62,
+   "nota": 60,
    "partes": [
     35,
     25,
     5,
-    -3
+    -5
    ],
    "motivos": [
     "a data da história é hoje",
@@ -17,12 +17,12 @@
    ]
   },
   "cesio-137-longo": {
-   "nota": 43,
+   "nota": 41,
    "partes": [
     43,
     0,
     3,
-    -3
+    -5
    ],
    "motivos": [
     "6.493 leituras na Wikipédia no mês",
@@ -32,30 +32,16 @@
    ]
   },
   "ratanaba-longo": {
-   "nota": 34,
+   "nota": 35,
    "partes": [
     30,
     0,
     3,
-    1
+    2
    ],
    "motivos": [
     "1.395 leituras na Wikipédia no mês",
     "procura subiu 134% na semana"
-   ]
-  },
-  "aviao-varig": {
-   "nota": 24,
-   "partes": [
-    12,
-    10,
-    5,
-    -3
-   ],
-   "motivos": [
-    "a data da história é daqui a 30 dias",
-    "645 leituras na Wikipédia no mês",
-    "assunto que rende pouco no canal"
    ]
   },
   "cabeca-de-cuia": {
@@ -71,10 +57,24 @@
     "procura subiu 32% na semana"
    ]
   },
-  "luzia": {
-   "nota": 20,
+  "aviao-varig": {
+   "nota": 22,
    "partes": [
-    15,
+    12,
+    10,
+    5,
+    -5
+   ],
+   "motivos": [
+    "a data da história é daqui a 30 dias",
+    "645 leituras na Wikipédia no mês",
+    "assunto que rende pouco no canal"
+   ]
+  },
+  "luzia": {
+   "nota": 21,
+   "partes": [
+    16,
     0,
     5,
     0
@@ -84,15 +84,29 @@
    ]
   },
   "pedra-da-gavea": {
-   "nota": 19,
+   "nota": 21,
    "partes": [
     13,
     0,
     5,
-    1
+    3
    ],
    "motivos": [
-    "592 leituras na Wikipédia no mês"
+    "592 leituras na Wikipédia no mês",
+    "assunto que já rende no canal"
+   ]
+  },
+  "preguica-gigante": {
+   "nota": 20,
+   "partes": [
+    12,
+    0,
+    5,
+    3
+   ],
+   "motivos": [
+    "298 leituras na Wikipédia no mês",
+    "assunto que já rende no canal"
    ]
   },
   "mae-do-ouro": {
@@ -117,18 +131,6 @@
    ],
    "motivos": [
     "658 leituras na Wikipédia no mês"
-   ]
-  },
-  "preguica-gigante": {
-   "nota": 18,
-   "partes": [
-    12,
-    0,
-    5,
-    1
-   ],
-   "motivos": [
-    "298 leituras na Wikipédia no mês"
    ]
   },
   "zeppelin-no-brasil": {
@@ -156,12 +158,12 @@
    ]
   },
   "villas-boas": {
-   "nota": 15,
+   "nota": 16,
    "partes": [
     14,
     0,
     5,
-    -4
+    -3
    ],
    "motivos": [
     "525 leituras na Wikipédia no mês",
@@ -182,9 +184,9 @@
    ]
   },
   "submarinos-1942": {
-   "nota": 12,
+   "nota": 13,
    "partes": [
-    7,
+    8,
     0,
     5,
     0
@@ -230,9 +232,9 @@
    ]
   },
   "dinossauros-uberaba": {
-   "nota": 9,
+   "nota": 10,
    "partes": [
-    4,
+    5,
     0,
     5,
     0
@@ -314,9 +316,9 @@
    ]
   },
   "dia-virou-noite": {
-   "nota": 6,
+   "nota": 7,
    "partes": [
-    1,
+    2,
     0,
     5,
     0
