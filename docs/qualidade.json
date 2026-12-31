@@ -82,17 +82,20 @@
  {
   "ep": "bateau-mouche-longo",
   "dia": "2026-12-31",
-  "nota": 9.8,
+  "nota": 9.3,
   "clique_e_comeco": 9.5,
   "desenho": 10,
-  "som": 10.0,
+  "som": 8.0,
   "volume": -14.2,
   "comeco_meio_fim": [
    -14.3,
    -14.8,
-   -12.3
+   -12.5
   ],
-  "segundos": 609,
-  "melhorar": []
+  "segundos": 620,
+  "melhorar": [
+   "O som está estourando."
+  ],
+  "nota_anterior": 9.8
  }
 ]
