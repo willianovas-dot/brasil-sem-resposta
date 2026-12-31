@@ -16,6 +16,7 @@ import '/motor/longo-cobras.js';
 import '/motor/longo-semana.js';
 import '/motor/longo-mapinguari.js';
 import '/motor/longo-cesio.js';
+import '/motor/longo-bateau.js';
 import '/motor/cenarios-n.js';
 const S = Math.sin, Q = new URLSearchParams(location.search), longo = Q.get('formato') === 'longo';
 const W = longo ? 1920 : 1080, H = longo ? 1080 : 1920, U = longo ? .78 : 1;

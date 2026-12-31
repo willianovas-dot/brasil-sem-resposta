@@ -25,7 +25,7 @@ Valem todas as regras de `ROTINA-DIARIA.md`, `APRENDIZADO.md`, `LICOES.md` e `GU
 - Feche com uma pergunta para os comentários e a tela final de 12 segundos, igual à fala `tela-final` do ET longo.
 
 ## Cenas: o sistema monta, você confere e ensina (decisão do William, 28/12/2026)
-1. Escreva o `roteiro.json` só com as falas (`id`, `texto`, `tom`, `pausa`, `musica`), sem `planos`. Vinheta e tela final já vão com as cenas prontas. Envie para a `main`.
+1. Escreva o `roteiro.json` só com as falas (`id`, `texto`, `tom`, `pausa`, `musica`), sem `planos`. Desenhe antes os cenários e personagens da história e explique cada um em `"pecas": {"nome": "lugar, objeto ou pessoa: o que é e quando usar"}`: sem isso o sistema quase não usa os desenhos novos. Vinheta e tela final já vão com as cenas prontas. Envie para a `main`.
 2. Rode "Montar cenas" (`montar.yml`, formato `longo` ou `curto`) e espere. O resultado fica no ramo `cenas-NOME`: `roteiro.json` com as cenas, `folha-cenas-*.jpg` com uma foto de cada cena e `relatorio-cenas.json`.
 3. Olhe todas as folhas. Corrija no `roteiro.json` só o que estiver errado, e desenhe em `motor/` o que não existe. Não refaça o que está bom.
 4. Para cada tipo de erro, ensine: `python3 estudio/ensina.py regra NOME FALA CENA "errado" "certo e por quê"`. Se a regra já existe, use `denovo NUMERO`. Escreva a regra para servir em qualquer história, não só nesta. Se o erro dá para medir, faça também uma conferência em `estudio/cenas.py`.

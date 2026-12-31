@@ -86,7 +86,7 @@ def regras():
                      for r in json.loads(Path("estudio/regras-cenas.json").read_text(encoding="utf-8")))
 
 
-def manual(N, A, formato):
+def manual(N, A, formato, pecas=None):
     return f"""Você é o diretor de animação do canal "Brasil sem resposta": histórias reais do Brasil em desenho animado, com humor nas situações e respeito às vítimas.
 Você recebe a narração, fala por fala, e devolve as cenas que o programa vai desenhar. O vídeo é {'deitado (16:9), longo' if formato == 'longo' else 'em pé (9:16), curto'}.
 
@@ -110,7 +110,7 @@ COMO ESCOLHER
 REGRAS APRENDIDAS COM OS ERROS (obrigatórias)
 {regras()}
 
-PEÇAS QUE EXISTEM
+{"PEÇAS DESENHADAS PARA ESTA HISTÓRIA (use primeiro, cada uma pelo menos uma vez; só depois procure nas outras)" + chr(10) + chr(10).join(f"- {k}: {v}" for k, v in pecas.items()) + chr(10) + chr(10) if pecas else ""}PEÇAS QUE EXISTEM
 {catalogo(N, A)}"""
 
 
@@ -301,7 +301,7 @@ def principal(nome, formato):
     c = collections.Counter(w for p, *_ in A for w in p); peso = collections.defaultdict(lambda: 0, {w: math.log(len(A) / n) for w, n in c.items()})
     guarda = lambda: (ep / "roteiro.json").write_text(json.dumps(R, ensure_ascii=False, indent=1), encoding="utf-8")
     with cenas.Tela() as tela:
-        N = tela.nomes(); M = manual(N, A, formato); elenco = {}
+        N = tela.nomes(); M = manual(N, A, formato, R.get("pecas")); elenco = {}
         historia = "HISTÓRIA INTEIRA\n" + "\n".join(f'{f["id"]}: {f.get("texto", "")}' for f in falas)
 
         def pede(lote, extra=""):

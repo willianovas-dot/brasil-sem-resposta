@@ -1,0 +1,906 @@
+{
+ "titulo": "Bateau Mouche, a história completa",
+ "estilo": 2,
+ "calmo": true,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "Kamaloka": "Camalóca",
+  "1988": "mil novecentos e oitenta e oito",
+  "1989": "mil novecentos e oitenta e nove",
+  "1994": "mil novecentos e noventa e quatro",
+  "2012": "dois mil e doze",
+  "31": "trinta e um",
+  "28": "vinte e oito",
+  "Bateau": "Batô",
+  "Mouche": "Muche",
+  "Yara": "Iara"
+ },
+ "pecas": {
+  "z_cais": "lugar: cais do restaurante em Botafogo, à noite, na chegada e na volta",
+  "z_conves": "lugar: convés de cima do barco em festa, mar calmo",
+  "z_conves_torto": "lugar: o mesmo convés balançando na chuva, quando tudo começa a dar errado",
+  "z_salao": "lugar: salão de baixo, com janelas redondas",
+  "z_banheiro": "lugar: banheiro do porão com o chão alagado",
+  "z_mar": "lugar: mar aberto de noite, ondas grandes e chuva; use com z_barco, z_casco, traineira, z_iate",
+  "baia_noite": "lugar: baía calma à noite, antes do mar aberto",
+  "z_praia": "lugar: praia de Copacabana cheia de gente de branco",
+  "z_estaleiro": "lugar: estaleiro em Fortaleza, de dia",
+  "z_vistoria": "lugar: porto de hoje, de dia, na vistoria",
+  "z_barco": "objeto: o Bateau Mouche. antes=true é como nasceu; piso=true mostra o cimento e as caixas de água no alto; cheio=true lotado; balanco de 0.04 a 0.2; apagado=true sem luz",
+  "z_casco": "objeto: o casco virado, boiando",
+  "z_lancha": "objeto: a lancha da Marinha",
+  "z_iate": "objeto: o iate que ajudou",
+  "traineira": "objeto: o barco de pesca de Jorge",
+  "z_vassoura": "objeto: vassoura equilibrada; tijolo=true com o peso em cima; cai=segundo em que tomba",
+  "z_prancheta": "objeto: contagem dos passageiros; vazia=true é a lista que não existia",
+  "z_passe": "objeto: adesivo de passe livre",
+  "z_bomba": "objeto: bomba de água quebrada",
+  "z_furos": "objeto: casco com furos e água entrando",
+  "z_jorge": "pessoa: o pescador Jorge",
+  "z_jornalista": "pessoa: a jornalista do banheiro alagado",
+  "z_mestre": "pessoa: o comandante do barco",
+  "marinheiro": "pessoa: o militar da Marinha",
+  "convidado": "pessoa: passageiro",
+  "convidada": "pessoa: passageira",
+  "tia": "pessoa: passageira mais velha"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Faltavam dez minutos para o Ano-Novo. E a água entrava num barco cheio de gente vestida de festa.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "musica": "suspense"
+  },
+  {
+   "id": "g02",
+   "texto": "Pouco antes, esse mesmo barco tinha sido parado e levado de volta. Quem deixou ele sair de novo?",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "texto": "A noite começa bonita, num cais de Botafogo, no Rio de Janeiro. Era 31 de dezembro de 1988.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    1,
+    "O CONVITE"
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "O passeio prometia ceia, música ao vivo e o melhor lugar da cidade para ver os fogos de Copacabana. Sem empurra-empurra na areia. Direto do mar.",
+   "tom": [
+    "animado",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "a01b",
+   "texto": "Não era barato. O convite custava cento e cinquenta mil cruzados, o dinheiro da época. Era o tipo de noite que a pessoa conta por anos.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "a02",
+   "texto": "O barco se chamava Bateau Mouche Quatro. Embarcaram famílias, casais, crianças. Entre os convidados estava uma atriz conhecida da televisão, Yara Amaral, com a mãe.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "a03",
+   "texto": "Só que a noite não estava tão bonita assim. Caía uma chuva fina, e o mar estava agitado. E teve gente que estranhou o tamanho do barco.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "a04",
+   "texto": "Um artista plástico chegou ao cais, viu a embarcação pequena, viu aquele monte de gente e desistiu. Foi embora a pé, para ver os fogos da praia.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "a05",
+   "texto": "Guarde essa cena. Naquela noite, muita gente ia perceber que alguma coisa estava errada. A diferença é quem conseguiu descer.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense"
+  },
+  {
+   "id": "p2",
+   "texto": "Mas que barco era esse? Para entender, a gente precisa ir até Fortaleza, uns dezoito anos antes.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    2,
+    "O BARCO QUE MUDOU"
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Foi lá que ele nasceu, no começo dos anos setenta, com outro nome: Kamaloka. Era um barco de madeira, feito para umas vinte pessoas.",
+   "tom": "normal",
+   "pausa": 0.34
+  },
+  {
+   "id": "b02",
+   "texto": "Depois ele trocou de dono, trocou de nome e virou barco de turismo. E, para caber mais festa, passou por uma reforma.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "b03",
+   "texto": "No andar de cima, colocaram um piso de cimento. Lá no alto também foram parar duas caixas de água. Somando tudo, eram umas quatro toneladas. No teto.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "b04",
+   "texto": "Faça um teste na sua cabeça. Segure uma vassoura em pé, com o cabo na palma da mão. Agora imagine a mesma vassoura com um tijolo amarrado lá em cima. Qualquer balancinho, e ela vira.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "b05",
+   "texto": "Com barco é parecido. O peso tem que ficar embaixo, para ele balançar e voltar. Com o peso no alto, ele balança e continua indo.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense"
+  },
+  {
+   "id": "b06",
+   "texto": "E quantas pessoas podiam entrar? Depende de quem você pergunta. Quem construiu falava em vinte. O papel oficial dizia cento e cinquenta e três. E um laudo, feito depois, disse que o limite era sessenta e dois.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "b07",
+   "texto": "Então, o primeiro carimbo. Cabiam cento e cinquenta pessoas ali, com segurança? Lenda. Só cabiam no papel.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "selos": [
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ]
+  },
+  {
+   "id": "b08",
+   "texto": "Se você nunca tinha pensado em olhar a lotação de um barco, deixa o gostei para este vídeo chegar em quem vai embarcar.",
+   "tom": [
+    "normal"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "p3",
+   "texto": "Voltamos para aquela noite. O barco já está no meio da baía. São umas dez e quinze. E aparece uma lancha da Marinha.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    3,
+    "PAROU. E SEGUIU."
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "A lancha encosta. Um militar confere os documentos. E o próprio comandante do barco conta que desconfia de excesso de gente.",
+   "tom": [
+    "suspense",
+    "normal",
+    "surpresa"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense"
+  },
+  {
+   "id": "c02",
+   "texto": "Repare no que acabou de acontecer. A pessoa que dirigia o barco avisou. E a ordem foi a certa. Voltar para o cais.",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "c03",
+   "texto": "No cais, era só contar os passageiros. Parece simples, não é? Só que ninguém tinha uma lista de nomes.",
+   "tom": [
+    "normal",
+    "ironico",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "c04",
+   "texto": "Então contaram no olho. Deu cento e quarenta e cinco. Contaram de novo. Deu cento e quarenta e nove. Até hoje, ninguém sabe o número certo.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "c05",
+   "texto": "Um casal aproveitou a parada e desceu. O resto ficou a bordo, esperando. E, uns vinte minutos depois, veio a decisão.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "c06",
+   "texto": "Liberado. Com a mesma quantidade de gente.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "c06b",
+   "texto": "Vinte minutos. Guarde esse número. Foi o tempo que levou para parar um barco perigoso e mandar ele embora de novo. Daqui a pouco, outros vinte minutos vão valer muito mais.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense"
+  },
+  {
+   "id": "c07",
+   "texto": "Por quê? Testemunhas falaram em suborno, que é dinheiro por fora. Mas isso nunca foi provado no inquérito. Os motivos daquela liberação jamais foram totalmente explicados.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "c08",
+   "texto": "Por isso, aqui só cabe um carimbo. Por que deixaram o barco sair? Sem resposta.",
+   "tom": [
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.6,
+   "musica": "suspense",
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ]
+  },
+  {
+   "id": "p4",
+   "texto": "O barco passa pelo Pão de Açúcar e sai da parte calma. Ali o mar é aberto. E as ondas chegam de lado.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    4,
+    "DEZ PARA MEIA-NOITE"
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Lá embaixo, uma jornalista vai ao banheiro e encontra o chão alagado. A água do mar estava voltando pelos vasos. Ela sobe e pede para descer do barco. Não foi atendida.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "d02",
+   "texto": "Outros sobreviventes contaram algo parecido. Dava para sentir que aquilo não ia bem. As mesas balançavam. As pessoas se seguravam onde dava.",
+   "tom": [
+    "serio",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "d03",
+   "texto": "A água entrava por aberturas que deviam estar bem fechadas. E barco com água dentro fica pesado, lento e bobo. Ele demora cada vez mais para voltar de cada balanço.",
+   "tom": [
+    "serio",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense"
+  },
+  {
+   "id": "d04",
+   "texto": "Às onze e cinquenta, ele inclinou para um lado. E não voltou.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "d05",
+   "texto": "Quem estava em cima caiu no mar, no escuro. Quem estava no salão ficou preso. Em poucos minutos, o barco estava com o casco para cima.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "d05b",
+   "texto": "E ele não afundou na hora. Ficou uns vinte minutos boiando virado, com gente agarrada no casco, no meio das ondas. Quando sumiu de vez, já era 1989.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "d06",
+   "texto": "E, a poucos quilômetros dali, uma multidão de branco olhava para o céu, esperando a contagem.",
+   "tom": [
+    "serio"
+   ],
+   "pausa": 0.7,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "p5",
+   "texto": "Só que alguém estava olhando para o mar.",
+   "tom": [
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "capitulo": [
+    5,
+    "O BARCO DE PESCA"
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "O nome dele era Jorge Souza Viana. Tinha 28 anos e era pescador, de Niterói. Naquela noite, ele levava a família e os amigos na traineira dele para ver os fogos.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "e02",
+   "texto": "De longe, Jorge viu a frente do barco subir, e a parte de trás sumir na água. O que você faria? Ele tinha a própria família a bordo. E virou o leme na direção do naufrágio.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "animado"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "e03",
+   "texto": "Eles jogaram corda, boia, colete, tudo o que tinham. E puxaram gente da água com a mão. Uma pessoa. Mais uma. Mais uma.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "e04",
+   "texto": "Em cerca de vinte minutos, aquele barco de pesca salvou mais de trinta pessoas. Sete eram crianças.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6
+  },
+  {
+   "id": "e04b",
+   "texto": "Lembra da jornalista do banheiro alagado? Ela caiu no mar, bateu a cabeça e se agarrou numa cadeira que boiava. Aí viu uma menina de doze anos se afogando. E segurou a menina também. As duas se salvaram.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5
+  },
+  {
+   "id": "e05",
+   "texto": "Um iate também parou e ajudou. E um garçom de outro barco da mesma empresa pulou na água e tirou três pessoas.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "e06",
+   "texto": "Muitos anos depois, perguntaram a Jorge sobre aquela noite. Ele respondeu que não tinha salvado ninguém. Que quem salvou foi Deus.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6
+  },
+  {
+   "id": "e06b",
+   "texto": "E a vida dá cada volta. Em 2012, foi o barco do próprio Jorge que afundou, também no litoral do Rio, com dez pessoas. Ele sobreviveu.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.55
+  },
+  {
+   "id": "e07",
+   "texto": "À meia-noite, os fogos subiram em Copacabana. Cinquenta e cinco pessoas não chegaram a ver. Entre elas, Yara Amaral e a mãe.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.8,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "p6",
+   "texto": "Em janeiro de 1989, tiraram o barco do fundo do mar. E ele começou a contar o que tinha acontecido.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    6,
+    "O QUE O BARCO CONTOU"
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Os peritos acharam furos no casco. Escotilhas abertas. Coletes vencidos. E o peso da reforma, lá em cima, onde não podia estar.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "h02",
+   "texto": "As bombas, que servem para jogar a água para fora, não funcionavam direito. E havia mais que o dobro de gente que o laudo considerava seguro.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "h06",
+   "texto": "E tinha mais um problema. Os coletes. Um sobrevivente contou que eles ficavam no andar de baixo, longe de quem estava na festa. No escuro, com o barco virando, ninguém tem tempo de descer escada.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "h03",
+   "texto": "Percebe? Não foi uma onda. Não foi azar. Foi uma fila de pequenos descuidos, um atrás do outro, até faltar chão.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense"
+  },
+  {
+   "id": "h04",
+   "texto": "E qualquer um deles podia ter sido parado antes. No estaleiro da reforma. Na vistoria. No embarque. E no cais, às dez e meia da noite, quando o barco já estava parado.",
+   "tom": [
+    "serio",
+    "normal",
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense"
+  },
+  {
+   "id": "h05",
+   "texto": "Dava para evitar? Esse carimbo dói. Verdade.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "suspense",
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ]
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "Aí vem a pergunta que as famílias fazem até hoje. Quem pagou por isso?",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "capitulo": [
+    7,
+    "QUEM PAGOU?"
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Num primeiro julgamento, os réus foram absolvidos. As famílias não desistiram. Na segunda vez, os três sócios principais foram condenados a quatro anos, em regime semiaberto.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i02",
+   "texto": "Regime semiaberto quer dizer que a pessoa pode sair durante o dia. Em 1994, eles saíram. E foram parar na Europa.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense"
+  },
+  {
+   "id": "i03",
+   "texto": "Na Justiça Militar, três militares também foram condenados. As penas foram curtas, e eles cumpriram em liberdade.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "i03b",
+   "texto": "A Justiça também responsabilizou a União, que é o governo federal. O motivo era simples. A Capitania dos Portos, que é da Marinha, tinha a obrigação de fiscalizar aquele barco. E ela tinha parado ele com a própria mão.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense"
+  },
+  {
+   "id": "i04",
+   "texto": "E o dinheiro das indenizações? Os processos se arrastaram por décadas. Em 2012, mais de vinte anos depois, ainda tinha recurso esperando julgamento. Teve mãe que morreu antes de receber.",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "i04b",
+   "texto": "E tem uma parte dessa história que quase ninguém conta. Sete anos antes, um barco chamado Novo Amapá afundou na Amazônia, também lotado. Eram mais de seiscentas pessoas a bordo. Morreram centenas. Você já tinha ouvido falar dele?",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.6,
+   "musica": "suspense"
+  },
+  {
+   "id": "i05",
+   "texto": "O filho de Yara Amaral criou uma associação com um nome que diz tudo: Bateau Mouche, Nunca Mais.",
+   "tom": [
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "nenhuma"
+  },
+  {
+   "id": "z01",
+   "texto": "Alguma coisa mudou. Hoje, no Rio, barco que vai ver os fogos passa por vistoria antes do Ano-Novo. Só segue quem ganha um adesivo de passe livre. E, no dia, contam as pessoas de novo.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.4
+  },
+  {
+   "id": "z02",
+   "texto": "Então leve isto com você. Se um dia o barco estiver cheio demais, desça. Procure o colete antes de procurar a vista. E, se algo parecer errado, fale alto.",
+   "tom": [
+    "serio",
+    "serio",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.45
+  },
+  {
+   "id": "z03",
+   "texto": "Agora me conta. Você já entrou num barco, ou num carro, sentindo que não devia? O que você fez? Escreve aqui, eu quero ler.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34
+  },
+  {
+   "id": "z04",
+   "texto": "Se inscreve para conhecer os outros casos. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.8
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "baia_noite",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -2.4,
+       "y": 0.35,
+       "z": 1
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 2.4,
+       "y": 0.35,
+       "z": 1,
+       "id": "v2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
