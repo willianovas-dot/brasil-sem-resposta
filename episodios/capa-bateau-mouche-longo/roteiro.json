@@ -1,0 +1,43 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "textos": [],
+     "gente": [],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 0.6,
+       "y": 0.05,
+       "z": -0.4,
+       "cheio": true,
+       "balanco": 0.1,
+       "deita": 0.12,
+       "esc": 1.05,
+       "fora": true
+      }
+     ],
+     "lugar": "z_mar",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.9
+     }
+    }
+   ]
+  }
+ ]
+}

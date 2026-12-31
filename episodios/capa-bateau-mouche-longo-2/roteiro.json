@@ -1,0 +1,50 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "textos": [],
+     "gente": [
+      {
+       "quem": "marinheiro",
+       "x": -1.35,
+       "z": 0.4,
+       "faz": "ombros",
+       "cara": "assustado",
+       "vira": 0.4,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "z_barco",
+       "x": 1.0,
+       "y": 0.3,
+       "z": -1.6,
+       "cheio": true,
+       "fora": true
+      }
+     ],
+     "lugar": "baia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.3
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -770,5 +770,12 @@
   "falta": [],
   "titulo": "Césio 137: o brilho azul que enganou uma cidade inteira",
   "tipo": "longo"
+ },
+ "bateau-mouche-longo": {
+  "nota": 100,
+  "chave": "Bateau Mouche",
+  "falta": [],
+  "titulo": "Bateau Mouche: pararam o barco e depois deixaram sair",
+  "tipo": "longo"
  }
 }
