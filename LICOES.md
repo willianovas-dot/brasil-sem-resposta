@@ -10,3 +10,4 @@ Escrito sozinho por `estudio/numeros.py`. Leia antes de escrever um roteiro novo
 - Vídeos longos: o que mais rende é “Silvio Santos na TV de madrugada: ele voltou MESMO?”. O que menos rende é “A cidade onde o prefeito tentou proibir a morte”.
 - Vídeos longos: quem mais segura o público é “Operação Prato: o que era aquela luz no Pará?”. Repetir o jeito de começar e o ritmo dele.
 - Vídeos longos: na maioria, a maior perda de gente é logo no começo. Começar mais rápido.
+- Assuntos que estão rendendo mais e sobem na fila: lenda.
