@@ -203,9 +203,22 @@ def olho(tela, ep, R, formato="curto", so=None):
     return P
 
 
+def engolidas(T):
+    """Frase que a voz pulou: a legenda passa depressa demais, porque o áudio dela não existe. Aconteceu no Césio (30/12/2026)."""
+    P = []
+    for t in T:
+        s = []
+        for p in t["pal"]:
+            s.append(p)
+            if p[2][-1] in ".!?":
+                if len(s) > 3 and (s[-1][1] - s[0][0]) / sum(len(q[2]) for q in s) < .034: P.append((0, t["id"], 0, f'a voz pode ter pulado a frase "{" ".join(q[2] for q in s)}"; ouça esse trecho antes de aprovar'))
+                s = []
+    return P
+
+
 def confere(tela, ep, formato="curto", tempos=None):
     ep = Path(ep); R = json.loads((ep / "roteiro.json").read_text(encoding="utf-8"))
-    T = tempos or ensaio(R["falas"]); P = papel(R, T, tela.nomes(), formato)
+    T = tempos or ensaio(R["falas"]); P = papel(R, T, tela.nomes(), formato) + (engolidas(T) if tempos else [])
     if any(g for g, *_ in P): return P  # nome ou palavra errada: nem adianta desenhar
     (ep / "tempos.json").write_text(json.dumps(T, ensure_ascii=False), encoding="utf-8")
     try:

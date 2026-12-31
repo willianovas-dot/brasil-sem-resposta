@@ -13,6 +13,9 @@ BOA = {"falas": [{"id": "f1", "texto": "O chefe chegou cedo na praça. Depois el
 class Cenas(unittest.TestCase):
     def ve(self, muda=lambda p: None):
         R = copy.deepcopy(BOA); muda(R["falas"][0]["planos"]); return " ".join(m for *_, m in cenas.papel(R, cenas.ensaio(R["falas"]), N))
+    def test_frase_pulada(self):
+        t = lambda d: [{"id": "f", "pal": [[i * d, (i + 1) * d, w] for i, w in enumerate("O segundo fez a mesma coisa.".split())]}]
+        self.assertTrue(cenas.engolidas(t(.12))); self.assertEqual(cenas.engolidas(t(.3)), [])
     def test_boa(self): self.assertEqual(self.ve(), "")
     def test_nome_errado(self): self.assertIn("objeto que não existe", self.ve(lambda p: p[1]["objetos"][0].update(tipo="xis")))
     def test_palavra_errada(self): self.assertIn("não está na fala", self.ve(lambda p: p[1].update(em="banana")))

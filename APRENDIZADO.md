@@ -86,3 +86,10 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Capa entendida em 1 segundo por quem não conhece o caso. "MANDARAM PARAR!", "ELE MOROU LÁ!", "ELE FOI ATRÁS" e "O SINAL NÃO VEIO?" são exemplos ruins: dependem de saber a história.
 - Sempre 3 capas e 3 títulos. A história começa até 0:22. Conferência: `estudio/embalagem.py`.
 - Uma pergunta só por vídeo, fácil e pessoal ("Como era o ritual na sua escola?").
+
+## Césio 137, o longo (30/12/2026)
+- A voz pulou uma frase inteira ("O segundo fez a mesma coisa") e a legenda passou correndo. A nota automática deu 10 mesmo assim. O conferidor agora avisa quando uma frase passa rápido demais: ouça esse trecho.
+- Se a imagem já conta a frase que faltou, tire a frase do texto e mostre a cena. Não gasta cota.
+- O sistema quase não usou os cenários novos da história e repetiu hospital, rua e muro. Crie os cenários antes de montar e confira se foram usados.
+- Caso com morte: velas, luzes e flores no lugar de corpo ou de rosto. Criança que morreu nunca é desenhada.
+- Coisa pequena no chão some atrás da legenda: abaixe a mira da câmera uns 0.25.
