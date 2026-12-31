@@ -736,6 +736,8 @@
   "horario": "2027-01-15T18:00",
   "pedido": 174,
   "aprovado": "2026-12-30T21:40:51-03:00",
-  "estado": "valida"
+  "estado": "enviada",
+  "link": "https://youtu.be/fT_Yz-NCY4E",
+  "fim": "2026-12-30T21:40:56-03:00"
  }
 ]
