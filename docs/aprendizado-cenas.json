@@ -43,5 +43,14 @@
   "falas_que_faltaram": 0,
   "certas": 19,
   "regras": 31
+ },
+ {
+  "ep": "cesio-137-longo",
+  "dia": "2026-12-30",
+  "cenas": 174,
+  "corrigidas": 172,
+  "falas_que_faltaram": 0,
+  "certas": 1,
+  "regras": 37
  }
 ]
