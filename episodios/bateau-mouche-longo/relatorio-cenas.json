@@ -1,0 +1,39 @@
+{
+ "cenas": 189,
+ "graves": [
+  [
+   "h04",
+   3,
+   "\"convidado\" anda até entrar no corpo de \"convidada\"; deixe pelo menos 0.8 entre os dois no fim do \"mov\", ou faça os dois irem para o mesmo lado"
+  ]
+ ],
+ "avisos": [
+  [
+   "a01b",
+   1,
+   "igual à cena anterior; mude o lugar, a ação ou o objeto"
+  ],
+  [
+   "c01",
+   0,
+   "igual à cena anterior; mude o lugar, a ação ou o objeto"
+  ],
+  [
+   "c06b",
+   2,
+   "igual à cena anterior; mude o lugar, a ação ou o objeto"
+  ],
+  [
+   "d05b",
+   0,
+   "igual à cena anterior; mude o lugar, a ação ou o objeto"
+  ],
+  [
+   "h03",
+   0,
+   "igual à cena anterior; mude o lugar, a ação ou o objeto"
+  ]
+ ],
+ "notas": [],
+ "pedidos": 11
+}
