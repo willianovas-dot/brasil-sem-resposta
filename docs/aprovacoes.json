@@ -661,5 +661,16 @@
   "estado": "enviada",
   "link": "https://youtu.be/umhegASlKuM",
   "fim": "2026-12-30T00:40:36-03:00"
+ },
+ {
+  "ep": "mascaras-de-chumbo-longo",
+  "gravacao": 52668655215,
+  "lacre": "bc995cf96046225defd64133560c5206",
+  "video": "9129ab894ea9dfa2109eb01bd903519a6d01876cf3570b5237d6b95cfb7fc1cd",
+  "titulo": "Máscaras de Chumbo: o bilhete que ninguém entendeu",
+  "horario": "2026-12-31T10:00",
+  "pedido": 169,
+  "aprovado": "2026-12-30T21:39:51-03:00",
+  "estado": "valida"
  }
 ]
