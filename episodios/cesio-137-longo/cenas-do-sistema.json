@@ -1,0 +1,7103 @@
+{
+ "titulo": "Césio 137, a história completa",
+ "estilo": 2,
+ "calmo": true,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1997": "mil novecentos e noventa e sete",
+  "1985": "mil novecentos e oitenta e cinco",
+  "1987": "mil novecentos e oitenta e sete",
+  "1992": "mil novecentos e noventa e dois",
+  "2007": "dois mil e sete",
+  "137": "cento e trinta e sete",
+  "249": "duzentas e quarenta e nove",
+  "37": "trinta e sete",
+  "29": "vinte e nove",
+  "23": "vinte e três"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Uma mulher atravessa Goiânia de ônibus com um saco pesado. Dentro dele está a coisa que faz a família dela adoecer.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.3,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "n_onibus_dentro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": -0.3,
+       "z": 0,
+       "faz": "segura",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_saco",
+       "x": 0.2,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GOIÂNIA, 1987",
+       "em": 0.05,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ]
+    },
+    {
+     "em": "Dentro",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.7
+     },
+     "objetos": [
+      {
+       "tipo": "y_saco",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "O PERIGO!",
+       "em": "adoecer",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "texto": "Ela não sabe o nome daquilo. Como uma peça de hospital foi parar ali? E quem deixou?",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "n_onibus_dentro",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "O QUE É ISSO?",
+       "de": "y_gabriela",
+       "em": "nome"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Como",
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEÇA DE HOSPITAL",
+       "em": "hospital",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "texto": "Tudo começa num prédio vazio. Era uma clínica de tratamento de câncer, na região central da cidade.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    1,
+    "A CLÍNICA VAZIA"
+   ],
+   "planos": [
+    {
+     "lugar": "predio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 6
+     },
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A CLÍNICA VAZIA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "Era",
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0,
+       "y": 0,
+       "z": -0.2,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Em 1985, a clínica mudou de endereço. Levou quase tudo. Só que uma máquina ficou para trás. E não era uma máquina qualquer.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.4
+     },
+     "objetos": [
+      {
+       "tipo": "caminhao_carga",
+       "x": -0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1985",
+       "em": "1985",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Só",
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "trás",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "texto": "Lá dentro, protegida por muito chumbo, havia uma cápsula de metal, bem pequena. Nela, menos de cem gramas de um sal de césio 137.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.5
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.3,
+       "aberta": false
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CÁPSULA DE METAL",
+       "em": "cápsula",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Nela",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.9,
+       "z": 0,
+       "esc": 1.4,
+       "aberta": false
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CÉSIO 137",
+       "em": "césio",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#4b8c5a",
+      "cor2": "#5ea36e"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "texto": "Césio 137 é um material radioativo. Dentro da máquina, usado por quem entende, ele ajuda a tratar o câncer. Solto no mundo, ele machuca o corpo sem fazer barulho, sem ter cheiro e sem avisar.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.4,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "USO MÉDICO",
+       "em": "câncer",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "em": "usado",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Solto",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "sem#2",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "SEM AVISAR!",
+       "em": "avisar",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "avisar",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "texto": "A clínica tinha a obrigação de comunicar a mudança ao órgão que cuida da energia nuclear no Brasil. Segundo o relatório internacional sobre o caso, não comunicou. E ninguém foi conferir.",
+   "tom": [
+    "serio",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "a_burocrata",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "carta",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ÓRGÃO NUCLEAR",
+       "em": "nuclear",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "em": "ao",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "em": "Segundo",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "não",
+     "lugar": "b_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "a_burocrata",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NÃO COMUNICOU!",
+       "em": "comunicou",
+       "y": 0.14,
+       "cor": "vermelho"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "texto": "Enquanto isso, o terreno virou briga na Justiça. O prédio foi sendo desmontado, aos pedaços. Sem janela, sem controle, sem ninguém de olho. Durante uns dois anos, a máquina ficou ali, esperando alguém entrar.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRIGA NA JUSTIÇA",
+       "em": "Justiça",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "predio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "objetos": [
+      {
+       "tipo": "sucata",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "em": "O#2",
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.0
+     },
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "em": "sem#2",
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "2 ANOS ABANDONADA",
+       "em": 0.4,
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "a",
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "texto": "E alguém entrou. Em setembro de 1987, dois catadores ouviram falar de uma máquina abandonada.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    2,
+    "O BRILHO AZUL"
+   ],
+   "planos": [
+    {
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto",
+       "vira": 0.5
+      },
+      {
+       "quem": "catador2",
+       "x": -0.9,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "maroto",
+       "vira": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O BRILHO AZUL",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ],
+     "entra": "cortina",
+     "objetos": []
+    },
+    {
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.4,
+        1.0,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "em": "dois",
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Para eles, aquilo era metal pesado, que dava para vender. Era trabalho. Eles soltaram a parte de cima e levaram para casa num carrinho de mão.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "clinica",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "a_forca",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "aparelho",
+       "x": 0.3,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "METAL PESADO",
+       "em": "pesado",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    },
+    {
+     "lugar": "clinica",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.4,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "a_forca",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": [],
+     "em": "Era#2"
+    },
+    {
+     "em": "e",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.3,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_carrinho",
+       "x": 0.3,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CARRINHO DE MÃO",
+       "em": "carrinho",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "texto": "Os dois começaram a passar mal logo depois. Vômito, tontura, a mão inchada. Um deles procurou um médico. E o que o médico disse? Alergia a comida.",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste"
+      },
+      {
+       "quem": "catador2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Um",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "triste",
+       "vira": 0.4
+      },
+      {
+       "quem": "a_medico18",
+       "x": 0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "É ALERGIA!",
+       "de": "a_medico18",
+       "em": "Alergia"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "texto": "Não dá para culpar só o médico. Quem ia pensar em radiação, no meio da cidade, num homem que mexia com sucata?",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Quem",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "sucata",
+       "x": 0.4,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RADIAÇÃO?",
+       "em": "radiação",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "texto": "Dias depois, com uma chave de fenda, a cápsula foi furada. E as peças foram vendidas para um ferro-velho.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.5
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.3,
+       "aberta": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "FURADA!",
+       "em": "furada",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "furada",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "E",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "segura",
+       "cara": "normal",
+       "vira": 0.4
+      },
+      {
+       "quem": "y_dono",
+       "x": 0.45,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FERRO-VELHO",
+       "em": "ferro-velho",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "texto": "Naquela noite, o dono do ferro-velho olhou para o depósito e viu uma luz azul. Saía de dentro da peça. Ele achou que era uma coisa preciosa. E levou para dentro de casa.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "y_deposito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "y_dono",
+       "x": -0.4,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado",
+       "vira": 0.4
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "e",
+     "lugar": "y_deposito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.2,
+       "cor": "#3aa2ff",
+       "raio": 0.6
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUZ AZUL",
+       "em": "azul",
+       "cor": "azul",
+       "tam": 110
+      }
+     ],
+     "sons": [
+      {
+       "em": "azul",
+       "som": "boing"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "Ele",
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "y_dono",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "texto": "Agora pense com calma. Se você nunca tivesse ouvido falar de radiação, e achasse uma pedrinha que brilha sozinha no escuro, o que você faria? Pois é. Chamaria alguém para ver.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_dono",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "radiação",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 1.0,
+       "z": 0,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PEDRINHA QUE BRILHA",
+       "em": "radiação",
+       "cor": "azul",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#2d1b4e",
+      "cor2": "#432870"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "faria",
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_dono",
+       "x": -0.4,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Chamaria",
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_dono",
+       "x": -0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.5
+      },
+      {
+       "quem": "moradora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": -0.5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.5,
+         "x": 0.1,
+         "jeito": "suave"
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "texto": "Foi o que ele fez. Vieram parentes, amigos, vizinhos. Os pedacinhos viravam pó na mão. Teve gente que ganhou um pouco de presente. E teve gente que passou na pele, como se fosse purpurina.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_dono",
+       "x": -0.7,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "bate_palma",
+       "cara": "feliz"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "pedacinhos",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 1.0,
+       "z": 0,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIRAVA PÓ",
+       "em": "pedacinhos",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#3a2559",
+      "cor2": "#543780"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "presente",
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_dono",
+       "x": -0.4,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.5
+      },
+      {
+       "quem": "moradora",
+       "x": 0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "feliz",
+       "vira": -0.5
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "pele",
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMO PURPURINA",
+       "em": "purpurina",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "texto": "Então, o primeiro carimbo. O pó brilhava mesmo no escuro? Verdade. E era isso que enganava. O perigo parecia um presente.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense",
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.3
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    },
+    {
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.8,
+      "giro": 0.3,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.3
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.45,
+       "z": 0.9,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "em": "Verdade"
+    },
+    {
+     "em": "enganava",
+     "lugar": "sala_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_dono",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ISSO ENGANAVA",
+       "em": "enganava",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "presente",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.9,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "PERIGO!",
+       "em": "presente",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#7d1b1b",
+      "cor2": "#a32e2e"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "texto": "Em poucos dias, a casa do ferro-velho virou um lugar de gente doente. E só uma pessoa ligou uma coisa na outra.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    3,
+    "A MULHER QUE DESCONFIOU"
+   ],
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_dono",
+       "x": -0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A MULHER QUE DESCONFIOU",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "pessoa",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "O nome dela era Maria Gabriela. Tinha 37 anos e era casada com o dono do ferro-velho. Ela também estava doente. No hospital, ouviu a mesma resposta: alergia.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MARIA GABRIELA (37 ANOS)",
+       "em": 0.1,
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "casada",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.3
+      },
+      {
+       "quem": "y_dono",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "hospital",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": -0.5,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "triste",
+       "vira": 0.5
+      },
+      {
+       "quem": "a_medico18",
+       "x": 0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "texto": "Só que ela reparou num detalhe. Todo mundo que passava mal tinha chegado perto daquela peça. Vizinho, parente, funcionário. Alergia não faz isso.",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELA REPAROU",
+       "em": "detalhe",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "perto",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "quem": "catador",
+       "x": 0.7,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "sucata",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Alergia",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "ALERGIA NÃO!",
+       "em": "Alergia",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "texto": "A peça já nem estava mais ali. Tinha sido vendida para outro ferro-velho. Maria Gabriela foi buscar. Colocou num saco e, com a ajuda de um funcionário, pegou um ônibus.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "sucata",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Tinha",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "catador2",
+       "x": -0.6,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "dinheiro",
+       "x": 0.15,
+       "y": 0.1,
+       "z": 0.1,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VENDIDA",
+       "em": "vendida",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "buscar",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": -0.2,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_saco",
+       "x": 0.2,
+       "y": 0.3,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "pegou",
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "objetos": [
+      {
+       "tipo": "onibus_antigo",
+       "x": -0.5,
+       "y": 0,
+       "z": 0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "texto": "É a cena do começo do vídeo. Um ônibus comum, num dia comum. E, no meio dos passageiros, a coisa mais perigosa da cidade.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "n_onibus_dentro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": -0.65,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_saco",
+       "x": 0.4,
+       "y": 0,
+       "z": -0.35,
+       "com": "y_gabriela"
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "passageiros",
+     "lugar": "n_onibus_dentro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.6,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "normal"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "sentado",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "perigosa",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 3.7
+     },
+     "objetos": [
+      {
+       "tipo": "y_saco",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "PERIGOSA!",
+       "em": "perigosa",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#8c1d1d",
+      "cor2": "#b52b2b"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "texto": "Ela chegou à Vigilância Sanitária, deixou o saco na mesa de um médico e disse que aquilo estava matando a família dela.",
+   "tom": [
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "posto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": -0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "deixou",
+     "lugar": "posto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": 0.5,
+       "para": [
+        0.3,
+        0.8,
+        0
+       ]
+      },
+      {
+       "quem": "a_medico18",
+       "x": 0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_saco",
+       "x": 0.1,
+       "y": 0.8,
+       "z": 0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "matando",
+     "lugar": "posto",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ESTÁ MATANDO|A FAMÍLIA!",
+       "de": "y_gabriela",
+       "em": "matando"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "texto": "Ela não tinha diploma nem aparelho. Só prestou atenção. Se este caso tem uma heroína, é ela. Se você também acha, deixa o seu gostei por essa mulher.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "orgulhoso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "HEROÍNA",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#3e705b",
+      "cor2": "#539177"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "atenção",
+     "lugar": "posto",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "gostei",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEIXA O GOSTEI!",
+       "em": "gostei",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "texto": "E o que fizeram com o saco? Colocaram numa cadeira, do lado de fora. Ele passou cerca de um dia ali, esperando.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    4,
+    "O SACO NA CADEIRA"
+   ],
+   "planos": [
+    {
+     "lugar": "posto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "confuso",
+       "para": [
+        0.6,
+        0.5,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_saco",
+       "x": 0.6,
+       "y": 0,
+       "z": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O SACO NA CADEIRA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina",
+     "sons": []
+    },
+    {
+     "em": "cadeira",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "y_cadeira",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "y_saco",
+       "x": 0,
+       "y": 0.55,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "esperando",
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "y_cadeira",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "y_saco",
+       "x": 0,
+       "y": 0.55,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1 DIA ESPERANDO",
+       "em": "esperando",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Na manhã seguinte, chamaram um físico que estava na cidade. Walter Mendes Ferreira, de 29 anos. Ele pegou emprestado um detector de radiação e foi ver o que era.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "WALTER MENDES (29 ANOS)",
+       "em": "Walter",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "em": "Walter",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "detector",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "y_detector",
+       "x": 0,
+       "y": 0.9,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "fundo": {
+      "cor": "#3e5b70",
+      "cor2": "#537891"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "ver",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": -1.1,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "suave",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_detector",
+       "x": 0.7,
+       "y": 0,
+       "z": -0.7,
+       "com": "y_fisico"
+      }
+     ],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "texto": "Só que, antes mesmo de chegar, o aparelho foi ao máximo. Ele virou para um lado. Máximo. Virou para o outro. Máximo.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": -0.3,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_detector",
+       "x": 0.8,
+       "y": 0,
+       "z": -0.7,
+       "com": "y_fisico"
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "lado",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": 0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        -1,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_detector",
+       "x": -0.8,
+       "y": 0,
+       "z": -0.7,
+       "com": "y_fisico"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "MÁXIMO!",
+       "em": 0.4,
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "outro",
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": -0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "assustado",
+       "para": [
+        1,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_detector",
+       "x": 0.8,
+       "y": 0,
+       "z": -0.7,
+       "com": "y_fisico"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "MÁXIMO!",
+       "em": "outro",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "texto": "E o que você pensa quando o aparelho enlouquece? Que ele quebrou. Walter voltou e trocou de detector. O segundo fez a mesma coisa.",
+   "tom": [
+    "normal",
+    "ironico",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "QUEBROU?!",
+       "de": "y_fisico",
+       "em": "quebrou"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "trocou",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": -0.3,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_detector",
+       "x": 0.9,
+       "y": 0,
+       "z": -0.7,
+       "com": "y_fisico"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OUTRO DETECTOR",
+       "em": "detector",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "mesma",
+     "lugar": "rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ]
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NOVO MÁXIMO!",
+       "em": "coisa",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "texto": "O aparelho estava ótimo. O problema estava na rua.",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": -0.15,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_detector",
+       "x": 0.8,
+       "y": 1.1,
+       "z": -0.35,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DETECTOR OK",
+       "em": "ótimo",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "texto": "E aí vem um dos momentos mais tensos dessa história. Quando ele chegou, os bombeiros já tinham uma solução para o saco. Jogar no rio.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.4,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": -0.7,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.8
+      },
+      {
+       "quem": "bombeiro",
+       "x": 0.6,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_saco",
+       "x": 0.6,
+       "y": 0.5,
+       "z": 0.2,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "bombeiros",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.2,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.8,
+        1,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_saco",
+       "x": -0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VAMOS JOGAR!",
+       "de": "bombeiro",
+       "em": "solução"
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "texto": "No rio. Se aquilo caísse na água, a sujeira poderia ir para muito longe. Walter conseguiu impedir a tempo. O prédio foi esvaziado, e ele foi atrás do ferro-velho.",
+   "tom": [
+    "suspense",
+    "serio",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "c_rio_dia",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.75,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.8,
+       "cor": "#5b9bd5"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DESASTRE AMBIENTAL",
+       "em": "longe",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Walter",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": -0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "grito",
+       "vira": 0.5
+      },
+      {
+       "quem": "bombeiro",
+       "x": 0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO FAÇA ISSO!",
+       "de": "y_fisico",
+       "em": "impedir"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "prédio",
+     "lugar": "predio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.8,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": -1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": -1.5
+        }
+       ]
+      },
+      {
+       "quem": "idoso",
+       "x": 0.8,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": 1.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EVACUAÇÃO!",
+       "em": "esvaziado",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "ferro-velho",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": -0.7,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 0.5,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "suave",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "texto": "Já fazia mais de duas semanas que a máquina tinha saído da clínica. Por onde aquele pó tinha andado?",
+   "tom": [
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "16 DIAS SOLTO",
+       "em": "semanas",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "fundo": {
+      "cor": "#8a78c9",
+      "cor2": "#9c8bd6"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "pó",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      },
+      {
+       "quem": "catador",
+       "x": 0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "texto": "Para descobrir, a cidade precisou de um lugar enorme. Escolheram um estádio.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    5,
+    "A FILA NO ESTÁDIO"
+   ],
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "y_fisico",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A FILA NO ESTÁDIO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "Em vez de torcida, fila. Um por um, cada morador parava, abria os braços, e alguém passava o detector. Se ficasse quieto, podia ir para casa. Se apitasse, não.",
+   "tom": [
+    "serio",
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "estadio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.8
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio"
+      },
+      {
+       "quem": "idoso",
+       "x": -0.2,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio"
+      },
+      {
+       "quem": "catador2",
+       "x": 0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "estadio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "serio"
+      }
+     ],
+     "em": "cada",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "detector",
+     "lugar": "estadio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.45,
+        1.2,
+        0
+       ]
+      },
+      {
+       "quem": "moradora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_detector",
+       "x": -0.15,
+       "y": 1.2,
+       "z": -0.7,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "casa",
+     "lugar": "estadio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIBERADO!",
+       "em": "casa",
+       "cor": "verde",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "texto": "Foram medidas mais de cento e doze mil pessoas. Duzentas e quarenta e nove estavam contaminadas. Em muitas delas, o pó estava só na roupa e no sapato.",
+   "tom": [
+    "normal",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      },
+      {
+       "quem": "moradora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "112 MIL EXAMINADOS",
+       "em": "doze",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Duzentas",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "249 CONTAMINADOS",
+       "em": "contaminadas",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "roupa",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e02b",
+   "texto": "Quem tinha engolido o pó precisava tirar aquilo de dentro do corpo. E aqui a história faz uma coisa estranha. O remédio também era azul. Azul da Prússia, um pigmento usado em tinta, que gruda no césio e ajuda o corpo a jogar fora.",
+   "tom": [
+    "normal",
+    "suspense",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": -0.4,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_remedio",
+       "x": 0.2,
+       "y": 1.0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "em": "E",
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "remédio",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.55,
+       0
+      ],
+      "dist": 3.9
+     },
+     "objetos": [
+      {
+       "tipo": "y_remedio",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "REMÉDIO AZUL",
+       "em": "azul",
+       "cor": "azul",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Prússia",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "y_remedio",
+       "x": 0.4,
+       "y": 1.0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "que",
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": 0.25
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "texto": "Os casos mais graves foram levados para um hospital da Marinha, no Rio de Janeiro. Quatro pessoas morreram em outubro de 1987. Dois funcionários do ferro-velho, uma menina de seis anos e Maria Gabriela.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      },
+      {
+       "quem": "y_gabriela",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RIO DE JANEIRO",
+       "em": "Janeiro",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Quatro",
+     "lugar": "noite_campo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": -0.6,
+       "y": 1.6,
+       "z": -1,
+       "esc": 0.35,
+       "cor": "#ffe9b0"
+      },
+      {
+       "tipo": "luz",
+       "x": -0.2,
+       "y": 1.9,
+       "z": -1,
+       "esc": 0.35,
+       "cor": "#ffe9b0",
+       "id": "b"
+      },
+      {
+       "tipo": "luz",
+       "x": 0.2,
+       "y": 1.9,
+       "z": -1,
+       "esc": 0.35,
+       "cor": "#ffe9b0",
+       "id": "c"
+      },
+      {
+       "tipo": "luz",
+       "x": 0.6,
+       "y": 1.6,
+       "z": -1,
+       "esc": 0.35,
+       "cor": "#ffe9b0",
+       "id": "d"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 MORTES",
+       "em": "morreram",
+       "cor": "vermelho",
+       "tam": 130
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Dois",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Gabriela",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MARIA GABRIELA",
+       "em": "Gabriela",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "texto": "A mulher que ajudou a salvar tanta gente não conseguiu se salvar.",
+   "tom": [
+    "serio"
+   ],
+   "pausa": 0.8,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "y_gabriela",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#2f3f78",
+      "cor2": "#3a4c8c"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "texto": "Hoje, em Goiânia, o dia 23 de outubro é dedicado a ela.",
+   "tom": [
+    "normal"
+   ],
+   "pausa": 0.5,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "23 DE OUTUBRO",
+       "em": "outubro",
+       "cor": "amarelo",
+       "tam": 120
+      }
+     ],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "texto": "E o enterro? Deveria ser um momento de silêncio. Mas parte dos moradores achou que os caixões iam contaminar o cemitério. E jogaram pedras.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "objetos": [
+      {
+       "tipo": "y_caixao",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "moradores",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": 0.5
+      },
+      {
+       "quem": "idoso",
+       "x": 0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "vira": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VAI CONTAMINAR!",
+       "de": "idoso",
+       "em": "cemitério"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "pedras",
+     "lugar": "b_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "bravo"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "JOGARAM PEDRAS!",
+       "em": "pedras",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "pedras",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "texto": "Os caixões eram revestidos de chumbo, justamente para proteger todo mundo. Mas o medo não lê explicação. E ele estava só começando.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "y_caixao",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAIXÕES DE CHUMBO",
+       "em": "chumbo",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#4fb3a5",
+      "cor2": "#6cc7b8"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "medo",
+     "lugar": "rua_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "texto": "O pó ficou em alguns pontos de Goiânia. O medo se espalhou pelo Brasil inteiro.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    6,
+    "O MEDO VAI MAIS LONGE"
+   ],
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.6,
+       "cor": "#5b9bd5"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O MEDO VAI MAIS LONGE",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Brasil",
+     "lugar": "rua_antiga",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Quem dizia que era de Goiás era recusado em hotel. Era barrado em restaurante e em aeroporto. Produto do estado encalhava. Tinha gente que recusava até o dinheiro.",
+   "tom": [
+    "serio",
+    "serio",
+    "normal",
+    "ironico"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "predio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "secretaria",
+       "x": -0.6,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "RECUSADA EM HOTEL",
+       "em": "hotel",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "restaurante",
+     "lugar": "n_aeroporto",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": 0.5
+      },
+      {
+       "quem": "campista",
+       "x": 0.5,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Produto",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "caixa_sapato",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRODUTOS ENCALHADOS",
+       "em": "encalhava",
+       "cor": "amarelo",
+       "tam": 90
+      }
+     ],
+     "fundo": {
+      "cor": "#e67e22",
+      "cor2": "#d35400"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "texto": "Pare um segundo nisso. A pessoa morava longe do acidente, nunca viu o pó e estava com a saúde perfeita. E mesmo assim era tratada como se fosse a doença.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.0,
+         "jeito": "suave",
+         "x": 0.3
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "nunca",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SAÚDE PERFEITA",
+       "em": "perfeita",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "tratada",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "torcedor",
+       "x": -0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "bravo",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SAI DAQUI!",
+       "de": "torcedor",
+       "em": "doença"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "texto": "Então, outro carimbo. Todo mundo de Goiás estava contaminado? Lenda. Foram 249 pessoas, numa cidade com perto de um milhão de moradores.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "selos": [
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TODO MUNDO?",
+       "em": "contaminado",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "carimbo",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "em": "Lenda",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "CONTAMINADOS:|249 DE 1 MILHÃO",
+       "fundo": "#d0453a"
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.65,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#d0453a",
+      "cor2": "#e0554a"
+     },
+     "gente": [],
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "texto": "Enquanto isso, começou uma limpeza que o país nunca tinha visto. Casas foram derrubadas. A terra dos quintais foi arrancada. Roupa, móvel, carro, árvore: o que não dava para limpar virava lixo radioativo.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "vila",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": 0.5
+      },
+      {
+       "quem": "bombeiro",
+       "x": 0.5,
+       "z": 0,
+       "faz": "marcha",
+       "cara": "serio",
+       "vira": -0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A LIMPEZA",
+       "em": "limpeza",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Casas",
+     "lugar": "y_ruina",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.8
+     },
+     "objetos": [
+      {
+       "tipo": "sucata",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "DERRUBADAS!",
+       "em": "derrubadas",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Roupa",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.8,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tambor",
+       "x": 0,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "tambor",
+       "x": 0.6,
+       "y": 0,
+       "z": -0.1,
+       "id": "t2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LIXO RADIOATIVO",
+       "em": "radioativo",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "texto": "Imagine sair de casa com a roupa do corpo e saber que muita coisa não vai voltar. Nem o sofá, nem as cartas, nem o brinquedo preferido.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "triste",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.0,
+         "jeito": "suave",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Nem",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "e_boneco",
+       "x": -0.5,
+       "y": 0.1,
+       "z": 0,
+       "esc": 1.1
+      },
+      {
+       "tipo": "carta",
+       "x": 0.5,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PERDIDOS PARA SEMPRE",
+       "em": "preferido",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "texto": "E onde se guarda uma cidade em pedaços? Foram cerca de seis mil toneladas, por causa de menos de cem gramas. Tudo foi para Abadia de Goiás, ali do lado.",
+   "tom": [
+    "suspense",
+    "surpresa",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.8
+     },
+     "objetos": [
+      {
+       "tipo": "tambor",
+       "x": -0.8,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "tambor",
+       "x": -0.2,
+       "y": 0,
+       "z": 0,
+       "id": "t2"
+      },
+      {
+       "tipo": "caminhao_carga",
+       "x": 0.8,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "6 MIL TONELADAS",
+       "em": "toneladas",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "por",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MENOS DE 100g",
+       "em": "cem",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Tudo",
+     "lugar": "estrada",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 6.5,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "caminhao_carga",
+       "x": -1.2,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.0,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h06b",
+   "texto": "Só que ninguém queria aquele lixo por perto. Os tambores ficaram anos num lugar provisório. O depósito definitivo só foi inaugurado em 1997, dez anos depois do acidente.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "terreno_chuva",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.6,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tambor",
+       "x": 0.15,
+       "y": 0,
+       "z": 0.1,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Os",
+     "lugar": "terreno_chuva",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.6,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.6,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo",
+       "vira": 0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUGAR PROVISÓRIO",
+       "em": "provisório",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "O",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 5.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "tecnico",
+       "x": -0.7,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tambor",
+       "x": 0.1,
+       "y": 0,
+       "z": 0
+      },
+      {
+       "tipo": "tambor",
+       "x": 0.7,
+       "y": 0,
+       "z": 0,
+       "id": "t2"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1997: DEFINITIVO",
+       "em": "1997",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "texto": "Quem passa vê dois morros com grama, bem tranquilos. Embaixo da grama tem concreto. E, embaixo do concreto, está 1987. Vai precisar de vigia por uns trezentos anos.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "morro",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.5
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 0.5
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Embaixo",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "tambor",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CONCRETO E 1987",
+       "em": "concreto",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Vai",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIGIA POR 300 ANOS",
+       "em": "trezentos",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "Falta a pergunta do começo. Quem deixou isso acontecer?",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "capitulo": [
+    7,
+    "QUEM DEIXOU?"
+   ],
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "7",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEM DEIXOU?",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Os catadores? O dono do ferro-velho? Eles não sabiam. Ninguém contou.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.8,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": 0.4
+      },
+      {
+       "quem": "catador2",
+       "x": -0.2,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": 0.4
+      },
+      {
+       "quem": "y_dono",
+       "x": 0.7,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "confuso",
+       "vira": -0.4
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Eles",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NINGUÉM CONTOU!",
+       "em": "contou",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "texto": "A Justiça olhou para quem deveria saber. Em 1992, responsáveis ligados à clínica foram condenados por homicídio culposo, que é quando não existe intenção de matar. Eles se defenderam no processo, mas a Justiça manteve a condenação. A pena passou de três anos.",
+   "tom": [
+    "serio",
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "a_burocrata",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1992: CONDENADOS",
+       "em": "condenados",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "responsáveis",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "que",
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_burocrata",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "triste",
+       "vira": 0.4
+      },
+      {
+       "quem": "juiz",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "mas",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "faz": "martela",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "martelo",
+       "x": 0,
+       "com": "juiz",
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "+ DE 3 ANOS",
+       "em": "três",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "sons": [
+      {
+       "em": "manteve",
+       "som": "toc"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "texto": "E sabe como ela foi cumprida? Trocaram a prisão por prestação de serviços. Poucos anos depois, veio o perdão, e o caso criminal foi encerrado.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_burocrata",
+       "x": 0,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Poucos",
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "CASO ENCERRADO!",
+       "em": "encerrado",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "encerrado",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "texto": "O órgão que deveria fiscalizar também foi condenado, em outro processo. Teve que pagar indenização e garantir atendimento às vítimas.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": -0.5,
+       "z": 0,
+       "faz": "martela",
+       "cara": "serio"
+      },
+      {
+       "quem": "a_burocrata",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ÓRGÃO CONDENADO",
+       "em": "condenado",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Teve",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": -0.4,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "texto": "Agora, a parte que ninguém conseguiu fechar. Quantas pessoas o césio matou? O número oficial é quatro. A associação das vítimas fala em cerca de sessenta, contando quem adoeceu nos anos seguintes.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.6,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "O",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "objetos": [
+      {
+       "tipo": "k_conta",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "texto": "OFICIAL:|4 MORTES",
+       "fundo": "#5b9bd5"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "A#2",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "triste"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.5,
+       "z": 0,
+       "faz": "fala",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ASSOCIAÇÃO: 60",
+       "em": "sessenta",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "contando",
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "texto": "Quem está certo? Provar que uma doença de hoje veio daquele pó é muito difícil. E esse carimbo ninguém gosta de usar. Sem resposta.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.6,
+   "musica": "suspense",
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.45,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso",
+       "vira": 0.3
+      },
+      {
+       "quem": "idoso",
+       "x": 0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.3
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DIFÍCIL PROVAR",
+       "em": "difícil",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "hoje",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "carimbo",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true,
+      "livre": true,
+      "giro": 0
+     },
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.65,
+       "z": 0.9,
+       "texto": "SEM RESPOSTA",
+       "abre": "resposta",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "fundo": {
+      "cor": "#3b3b3b",
+      "cor2": "#222222"
+     },
+     "sons": [
+      {
+       "em": "resposta",
+       "som": "batida"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "texto": "Até o brilho guarda um segredo. Os cientistas têm explicações para aquela luz azul, mas o que acontecia exatamente dentro do pó nunca foi esclarecido de vez.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 0.4,
+       "y": 1.2,
+       "z": 0,
+       "esc": 0.8,
+       "cor": "#00c8ff"
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "laboratorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.5,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "cientista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LUZ AZUL",
+       "em": "azul",
+       "cor": "azul",
+       "tam": 96
+      }
+     ],
+     "sons": [],
+     "em": "Os"
+    },
+    {
+     "em": "exatamente",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "capsula",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#1a2a3a",
+      "cor2": "#0d1520"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z01",
+   "texto": "Hoje, no lugar da clínica, existe um centro de convenções. No terreno da casa onde abriram a máquina, não existe nada. Só concreto, e a proibição de construir.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "predio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0.8,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "normal",
+       "para": [
+        -0.5,
+        1.5,
+        0
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CENTRO DE CONVENÇÕES",
+       "em": "centro",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "terreno",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "catador",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0.5
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Só",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       0.9,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "y_aviso",
+       "x": 0.6,
+       "y": 0,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "gente": [
+      {
+       "quem": "policial",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROIBIDO CONSTRUIR",
+       "em": "proibição",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z02",
+   "texto": "E lembra que ninguém sabia que aquilo era perigoso? Em 2007, o mundo ganhou um símbolo novo de radiação. Ele tem uma caveira e uma pessoa correndo. Foi testado com gente de onze países, incluindo o Brasil, para qualquer um entender: não toque, saia daqui.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "liso",
+     "fundo": {
+      "cor": "#2c3e50",
+      "cor2": "#1a252f"
+     },
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "y_aviso",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SÍMBOLO NOVO (2007)",
+       "em": "2007",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "o",
+     "lugar": "predio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "confuso"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "caveira",
+     "lugar": "predio_noite",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "y_aviso",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAVEIRA E FUGA",
+       "em": "caveira",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "testado",
+     "lugar": "praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "turista",
+       "x": -0.6,
+       "z": 0,
+       "faz": "olha_relogio",
+       "cara": "confuso",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TESTE EM 11 PAÍSES",
+       "em": "países",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "entender",
+     "lugar": "rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "campista",
+       "x": 0,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2,
+         "jeito": "reto",
+         "x": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "NÃO TOQUE!",
+       "de": "campista",
+       "em": "toque"
+      },
+      {
+       "tipo": "estouro",
+       "texto": "SAIA DAQUI!",
+       "em": "saia",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z03",
+   "texto": "Mais de mil pessoas ainda são acompanhadas pelos médicos em Goiânia. Para elas, 1987 não acabou.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "a_medico18",
+       "x": -0.45,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.3
+      },
+      {
+       "quem": "idoso",
+       "x": 0.45,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MAIS DE 1.000",
+       "em": "mil",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "1987",
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -0.5,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "triste",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0.6,
+       "y": 0,
+       "z": 0.2,
+       "esc": 1.0,
+       "tela": "1987"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1987 NÃO ACABOU",
+       "em": "1987",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z04",
+   "texto": "Agora me conta. O que falavam do césio na sua casa? Escreve aqui, eu quero ler.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "O QUE DIZIAM?",
+       "de": "narrador",
+       "em": "conta"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Escreve",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMENTA AÍ!",
+       "em": "ler",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z05",
+   "texto": "Se inscreve para conhecer os outros casos. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "k_mesa",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 2.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": -0.5,
+       "faz": "aponta",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Este",
+     "lugar": "liso",
+     "fundo": {
+      "cor": "#ffc93a",
+      "cor2": "#ffdb70"
+     },
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASIL SEM RESPOSTA",
+       "em": "Brasil",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "liso",
+     "entra": "cortina",
+     "fundo": {
+      "cor": "#1d3f6e",
+      "cor2": "#2b5c9a"
+     },
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "normal",
+       "vira": 0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
