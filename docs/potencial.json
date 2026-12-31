@@ -1,5 +1,5 @@
 {
- "quando": "2026-12-31T05:46-03:00",
+ "quando": "2026-12-31T06:38-03:00",
  "videos": {
   "bateau-mouche-longo": {
    "nota": 62,
@@ -29,6 +29,19 @@
     "procura subiu 46% na semana",
     "muito buscado no YouTube",
     "assunto que rende pouco no canal"
+   ]
+  },
+  "ratanaba-longo": {
+   "nota": 34,
+   "partes": [
+    30,
+    0,
+    3,
+    1
+   ],
+   "motivos": [
+    "1.395 leituras na Wikipédia no mês",
+    "procura subiu 134% na semana"
    ]
   },
   "aviao-varig": {

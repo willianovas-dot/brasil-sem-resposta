@@ -95,5 +95,21 @@
   "segundos": 620,
   "melhorar": [],
   "nota_anterior": 9.3
+ },
+ {
+  "ep": "ratanaba-longo",
+  "dia": "2026-12-31",
+  "nota": 10.0,
+  "clique_e_comeco": 10,
+  "desenho": 10,
+  "som": 10.0,
+  "volume": -14.4,
+  "comeco_meio_fim": [
+   -15.2,
+   -13.9,
+   -12.8
+  ],
+  "segundos": 659,
+  "melhorar": []
  }
 ]
