@@ -11,12 +11,13 @@
      "gente": [
       {
        "quem": "r_arqueologa",
-       "x": 1.75,
-       "z": 1.6,
+       "x": -2.75,
+       "z": -1.2,
        "faz": "susto",
        "cara": "grito",
-       "vira": -0.4,
-       "fora": true
+       "vira": 0.5,
+       "fora": true,
+       "y": 0.7
       }
      ],
      "objetos": [],
@@ -28,11 +29,11 @@
       "zoom": 0,
       "fixo": true,
       "mira": [
-       0,
-       2.1,
+       -1.5,
+       2.3,
        0
       ],
-      "dist": 4.8
+      "dist": 1.6
      }
     }
    ]
