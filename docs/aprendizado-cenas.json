@@ -61,5 +61,14 @@
   "falas_que_faltaram": 0,
   "certas": 49,
   "regras": 42
+ },
+ {
+  "ep": "ratanaba-longo",
+  "dia": "2026-12-31",
+  "cenas": 177,
+  "corrigidas": 84,
+  "falas_que_faltaram": 0,
+  "certas": 53,
+  "regras": 46
  }
 ]
