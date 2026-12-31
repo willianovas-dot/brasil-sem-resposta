@@ -700,5 +700,16 @@
   "estado": "enviada",
   "link": "https://youtu.be/UolpT2rfbpU",
   "fim": "2026-12-30T21:40:31-03:00"
+ },
+ {
+  "ep": "quilombo-do-quaritere",
+  "gravacao": 52095453445,
+  "lacre": "18da9cd96073f9d53e89292c89e9d61a",
+  "video": "",
+  "titulo": "Tereza de Benguela, a rainha que tinha um parlamento #shorts",
+  "horario": "2027-01-15T07:00",
+  "pedido": 172,
+  "aprovado": "2026-12-30T21:40:34-03:00",
+  "estado": "valida"
  }
 ]
