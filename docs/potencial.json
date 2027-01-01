@@ -1,72 +1,72 @@
 {
- "quando": "2026-12-31T22:55-03:00",
+ "quando": "2027-01-01T04:02-03:00",
  "videos": {
   "cesio-137-longo": {
-   "nota": 40,
+   "nota": 41,
    "partes": [
     43,
-    0,
-    3,
-    -6
-   ],
-   "motivos": [
-    "6.493 leituras na Wikipédia no mês",
-    "procura subiu 46% na semana",
-    "muito buscado no YouTube",
-    "assunto que rende pouco no canal"
-   ]
-  },
-  "ratanaba-longo": {
-   "nota": 36,
-   "partes": [
-    30,
-    0,
-    3,
-    3
-   ],
-   "motivos": [
-    "1.395 leituras na Wikipédia no mês",
-    "procura subiu 134% na semana",
-    "assunto que já rende no canal"
-   ]
-  },
-  "edificio-joelma-longo": {
-   "nota": 36,
-   "partes": [
-    38,
     0,
     3,
     -5
    ],
    "motivos": [
-    "5.305 leituras na Wikipédia no mês",
+    "6.503 leituras na Wikipédia no mês",
+    "procura subiu 53% na semana",
+    "muito buscado no YouTube",
     "assunto que rende pouco no canal"
    ]
   },
-  "cabeca-de-cuia": {
-   "nota": 23,
+  "edificio-joelma-longo": {
+   "nota": 37,
    "partes": [
-    18,
+    39,
+    0,
+    3,
+    -5
+   ],
+   "motivos": [
+    "5.334 leituras na Wikipédia no mês",
+    "procura subiu 23% na semana",
+    "assunto que rende pouco no canal"
+   ]
+  },
+  "ratanaba-longo": {
+   "nota": 35,
+   "partes": [
+    30,
+    0,
+    3,
+    2
+   ],
+   "motivos": [
+    "1.413 leituras na Wikipédia no mês",
+    "procura subiu 144% na semana"
+   ]
+  },
+  "cabeca-de-cuia": {
+   "nota": 22,
+   "partes": [
+    17,
     0,
     5,
     0
    ],
    "motivos": [
-    "375 leituras na Wikipédia no mês",
-    "procura subiu 32% na semana"
+    "381 leituras na Wikipédia no mês",
+    "procura subiu 27% na semana"
    ]
   },
   "aviao-varig": {
-   "nota": 21,
+   "nota": 22,
    "partes": [
     12,
     10,
     5,
-    -6
+    -5
    ],
    "motivos": [
-    "a data da história é daqui a 30 dias",
-    "645 leituras na Wikipédia no mês",
+    "a data da história é daqui a 29 dias",
+    "641 leituras na Wikipédia no mês",
     "assunto que rende pouco no canal"
    ]
   },
@@ -79,55 +79,57 @@
     0
    ],
    "motivos": [
-    "1.203 leituras na Wikipédia no mês"
-   ]
-  },
-  "pedra-da-gavea": {
-   "nota": 19,
-   "partes": [
-    12,
-    0,
-    5,
-    2
-   ],
-   "motivos": [
-    "592 leituras na Wikipédia no mês"
-   ]
-  },
-  "preguica-gigante": {
-   "nota": 19,
-   "partes": [
-    12,
-    0,
-    5,
-    2
-   ],
-   "motivos": [
-    "298 leituras na Wikipédia no mês"
+    "1.186 leituras na Wikipédia no mês"
    ]
   },
   "mae-do-ouro": {
-   "nota": 18,
+   "nota": 19,
    "partes": [
-    13,
+    14,
     0,
     5,
     0
    ],
    "motivos": [
-    "244 leituras na Wikipédia no mês"
+    "249 leituras na Wikipédia no mês",
+    "procura subiu 21% na semana"
    ]
   },
   "meteorito-bendego": {
-   "nota": 18,
+   "nota": 19,
    "partes": [
-    13,
+    14,
     0,
     5,
     0
    ],
    "motivos": [
-    "658 leituras na Wikipédia no mês"
+    "656 leituras na Wikipédia no mês",
+    "procura subiu 21% na semana"
+   ]
+  },
+  "pedra-da-gavea": {
+   "nota": 18,
+   "partes": [
+    12,
+    0,
+    5,
+    1
+   ],
+   "motivos": [
+    "582 leituras na Wikipédia no mês"
+   ]
+  },
+  "preguica-gigante": {
+   "nota": 18,
+   "partes": [
+    12,
+    0,
+    5,
+    1
+   ],
+   "motivos": [
+    "301 leituras na Wikipédia no mês"
    ]
   },
   "zeppelin-no-brasil": {
@@ -139,7 +141,7 @@
     0
    ],
    "motivos": [
-    "530 leituras na Wikipédia no mês"
+    "516 leituras na Wikipédia no mês"
    ]
   },
   "boi-voador": {
@@ -151,7 +153,7 @@
     0
    ],
    "motivos": [
-    "158 leituras na Wikipédia no mês"
+    "157 leituras na Wikipédia no mês"
    ]
   },
   "villas-boas": {
@@ -163,21 +165,34 @@
     -4
    ],
    "motivos": [
-    "525 leituras na Wikipédia no mês",
+    "522 leituras na Wikipédia no mês",
     "procura subiu 20% na semana",
     "assunto que rende pouco no canal"
    ]
   },
   "meneghetti": {
-   "nota": 15,
+   "nota": 14,
    "partes": [
-    10,
+    9,
     0,
     5,
     0
    ],
    "motivos": [
-    "439 leituras na Wikipédia no mês"
+    "414 leituras na Wikipédia no mês"
+   ]
+  },
+  "soldados-da-borracha": {
+   "nota": 14,
+   "partes": [
+    9,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "213 leituras na Wikipédia no mês",
+    "procura subiu 25% na semana"
    ]
   },
   "submarinos-1942": {
@@ -189,19 +204,7 @@
     0
    ],
    "motivos": [
-    "285 leituras na Wikipédia no mês"
-   ]
-  },
-  "soldados-da-borracha": {
-   "nota": 12,
-   "partes": [
-    7,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "200 leituras na Wikipédia no mês"
+    "266 leituras na Wikipédia no mês"
    ]
   },
   "pisadeira": {
@@ -213,7 +216,7 @@
     0
    ],
    "motivos": [
-    "14 leituras na Wikipédia no mês"
+    "15 leituras na Wikipédia no mês"
    ]
   },
   "cafe-contrabandeado": {
@@ -225,7 +228,7 @@
     0
    ],
    "motivos": [
-    "207 leituras na Wikipédia no mês"
+    "206 leituras na Wikipédia no mês"
    ]
   },
   "dinossauros-uberaba": {
@@ -237,7 +240,7 @@
     0
    ],
    "motivos": [
-    "183 leituras na Wikipédia no mês"
+    "185 leituras na Wikipédia no mês"
    ]
   },
   "santo-do-pau-oco": {
@@ -249,20 +252,7 @@
     0
    ],
    "motivos": [
-    "205 leituras na Wikipédia no mês"
-   ]
-  },
-  "camisa-amarela": {
-   "nota": 9,
-   "partes": [
-    4,
-    0,
-    5,
-    0
-   ],
-   "motivos": [
-    "110 leituras na Wikipédia no mês",
-    "procura subiu 35% na semana"
+    "201 leituras na Wikipédia no mês"
    ]
   },
   "proibido-morrer": {
@@ -275,6 +265,18 @@
    ],
    "motivos": []
   },
+  "camisa-amarela": {
+   "nota": 7,
+   "partes": [
+    2,
+    0,
+    5,
+    0
+   ],
+   "motivos": [
+    "110 leituras na Wikipédia no mês"
+   ]
+  },
   "tunguska-brasileiro": {
    "nota": 7,
    "partes": [
@@ -284,7 +286,7 @@
     0
    ],
    "motivos": [
-    "94 leituras na Wikipédia no mês"
+    "93 leituras na Wikipédia no mês"
    ]
   },
   "sementes-de-borracha": {
@@ -296,7 +298,7 @@
     0
    ],
    "motivos": [
-    "75 leituras na Wikipédia no mês"
+    "77 leituras na Wikipédia no mês"
    ]
   },
   "eclipse-de-sobral": {
@@ -308,14 +310,14 @@
     0
    ],
    "motivos": [
-    "88 leituras na Wikipédia no mês",
-    "procura subiu 21% na semana"
+    "85 leituras na Wikipédia no mês",
+    "procura subiu 27% na semana"
    ]
   },
   "dia-virou-noite": {
-   "nota": 7,
+   "nota": 6,
    "partes": [
-    2,
+    1,
     0,
     5,
     0
@@ -323,9 +325,9 @@
    "motivos": []
   },
   "lobisomem-de-joanopolis": {
-   "nota": 7,
+   "nota": 6,
    "partes": [
-    2,
+    1,
     0,
     5,
     0
@@ -351,7 +353,7 @@
     0
    ],
    "motivos": [
-    "114 leituras na Wikipédia no mês"
+    "113 leituras na Wikipédia no mês"
    ]
   }
  }

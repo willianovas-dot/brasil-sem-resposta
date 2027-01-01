@@ -4,7 +4,7 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "roubo-da-taca, taca-da-copa",
-  "nota": 27
+  "nota": 28
  },
  {
   "nome": "ET de Varginha",
@@ -19,7 +19,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 58
+  "nota": 59
  },
  {
   "nome": "O padre dos balões",
@@ -37,7 +37,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "cuidado": "É lenda: deixar isso bem claro",
-  "nota": 44,
+  "nota": 42,
   "escolhido": 2,
   "pasta": "mapinguari, mapinguari-longo"
  },
@@ -56,7 +56,7 @@
   "curto": "agendado",
   "longo": "esperando aprovação",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 75,
+  "nota": 78,
   "pasta": "cesio-137, cesio-137-longo"
  },
  {
@@ -65,7 +65,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 74,
+  "nota": 62,
   "pasta": "bateau-mouche, bateau-mouche-longo"
  },
  {
@@ -83,7 +83,7 @@
   "curto": "agendado",
   "longo": "esperando aprovação",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 62,
+  "nota": 65,
   "pasta": "edificio-joelma, edificio-joelma-longo"
  },
  {
@@ -91,7 +91,7 @@
   "resumo": "A cidade que o dono da Ford criou na Amazônia",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 51,
+  "nota": 50,
   "pasta": "fordlandia"
  },
  {
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 21,
+  "nota": 23,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -117,7 +117,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "loira-do-banheiro, loira-do-banheiro-longo",
-  "nota": 59
+  "nota": 55
  },
  {
   "nome": "Manuscrito 512",
@@ -125,7 +125,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "manuscrito-512",
-  "nota": 30
+  "nota": 33
  },
  {
   "nome": "Pedra da Gávea",
@@ -133,7 +133,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-da-gavea",
-  "nota": 27
+  "nota": 29
  },
  {
   "nome": "Serra Pelada",
@@ -142,7 +142,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "serra-pelada",
-  "nota": 62
+  "nota": 64
  },
  {
   "nome": "O Titanic brasileiro",
@@ -151,7 +151,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "titanic-brasileiro",
-  "nota": 29
+  "nota": 34
  },
  {
   "nome": "Chupacabra",
@@ -160,7 +160,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "chupacabra",
-  "nota": 40
+  "nota": 39
  },
  {
   "nome": "O avião da Varig que sumiu",
@@ -178,7 +178,7 @@
   "curto": "agendado",
   "longo": "esperando aprovação",
   "pasta": "ratanaba, ratanaba-longo",
-  "nota": 61
+  "nota": 60
  },
  {
   "nome": "Pedra do Ingá",
@@ -186,7 +186,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "pedra-do-inga",
-  "nota": 41
+  "nota": 39
  },
  {
   "nome": "Macaco Tião",
@@ -200,7 +200,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "preguica-gigante",
-  "nota": 12
+  "nota": 14
  },
  {
   "nome": "O roubo do Banco Central",
@@ -265,7 +265,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 34
+  "nota": 32
  },
  {
   "nome": "A guerra da lagosta",
@@ -310,7 +310,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "voo-varig-254",
-  "nota": 44
+  "nota": 43
  },
  {
   "nome": "Lampião e o filme",
@@ -652,7 +652,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 11,
-  "nota": 52
+  "nota": 53
  },
  {
   "nome": "Furacão Catarina",
@@ -661,7 +661,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 10,
-  "nota": 41
+  "nota": 45
  },
  {
   "nome": "A noiva de Paranapiacaba",
@@ -685,7 +685,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 7,
-  "nota": 36
+  "nota": 37
  },
  {
   "nome": "Negrinho do Pastoreio",
@@ -693,7 +693,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 6,
-  "nota": 39
+  "nota": 35
  },
  {
   "nome": "Capelobo",
@@ -701,7 +701,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 5,
-  "nota": 41
+  "nota": 38
  },
  {
   "nome": "O bebê-diabo",
@@ -716,36 +716,28 @@
   "resumo": "A montanha de topo reto que inspirou um mundo perdido",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 66
+  "nota": 62
  },
  {
   "nome": "Matinta Pereira",
   "resumo": "A velha que assobia de noite e pede tabaco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 61
+  "nota": 58
  },
  {
   "nome": "Lençóis Maranhenses",
   "resumo": "O deserto que enche de lagoa",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 56
+  "nota": 57
  },
  {
   "nome": "Revolta dos Malês",
   "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 54
- },
- {
-  "nome": "A fuga de helicóptero do Escadinha",
-  "resumo": "Saiu do presídio pelo ar, em 1985",
-  "curto": "na fila",
-  "longo": "na fila",
-  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 50
+  "nota": 53
  },
  {
   "nome": "Tiradentes: a cabeça que sumiu",
@@ -753,14 +745,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 50
- },
- {
-  "nome": "O milagre do Padre Cícero",
-  "resumo": "A hóstia que teria virado sangue, em 1889",
-  "curto": "na fila",
-  "longo": "na fila",
-  "nota": 49
+  "nota": 51
  },
  {
   "nome": "Ronald Biggs no Rio",
@@ -768,6 +753,13 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 49
+ },
+ {
+  "nome": "O milagre do Padre Cícero",
+  "resumo": "A hóstia que teria virado sangue, em 1889",
+  "curto": "na fila",
+  "longo": "na fila",
   "nota": 48
  },
  {
@@ -776,13 +768,21 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 40
+  "nota": 41
  },
  {
   "nome": "A pororoca",
   "resumo": "A onda que sobe o rio e derruba barranco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 40
+  "nota": 34
+ },
+ {
+  "nome": "A fuga de helicóptero do Escadinha",
+  "resumo": "Saiu do presídio pelo ar, em 1985",
+  "curto": "na fila",
+  "longo": "na fila",
+  "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
+  "nota": 32
  }
 ]
