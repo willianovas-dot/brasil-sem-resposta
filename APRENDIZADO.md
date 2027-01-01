@@ -112,4 +112,4 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 
 ## Anúncio não ensina (1/1/2027, pedido do William)
 - Visualização paga não mostra se o público gostou. As lições, os pesos dos temas, a comparação entre vídeos e a retenção usam só quem chegou de graça (`so_de_graca` em `estudio/numeros.py`).
-- O YouTube fecha os anúncios com 1 ou 2 dias de atraso. Até lá o sistema estima pela média dos 2 últimos dias: não tire conclusão forte de um vídeo anunciado ontem.
+- O YouTube fecha os anúncios com 2 ou 3 dias de atraso. Até lá o sistema estima pela média dos 2 últimos dias: não tire conclusão forte de um vídeo anunciado ontem.
