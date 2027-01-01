@@ -91,6 +91,13 @@ def so_de_graca(v):
     return fora
 
 
+def anuncios_do_canal(yt2, agora):
+    """Até que dia o YouTube já fechou os números, e quanto veio de anúncio no canal todo (pega também vídeo que não passou pelo app)."""
+    r = yt2.reports().query(ids="channel==MINE", startDate=f"{agora - timedelta(days=28):%Y-%m-%d}", endDate=f"{agora:%Y-%m-%d}", metrics="views", dimensions="day,insightTrafficSourceType").execute()
+    d = {k: x for k, x in por_dia(r.get("rows") or []).items() if x[0]}
+    return {"ate": max(d, default=None), "pagas": sum(x[1] for x in d.values())}
+
+
 def analytics(yt2, vid, inicio, fim):
     def q(m, d=None, **k):
         r = yt2.reports().query(ids="channel==MINE", startDate=inicio, endDate=fim, metrics=m, filters=";".join([f"video=={vid}"] + k.pop("f", [])), **({"dimensions": d} if d else {}), **k).execute()
@@ -380,7 +387,7 @@ def main():
     canal = yt.channels().list(part="statistics", mine=True).execute()["items"][0]["statistics"]
     pode = any("yt-analytics" in s for s in info.get("scopes") or [])
     lido = antigo.get("detalhes")
-    hora_de_ler = pode and (not lido or agora - datetime.fromisoformat(lido) >= timedelta(minutes=175) or not any("dias_pagos" in v for v in antes.values()))  # a última parte lê logo na primeira vez que existem anúncios
+    hora_de_ler = pode and (not lido or agora - datetime.fromisoformat(lido) >= timedelta(minutes=175) or "anuncios" not in antigo)  # a última parte lê logo na primeira vez que existem anúncios
     yt2, hoje, videos = build("youtubeAnalytics", "v2", credentials=cred, cache_discovery=False) if hora_de_ler else None, f"{agora:%Y-%m-%d}", []
     hist = [h for h in antigo.get("historico", []) if h["dia"] != hoje][-89:]
     aviso = antigo.get("aviso", "") if pode and not hora_de_ler else "" if pode else "Falta a permissão nova na chave do YouTube."
@@ -408,7 +415,13 @@ def main():
         v["organicas"] = round(v["livre"][-1][1])
         if z := retencao(v):
             v["retencao"] = z
+    fecho = antigo.get("anuncios") or {}
     if yt2:
+        try:
+            fecho = anuncios_do_canal(yt2, agora)
+            print(f"O YouTube liberou os dados até {fecho['ate']}. Tem anúncio nesses dados: {'sim' if fecho['pagas'] else 'não'}. Ligado a vídeo do app: {'sim' if any(v.get('pagas') for v in videos) else 'não'}.")
+        except Exception as e:
+            print("anúncios do canal:", type(e).__name__, str(e)[:200])
         lido = agora.isoformat(timespec="minutes")
     hist.append({"dia": hoje, "inscritos": int(canal.get("subscriberCount", 0)), "videos": {v["id"]: [v["visualizacoes"], v["curtidas"], v["comentarios"]] for v in videos}})
     mede(videos, minuto)
@@ -418,7 +431,7 @@ def main():
     decisoes = decide(videos, minuto, sem_video)
     for v in videos:
         v.pop("livre")  # dá para refazer a cada leitura; não precisa ir para o app
-    guarda({"quando": agora.isoformat(timespec="minutes"), "detalhes": lido, "completo": bool(lido), "aviso": aviso, "canal": {"inscritos": int(canal.get("subscriberCount", 0)), "visualizacoes": int(canal.get("viewCount", 0))},
+    guarda({"quando": agora.isoformat(timespec="minutes"), "detalhes": lido, "anuncios": fecho, "completo": bool(lido), "aviso": aviso, "canal": {"inscritos": int(canal.get("subscriberCount", 0)), "visualizacoes": int(canal.get("viewCount", 0))},
             "horas": por_hora(videos, minuto), "decisoes": decisoes, "videos": sorted(videos, key=lambda v: -v["visualizacoes"]), "historico": hist, "licoes": licoes, "semana": semana(videos, hist, int(canal.get("subscriberCount", 0)), agora)}, senha, sal)
     Path("docs/pesos.json").write_text(json.dumps(pesos, ensure_ascii=False), encoding="utf-8")
     Path("LICOES.md").write_text("# Lições tiradas dos números\n\nEscrito sozinho por `estudio/numeros.py`. Leia antes de escrever um roteiro novo.\n\n" + "".join(f"- {l}\n" for l in licoes), encoding="utf-8")
