@@ -11,7 +11,7 @@ PASTA = Path(os.environ.get("DADOS", "docs"))
 ABERTO, COFRE, VELHO = PASTA / "numeros.json", PASTA / "cofre.json", Path("docs/cofre.json")
 USUARIO, VOLTAS, SP = "william", 600_000, ZoneInfo("America/Sao_Paulo")
 b64, de64 = lambda b: base64.b64encode(b).decode(), base64.b64decode
-FONTES = {"SHORTS": "Feed dos Shorts", "YT_SEARCH": "Pesquisa do YouTube", "SUBSCRIBER": "Página inicial e inscrições", "RELATED_VIDEO": "Vídeos sugeridos", "YT_CHANNEL": "Página do canal", "EXT_URL": "Sites e aplicativos de fora", "NO_LINK_OTHER": "Direto ou desconhecido", "YT_OTHER_PAGE": "Outras páginas do YouTube", "PLAYLIST": "Playlists", "NOTIFICATION": "Notificações", "END_SCREEN": "Tela final", "HASHTAGS": "Hashtags"}
+FONTES = {"SHORTS": "Feed dos Shorts", "YT_SEARCH": "Pesquisa do YouTube", "SUBSCRIBER": "Página inicial e inscrições", "RELATED_VIDEO": "Vídeos sugeridos", "YT_CHANNEL": "Página do canal", "EXT_URL": "Sites e aplicativos de fora", "NO_LINK_OTHER": "Direto ou desconhecido", "YT_OTHER_PAGE": "Outras páginas do YouTube", "PLAYLIST": "Playlists", "NOTIFICATION": "Notificações", "END_SCREEN": "Tela final", "HASHTAGS": "Hashtags", "ADVERTISING": "Anúncios pagos", "PROMOTED": "Divulgação do YouTube"}
 
 
 def chave(senha, sal):
@@ -44,6 +44,14 @@ def guarda(d, senha, sal):
         ABERTO.write_text(json.dumps(publico, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def separa(linhas):
+    """Divide as visualizações pela origem e conta as que vieram de anúncio pago. linhas = [[origem, visualizações, minutos]]."""
+    linhas = sorted(linhas, key=lambda r: -r[1])
+    pago = [r for r in linhas if r[0] == "ADVERTISING"]
+    return {"origens": [[FONTES.get(r[0], r[0].replace("_", " ").capitalize()), r[1]] for r in linhas][:6],
+            "pagas": sum(r[1] for r in pago), "pagas_min": round(sum(r[2] for r in pago)), "medidas": sum(r[1] for r in linhas)}
+
+
 def analytics(yt2, vid, inicio, fim):
     def q(m, d=None, **k):
         r = yt2.reports().query(ids="channel==MINE", startDate=inicio, endDate=fim, metrics=m, filters=";".join([f"video=={vid}"] + k.pop("f", [])), **({"dimensions": d} if d else {}), **k).execute()
@@ -56,7 +64,7 @@ def analytics(yt2, vid, inicio, fim):
             x["ficaram"] = round(100 * r[0][1] / r[0][0])
     except Exception as e:
         print("engagedViews:", type(e).__name__)
-    x["origens"] = [[FONTES.get(a, a.replace("_", " ").capitalize()), n] for a, n in q("views", "insightTrafficSourceType", sort="-views")][:6]
+    x |= separa(q("views,estimatedMinutesWatched", "insightTrafficSourceType", sort="-views"))
     x["pesquisas"] = [a for a, _ in q("views", "insightTrafficSourceDetail", sort="-views", maxResults=10, f=["insightTrafficSourceType==YT_SEARCH"])]
     curva = [[float(a), float(b)] for a, b in q("audienceWatchRatio", "elapsedVideoTimeRatio")]
     if len(curva) > 20:
@@ -66,7 +74,7 @@ def analytics(yt2, vid, inicio, fim):
     return x
 
 
-DETALHES = ("segundos", "porcento", "compartilhou", "inscritos", "origens", "pesquisas", "curva", "maior_queda", "ficaram")
+DETALHES = ("segundos", "porcento", "compartilhou", "inscritos", "origens", "pagas", "pagas_min", "medidas", "pesquisas", "curva", "maior_queda", "ficaram")
 NOMES = {"curto": "Shorts", "longo": "vídeos longos"}
 milhar = lambda n: f"{round(n):,}".replace(",", ".")
 
@@ -317,7 +325,7 @@ def main():
     canal = yt.channels().list(part="statistics", mine=True).execute()["items"][0]["statistics"]
     pode = any("yt-analytics" in s for s in info.get("scopes") or [])
     lido = antigo.get("detalhes")
-    hora_de_ler = pode and (not lido or agora - datetime.fromisoformat(lido) >= timedelta(minutes=175))
+    hora_de_ler = pode and (not lido or agora - datetime.fromisoformat(lido) >= timedelta(minutes=175) or not any("pagas" in v for v in antes.values()))  # a última parte lê logo na primeira vez que existem anúncios
     yt2, hoje, videos = build("youtubeAnalytics", "v2", credentials=cred, cache_discovery=False) if hora_de_ler else None, f"{agora:%Y-%m-%d}", []
     hist = [h for h in antigo.get("historico", []) if h["dia"] != hoje][-89:]
     aviso = antigo.get("aviso", "") if pode and not hora_de_ler else "" if pode else "Falta a permissão nova na chave do YouTube."
