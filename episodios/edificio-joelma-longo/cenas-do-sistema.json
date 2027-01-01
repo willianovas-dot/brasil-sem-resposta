@@ -1,0 +1,8158 @@
+{
+ "titulo": "Edifício Joelma, a história completa",
+ "estilo": 2,
+ "calmo": true,
+ "voz": "gemini-gacrux",
+ "velocidade": 1.0,
+ "pronuncia": {
+  "1974": "mil novecentos e setenta e quatro",
+  "1934": "mil novecentos e trinta e quatro",
+  "1948": "mil novecentos e quarenta e oito",
+  "2013": "dois mil e treze",
+  "Hiroshi": "Hiróchi",
+  "Shimuta": "Chimuta",
+  "Cassaniga": "Cassaníga",
+  "Ligere": "Ligére",
+  "Andraus": "Andráus"
+ },
+ "pecas": {
+  "j_rua": "lugar: avenida do centro de São Paulo, 1974, de dia, com prédios e carros; antes do fogo e na reforma. Ponha j_torre em x 0, z -3.4",
+  "j_rua_fogo": "lugar: a mesma avenida durante o incêndio, com fumaça no céu, carro de bombeiros e povo ao fundo",
+  "j_escritorio": "lugar: escritório do banco, com carpete, cortina laranja, divisória de madeira e ar-condicionado na janela; antes do fogo",
+  "j_escritorio_fumaca": "lugar: o mesmo escritório com fumaça no alto e brilho de fogo; durante o incêndio",
+  "j_hall": "lugar: corredor com a porta do elevador e a escada; dia normal",
+  "j_hall_fumaca": "lugar: o mesmo corredor tomado pela fumaça",
+  "j_telhado": "lugar: o telhado do Joelma, com fumaça em volta e a cidade atrás. Só bombeiro e gente de pé; helicóptero no alto, y 2.2",
+  "j_parapeito": "lugar: lado de fora da janela, beirada estreita no alto. As pessoas ficam em pé com y 0.62 e z 0, encostadas na parede; quem salva usa a escada",
+  "j_camara": "lugar: heliponto da Câmara com a letra H e camas de hospital, de dia",
+  "j_cemiterio": "lugar: treze túmulos simples com flores e garrafas de água, fim de tarde; sempre com respeito",
+  "j_cemiterio_noite": "lugar: o mesmo cemitério de madrugada; para a lenda do vigia",
+  "j_arquivo": "lugar: sala de arquivo e jornais antigos, onde o jornalista pesquisa",
+  "j_radio": "lugar: cabine de rádio dos anos setenta, com microfone e luz NO AR",
+  "j_praca": "lugar: a praça hoje, com o prédio reformado, limpo e claro, atrás",
+  "j_torre": "objeto grande (4.6 de altura): o prédio de 25 andares em corte. fogo=true com chamas do 12 para cima; marca=12 ou 22 acende o andar; escada=true mostra a escada dos bombeiros parando no 14; miolo=true mostra a única escada no meio; novo=true reformado. Fica no fundo da rua: lugar j_rua ou j_rua_fogo, x 0, z -3.4, câmera geral, mira y 2.3, dist 7.5, fixo e livre true",
+  "j_registro": "objeto: a caixa de água com a roda do registro; fechado por padrão, com corrente; aberto=true solta água",
+  "j_mangueira": "objeto: caixa da mangueira de incêndio na parede, sem sair água",
+  "j_fio": "objeto: o fio passando por fora do quadro de luz; faisca=true solta faísca",
+  "j_elevador": "objeto: elevador com as portas; abre=segundo em que abre, e está VAZIO por dentro",
+  "j_caneta": "objeto: a caneta que Mauro ganhou do pai",
+  "j_lista": "objeto: folha com treze linhas sem nome; dez=true mostra dez pontos de interrogação",
+  "j_mapa": "objeto: mapa da rua, com a casa de 1948 de um lado e o Joelma do outro, longe um do outro",
+  "j_garrafa": "objeto: garrafa de água com flor, deixada pelos devotos",
+  "j_andraus": "objeto grande (3.6 de altura): o outro prédio, com heliponto no alto; câmera geral, mira y 1.9, dist 7",
+  "j_sargento": "pessoa: o sargento Cassaniga, o bombeiro de folga que pulou no telhado. Só ele",
+  "j_simao": "pessoa: o bombeiro João Simão. Só ele",
+  "j_hiroshi": "pessoa: Hiroshi, o pai dos gêmeos. Só ele",
+  "j_mauro": "pessoa: Mauro, o rapaz da caneta. Só ele",
+  "j_ascensor": "pessoa: ascensorista de uniforme vinho",
+  "j_jornalista": "pessoa: o jornalista que escreveu o livro. Só ele",
+  "j_funcionaria": "pessoa: funcionária do banco, 1974",
+  "j_funcionario": "pessoa: funcionário do banco, 1974",
+  "j_candidata": "pessoa: moça que veio fazer entrevista de emprego",
+  "b_helicoptero": "objeto: helicóptero, sempre no ar, y 1.8 a 2.4",
+  "b_porta_fogo": "objeto: a porta corta-fogo de hoje",
+  "b_coveiro": "pessoa: o coveiro",
+  "vigia": "pessoa: o vigia do cemitério",
+  "bombeiro": "pessoa: outros bombeiros"
+ },
+ "falas": [
+  {
+   "id": "g01",
+   "texto": "Um bombeiro de folga pulou de um helicóptero, em cima de um prédio pegando fogo.",
+   "tom": [
+    "surpresa"
+   ],
+   "pausa": 0.3,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "fogo": true
+      },
+      {
+       "tipo": "b_helicoptero",
+       "x": 0.2,
+       "y": 2.2,
+       "z": -1.5,
+       "esc": 0.8
+      }
+     ],
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0.1,
+       "z": -1.0,
+       "faz": "b_pula",
+       "cara": "grito",
+       "y": 2.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.5,
+         "jeito": "suave",
+         "y": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PULOU DO HELICÓPTERO",
+       "em": "pulou",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "pulou",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "em": "cima",
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.8,
+       0
+      ],
+      "dist": 8.0,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "fogo": true,
+       "marca": 22
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "FOGO NO PRÉDIO!",
+       "em": "fogo",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "texto": "Treze pessoas daquele prédio nunca tiveram o nome descoberto. Dizem que elas estavam num elevador. Será?",
+   "tom": [
+    "serio",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8,
+      "livre": true,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": 0.2,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.7,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5,
+       "id": "v13"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "13 VÍTIMAS SEM NOME",
+       "em": "Treze",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Dizem",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.0,
+       "abre": "Dizem"
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "vinheta",
+   "texto": "",
+   "silencio": 3.7,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "vinheta",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.7,
+      "giro": 0,
+      "zoom": 0.05
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.62,
+       "y": -2.4,
+       "vira": 0.35,
+       "faz": "pensa",
+       "cara": "confuso",
+       "mov": [
+        {
+         "em": 0.3,
+         "dur": 0.4,
+         "y": 0,
+         "jeito": "pula"
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.22,
+         "faz": "desespero",
+         "cara": "assustado"
+        },
+        {
+         "em": 2.3,
+         "faz": "ombros",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "vinheta",
+       "texto": "",
+       "em": 0
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "jingle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "texto": "A história começa num prédio novinho, no centro de São Paulo. O nome dele era Edifício Joelma.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "capitulo": [
+    1,
+    "O PRÉDIO NOVO"
+   ],
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "livre": true,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -1.2,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": -0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "novo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O PRÉDIO NOVO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "O",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "texto": "Eram vinte e cinco andares. Os de baixo eram garagem. Do décimo primeiro para cima, só escritórios de um banco, com carpete, cortina, e divisória de madeira.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "novo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "25 ANDARES",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Do",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.6,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "normal",
+       "vira": 0.3
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 0.6,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "normal",
+       "vira": -0.3
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "cortina",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "normal",
+       "para": [
+        0.7,
+        1.3,
+        0
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TUDO MADEIRA!",
+       "de": "j_funcionaria",
+       "em": "madeira"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "texto": "Para subir e descer, havia os elevadores e uma escada. Uma só, bem no meio do prédio. Guarde essa escada.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "j_ascensor",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.3,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELEVADORES",
+       "em": "elevadores",
+       "cor": "azul",
+       "tam": 90
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Uma",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "miolo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1 ESCADA SÓ",
+       "em": "meio",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Guarde",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "texto": "Primeiro de fevereiro de 1974, uma sexta-feira. Sexta era dia de entrevista de emprego no banco. Então, além dos funcionários, tinha gente com a melhor roupa, sonhando com o primeiro salário.",
+   "tom": [
+    "normal",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "j_candidata",
+       "x": -2.0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.0,
+         "jeito": "reto",
+         "x": -0.2
+        }
+       ]
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 2.0,
+       "z": -0.2,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": -1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.0,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1º DE FEVEREIRO DE 1974",
+       "em": "fevereiro",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Sexta",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "j_candidata",
+       "x": -0.5,
+       "z": 0,
+       "faz": "entrevista",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "normal",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Então",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "dinheiro",
+       "x": 0,
+       "y": 0.35,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "sonhando",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "j_candidata",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz",
+       "vira": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRIMEIRO SALÁRIO",
+       "em": "salário",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "texto": "No vigésimo segundo andar, um funcionário chamado Hiroshi Shimuta chegou cedo, para ler os jornais. Ele tinha acabado de ser pai de gêmeos.",
+   "tom": [
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "marca": 22
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "22º ANDAR",
+       "em": "vigésimo",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Hiroshi",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.4,
+       "z": 0,
+       "faz": "le",
+       "cara": "feliz",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "jornal_a",
+       "x": 0.4,
+       "y": 0.6,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "pai",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PAI DE GÊMEOS!",
+       "de": "j_hiroshi",
+       "em": "gêmeos"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a04b",
+   "texto": "E um rapaz do banco, chamado Edson, tinha acabado de subir até o vigésimo andar para buscar uns papéis. Ele pegou, desceu, e nem imaginou o tamanho da sorte que teve.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "normal",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "j_funcionario",
+       "esc": 0.5
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20º ANDAR",
+       "em": "vigésimo",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "tinha",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Ele",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -0.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.8,
+       "y": 0,
+       "z": -0.3,
+       "esc": 1.0
+      }
+     ],
+     "sons": [
+      {
+       "em": "desceu",
+       "som": "passos"
+      }
+     ],
+     "textos": []
+    },
+    {
+     "em": "sorte",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE SORTE!",
+       "em": "sorte",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "texto": "Eram quase nove da manhã. E, dez andares abaixo dele, um aparelho de ar-condicionado estava prestes a dar defeito.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8,
+      "livre": true,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "a_hora",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUASE 9 DA MANHÃ",
+       "em": "manhã",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "gente": []
+    },
+    {
+     "em": "E",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4,
+      "livre": true,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_ar_condicionado",
+       "x": 0,
+       "y": 1.1,
+       "z": -0.5,
+       "esc": 1.2,
+       "faisca": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "12º ANDAR",
+       "em": "andares",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "defeito",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "texto": "No décimo segundo andar, um fio esquenta demais. E solta uma faísca.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.34,
+   "musica": "suspense",
+   "capitulo": [
+    2,
+    "UMA FAÍSCA"
+   ],
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "marca": 12
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "UMA FAÍSCA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "E",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.5
+     },
+     "objetos": [
+      {
+       "tipo": "j_fio",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.2,
+       "faisca": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "FAÍSCA!",
+       "em": "faísca",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "sons": [
+      {
+       "em": "faísca",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#1d2547",
+      "cor2": "#27315c"
+     },
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "texto": "Por que aquele fio esquentou? Todo aparelho forte precisa de um disjuntor, que é uma chave que desliga sozinha quando algo dá errado. Aquele ar-condicionado estava ligado por fora do quadro de luz, sem essa proteção.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "fundo": {
+      "cor": "#2b3a4a",
+      "cor2": "#3e5268"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Todo",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_fio",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DISJUNTOR",
+       "em": "disjuntor",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "que#2",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_fio",
+       "x": 0.6,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Aquele#2",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "b_ar_condicionado",
+       "x": 0,
+       "y": 1.1,
+       "z": -0.4,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AR-CONDICIONADO",
+       "em": "ar-condicionado",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "sem",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SEM PROTEÇÃO!",
+       "de": "j_funcionario",
+       "em": "proteção"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "texto": "O fogo achou a cortina. Depois, o carpete. Depois, a madeira. E ventava muito naquela manhã.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "treme": 0.3
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": 0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "FOGO!",
+       "em": "fogo",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "fogo",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Depois",
+     "lugar": "j_escritorio_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CARPETE E MADEIRA",
+       "em": "carpete",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "ventava",
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "b_vento",
+       "x": 0,
+       "y": 2.0,
+       "z": -1.0,
+       "esc": 2.0
+      }
+     ],
+     "sons": [
+      {
+       "em": "ventava",
+       "som": "disco"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "texto": "Lembra da escada, a única? Ela não tinha porta contra fogo. Virou uma chaminé, e puxou a fumaça para cima. Em meia hora, as chamas estavam quase no topo.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -0.6,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_porta_fogo",
+       "x": 0.6,
+       "y": 0,
+       "z": -0.2,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM PORTA CORTA-FOGO",
+       "em": "porta",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Virou",
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0,
+      "treme": 0.3
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.4,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Em",
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "fogo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHAMAS NO TOPO",
+       "em": "topo",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "texto": "Muita gente dos andares baixos conseguiu descer a pé. E os ascensoristas, que eram as pessoas que dirigiam os elevadores, ainda fizeram algumas viagens, e tiraram muita gente dali.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -1.2,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": -0.2
+        }
+       ]
+      },
+      {
+       "quem": "j_funcionaria",
+       "x": 0.1,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 1.1
+        }
+       ]
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "em": "E",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_ascensor",
+       "x": -0.6,
+       "z": 0,
+       "faz": "acena",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "j_candidata",
+       "x": 0.6,
+       "z": 0,
+       "faz": "anda",
+       "cara": "assustado",
+       "vira": -0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ENTREM!",
+       "de": "j_ascensor",
+       "em": "elevadores"
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "ainda",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_ascensor",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIAGENS",
+       "em": "viagens",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "tiraram",
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "j_candidata",
+       "x": -0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "triste",
+       "vira": 0.3
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste",
+       "vira": -0.3
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b04b",
+   "texto": "No começo, teve quem achasse que era coisa pequena. O Edson contou que o pessoal juntou as coisas com calma. Só na calçada, quando olhou para cima, ele entendeu.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -0.4,
+       "z": 0,
+       "faz": "calma",
+       "cara": "normal",
+       "vira": 0.3
+      },
+      {
+       "quem": "j_candidata",
+       "x": 0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "normal",
+       "vira": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COISA PEQUENA",
+       "em": "pequena",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Edson",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_lista",
+       "x": 0.5,
+       "y": 0.9,
+       "z": 0,
+       "esc": 0.6,
+       "com": "j_mauro"
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "calçada",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado",
+       "para": [
+        0,
+        3.5,
+        -2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0,
+       "fogo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "ENTENDEU!",
+       "em": "entendeu",
+       "y": 0.16,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "entendeu",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "texto": "Até que não deu mais. Nunca use elevador num incêndio. E guarde esse elevador na cabeça, porque a gente vai voltar nele.",
+   "tom": [
+    "serio",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO DEU MAIS",
+       "em": "mais",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Nunca",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.7,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NUNCA!",
+       "em": "incêndio",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "incêndio",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "em": "Guarde",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.9,
+       0
+      ],
+      "dist": 5.7
+     },
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUARDE ESTE ELEVADOR",
+       "em": "cabeça",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#2d3446",
+      "cor2": "#1f2430"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "texto": "Lá embaixo, os bombeiros chegaram e esticaram a escada mais comprida que tinham. Ela ia até o décimo quarto andar. E havia gente no vigésimo segundo.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        3.2,
+        -1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0,
+       "fogo": true,
+       "escada": true
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado",
+       "y": 0.62
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "22º ANDAR",
+       "em": 0.4,
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Ela",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0,
+       "fogo": true,
+       "escada": true,
+       "marca": 14
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "14º ANDAR",
+       "em": "quarto",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "texto": "Dentro do prédio, alguém pega a mangueira de incêndio e abre. Não sai uma gota.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "capitulo": [
+    3,
+    "A MANGUEIRA SECA"
+   ],
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "a_puxa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_mangueira",
+       "x": 0.7,
+       "y": 1.1,
+       "z": -0.3,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A MANGUEIRA SECA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "Não",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 4.6
+     },
+     "objetos": [
+      {
+       "tipo": "j_mangueira",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NEM UMA GOTA!",
+       "em": "gota",
+       "y": 0.16,
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#8f2a24",
+      "cor2": "#a5352d"
+     },
+     "sons": [
+      {
+       "em": "gota",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "texto": "Como assim? O prédio tinha duas caixas de água lá em cima. Só que o registro, a torneira principal, estava fechado. Nas duas.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "COMO ASSIM?",
+       "de": "j_jornalista",
+       "em": "assim"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "O",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.5,
+       0
+      ],
+      "dist": 7.5
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DUAS CAIXAS D'ÁGUA",
+       "em": "cima",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Só",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": -0.15,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_registro",
+       "x": 0.3,
+       "y": 1.1,
+       "z": -0.35,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Nas",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 5.8
+     },
+     "objetos": [
+      {
+       "tipo": "j_registro",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0,
+       "aberto": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NAS DUAS!",
+       "em": 0.38,
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": 0.38,
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "texto": "É como ter um extintor em casa, dentro de um cofre, e ninguém saber a senha.",
+   "tom": [
+    "ironico"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXTINTOR NO COFRE",
+       "em": "cofre",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "cofre",
+       "som": "porta"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "texto": "E faltava mais coisa. Alarme de incêndio? Não tinha. Luz de emergência? Não tinha. Equipe treinada? Também não.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Alarme",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.6
+     },
+     "objetos": [
+      {
+       "tipo": "b_luz_emergencia",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM ALARME",
+       "em": "tinha",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#2d3446",
+      "cor2": "#1f2430"
+     },
+     "sons": [
+      {
+       "em": "tinha",
+       "som": "toc"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "Luz",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "b_luz_emergencia",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Equipe",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM TREINAMENTO",
+       "em": "treinada",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "texto": "E sabe o que é mais estranho? Um jornalista que pesquisou o caso conta que os papéis estavam em ordem. Prefeitura, bombeiros, tudo carimbado.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Um",
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PAPÉIS EM ORDEM",
+       "em": "ordem",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Prefeitura",
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.6
+     },
+     "objetos": [
+      {
+       "tipo": "carimbo",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "TUDO CARIMBADO!",
+       "em": "carimbado",
+       "y": 0.15,
+       "cor": "verde"
+      }
+     ],
+     "sons": [
+      {
+       "em": "carimbado",
+       "som": "porta"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "texto": "É que a regra da cidade para construir era de 1934. Tinha quarenta anos. Foi feita numa São Paulo de casas baixas, e continuou valendo para os arranha-céus.",
+   "tom": [
+    "normal",
+    "ironico",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LEI DE 1934",
+       "em": "1934",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Tinha",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.8
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "40 ANOS DE IDADE",
+       "em": "anos",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Foi",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.8
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "texto": "Então, vem o primeiro carimbo. O prédio tinha água para combater o fogo, e ela estava trancada? Verdade.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense",
+   "selos": [
+    [
+     "VERDADE",
+     "Verdade"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_registro",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TRANCADA",
+       "em": "trancada",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "O#2",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Verdade",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.55,
+       "z": 0.9,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#2f6f5e",
+      "cor2": "#3f8a75"
+     },
+     "gente": [],
+     "textos": []
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "texto": "Se você nunca olhou a mangueira do seu prédio, deixa o gostei, e dá uma olhada nela hoje.",
+   "tom": [
+    "normal"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.6,
+        1.1,
+        -0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_mangueira",
+       "x": 0.6,
+       "y": 1.1,
+       "z": -0.3,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEIXA O GOSTEI",
+       "em": "gostei",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#2f7a5a",
+      "cor2": "#3b8c69"
+     },
+     "em": "deixa",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "texto": "Sem poder descer, muita gente subiu. E fazia sentido.",
+   "tom": [
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "capitulo": [
+    4,
+    "O TELHADO"
+   ],
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.5,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "reto",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O TELHADO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "texto": "Dois anos antes, outro prédio de São Paulo tinha pegado fogo, o Andraus. Os helicópteros pousaram no alto dele, e salvaram centenas de pessoas. A cidade inteira viu.",
+   "tom": [
+    "normal",
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Os",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_andraus",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0
+      },
+      {
+       "tipo": "b_helicoptero",
+       "x": 0,
+       "y": 2.2,
+       "z": -1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SALVARAM CENTENAS",
+       "em": "centenas",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "A",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        2.5,
+        -1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "TODO MUNDO VIU!",
+       "em": "viu",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "sons": [
+      {
+       "em": "viu",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "texto": "Só que o Andraus tinha um heliponto, um lugar feito para pousar. O Joelma tinha um telhado de telhas finas. O helicóptero chegava perto, e não tinha onde descer.",
+   "tom": [
+    "suspense",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_andraus",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 7.5
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JOELMA",
+       "em": "Joelma",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "O#2",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "objetos": [
+      {
+       "tipo": "a_telhas",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "em": "O#3",
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "texto": "Aí entra o sargento Cassaniga. Ele estava de folga, e pediu para ir. O comandante procurava um voluntário para pular lá em cima.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        3.6,
+        -2
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SARGENTO CASSANIGA",
+       "em": "Cassaniga",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      },
+      {
+       "quem": "comandante_velho",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "em": "folga",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "comandante_velho",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        3.5,
+        -2
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOLUNTÁRIO?",
+       "em": "voluntário",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "comandante",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "texto": "Ele pulou. Foram uns dois ou três metros de altura. Machucou a perna na queda, levantou, e foi juntar as pessoas no meio do telhado, longe do fogo.",
+   "tom": [
+    "surpresa",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": -1.2,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.2,
+         "jeito": "reto",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "PULOU!",
+       "em": "pulou",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "pulou",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEDA",
+       "em": "queda",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "altura",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.6,
+        1.2,
+        0
+       ]
+      },
+      {
+       "quem": "moradora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "em": "juntar",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "texto": "O chão estava tão quente que a sola do sapato dele derretia. Mesmo assim, ele ficou lá umas quatro horas. Até desmaiar. Acordou no hospital.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0.0,
+       "z": -0.5,
+       "faz": "parado",
+       "cara": "normal",
+       "y": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CALOR INTENSO",
+       "em": "quente",
+       "cor": "vermelho",
+       "tam": 59
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "serio"
+      }
+     ],
+     "em": "Mesmo",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 HORAS NO FOGO",
+       "em": "quatro",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "quatro",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "dormindo"
+      }
+     ],
+     "em": "Acordou",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "texto": "Do lado do Joelma, o telhado da Câmara Municipal virou um hospital. Chegou a ter umas quarenta pessoas cuidando dos feridos, entre médicos, enfermeiros e estudantes.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CÂMARA MUNICIPAL",
+       "em": "Câmara",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "a_enfermeira",
+       "x": 0,
+       "z": 0,
+       "faz": "b_carrega",
+       "cara": "serio"
+      },
+      {
+       "quem": "aluno",
+       "x": 0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "40 PESSOAS",
+       "em": "quarenta",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "quarenta",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d06b",
+   "texto": "Depois do meio-dia, chegou um helicóptero enorme da Força Aérea, e começou a levar os feridos. E um piloto, que não conseguia pousar, passava jogando leite para quem esperava lá no alto.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "j_camara",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.4
+     },
+     "objetos": [
+      {
+       "tipo": "b_helicoptero",
+       "x": -1.8,
+       "y": 2.2,
+       "z": -0.8,
+       "esc": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado",
+       "para": [
+        0,
+        2.4,
+        -1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO CONSEGUIA POUSAR",
+       "em": 0.4,
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "e",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "feliz",
+       "para": [
+        0,
+        2.4,
+        -1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "garrafa_agua",
+       "x": 0.5,
+       "y": 2.0,
+       "z": -0.8,
+       "esc": 0.5
+      }
+     ],
+     "textos": [],
+     "em": "piloto",
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "texto": "E a cidade, como acompanhava? Pelo rádio. Uma emissora ficou umas doze horas seguidas no ar. Um ouvinte ligou para avisar de uma moça numa janela, e um bombeiro subiu para buscar.",
+   "tom": [
+    "suspense",
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "j_radio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "e_radialista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0.4,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_radio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "e_radialista",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "12 HORAS",
+       "em": "doze",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "emissora",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "moca1",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "textos": [],
+     "em": "ouvinte",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d07b",
+   "texto": "Naquela noite, o governo até liberou as rádios de transmitir o programa oficial, para a notícia não parar. Nos dias seguintes, qualquer fumacinha na cidade fazia o telefone dos bombeiros tocar.",
+   "tom": [
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROGRAMA OFICIAL",
+       "em": "oficial",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "e_radialista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "em": "para",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_telefone_parede",
+       "x": 0.5,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TELEFONE NÃO PARA",
+       "em": "telefone",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "dias",
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "texto": "Nem todos puderam ser salvos. Muitos dos que subiram não voltaram.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.8,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -0.3,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.3,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5,
+       "id": "vf2"
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "texto": "E o Hiroshi, o pai dos gêmeos? Ele continuava no vigésimo segundo andar.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "capitulo": [
+    5,
+    "CINCO HORAS NO PARAPEITO"
+   ],
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "CINCO HORAS NO PARAPEITO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "texto": "Ele juntou mais seis pessoas e levou todo mundo para um banheiro. Quando a fumaça chegou, só restava um lugar. O lado de fora.",
+   "tom": [
+    "normal",
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BANHEIRO",
+       "em": "banheiro",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "banheiro",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "texto": "Parapeito é aquela beirada estreita, embaixo da janela. Eles ficaram ali, apertados, um encostado no outro. Antes, Hiroshi arrancou as cortinas da janela, para o fogo não ter o que queimar perto deles.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado",
+       "y": 0.62
+      },
+      {
+       "quem": "j_funcionaria",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado",
+       "y": 0.62
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.3,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "assustado",
+       "y": 0.62,
+       "vira": 0.4
+      },
+      {
+       "quem": "j_funcionaria",
+       "x": 0.3,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "assustado",
+       "y": 0.62,
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "APERTADOS",
+       "em": "apertados",
+       "cor": "amarelo",
+       "tam": 62
+      }
+     ],
+     "em": "Eles",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.3,
+       "z": 0,
+       "faz": "arranca",
+       "cara": "serio",
+       "y": 0.62
+      }
+     ],
+     "textos": [],
+     "em": "arrancou",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "texto": "No grupo estava Mauro Ligere, de vinte e poucos anos. No meio do incêndio, ele tinha voltado para a sala, para buscar uma caneta. Foi presente do pai.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "y": 0.62
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "y": 0.62,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.5,
+         "jeito": "suave",
+         "x": -0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOLTOU PARA A SALA",
+       "em": "voltado",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "No#2",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_caneta",
+       "x": 0.4,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "em": "caneta",
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "texto": "Você voltaria? Os bombeiros dizem para nunca fazer isso. Mas quem nunca pensou em salvar uma coisa dessas?",
+   "tom": [
+    "suspense",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EITA!",
+       "de": "narrador",
+       "em": "voltaria"
+      }
+     ],
+     "fundo": {
+      "cor": "#34495e",
+      "cor2": "#415b76"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio",
+       "y": 0.62
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NUNCA FAÇA ISSO",
+       "em": "nunca",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "nunca",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "texto": "Lá embaixo, os bombeiros deram um jeito. A escada grande ia até o décimo quarto. Dali para cima, foram com uma escada de alumínio, andar por andar.",
+   "tom": [
+    "normal",
+    "suspense",
+    "animado"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        3.5,
+        -2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        3.5,
+        -2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_escada_mao",
+       "x": 0.5,
+       "y": 1.2,
+       "z": -0.5,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "14º ANDAR",
+       "em": "quarto",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "A",
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "em": "alumínio",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "texto": "Foram umas cinco horas na beirada. E os dois desceram vivos. Hiroshi foi o último do grupo a sair. Ele conta que ali começou a segunda vida dele.",
+   "tom": [
+    "serio",
+    "animado",
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0.2
+      },
+      {
+       "quem": "j_mauro",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5 HORAS",
+       "em": "horas",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "normal"
+      },
+      {
+       "quem": "j_mauro",
+       "x": 0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_helicoptero",
+       "x": 0,
+       "y": 2.2,
+       "z": -1.5,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "em": "E",
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O ÚLTIMO",
+       "em": "último",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Hiroshi",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "SEGUNDA VIDA!",
+       "em": "segunda",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "em": "Ele",
+     "sons": [
+      {
+       "em": "vida",
+       "som": "torcida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "texto": "O bombeiro que salvou Mauro se chamava João Simão. Naquele mesmo dia, um pedaço do prédio caiu em cima dele. Chegaram a achar que ele estava morto.",
+   "tom": [
+    "normal",
+    "serio",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_simao",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JOÃO SIMÃO",
+       "em": "Simão",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "fogo": true,
+       "marca": 22,
+       "escada": true
+      }
+     ],
+     "gente": [
+      {
+       "quem": "j_simao",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.5,
+         "jeito": "reto",
+         "y": -0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "DESABOU!",
+       "em": "caiu",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "Naquele",
+     "sons": [
+      {
+       "em": "caiu",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MORTO?",
+       "em": "morto",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "Chegaram",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "texto": "Não estava. E, quarenta e nove anos depois, numa entrevista para a televisão, Mauro descobriu quem era o homem que tinha tirado ele de lá.",
+   "tom": [
+    "animado",
+    "normal"
+   ],
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_simao",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "j_mauro",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_radio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "j_mauro"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "49 ANOS DEPOIS",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "E",
+     "sons": []
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1.2,
+        0
+       ]
+      },
+      {
+       "quem": "j_simao",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0,
+       "y": 0,
+       "z": 0.5,
+       "tela": "TV"
+      }
+     ],
+     "em": "televisão",
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "e08b",
+   "texto": "Na segunda-feira, três dias depois, Mauro já estava trabalhando de novo. O susto veio mais tarde. E, mesmo assim, ele fez questão de guardar os jornais da época, e de contar essa história.",
+   "tom": [
+    "normal",
+    "serio",
+    "normal"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEGUNDA-FEIRA",
+       "em": 0.4,
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "O",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "O SUSTO!",
+       "em": "susto",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "questão",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "jornal_a",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUARDOU TUDO",
+       "em": "jornais",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#2b3a4a",
+      "cor2": "#3b4a5a"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "texto": "Quando o fogo apagou, a cidade começou a contar. A conta muda conforme a fonte. Foram de cento e setenta e nove a cento e oitenta e nove mortos.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.7,
+   "musica": "nenhuma",
+   "capitulo": [
+    6,
+    "AS TREZE ALMAS"
+   ],
+   "planos": [
+    {
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_lista",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "AS TREZE ALMAS",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "em": "A",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "179 A 189 MORTOS",
+       "em": "cento",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "fundo": {
+      "cor": "#2f3f78",
+      "cor2": "#3a4c8c"
+     },
+     "em": "Foram",
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "texto": "Treze dessas pessoas nunca foram identificadas. Elas foram enterradas lado a lado, no Cemitério São Pedro, na Vila Alpina.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": 0.3,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "13 PESSOAS",
+       "em": "treze",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Elas",
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.2,
+        -1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_lapide",
+       "x": 0,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.2
+      }
+     ],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "texto": "E aí nasceu uma história. Um vigia teria ouvido gemidos de madrugada. Ele jogou água nos túmulos, e o som parou.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_cemiterio_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A LENDA",
+       "em": "história",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Um",
+     "lugar": "j_cemiterio_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "GEMIDOS!",
+       "em": "gemidos",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Ele",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "garrafa_agua",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JOGOU ÁGUA",
+       "em": "jogou",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#1d2547",
+      "cor2": "#27315c"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "texto": "Até hoje, as pessoas levam garrafas de água para as treze almas, e agradecem por pedidos atendidos. Já um coveiro, que trabalhou ali por trinta e sete anos, contou que nunca ouviu nada.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_garrafa",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "e",
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "triste",
+       "para": [
+        0.3,
+        1.1,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Já",
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "37 ANOS",
+       "em": "trinta",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "contou",
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "texto": "E como elas morreram? Todo mundo repete a mesma versão. As treze teriam entrado juntas num elevador, e ficado presas.",
+   "tom": [
+    "suspense",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMO MORRERAM?",
+       "em": "morreram",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.6,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "em": "Todo",
+     "sons": []
+    },
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": 0.25
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO ELEVADOR",
+       "em": "elevador",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "As",
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "texto": "Um jornalista, que escreveu um livro sobre o incêndio, foi atrás dos registros. E disse, com todas as letras, que isso nunca aconteceu.",
+   "tom": [
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "fundo": {
+      "cor": "#3e705b",
+      "cor2": "#539177"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.3,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NUNCA ACONTECEU!",
+       "em": "aconteceu",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "aconteceu",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
+  },
+  {
+   "id": "h05b",
+   "texto": "E de onde veio a confusão? Os elevadores salvaram muita gente naquele dia, e pararam de funcionar no meio do fogo. Talvez a imaginação tenha feito o resto.",
+   "tom": [
+    "suspense",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E A CONFUSÃO?",
+       "em": "confusão",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_ascensor",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "em": "Os",
+     "sons": []
+    },
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": 0.25
+     },
+     "gente": [
+      {
+       "quem": "j_ascensor",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "Talvez",
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "texto": "Outro pesquisador chegou à mesma conclusão. Elas foram encontradas em lugares diferentes. Nem a causa da morte era igual para todas.",
+   "tom": [
+    "normal",
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OUTRA PESQUISA",
+       "em": "pesquisador",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.3,
+        1
+       ]
+      }
+     ],
+     "em": "Elas",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAUSAS DIFERENTES",
+       "em": "igual",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "Nem",
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "texto": "Treze pessoas juntas num elevador? Lenda.",
+   "tom": [
+    "suspense",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "musica": "suspense",
+   "selos": [
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 0.9
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.55,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LENDA",
+       "em": "Lenda",
+       "cor": "vermelho",
+       "tam": 140
+      }
+     ],
+     "fundo": {
+      "cor": "#8a2be2",
+      "cor2": "#4b0082"
+     },
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "texto": "Então, quem eram elas? O jornalista chegou a dez nomes possíveis. Possíveis. Nenhum confirmado. Esse carimbo é o mais triste. Sem resposta.",
+   "tom": [
+    "suspense",
+    "normal",
+    "serio",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.8,
+   "musica": "nenhuma",
+   "selos": [
+    [
+     "RESPOSTA",
+     "resposta"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_lista",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8,
+       "dez": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "10 NOMES",
+       "em": "dez",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "O",
+     "sons": []
+    },
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "em": "Esse",
+     "sons": [
+      {
+       "em": "resposta",
+       "som": "batida"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.75,
+       "z": 0.9,
+       "texto": "SEM RESPOSTA",
+       "abre": "resposta",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "texto": "Tem mais uma história que gruda no Joelma. A do terreno amaldiçoado.",
+   "tom": [
+    "suspense",
+    "suspense"
+   ],
+   "pausa": 0.4,
+   "musica": "suspense",
+   "capitulo": [
+    7,
+    "O TERRENO E A LEI"
+   ],
+   "planos": [
+    {
+     "lugar": "j_rua@noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.2,
+         "jeito": "reto",
+         "x": -0.7
+        },
+        {
+         "em": 1.2,
+         "dur": 0.25,
+         "vira": 0.3
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.2,
+         "faz": "desconfia",
+         "cara": "serio"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "7",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O TERRENO E A LEI",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "terreno",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i01",
+   "texto": "Em 1948, houve um crime terrível numa casa daquela rua. E muita gente jura que o prédio foi construído bem em cima dela. Só que a casa ficava perto, e não ali. Terreno amaldiçoado? Lenda.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "musica": "suspense",
+   "selos": [
+    [
+     "LENDA",
+     "Lenda"
+    ]
+   ],
+   "planos": [
+    {
+     "lugar": "casarao_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -1.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "assustado",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "reto",
+         "x": -0.6
+        },
+        {
+         "em": 1.4,
+         "dur": 0.25,
+         "vira": 0.2
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.4,
+         "faz": "susto",
+         "cara": "assustado"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1948",
+       "em": "1948",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.7,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "senhora",
+       "x": 0.7,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BEM EM CIMA!",
+       "de": "moradora",
+       "em": "jura"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Só",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.4
+     },
+     "objetos": [
+      {
+       "tipo": "j_mapa",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.05,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ERAM VIZINHOS",
+       "em": "perto",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Terreno",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 1.75,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "i01b",
+   "texto": "Outros falam de castigo, de coisa antiga enterrada ali. Quem procurou nos registros também não achou nada disso. E a explicação de verdade assusta mais do que qualquer fantasma.",
+   "tom": [
+    "normal",
+    "normal",
+    "suspense"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.1,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "buraco_chao",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Quem",
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso",
+       "vira": 0.2
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.8,
+       "y": 0,
+       "z": -0.2,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA NOS ARQUIVOS",
+       "em": "registros",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 0.4,
+         "dur": 0.45,
+         "vira": 0.35
+        },
+        {
+         "em": 1.3,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "fundo": {
+      "cor": "#1d2547",
+      "cor2": "#27315c"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "texto": "Não foi maldição. Foi fio mal ligado, registro fechado, e uma escada só.",
+   "tom": [
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "j_fio",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.5,
+       "faisca": true,
+       "mov": [
+        {
+         "em": 0.05,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FIO SEM DISJUNTOR",
+       "em": "fio",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#ff7043",
+      "cor2": "#ff8a65"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "registro",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "objetos": [
+      {
+       "tipo": "j_registro",
+       "x": -0.8,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.0
+      },
+      {
+       "tipo": "j_mangueira",
+       "x": 0.8,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "texto": "Um ano depois, cinco pessoas foram condenadas, por causa da instalação elétrica. A maior pena foi de três anos. Segundo o mesmo jornalista, ninguém chegou a ser preso.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.45,
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "d_executivo",
+       "x": -0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "empresario",
+       "x": 0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5 CONDENADOS",
+       "em": "cinco",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "A",
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PENA: 3 ANOS",
+       "em": "três",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Segundo",
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": -1.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.2,
+         "jeito": "reto",
+         "x": -0.5
+        },
+        {
+         "em": 1.2,
+         "dur": 0.25,
+         "vira": 0.3
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.2,
+         "faz": "nega",
+         "cara": "serio"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0.6,
+       "y": 0.8,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "texto": "E as famílias? Muitas esperaram mais de dez anos por uma indenização, que é o dinheiro pelo prejuízo. Nem todas receberam.",
+   "tom": [
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "le",
+       "cara": "triste"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "10 ANOS DE ESPERA",
+       "em": "dez",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "que",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.8,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pasta",
+       "x": 0.6,
+       "y": 0.4,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.05,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#2b3a4a",
+      "cor2": "#3b4a5a"
+     },
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i04b",
+   "texto": "Cinquenta anos depois, sobreviventes ainda lembravam que a cidade nunca fez um memorial para quem morreu ali.",
+   "tom": [
+    "serio"
+   ],
+   "pausa": 0.6,
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0.3
+      },
+      {
+       "quem": "j_mauro",
+       "x": 0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "50 ANOS DEPOIS",
+       "em": "Cinquenta",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "que",
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.65,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 1.3
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "texto": "Mas uma coisa andou depressa. Seis dias depois do fogo, saiu um decreto com regras novas. Caminho de fuga, água garantida, limite de gente, escada protegida.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "b_folha_lei",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.6,
+       "mov": [
+        {
+         "em": 0.05,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.15
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "6 DIAS DEPOIS",
+       "em": "Seis",
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "fundo": {
+      "cor": "#3e705b",
+      "cor2": "#539177"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "saiu",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "b_folha_lei",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Caminho",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.55,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "b_extintor",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROTEGIDA",
+       "em": "protegida",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#2b3a4a",
+      "cor2": "#3b4a5a"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "texto": "Sabe aquela porta pesada, na escada do prédio, que fecha sozinha? Ela segura a fumaça do outro lado. É exatamente o que faltou ali.",
+   "tom": [
+    "normal",
+    "normal",
+    "serio"
+   ],
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "b_escadaria_segura",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "objetos": [
+      {
+       "tipo": "b_porta_fogo",
+       "x": 0,
+       "y": 0,
+       "z": -0.2,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Ela",
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6,
+      "treme": 0.2
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_nevoa",
+       "x": 0.7,
+       "y": 0.5,
+       "z": 0,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FALTOU A PORTA",
+       "em": "faltou",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "texto": "O prédio foi reformado, e reabriu quatro anos depois, com outro nome. Em 2013, um jornal levou um especialista para vistoriar. E ele passou, com mais segurança do que a lei pedia.",
+   "tom": [
+    "normal",
+    "normal",
+    "animado"
+   ],
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -1.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": -0.3
+        }
+       ]
+      },
+      {
+       "quem": "j_funcionaria",
+       "x": 0.7,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "novo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "REFORMA (1978)",
+       "em": 0.4,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "b_escadaria_segura",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "100% APROVADO",
+       "em": 0.4,
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Em",
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": -0.6,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_naturalista",
+       "x": 0.6,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VISTORIA 2013",
+       "em": "2013",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "E#2",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z01",
+   "texto": "Então, leve isto com você. Chegou num lugar novo? Procure a saída antes de procurar a cadeira. E, na hora do fogo, desça pela escada, e não volte para buscar nada.",
+   "tom": [
+    "normal",
+    "serio",
+    "serio",
+    "serio"
+   ],
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "reto",
+         "x": -0.5
+        },
+        {
+         "em": 1.4,
+         "dur": 0.25,
+         "vira": 0
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.4,
+         "faz": "aponta",
+         "cara": "serio"
+        }
+       ],
+       "para": [
+        1.0,
+        1.4,
+        0
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.5,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": 0,
+       "para": [
+        1.0,
+        1.4,
+        0
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OLHE A SAÍDA!",
+       "em": "saída",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "em": "Procure"
+    },
+    {
+     "em": "E",
+     "lugar": "b_escadaria_segura",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": -1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "reto",
+         "x": -0.4
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z02",
+   "texto": "Agora me conta. Você sabe onde fica a saída de emergência do lugar onde está agora? Vai lá olhar e escreve aqui.",
+   "tom": [
+    "normal",
+    "suspense",
+    "normal"
+   ],
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_escadaria_segura",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.7,
+        1.6,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_porta_fogo",
+       "x": 0.65,
+       "y": 0,
+       "z": -0.5,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VOCÊ SABE?",
+       "de": "narrador",
+       "em": "sabe"
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "saída",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.4,
+        1.1,
+        -0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_porta_fogo",
+       "x": 0.4,
+       "y": 0,
+       "z": -0.3,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SAÍDA",
+       "em": "saída",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Vai",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "maroto"
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "z03",
+   "texto": "Se inscreve para conhecer os outros casos. Este é o Brasil Sem Resposta.",
+   "tom": [
+    "normal",
+    "normal"
+   ],
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 1.4,
+         "dur": 0.25,
+         "vira": 0
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.4,
+         "faz": "acena",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Este",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "vira": 0,
+       "mov": [
+        {
+         "em": 0.55,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 1.65,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASIL SEM RESPOSTA",
+       "em": "Brasil",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
+  },
+  {
+   "id": "tela-final",
+   "texto": "",
+   "silencio": 12.0,
+   "planos": [
+    {
+     "lugar": "j_praca",
+     "entra": "cortina",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       1.75,
+       0
+      ],
+      "dist": 7.2,
+      "giro": 0,
+      "zoom": 0.03
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": 0.35
+      },
+      {
+       "quem": "bombeiro",
+       "x": 2.6,
+       "z": 1.0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.35
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VEJA O PRÓXIMO CASO",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

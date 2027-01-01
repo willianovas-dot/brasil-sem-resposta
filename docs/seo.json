@@ -784,5 +784,12 @@
   "falta": [],
   "titulo": "Ratanabá: a cidade falsa que escondia uma verdade",
   "tipo": "longo"
+ },
+ "edificio-joelma-longo": {
+  "nota": 100,
+  "chave": "Edifício Joelma",
+  "falta": [],
+  "titulo": "Edifício Joelma: as 13 almas não estavam no elevador",
+  "tipo": "longo"
  }
 }

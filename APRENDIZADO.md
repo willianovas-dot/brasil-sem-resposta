@@ -104,3 +104,8 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - O boato é o gancho, e a história verdadeira é o prêmio: conte as provas falsas primeiro e a descoberta real depois.
 - Nunca use personagem indígena para mostrar "homem antigo" ou parente distante do ser humano. Mostre osso, fóssil ou cientista.
 - Com `"pecas"` e as regras novas, o sistema acertou 53% das cenas (era 1% no Césio).
+
+## Edifício Joelma, o longo (31/12/2026)
+- Confira a lenda antes de repetir: as treze almas no elevador e a casa do crime no mesmo terreno aparecem em muitos sites, mas quem pesquisou diz que não foi assim. O engano virou o gancho.
+- Objeto pronto pode ter outra coisa dentro (o cofre tem a taça da Copa). Olhe a foto antes de usar.
+- Cenas seguidas do mesmo prédio cansam: mude a distância, o andar marcado ou mostre o corte por dentro.

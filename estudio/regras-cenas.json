@@ -141,7 +141,7 @@
   "id": 9,
   "errado": "A frase explica do que a coisa era feita, e a cena mostrou só o personagem rindo.",
   "certo": "Se a frase descreve ou explica um objeto, o objeto aparece grande e sozinho enquanto ela é dita.",
-  "vezes": 1,
+  "vezes": 2,
   "de": "teste-cenas-boi f11-2",
   "dia": "2026-12-28",
   "antes": {
@@ -351,7 +351,7 @@
   "id": 12,
   "errado": "Uma etiqueta em cada cena, repetindo palavras que a legenda já mostra.",
   "certo": "Etiqueta em no máximo um terço das cenas, só com ano, lugar, nome de pessoa ou número. No resto, deixe o desenho contar, ou use um balão com a reação do personagem.",
-  "vezes": 2,
+  "vezes": 3,
   "de": "teste-cenas-boi",
   "dia": "2026-12-28"
  },
@@ -359,7 +359,7 @@
   "id": 13,
   "errado": "Várias cenas seguidas com duas pessoas em pé, lado a lado, olhando para a câmera.",
   "certo": "As pessoas fazem algo que a frase conta (puxam, carregam, correm, escrevem, apontam para a coisa), viradas umas para as outras ou para o objeto.",
-  "vezes": 2,
+  "vezes": 3,
   "de": "teste-cenas-boi",
   "dia": "2026-12-28"
  },
@@ -2906,6 +2906,283 @@
      ]
     }
    ]
+  }
+ },
+ {
+  "id": 47,
+  "errado": "Repetir o mesmo par de cenas (rua ou escritório com uma pessoa de braço apontado) para quase toda fala.",
+  "certo": "Cada fala tem 3 ou 4 cenas com escalas diferentes: o objeto de perto, a pessoa fazendo a ação, e o lugar inteiro. Alterne os três.",
+  "vezes": 1,
+  "de": "edificio-joelma-longo g02-1",
+  "dia": "2026-12-31",
+  "antes": {
+   "lugar": "j_cemiterio",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 3.8,
+    "livre": true,
+    "fixo": true
+   },
+   "gente": [
+    {
+     "quem": "b_coveiro",
+     "x": -0.6,
+     "z": 0,
+     "faz": "parado",
+     "cara": "triste"
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "vela_flor",
+     "x": 0.2,
+     "y": 1.1,
+     "z": 0,
+     "esc": 0.5
+    },
+    {
+     "tipo": "vela_flor",
+     "x": 0.7,
+     "y": 1.1,
+     "z": 0,
+     "esc": 0.5,
+     "id": "v13"
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "13 VÍTIMAS SEM NOME",
+     "em": "Treze",
+     "cor": "branco",
+     "tam": 96
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "j_cemiterio",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "fixo": true,
+    "mira": [
+     0,
+     1.0,
+     0
+    ],
+    "dist": 5,
+    "zoom": 0.1
+   },
+   "objetos": [
+    {
+     "tipo": "vela_flor",
+     "x": -0.7,
+     "y": 0.5,
+     "z": 0.2,
+     "esc": 0.9
+    },
+    {
+     "tipo": "vela_flor",
+     "x": 0.7,
+     "y": 0.5,
+     "z": 0.2,
+     "esc": 0.9,
+     "id": "v2"
+    },
+    {
+     "tipo": "b_flores",
+     "x": 0,
+     "y": 0,
+     "z": 0.4,
+     "esc": 1.3
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "13 SEM NOME",
+     "em": 0.3,
+     "cor": "branco",
+     "tam": 104
+    }
+   ]
+  }
+ },
+ {
+  "id": 48,
+  "errado": "Usar um objeto pronto que mostra outra coisa por dentro (o cofre pronto tem uma taça dentro).",
+  "certo": "Olhe a foto do objeto antes: cofre pronto é só da Copa. Se a fala põe outra coisa dentro, crie a versão certa.",
+  "vezes": 1,
+  "de": "edificio-joelma-longo c02-1",
+  "dia": "2026-12-31",
+  "antes": {
+   "lugar": "sala_casa",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 4.2
+   },
+   "objetos": [
+    {
+     "tipo": "cofre",
+     "x": 0,
+     "y": 0,
+     "z": 0,
+     "esc": 1.2
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EXTINTOR NO COFRE",
+     "em": "cofre",
+     "cor": "amarelo",
+     "tam": 96
+    }
+   ]
+  },
+  "depois": {
+   "lugar": "sala_casa",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "fixo": true,
+    "mira": [
+     0,
+     1.2,
+     0
+    ],
+    "dist": 4.6,
+    "zoom": 0.1
+   },
+   "gente": [
+    {
+     "quem": "narrador",
+     "x": -2.62,
+     "z": 0,
+     "faz": "anda",
+     "cara": "confuso",
+     "vira": 1.2,
+     "muda": [
+      {
+       "em": 0.75,
+       "faz": "desconfia",
+       "cara": "confuso"
+      }
+     ],
+     "ritmo": 1.4,
+     "mov": [
+      {
+       "em": 0,
+       "dur": 0.75,
+       "jeito": "reto",
+       "x": -1.2
+      },
+      {
+       "em": 0.75,
+       "dur": 0.22,
+       "vira": 0.5
+      }
+     ]
+    }
+   ],
+   "objetos": [
+    {
+     "tipo": "j_cofre",
+     "x": 0.8,
+     "y": 0,
+     "z": -0.2
+    }
+   ]
+  }
+ },
+ {
+  "id": 49,
+  "errado": "A fala diz um lugar (banheiro) e a cena mostra outro com o nome escrito na etiqueta.",
+  "certo": "Use o cenário do lugar que a fala diz. Etiqueta não substitui o cenário.",
+  "vezes": 1,
+  "de": "edificio-joelma-longo e01-2",
+  "dia": "2026-12-31",
+  "antes": {
+   "lugar": "j_hall_fumaca",
+   "camera": {
+    "plano": "geral",
+    "mira": [
+     0,
+     1.3,
+     0
+    ],
+    "dist": 4.5
+   },
+   "gente": [
+    {
+     "quem": "j_hiroshi",
+     "x": 0,
+     "z": 0,
+     "faz": "susto",
+     "cara": "assustado"
+    }
+   ],
+   "textos": [
+    {
+     "tipo": "etiqueta",
+     "texto": "BANHEIRO",
+     "em": "banheiro",
+     "cor": "amarelo",
+     "tam": 96
+    }
+   ],
+   "em": "banheiro"
+  },
+  "depois": {
+   "lugar": "banheiro",
+   "camera": {
+    "plano": "geral",
+    "livre": true,
+    "fixo": true,
+    "mira": [
+     0,
+     1.35,
+     0
+    ],
+    "dist": 4.6,
+    "zoom": 0.1
+   },
+   "gente": [
+    {
+     "quem": "j_hiroshi",
+     "x": -1.1,
+     "z": 0,
+     "faz": "fala",
+     "cara": "serio",
+     "vira": 0.4
+    },
+    {
+     "quem": "j_mauro",
+     "x": 0,
+     "z": 0,
+     "faz": "parado",
+     "cara": "assustado"
+    },
+    {
+     "quem": "j_funcionaria",
+     "x": 1.1,
+     "z": 0,
+     "faz": "parado",
+     "cara": "assustado",
+     "vira": -0.4
+    }
+   ],
+   "em": "banheiro"
   }
  }
 ]

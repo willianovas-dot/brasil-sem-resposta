@@ -70,5 +70,14 @@
   "falas_que_faltaram": 0,
   "certas": 53,
   "regras": 46
+ },
+ {
+  "ep": "edificio-joelma-longo",
+  "dia": "2026-12-31",
+  "cenas": 191,
+  "corrigidas": 182,
+  "falas_que_faltaram": 0,
+  "certas": 5,
+  "regras": 49
  }
 ]
