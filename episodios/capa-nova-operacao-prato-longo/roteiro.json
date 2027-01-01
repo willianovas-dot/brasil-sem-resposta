@@ -1,0 +1,52 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "praia_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       0.3,
+       1.6,
+       0
+      ],
+      "dist": 3.0
+     },
+     "gente": [
+      {
+       "quem": "p_capitao",
+       "x": -0.75,
+       "z": 0.5,
+       "faz": "aponta_cima",
+       "cara": "grito",
+       "vira": 0.3,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "luz",
+       "x": 1.2,
+       "y": 2.2,
+       "z": -0.6,
+       "esc": 1.9,
+       "cor": "#ffe47a",
+       "raio": true,
+       "fora": true
+      }
+     ],
+     "textos": []
+    }
+   ]
+  }
+ ]
+}

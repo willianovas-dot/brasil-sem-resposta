@@ -1,0 +1,45 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       -0.45,
+       1.95,
+       0
+      ],
+      "dist": 2.2
+     },
+     "gente": [
+      {
+       "quem": "mapinguari",
+       "x": 0.3,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": -0.2,
+       "fora": true
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "fundo": {
+      "cor": "#0f7a5a",
+      "cor2": "#1b9a72"
+     }
+    }
+   ]
+  }
+ ]
+}
