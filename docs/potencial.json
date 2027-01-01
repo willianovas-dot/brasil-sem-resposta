@@ -1,13 +1,13 @@
 {
- "quando": "2027-01-01T04:02-03:00",
+ "quando": "2027-01-01T11:37-03:00",
  "videos": {
   "cesio-137-longo": {
-   "nota": 41,
+   "nota": 39,
    "partes": [
     43,
     0,
     3,
-    -5
+    -7
    ],
    "motivos": [
     "6.503 leituras na Wikipédia no mês",
@@ -16,31 +16,32 @@
     "assunto que rende pouco no canal"
    ]
   },
+  "ratanaba-longo": {
+   "nota": 36,
+   "partes": [
+    30,
+    0,
+    3,
+    3
+   ],
+   "motivos": [
+    "1.413 leituras na Wikipédia no mês",
+    "procura subiu 144% na semana",
+    "assunto que já rende no canal"
+   ]
+  },
   "edificio-joelma-longo": {
-   "nota": 37,
+   "nota": 35,
    "partes": [
     39,
     0,
     3,
-    -5
+    -7
    ],
    "motivos": [
     "5.334 leituras na Wikipédia no mês",
     "procura subiu 23% na semana",
     "assunto que rende pouco no canal"
-   ]
-  },
-  "ratanaba-longo": {
-   "nota": 35,
-   "partes": [
-    30,
-    0,
-    3,
-    2
-   ],
-   "motivos": [
-    "1.413 leituras na Wikipédia no mês",
-    "procura subiu 144% na semana"
    ]
   },
   "cabeca-de-cuia": {
@@ -56,20 +57,6 @@
     "procura subiu 27% na semana"
    ]
   },
-  "aviao-varig": {
-   "nota": 22,
-   "partes": [
-    12,
-    10,
-    5,
-    -5
-   ],
-   "motivos": [
-    "a data da história é daqui a 29 dias",
-    "641 leituras na Wikipédia no mês",
-    "assunto que rende pouco no canal"
-   ]
-  },
   "luzia": {
    "nota": 21,
    "partes": [
@@ -80,6 +67,32 @@
    ],
    "motivos": [
     "1.186 leituras na Wikipédia no mês"
+   ]
+  },
+  "aviao-varig": {
+   "nota": 20,
+   "partes": [
+    12,
+    10,
+    5,
+    -7
+   ],
+   "motivos": [
+    "a data da história é daqui a 29 dias",
+    "641 leituras na Wikipédia no mês",
+    "assunto que rende pouco no canal"
+   ]
+  },
+  "pedra-da-gavea": {
+   "nota": 20,
+   "partes": [
+    13,
+    0,
+    5,
+    2
+   ],
+   "motivos": [
+    "582 leituras na Wikipédia no mês"
    ]
   },
   "mae-do-ouro": {
@@ -108,25 +121,13 @@
     "procura subiu 21% na semana"
    ]
   },
-  "pedra-da-gavea": {
-   "nota": 18,
-   "partes": [
-    12,
-    0,
-    5,
-    1
-   ],
-   "motivos": [
-    "582 leituras na Wikipédia no mês"
-   ]
-  },
   "preguica-gigante": {
-   "nota": 18,
+   "nota": 19,
    "partes": [
     12,
     0,
     5,
-    1
+    2
    ],
    "motivos": [
     "301 leituras na Wikipédia no mês"
@@ -157,12 +158,12 @@
    ]
   },
   "villas-boas": {
-   "nota": 15,
+   "nota": 16,
    "partes": [
     14,
     0,
     5,
-    -4
+    -3
    ],
    "motivos": [
     "522 leituras na Wikipédia no mês",
@@ -315,9 +316,9 @@
    ]
   },
   "dia-virou-noite": {
-   "nota": 6,
+   "nota": 7,
    "partes": [
-    1,
+    2,
     0,
     5,
     0
