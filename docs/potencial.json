@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T14:31-03:00",
+ "quando": "2027-01-01T18:15-03:00",
  "videos": {
   "cesio-137-longo": {
    "nota": 39,
@@ -158,12 +158,12 @@
    ]
   },
   "villas-boas": {
-   "nota": 16,
+   "nota": 15,
    "partes": [
     14,
     0,
     5,
-    -3
+    -4
    ],
    "motivos": [
     "522 leituras na Wikipédia no mês",

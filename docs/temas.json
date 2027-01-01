@@ -11,7 +11,7 @@
   "curto": "publicado",
   "longo": "agendado",
   "pasta": "et-de-varginha",
-  "nota": 55
+  "nota": 54
  },
  {
   "nome": "Operação Prato",
@@ -19,7 +19,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "operacao-prato, operacao-prato-longo",
-  "nota": 60
+  "nota": 59
  },
  {
   "nome": "O padre dos balões",
@@ -74,7 +74,7 @@
   "cuidado": "Morte real: tom sério, sem piada com as vítimas",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 62,
+  "nota": 60,
   "pasta": "mascaras-de-chumbo, mascaras-de-chumbo-longo"
  },
  {
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 24,
+  "nota": 23,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -200,7 +200,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "preguica-gigante",
-  "nota": 15
+  "nota": 14
  },
  {
   "nome": "O roubo do Banco Central",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 29
+  "nota": 28
  },
  {
   "nome": "Império do Acre",
@@ -652,7 +652,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 11,
-  "nota": 52
+  "nota": 53
  },
  {
   "nome": "Furacão Catarina",
@@ -760,7 +760,7 @@
   "resumo": "A hóstia que teria virado sangue, em 1889",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 47
+  "nota": 49
  },
  {
   "nome": "A tragédia do circo de Niterói",

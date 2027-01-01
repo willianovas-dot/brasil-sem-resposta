@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T14:30-03:00",
+ "quando": "2027-01-01T18:15-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -72,25 +72,6 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Máscaras de Chumbo",
-   "nota": 62,
-   "motivos": [
-    "2.811 leituras no mês",
-    "subiu 83% nesta semana"
-   ],
-   "buscas": [
-    "máscaras de chumbo",
-    "máscaras de chumbo linha direta",
-    "mascaras de chumbo fatos desconhecidos",
-    "caso mascaras de chumbo",
-    "misterio mascaras de chumbo",
-    "seita mascaras de chumbo"
-   ],
-   "resumo": "Dois homens achados num morro em Niterói, em 1966",
-   "categoria": "ovni",
-   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
-  },
-  {
    "nome": "Ratanabá",
    "nota": 61,
    "motivos": [
@@ -111,22 +92,23 @@
    "cuidado": "É boato: explicar por que é falso"
   },
   {
-   "nome": "Operação Prato",
+   "nome": "Máscaras de Chumbo",
    "nota": 60,
    "motivos": [
-    "1.750 leituras no mês",
-    "muito buscado no YouTube"
+    "2.811 leituras no mês",
+    "subiu 83% nesta semana"
    ],
    "buscas": [
-    "operação prato",
-    "operação prato linha direta",
-    "operação prato documentário",
-    "operação prato colares",
-    "operação prato podcast",
-    "operação prato ei nerd"
+    "máscaras de chumbo",
+    "máscaras de chumbo linha direta",
+    "mascaras de chumbo fatos desconhecidos",
+    "caso mascaras de chumbo",
+    "misterio mascaras de chumbo",
+    "seita mascaras de chumbo"
    ],
-   "resumo": "Militares investigam luzes no céu do Pará, em 1977",
-   "categoria": "ovni"
+   "resumo": "Dois homens achados num morro em Niterói, em 1966",
+   "categoria": "ovni",
+   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
    "nome": "Bateau Mouche",
@@ -146,6 +128,24 @@
    "resumo": "O barco que afundou na noite de Ano-Novo, em 1988",
    "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva"
+  },
+  {
+   "nome": "Operação Prato",
+   "nota": 59,
+   "motivos": [
+    "1.750 leituras no mês",
+    "muito buscado no YouTube"
+   ],
+   "buscas": [
+    "operação prato",
+    "operação prato linha direta",
+    "operação prato documentário",
+    "operação prato colares",
+    "operação prato podcast",
+    "operação prato ei nerd"
+   ],
+   "resumo": "Militares investigam luzes no céu do Pará, em 1977",
+   "categoria": "ovni"
   },
   {
    "nome": "Matinta Pereira",
@@ -236,7 +236,7 @@
   },
   {
    "nome": "ET de Varginha",
-   "nota": 55,
+   "nota": 54,
    "motivos": [
     "muito buscado no YouTube",
     "aniversário em 19 dias"
@@ -271,6 +271,19 @@
    "categoria": "lugar misterioso"
   },
   {
+   "nome": "Fernando de Noronha, a ilha-prisão",
+   "nota": 53,
+   "motivos": [
+    "5.800 leituras no mês",
+    "subiu 24% nesta semana"
+   ],
+   "buscas": [
+    "fernando de noronha fica onde"
+   ],
+   "resumo": "O paraíso já foi cadeia",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "Tiradentes: a cabeça que sumiu",
    "nota": 52,
    "motivos": [
@@ -287,17 +300,6 @@
    "resumo": "Expuseram a cabeça num poste, e ela desapareceu",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "Fernando de Noronha, a ilha-prisão",
-   "nota": 52,
-   "motivos": [
-    "5.800 leituras no mês",
-    "subiu 24% nesta semana"
-   ],
-   "buscas": [],
-   "resumo": "O paraíso já foi cadeia",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "Chica da Silva",
@@ -369,6 +371,20 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "O milagre do Padre Cícero",
+   "nota": 49,
+   "motivos": [
+    "3.455 leituras no mês"
+   ],
+   "buscas": [
+    "padre cicero milagre da hostia",
+    "padre cícero padre cícero",
+    "milagres de padre cícero"
+   ],
+   "resumo": "A hóstia que teria virado sangue, em 1889",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "A noiva de Paranapiacaba",
    "nota": 48,
    "motivos": [
@@ -415,25 +431,13 @@
    "buscas": [
     "caipora",
     "caipora caipora",
-    "caipora assobiando",
     "caipora vs matinta",
-    "caipora na vida real",
-    "caipora do mato"
+    "caipora assobiando",
+    "caipora x matinta pereira",
+    "caipora na vida real"
    ],
    "resumo": "O dono da mata que engana o caçador",
    "categoria": "lenda"
-  },
-  {
-   "nome": "O milagre do Padre Cícero",
-   "nota": 47,
-   "motivos": [
-    "3.455 leituras no mês"
-   ],
-   "buscas": [
-    "padre cicero milagre da hostia"
-   ],
-   "resumo": "A hóstia que teria virado sangue, em 1889",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "O roubo do Banco Central",
@@ -867,7 +871,8 @@
    ],
    "buscas": [
     "ovni ilha da trindade",
-    "ovni que apareceu no brasil"
+    "ovni que apareceu no brasil",
+    "ovni entrando no mar"
    ],
    "resumo": "A foto tirada de um navio da Marinha, em 1958",
    "categoria": "ovni"
@@ -1017,23 +1022,6 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Caso Villas Boas",
-   "nota": 29,
-   "motivos": [
-    "522 leituras no mês",
-    "subiu 20% nesta semana"
-   ],
-   "buscas": [
-    "caso villas boas",
-    "caso glauco villas boas",
-    "caso antônio villas boas",
-    "caso antonio vilas boas"
-   ],
-   "resumo": "O agricultor que disse ter entrado numa nave, em 1957",
-   "categoria": "ovni",
-   "cuidado": "Só a parte da nave, sem detalhe sexual"
-  },
-  {
    "nome": "Roubo da taça da Copa",
    "nota": 29,
    "motivos": [
@@ -1066,6 +1054,23 @@
    "resumo": "O roubo que parou o Rio, em 1960",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Caso Villas Boas",
+   "nota": 28,
+   "motivos": [
+    "522 leituras no mês",
+    "subiu 20% nesta semana"
+   ],
+   "buscas": [
+    "caso villas boas",
+    "caso glauco villas boas",
+    "caso antônio villas boas",
+    "caso antonio vilas boas"
+   ],
+   "resumo": "O agricultor que disse ter entrado numa nave, em 1957",
+   "categoria": "ovni",
+   "cuidado": "Só a parte da nave, sem detalhe sexual"
   },
   {
    "nome": "Pedra da Gávea",
@@ -1146,7 +1151,7 @@
   },
   {
    "nome": "Noite dos Discos Voadores",
-   "nota": 24,
+   "nota": 23,
    "motivos": [
     "374 leituras no mês",
     "subiu 20% nesta semana"
@@ -1287,33 +1292,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Caso Barroso",
-   "nota": 16,
-   "motivos": [],
-   "buscas": [
-    "caso barroso",
-    "caso de ovnis no brasil",
-    "caso barroso quixada",
-    "caso feira de santana ufo"
-   ],
-   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
-   "categoria": "ovni"
-  },
-  {
-   "nome": "A preguiça gigante",
-   "nota": 15,
-   "motivos": [
-    "155 leituras no mês"
-   ],
-   "buscas": [
-    "preguiça gigante encontrada no brasil",
-    "preguiça gigante",
-    "preguiças gigantes do brasil"
-   ],
-   "resumo": "O bicho de 6 metros que andava pelo Brasil",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "O motim da Ilha Anchieta",
    "nota": 15,
    "motivos": [
@@ -1332,6 +1310,19 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "A preguiça gigante",
+   "nota": 14,
+   "motivos": [
+    "155 leituras no mês"
+   ],
+   "buscas": [
+    "preguiça gigante encontrada no brasil",
+    "preguiça gigante"
+   ],
+   "resumo": "O bicho de 6 metros que andava pelo Brasil",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "O navio Bahia",
    "nota": 14,
    "motivos": [
@@ -1346,8 +1337,19 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "Caso Barroso",
+   "nota": 13,
+   "motivos": [],
+   "buscas": [
+    "caso barroso",
+    "caso de abdução no brasil"
+   ],
+   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
+   "categoria": "ovni"
+  },
+  {
    "nome": "Voo VASP 169 e o OVNI",
-   "nota": 12,
+   "nota": 11,
    "motivos": [],
    "buscas": [],
    "resumo": "O piloto avisou os passageiros: olhem a luz, em 1982",
@@ -1379,15 +1381,15 @@
   }
  ],
  "alta": [
-  "all nassr",
-  "burnley x sheffield united",
-  "licença paternidade",
-  "tati machado",
-  "veto",
-  "poder judiciário",
-  "watford",
-  "ollie watkins",
-  "guaratuba",
-  "previsão do tempo porto seguro"
+  "granizo",
+  "a dona do pedaço",
+  "sport",
+  "mel maia",
+  "taison",
+  "ticiane pinheiro",
+  "paola oliveira",
+  "walter",
+  "carlos miguel",
+  "simepar"
  ]
 }
