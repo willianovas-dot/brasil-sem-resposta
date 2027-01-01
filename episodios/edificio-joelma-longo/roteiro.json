@@ -63,7 +63,108 @@
     "surpresa"
    ],
    "pausa": 0.3,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "fogo": true
+      },
+      {
+       "tipo": "b_helicoptero",
+       "x": 0.2,
+       "y": 2.2,
+       "z": -1.5,
+       "esc": 0.8
+      }
+     ],
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0.1,
+       "z": -1.0,
+       "faz": "b_pula",
+       "cara": "grito",
+       "y": 2.2,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.5,
+         "jeito": "suave",
+         "y": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PULOU DO HELICÓPTERO",
+       "em": "pulou",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": "pulou",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "em": "cima",
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.8,
+       0
+      ],
+      "dist": 8.0,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "fogo": true,
+       "marca": 22
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "FOGO NO PRÉDIO!",
+       "em": "fogo",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "g02",
@@ -74,7 +175,87 @@
     "suspense"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8,
+      "livre": true,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": 0.2,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.7,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5,
+       "id": "v13"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "13 VÍTIMAS SEM NOME",
+       "em": "Treze",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Dizem",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "livre": true,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.0,
+       "abre": "Dizem"
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "vinheta",
@@ -153,6 +334,99 @@
    "capitulo": [
     1,
     "O PRÉDIO NOVO"
+   ],
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "livre": true,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -1.2,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.5,
+         "jeito": "reto",
+         "x": -0.2
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "novo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "1",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O PRÉDIO NOVO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "O",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -163,7 +437,114 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "novo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "25 ANDARES",
+       "em": 0.1,
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Do",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.6,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "normal",
+       "vira": 0.3
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 0.6,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "normal",
+       "vira": -0.3
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "cortina",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "normal",
+       "para": [
+        0.7,
+        1.3,
+        0
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "TUDO MADEIRA!",
+       "de": "j_funcionaria",
+       "em": "madeira"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "a02",
@@ -174,7 +555,114 @@
     "suspense"
    ],
    "pausa": 0.34,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "j_ascensor",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.3,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ELEVADORES",
+       "em": "elevadores",
+       "cor": "azul",
+       "tam": 90
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Uma",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "miolo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1 ESCADA SÓ",
+       "em": "meio",
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Guarde",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "a03",
@@ -184,7 +672,173 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "j_candidata",
+       "x": -2.0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.0,
+         "jeito": "reto",
+         "x": -0.2
+        }
+       ]
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 2.0,
+       "z": -0.2,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": -1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3.0,
+         "jeito": "reto",
+         "x": 0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1º DE FEVEREIRO DE 1974",
+       "em": "fevereiro",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Sexta",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5,
+      "livre": true
+     },
+     "gente": [
+      {
+       "quem": "j_candidata",
+       "x": -0.5,
+       "z": 0,
+       "faz": "entrevista",
+       "cara": "feliz",
+       "vira": 0.4
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "normal",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Então",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.7,
+       0
+      ],
+      "dist": 3.2
+     },
+     "objetos": [
+      {
+       "tipo": "dinheiro",
+       "x": 0,
+       "y": 0.35,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "sonhando",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "j_candidata",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz",
+       "vira": 0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PRIMEIRO SALÁRIO",
+       "em": "salário",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "a04",
@@ -193,7 +847,114 @@
     "normal",
     "animado"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "marca": 22
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "22º ANDAR",
+       "em": "vigésimo",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Hiroshi",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.4,
+       "z": 0,
+       "faz": "le",
+       "cara": "feliz",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "jornal_a",
+       "x": 0.4,
+       "y": 0.6,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "pai",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.5
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "festa"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "PAI DE GÊMEOS!",
+       "de": "j_hiroshi",
+       "em": "gêmeos"
+      }
+     ],
+     "fundo": {
+      "cor": "#5b9bd5",
+      "cor2": "#76afe0"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "a04b",
@@ -202,7 +963,156 @@
     "normal",
     "suspense"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "normal",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "papel",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "j_funcionario",
+       "esc": 0.5
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "20º ANDAR",
+       "em": "vigésimo",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "tinha",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Ele",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -0.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "normal",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "reto",
+         "x": 0.8
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.8,
+       "y": 0,
+       "z": -0.3,
+       "esc": 1.0
+      }
+     ],
+     "sons": [
+      {
+       "em": "desceu",
+       "som": "passos"
+      }
+     ],
+     "textos": []
+    },
+    {
+     "em": "sorte",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUE SORTE!",
+       "em": "sorte",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "a05",
@@ -212,7 +1122,93 @@
     "suspense"
    ],
    "pausa": 0.5,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.8,
+      "livre": true,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "a_hora",
+       "x": 0,
+       "y": 0.5,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUASE 9 DA MANHÃ",
+       "em": "manhã",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "toc"
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "gente": []
+    },
+    {
+     "em": "E",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4,
+      "livre": true,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "b_ar_condicionado",
+       "x": 0,
+       "y": 1.1,
+       "z": -0.5,
+       "esc": 1.2,
+       "faisca": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "12º ANDAR",
+       "em": "andares",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "defeito",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
   },
   {
    "id": "p2",
@@ -226,6 +1222,91 @@
    "capitulo": [
     2,
     "UMA FAÍSCA"
+   ],
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "marca": 12
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "2",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "UMA FAÍSCA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "E",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.5
+     },
+     "objetos": [
+      {
+       "tipo": "j_fio",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.2,
+       "faisca": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "FAÍSCA!",
+       "em": "faísca",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "sons": [
+      {
+       "em": "faísca",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#1d2547",
+      "cor2": "#27315c"
+     },
+     "gente": []
+    }
    ]
   },
   {
@@ -237,7 +1318,173 @@
     "suspense"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "fundo": {
+      "cor": "#2b3a4a",
+      "cor2": "#3e5268"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Todo",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_fio",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DISJUNTOR",
+       "em": "disjuntor",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "que#2",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_fio",
+       "x": 0.6,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Aquele#2",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "b_ar_condicionado",
+       "x": 0,
+       "y": 1.1,
+       "z": -0.4,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "AR-CONDICIONADO",
+       "em": "ar-condicionado",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "sem",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "SEM PROTEÇÃO!",
+       "de": "j_funcionario",
+       "em": "proteção"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "b02",
@@ -249,7 +1496,113 @@
     "suspense"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "treme": 0.3
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.6,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "vira": 0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "FOGO!",
+       "em": "fogo",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "fogo",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "em": "Depois",
+     "lugar": "j_escritorio_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5,
+      "treme": 0.4
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "grito",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CARPETE E MADEIRA",
+       "em": "carpete",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "ventava",
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "b_vento",
+       "x": 0,
+       "y": 2.0,
+       "z": -1.0,
+       "esc": 2.0
+      }
+     ],
+     "sons": [
+      {
+       "em": "ventava",
+       "som": "disco"
+      }
+     ],
+     "gente": [],
+     "textos": []
+    }
+   ]
   },
   {
    "id": "b03",
@@ -261,7 +1614,121 @@
     "serio"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -0.6,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado",
+       "vira": 0.3
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_porta_fogo",
+       "x": 0.6,
+       "y": 0,
+       "z": -0.2,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM PORTA CORTA-FOGO",
+       "em": "porta",
+       "cor": "vermelho",
+       "tam": 88
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Virou",
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0,
+      "treme": 0.3
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.4,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 0.6
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Em",
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true,
+      "livre": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "fogo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CHAMAS NO TOPO",
+       "em": "topo",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "b04",
@@ -270,7 +1737,196 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.25,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -1.2,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": -0.2
+        }
+       ]
+      },
+      {
+       "quem": "j_funcionaria",
+       "x": 0.1,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.2,
+         "jeito": "reto",
+         "x": 1.1
+        }
+       ]
+      }
+     ],
+     "sons": [
+      {
+       "em": 0,
+       "som": "passos"
+      }
+     ],
+     "objetos": [],
+     "textos": []
+    },
+    {
+     "em": "E",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_ascensor",
+       "x": -0.6,
+       "z": 0,
+       "faz": "acena",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "j_candidata",
+       "x": 0.6,
+       "z": 0,
+       "faz": "anda",
+       "cara": "assustado",
+       "vira": -0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": 0.1
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "ENTREM!",
+       "de": "j_ascensor",
+       "em": "elevadores"
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "ainda",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_ascensor",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.5,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VIAGENS",
+       "em": "viagens",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "tiraram",
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "j_candidata",
+       "x": -0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "triste",
+       "vira": 0.3
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "triste",
+       "vira": -0.3
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "b04b",
@@ -281,7 +1937,136 @@
     "suspense"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -0.4,
+       "z": 0,
+       "faz": "calma",
+       "cara": "normal",
+       "vira": 0.3
+      },
+      {
+       "quem": "j_candidata",
+       "x": 0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "normal",
+       "vira": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COISA PEQUENA",
+       "em": "pequena",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Edson",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_lista",
+       "x": 0.5,
+       "y": 0.9,
+       "z": 0,
+       "esc": 0.6,
+       "com": "j_mauro"
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "calçada",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado",
+       "para": [
+        0,
+        3.5,
+        -2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0,
+       "fogo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "ENTENDEU!",
+       "em": "entendeu",
+       "y": 0.16,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "entendeu",
+       "som": "batida"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "b05",
@@ -292,7 +2077,125 @@
     "suspense"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO DEU MAIS",
+       "em": "mais",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Nunca",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "bravo"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.7,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NUNCA!",
+       "em": "incêndio",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "incêndio",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "em": "Guarde",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.9,
+       0
+      ],
+      "dist": 5.7
+     },
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUARDE ESTE ELEVADOR",
+       "em": "cabeça",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#2d3446",
+      "cor2": "#1f2430"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "b06",
@@ -303,7 +2206,118 @@
     "serio"
    ],
    "pausa": 0.55,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        3.2,
+        -1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0,
+       "fogo": true,
+       "escada": true
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "desespero",
+       "cara": "assustado",
+       "y": 0.62
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "22º ANDAR",
+       "em": 0.4,
+       "cor": "vermelho",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Ela",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0,
+       "fogo": true,
+       "escada": true,
+       "marca": 14
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "14º ANDAR",
+       "em": "quarto",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "p3",
@@ -317,6 +2331,96 @@
    "capitulo": [
     3,
     "A MANGUEIRA SECA"
+   ],
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": 0,
+       "z": 0,
+       "faz": "a_puxa",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_mangueira",
+       "x": 0.7,
+       "y": 1.1,
+       "z": -0.3,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "3",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "A MANGUEIRA SECA",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "Não",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 4.6
+     },
+     "objetos": [
+      {
+       "tipo": "j_mangueira",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NEM UMA GOTA!",
+       "em": "gota",
+       "y": 0.16,
+       "cor": "vermelho"
+      }
+     ],
+     "fundo": {
+      "cor": "#8f2a24",
+      "cor2": "#a5352d"
+     },
+     "sons": [
+      {
+       "em": "gota",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
    ]
   },
   {
@@ -329,7 +2433,145 @@
     "serio"
    ],
    "pausa": 0.5,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "COMO ASSIM?",
+       "de": "j_jornalista",
+       "em": "assim"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "O",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.5,
+       0
+      ],
+      "dist": 7.5
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DUAS CAIXAS D'ÁGUA",
+       "em": "cima",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Só",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": -0.15,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_registro",
+       "x": 0.3,
+       "y": 1.1,
+       "z": -0.35,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Nas",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 5.8
+     },
+     "objetos": [
+      {
+       "tipo": "j_registro",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0,
+       "aberto": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NAS DUAS!",
+       "em": 0.38,
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": 0.38,
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
+   ]
   },
   {
    "id": "c02",
@@ -337,7 +2579,46 @@
    "tom": [
     "ironico"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "cofre",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "EXTINTOR NO COFRE",
+       "em": "cofre",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "sons": [
+      {
+       "em": "cofre",
+       "som": "porta"
+      }
+     ],
+     "gente": []
+    }
+   ]
   },
   {
    "id": "c03",
@@ -352,7 +2633,133 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Alarme",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.6
+     },
+     "objetos": [
+      {
+       "tipo": "b_luz_emergencia",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM ALARME",
+       "em": "tinha",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "fundo": {
+      "cor": "#2d3446",
+      "cor2": "#1f2430"
+     },
+     "sons": [
+      {
+       "em": "tinha",
+       "som": "toc"
+      }
+     ],
+     "gente": []
+    },
+    {
+     "em": "Luz",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "b_luz_emergencia",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Equipe",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEM TREINAMENTO",
+       "em": "treinada",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c04",
@@ -363,7 +2770,113 @@
     "serio"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Um",
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": -0.5,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PAPÉIS EM ORDEM",
+       "em": "ordem",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Prefeitura",
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.6
+     },
+     "objetos": [
+      {
+       "tipo": "carimbo",
+       "x": 0,
+       "y": 0.8,
+       "z": 0,
+       "esc": 1.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "TUDO CARIMBADO!",
+       "em": "carimbado",
+       "y": 0.15,
+       "cor": "verde"
+      }
+     ],
+     "sons": [
+      {
+       "em": "carimbado",
+       "som": "porta"
+      }
+     ],
+     "gente": []
+    }
+   ]
   },
   {
    "id": "c05",
@@ -373,7 +2886,95 @@
     "ironico",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LEI DE 1934",
+       "em": "1934",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Tinha",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.8
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "40 ANOS DE IDADE",
+       "em": "anos",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Foi",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.8
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "c06",
@@ -390,6 +2991,105 @@
      "VERDADE",
      "Verdade"
     ]
+   ],
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_registro",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TRANCADA",
+       "em": "trancada",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "em": "O#2",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Verdade",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.55,
+       "z": 0.9,
+       "texto": "VERDADE",
+       "abre": "Verdade",
+       "cor": "#2f8a4e",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "sons": [
+      {
+       "em": "Verdade",
+       "som": "batida"
+      }
+     ],
+     "fundo": {
+      "cor": "#2f6f5e",
+      "cor2": "#3f8a75"
+     },
+     "gente": [],
+     "textos": []
+    }
    ]
   },
   {
@@ -398,7 +3098,84 @@
    "tom": [
     "normal"
    ],
-   "pausa": 0.5
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.6,
+        1.1,
+        -0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_mangueira",
+       "x": 0.6,
+       "y": 1.1,
+       "z": -0.3,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 3.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "DEIXA O GOSTEI",
+       "em": "gostei",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "fundo": {
+      "cor": "#2f7a5a",
+      "cor2": "#3b8c69"
+     },
+     "em": "deixa",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "p4",
@@ -412,6 +3189,55 @@
    "capitulo": [
     4,
     "O TELHADO"
+   ],
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.4
+     },
+     "gente": [
+      {
+       "quem": "j_funcionaria",
+       "x": -0.5,
+       "z": 0,
+       "faz": "corre",
+       "cara": "assustado",
+       "vira": 0.8,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 2.0,
+         "jeito": "reto",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "4",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O TELHADO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "entra": "cortina"
+    }
    ]
   },
   {
@@ -422,7 +3248,107 @@
     "animado",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.6
+     },
+     "textos": [],
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Os",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_andraus",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0
+      },
+      {
+       "tipo": "b_helicoptero",
+       "x": 0,
+       "y": 2.2,
+       "z": -1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SALVARAM CENTENAS",
+       "em": "centenas",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "A",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        2.5,
+        -1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "TODO MUNDO VIU!",
+       "em": "viu",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "sons": [
+      {
+       "em": "viu",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "d02",
@@ -433,7 +3359,91 @@
     "serio"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 7.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_andraus",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       2.2,
+       0
+      ],
+      "dist": 7.5
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "esc": 1.0
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JOELMA",
+       "em": "Joelma",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "em": "O#2",
+     "gente": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "objetos": [
+      {
+       "tipo": "a_telhas",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 1.1
+      }
+     ],
+     "textos": [],
+     "em": "O#3",
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d03",
@@ -444,7 +3454,118 @@
     "suspense"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        3.6,
+        -2
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SARGENTO CASSANIGA",
+       "em": "Cassaniga",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": -0.4,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      },
+      {
+       "quem": "comandante_velho",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "em": "folga",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "comandante_velho",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        3.5,
+        -2
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOLUNTÁRIO?",
+       "em": "voluntário",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "comandante",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d04",
@@ -455,7 +3576,127 @@
     "serio"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": -1.2,
+       "z": 0,
+       "faz": "corre",
+       "cara": "grito",
+       "vira": 1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.2,
+         "jeito": "reto",
+         "x": 0.2
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "PULOU!",
+       "em": "pulou",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "pulou",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "normal"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "QUEDA",
+       "em": "queda",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "altura",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": -0.6,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.6,
+        1.2,
+        0
+       ]
+      },
+      {
+       "quem": "moradora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "assustado",
+       "vira": -0.5
+      }
+     ],
+     "em": "juntar",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d05",
@@ -466,7 +3707,126 @@
     "serio",
     "normal"
    ],
-   "pausa": 0.5
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0.0,
+       "z": -0.5,
+       "faz": "parado",
+       "cara": "normal",
+       "y": 0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CALOR INTENSO",
+       "em": "quente",
+       "cor": "vermelho",
+       "tam": 59
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "serio"
+      }
+     ],
+     "em": "Mesmo",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0,
+       "z": 0,
+       "faz": "agachado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "4 HORAS NO FOGO",
+       "em": "quatro",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "em": "quatro",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "hospital",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "dormindo"
+      }
+     ],
+     "em": "Acordou",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d06",
@@ -475,7 +3835,97 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "j_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "moradora",
+       "x": 0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CÂMARA MUNICIPAL",
+       "em": "Câmara",
+       "cor": "amarelo",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_camara",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "medica",
+       "x": -0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "a_enfermeira",
+       "x": 0,
+       "z": 0,
+       "faz": "b_carrega",
+       "cara": "serio"
+      },
+      {
+       "quem": "aluno",
+       "x": 0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "40 PESSOAS",
+       "em": "quarenta",
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "em": "quarenta",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d06b",
@@ -484,7 +3934,118 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "j_camara",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.4
+     },
+     "objetos": [
+      {
+       "tipo": "b_helicoptero",
+       "x": -1.8,
+       "y": 2.2,
+       "z": -0.8,
+       "esc": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 3,
+         "jeito": "reto",
+         "x": 0.5
+        }
+       ]
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "assustado",
+       "para": [
+        0,
+        2.4,
+        -1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NÃO CONSEGUIA POUSAR",
+       "em": 0.4,
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "e",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta_cima",
+       "cara": "feliz",
+       "para": [
+        0,
+        2.4,
+        -1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "garrafa_agua",
+       "x": 0.5,
+       "y": 2.0,
+       "z": -0.8,
+       "esc": 0.5
+      }
+     ],
+     "textos": [],
+     "em": "piloto",
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d07",
@@ -495,7 +4056,108 @@
     "normal",
     "suspense"
    ],
-   "pausa": 0.45
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "j_radio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "e_radialista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0.4,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_radio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "e_radialista",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "12 HORAS",
+       "em": "doze",
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "em": "emissora",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "moca1",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "textos": [],
+     "em": "ouvinte",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d07b",
@@ -504,7 +4166,107 @@
     "normal",
     "suspense"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "militar",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROGRAMA OFICIAL",
+       "em": "oficial",
+       "cor": "branco",
+       "tam": 88
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "redacao",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "e_radialista",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [],
+     "em": "para",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "quartel",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "telefone",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "a_telefone_parede",
+       "x": 0.5,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "TELEFONE NÃO PARA",
+       "em": "telefone",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "dias",
+     "sons": []
+    }
+   ]
   },
   {
    "id": "d08",
@@ -514,7 +4276,42 @@
     "serio"
    ],
    "pausa": 0.8,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": -0.3,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5
+      },
+      {
+       "tipo": "vela_flor",
+       "x": 0.3,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5,
+       "id": "vf2"
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "p5",
@@ -528,6 +4325,46 @@
    "capitulo": [
     5,
     "CINCO HORAS NO PARAPEITO"
+   ],
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "5",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "CINCO HORAS NO PARAPEITO",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "entra": "cortina",
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -539,7 +4376,75 @@
     "serio"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_escritorio_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "j_funcionario",
+       "x": 0.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BANHEIRO",
+       "em": "banheiro",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "banheiro",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e02",
@@ -550,7 +4455,112 @@
     "normal"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado",
+       "y": 0.62
+      },
+      {
+       "quem": "j_funcionaria",
+       "x": 0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "assustado",
+       "y": 0.62
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.3,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "assustado",
+       "y": 0.62,
+       "vira": 0.4
+      },
+      {
+       "quem": "j_funcionaria",
+       "x": 0.3,
+       "z": 0,
+       "faz": "abraca",
+       "cara": "assustado",
+       "y": 0.62,
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "APERTADOS",
+       "em": "apertados",
+       "cor": "amarelo",
+       "tam": 62
+      }
+     ],
+     "em": "Eles",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.3,
+       "z": 0,
+       "faz": "arranca",
+       "cara": "serio",
+       "y": 0.62
+      }
+     ],
+     "textos": [],
+     "em": "arrancou",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e03",
@@ -560,7 +4570,109 @@
     "suspense",
     "normal"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio",
+       "y": 0.62
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "y": 0.62,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.5,
+         "jeito": "suave",
+         "x": -0.4
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VOLTOU PARA A SALA",
+       "em": "voltado",
+       "cor": "vermelho",
+       "tam": 92
+      }
+     ],
+     "em": "No#2",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_caneta",
+       "x": 0.4,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "em": "caneta",
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e04",
@@ -570,7 +4682,78 @@
     "serio",
     "normal"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "EITA!",
+       "de": "narrador",
+       "em": "voltaria"
+      }
+     ],
+     "fundo": {
+      "cor": "#34495e",
+      "cor2": "#415b76"
+     },
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "segura",
+       "cara": "serio",
+       "y": 0.62
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NUNCA FAÇA ISSO",
+       "em": "nunca",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "nunca",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e05",
@@ -581,7 +4764,109 @@
     "animado"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        3.5,
+        -2
+       ]
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.8,
+       0
+      ],
+      "dist": 6.2
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        3.5,
+        -2
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_escada_mao",
+       "x": 0.5,
+       "y": 1.2,
+       "z": -0.5,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "14º ANDAR",
+       "em": "quarto",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "A",
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "em": "alumínio",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e06",
@@ -592,7 +4877,162 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.5
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "j_parapeito",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0.2
+      },
+      {
+       "quem": "j_mauro",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.2
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5 HORAS",
+       "em": "horas",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "normal"
+      },
+      {
+       "quem": "j_mauro",
+       "x": 0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "normal"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_helicoptero",
+       "x": 0,
+       "y": 2.2,
+       "z": -1.5,
+       "esc": 0.8
+      }
+     ],
+     "textos": [],
+     "em": "E",
+     "sons": []
+    },
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "O ÚLTIMO",
+       "em": "último",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "Hiroshi",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": 0,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "SEGUNDA VIDA!",
+       "em": "segunda",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "em": "Ele",
+     "sons": [
+      {
+       "em": "vida",
+       "som": "torcida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "e07",
@@ -603,7 +5043,131 @@
     "suspense"
    ],
    "pausa": 0.4,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_telhado",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_simao",
+       "x": 0,
+       "z": 0,
+       "faz": "ergue",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JOÃO SIMÃO",
+       "em": "Simão",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_rua_fogo",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.5,
+       0
+      ],
+      "dist": 6.0
+     },
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "fogo": true,
+       "marca": 22,
+       "escada": true
+      }
+     ],
+     "gente": [
+      {
+       "quem": "j_simao",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito",
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.5,
+         "jeito": "reto",
+         "y": -0.5
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "DESABOU!",
+       "em": "caiu",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "em": "Naquele",
+     "sons": [
+      {
+       "em": "caiu",
+       "som": "batida"
+      }
+     ]
+    },
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "MORTO?",
+       "em": "morto",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "em": "Chegaram",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e08",
@@ -612,7 +5176,128 @@
     "animado",
     "normal"
    ],
-   "pausa": 0.6
+   "pausa": 0.6,
+   "planos": [
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_simao",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "j_mauro",
+       "x": 0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_radio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "feliz"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "microfone",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "com": "j_mauro"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "49 ANOS DEPOIS",
+       "em": 0.4,
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "em": "E",
+     "sons": []
+    },
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0.5,
+        1.2,
+        0
+       ]
+      },
+      {
+       "quem": "j_simao",
+       "x": 0.5,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.5
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "tv",
+       "x": 0,
+       "y": 0,
+       "z": 0.5,
+       "tela": "TV"
+      }
+     ],
+     "em": "televisão",
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "e08b",
@@ -622,7 +5307,112 @@
     "serio",
     "normal"
    ],
-   "pausa": 0.5
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SEGUNDA-FEIRA",
+       "em": 0.4,
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "O",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "j_mauro",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "O SUSTO!",
+       "em": "susto",
+       "y": 0.15,
+       "cor": "amarelo"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "questão",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "jornal_a",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "GUARDOU TUDO",
+       "em": "jornais",
+       "cor": "verde",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#2b3a4a",
+      "cor2": "#3b4a5a"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "p6",
@@ -637,6 +5427,109 @@
    "capitulo": [
     6,
     "AS TREZE ALMAS"
+   ],
+   "planos": [
+    {
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_lista",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "6",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "AS TREZE ALMAS",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "em": "A",
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.6
+     },
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "179 A 189 MORTOS",
+       "em": "cento",
+       "cor": "vermelho",
+       "tam": 116
+      }
+     ],
+     "fundo": {
+      "cor": "#2f3f78",
+      "cor2": "#3a4c8c"
+     },
+     "em": "Foram",
+     "gente": [],
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -647,7 +5540,89 @@
     "serio"
    ],
    "pausa": 0.6,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": -0.4,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": 0.3,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "13 PESSOAS",
+       "em": "treze",
+       "cor": "branco",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Elas",
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.2,
+        -1
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_lapide",
+       "x": 0,
+       "y": 0,
+       "z": -0.5,
+       "esc": 1.2
+      }
+     ],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h02",
@@ -658,7 +5633,112 @@
     "normal"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_cemiterio_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "A LENDA",
+       "em": "história",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Um",
+     "lugar": "j_cemiterio_noite",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "vigia",
+       "x": 0,
+       "z": 0,
+       "faz": "susto",
+       "cara": "grito"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "GEMIDOS!",
+       "em": "gemidos",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Ele",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "garrafa_agua",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.8
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "JOGOU ÁGUA",
+       "em": "jogou",
+       "cor": "branco",
+       "tam": 92
+      }
+     ],
+     "fundo": {
+      "cor": "#1d2547",
+      "cor2": "#27315c"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h03",
@@ -667,7 +5747,138 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_garrafa",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "e",
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "senhora",
+       "x": -0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "triste",
+       "para": [
+        0.3,
+        1.1,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.5
+      }
+     ],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Já",
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "37 ANOS",
+       "em": "trinta",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "contou",
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "b_coveiro",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h04",
@@ -678,7 +5889,108 @@
     "suspense"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "COMO MORRERAM?",
+       "em": "morreram",
+       "cor": "vermelho",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.6,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "em": "Todo",
+     "sons": []
+    },
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": 0.25
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": 0,
+       "z": 0,
+       "faz": "cochicha",
+       "cara": "assustado"
+      }
+     ],
+     "objetos": [],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NO ELEVADOR",
+       "em": "elevador",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "em": "As",
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h05",
@@ -688,7 +6000,81 @@
     "serio"
    ],
    "pausa": 0.5,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.0,
+       0
+      ],
+      "dist": 3.4,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "fundo": {
+      "cor": "#3e705b",
+      "cor2": "#539177"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.3,
+        1
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "estouro",
+       "texto": "NUNCA ACONTECEU!",
+       "em": "aconteceu",
+       "y": 0.15,
+       "cor": "vermelho"
+      }
+     ],
+     "sons": [
+      {
+       "em": "aconteceu",
+       "som": "batida"
+      }
+     ],
+     "objetos": []
+    }
+   ]
   },
   {
    "id": "h05b",
@@ -699,7 +6085,100 @@
     "suspense"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.5
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "E A CONFUSÃO?",
+       "em": "confusão",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "j_ascensor",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0,
+       "y": 0,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "em": "Os",
+     "sons": []
+    },
+    {
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": 0.25
+     },
+     "gente": [
+      {
+       "quem": "j_ascensor",
+       "x": 0,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [],
+     "textos": [],
+     "em": "Talvez",
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h06",
@@ -710,7 +6189,104 @@
     "suspense"
    ],
    "pausa": 0.5,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OUTRA PESQUISA",
+       "em": "pesquisador",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0,
+        1.3,
+        1
+       ]
+      }
+     ],
+     "em": "Elas",
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "CAUSAS DIFERENTES",
+       "em": "igual",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "em": "Nem",
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "h07",
@@ -726,6 +6302,62 @@
      "LENDA",
      "Lenda"
     ]
+   ],
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.6,
+       0
+      ],
+      "dist": 5.2,
+      "fixo": true
+     },
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 0.9
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.55,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "LENDA",
+       "em": "Lenda",
+       "cor": "vermelho",
+       "tam": 140
+      }
+     ],
+     "fundo": {
+      "cor": "#8a2be2",
+      "cor2": "#4b0082"
+     },
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ],
+     "gente": []
+    }
    ]
   },
   {
@@ -746,6 +6378,118 @@
      "RESPOSTA",
      "resposta"
     ]
+   ],
+   "planos": [
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "pensa",
+       "cara": "confuso"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_lista",
+       "x": 0.5,
+       "y": 0,
+       "z": 0,
+       "esc": 0.8,
+       "dez": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "10 NOMES",
+       "em": "dez",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "em": "O",
+     "sons": []
+    },
+    {
+     "lugar": "j_cemiterio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [],
+     "em": "Esse",
+     "sons": [
+      {
+       "em": "resposta",
+       "som": "batida"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 0.75,
+       "z": 0.9,
+       "texto": "SEM RESPOSTA",
+       "abre": "resposta",
+       "cor": "#5a4a9a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ]
+    }
    ]
   },
   {
@@ -760,6 +6504,101 @@
    "capitulo": [
     7,
     "O TERRENO E A LEI"
+   ],
+   "planos": [
+    {
+     "lugar": "j_rua@noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.2,
+         "jeito": "reto",
+         "x": -0.7
+        },
+        {
+         "em": 1.2,
+         "dur": 0.25,
+         "vira": 0.3
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.2,
+         "faz": "desconfia",
+         "cara": "serio"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "numero",
+       "texto": "7",
+       "em": 0
+      },
+      {
+       "tipo": "etiqueta",
+       "texto": "O TERRENO E A LEI",
+       "em": 0.3,
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": [],
+     "entra": "cortina"
+    },
+    {
+     "em": "terreno",
+     "lugar": "terreno",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado"
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
    ]
   },
   {
@@ -779,6 +6618,199 @@
      "LENDA",
      "Lenda"
     ]
+   ],
+   "planos": [
+    {
+     "lugar": "casarao_noite",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.0
+     },
+     "gente": [
+      {
+       "quem": "idoso",
+       "x": -1.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "assustado",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "reto",
+         "x": -0.6
+        },
+        {
+         "em": 1.4,
+         "dur": 0.25,
+         "vira": 0.2
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.4,
+         "faz": "susto",
+         "cara": "assustado"
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "1948",
+       "em": "1948",
+       "cor": "amarelo",
+       "tam": 110
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 5.2
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.7,
+       "z": 0,
+       "faz": "fala",
+       "cara": "assustado",
+       "vira": 0.4
+      },
+      {
+       "quem": "senhora",
+       "x": 0.7,
+       "z": 0,
+       "faz": "espreita",
+       "cara": "assustado",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "BEM EM CIMA!",
+       "de": "moradora",
+       "em": "jura"
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Só",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.15,
+       0
+      ],
+      "dist": 4.4
+     },
+     "objetos": [
+      {
+       "tipo": "j_mapa",
+       "x": 0,
+       "y": 0.2,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.05,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "ERAM VIZINHOS",
+       "em": "perto",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Terreno",
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "nega",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4
+      },
+      {
+       "tipo": "k_selo",
+       "x": 0,
+       "y": 1.75,
+       "z": 0.9,
+       "texto": "LENDA",
+       "abre": "Lenda",
+       "cor": "#d0453a",
+       "fora": true,
+       "esc": 0.85
+      }
+     ],
+     "textos": [],
+     "sons": [
+      {
+       "em": "Lenda",
+       "som": "batida"
+      }
+     ]
+    }
    ]
   },
   {
@@ -790,7 +6822,122 @@
     "suspense"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.1,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "buraco_chao",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.85
+      }
+     ],
+     "fundo": {
+      "cor": "#5d6b7d",
+      "cor2": "#6c7b8e"
+     },
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Quem",
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "le",
+       "cara": "confuso",
+       "vira": 0.2
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "arquivo",
+       "x": 0.8,
+       "y": 0,
+       "z": -0.2,
+       "esc": 1.1
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "NADA NOS ARQUIVOS",
+       "em": "registros",
+       "cor": "amarelo",
+       "tam": 92
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.2
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "desconfia",
+       "cara": "serio",
+       "mov": [
+        {
+         "em": 0.4,
+         "dur": 0.45,
+         "vira": 0.35
+        },
+        {
+         "em": 1.3,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "fundo": {
+      "cor": "#1d2547",
+      "cor2": "#27315c"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i02",
@@ -799,7 +6946,87 @@
     "serio",
     "serio"
    ],
-   "pausa": 0.5
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "j_fio",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.5,
+       "faisca": true,
+       "mov": [
+        {
+         "em": 0.05,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FIO SEM DISJUNTOR",
+       "em": "fio",
+       "cor": "vermelho",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#ff7043",
+      "cor2": "#ff8a65"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "registro",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "objetos": [
+      {
+       "tipo": "j_registro",
+       "x": -0.8,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.0
+      },
+      {
+       "tipo": "j_mangueira",
+       "x": 0.8,
+       "y": 0.2,
+       "z": 0,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i03",
@@ -810,7 +7037,137 @@
     "serio"
    ],
    "pausa": 0.45,
-   "musica": "suspense"
+   "musica": "suspense",
+   "planos": [
+    {
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "d_executivo",
+       "x": -0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      },
+      {
+       "quem": "empresario",
+       "x": 0.8,
+       "z": 0,
+       "faz": "parado",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "5 CONDENADOS",
+       "em": "cinco",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "A",
+     "lugar": "d_tribunal",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "juiz",
+       "x": 0,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PENA: 3 ANOS",
+       "em": "três",
+       "cor": "amarelo",
+       "tam": 108
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Segundo",
+     "lugar": "j_arquivo",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": -1.5,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.1,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.2,
+         "jeito": "reto",
+         "x": -0.5
+        },
+        {
+         "em": 1.2,
+         "dur": 0.25,
+         "vira": 0.3
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.2,
+         "faz": "nega",
+         "cara": "serio"
+        }
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "livro",
+       "x": 0.6,
+       "y": 0.8,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i04",
@@ -820,7 +7177,96 @@
     "serio",
     "serio"
    ],
-   "pausa": 0.55
+   "pausa": 0.55,
+   "planos": [
+    {
+     "lugar": "sala_casa",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.6,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.6,
+       "z": 0,
+       "faz": "le",
+       "cara": "triste"
+      },
+      {
+       "quem": "idoso",
+       "x": 0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "10 ANOS DE ESPERA",
+       "em": "dez",
+       "cor": "amarelo",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "que",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "moradora",
+       "x": -0.8,
+       "z": 0,
+       "faz": "ombros",
+       "cara": "triste"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "pasta",
+       "x": 0.6,
+       "y": 0.4,
+       "z": 0,
+       "esc": 0.5,
+       "mov": [
+        {
+         "em": 0.05,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.0
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "fundo": {
+      "cor": "#2b3a4a",
+      "cor2": "#3b4a5a"
+     },
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i04b",
@@ -829,7 +7275,77 @@
     "serio"
    ],
    "pausa": 0.6,
-   "musica": "nenhuma"
+   "musica": "nenhuma",
+   "planos": [
+    {
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "j_hiroshi",
+       "x": -0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": 0.3
+      },
+      {
+       "quem": "j_mauro",
+       "x": 0.6,
+       "z": 0,
+       "faz": "parado",
+       "cara": "triste",
+       "vira": -0.3
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "50 ANOS DEPOIS",
+       "em": "Cinquenta",
+       "cor": "branco",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "que",
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.65,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "vela_flor",
+       "x": 0,
+       "y": 0.1,
+       "z": 0,
+       "esc": 1.3
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i05",
@@ -839,7 +7355,118 @@
     "suspense",
     "normal"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.1,
+       0
+      ],
+      "dist": 3.8
+     },
+     "objetos": [
+      {
+       "tipo": "b_folha_lei",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.6,
+       "mov": [
+        {
+         "em": 0.05,
+         "dur": 0.4,
+         "jeito": "pula",
+         "esc": 1.15
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "6 DIAS DEPOIS",
+       "em": "Seis",
+       "cor": "verde",
+       "tam": 108
+      }
+     ],
+     "fundo": {
+      "cor": "#3e705b",
+      "cor2": "#539177"
+     },
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "saiu",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "objetos": [
+      {
+       "tipo": "b_folha_lei",
+       "x": 0,
+       "y": 1.1,
+       "z": 0,
+       "esc": 0.9
+      }
+     ],
+     "gente": [],
+     "textos": [],
+     "sons": []
+    },
+    {
+     "em": "Caminho",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "fixo": true,
+      "mira": [
+       0,
+       0.55,
+       0
+      ],
+      "dist": 3.4
+     },
+     "objetos": [
+      {
+       "tipo": "b_extintor",
+       "x": 0,
+       "y": 0.3,
+       "z": 0,
+       "esc": 0.75
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "PROTEGIDA",
+       "em": "protegida",
+       "cor": "verde",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#2b3a4a",
+      "cor2": "#3b4a5a"
+     },
+     "gente": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i06",
@@ -849,7 +7476,75 @@
     "normal",
     "serio"
    ],
-   "pausa": 0.4
+   "pausa": 0.4,
+   "planos": [
+    {
+     "lugar": "b_escadaria_segura",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.4
+     },
+     "objetos": [
+      {
+       "tipo": "b_porta_fogo",
+       "x": 0,
+       "y": 0,
+       "z": -0.2,
+       "esc": 1.0
+      }
+     ],
+     "textos": [],
+     "gente": [],
+     "sons": []
+    },
+    {
+     "em": "Ela",
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.35,
+       0
+      ],
+      "dist": 4.6,
+      "treme": 0.2
+     },
+     "gente": [
+      {
+       "quem": "bombeiro",
+       "x": -0.5,
+       "z": 0,
+       "faz": "calma",
+       "cara": "serio"
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_nevoa",
+       "x": 0.7,
+       "y": 0.5,
+       "z": 0,
+       "fora": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "FALTOU A PORTA",
+       "em": "faltou",
+       "cor": "vermelho",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "i07",
@@ -859,7 +7554,173 @@
     "normal",
     "animado"
    ],
-   "pausa": 0.5
+   "pausa": 0.5,
+   "planos": [
+    {
+     "lugar": "j_rua",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       2.3,
+       0
+      ],
+      "dist": 7.5,
+      "fixo": true
+     },
+     "gente": [
+      {
+       "quem": "j_funcionario",
+       "x": -1.4,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.8,
+         "jeito": "reto",
+         "x": -0.3
+        }
+       ]
+      },
+      {
+       "quem": "j_funcionaria",
+       "x": 0.7,
+       "z": 0,
+       "faz": "acena",
+       "cara": "feliz",
+       "vira": -0.4
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_torre",
+       "x": 0,
+       "y": 0,
+       "z": -3.4,
+       "novo": true
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "REFORMA (1978)",
+       "em": 0.4,
+       "cor": "verde",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "E",
+     "lugar": "b_escadaria_segura",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.2
+     },
+     "gente": [
+      {
+       "quem": "b_naturalista",
+       "x": -0.4,
+       "z": 0,
+       "faz": "comemora",
+       "cara": "feliz"
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "100% APROVADO",
+       "em": 0.4,
+       "cor": "verde",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Em",
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": -0.6,
+       "z": 0,
+       "faz": "fala",
+       "cara": "serio",
+       "vira": 0.4
+      },
+      {
+       "quem": "b_naturalista",
+       "x": 0.6,
+       "z": 0,
+       "faz": "le",
+       "cara": "serio",
+       "vira": -0.4
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "VISTORIA 2013",
+       "em": "2013",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "E#2",
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 4.0
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 0,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "feliz",
+       "para": [
+        0,
+        1.2,
+        0
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "z01",
@@ -870,7 +7731,133 @@
     "serio",
     "serio"
    ],
-   "pausa": 0.45
+   "pausa": 0.45,
+   "planos": [
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "reto",
+         "x": -0.5
+        },
+        {
+         "em": 1.4,
+         "dur": 0.25,
+         "vira": 0
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.4,
+         "faz": "aponta",
+         "cara": "serio"
+        }
+       ],
+       "para": [
+        1.0,
+        1.4,
+        0
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "lugar": "j_escritorio",
+     "camera": {
+      "plano": "perto",
+      "mira": [
+       -0.5,
+       1.6,
+       0
+      ],
+      "dist": 2.5,
+      "giro": -0.25
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.5,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "vira": 0,
+       "para": [
+        1.0,
+        1.4,
+        0
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "OLHE A SAÍDA!",
+       "em": "saída",
+       "cor": "amarelo",
+       "tam": 104
+      }
+     ],
+     "objetos": [],
+     "sons": [],
+     "em": "Procure"
+    },
+    {
+     "em": "E",
+     "lugar": "b_escadaria_segura",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "serio",
+       "vira": -1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.6,
+         "jeito": "reto",
+         "x": -0.4
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "z02",
@@ -880,7 +7867,128 @@
     "suspense",
     "normal"
    ],
-   "pausa": 0.34
+   "pausa": 0.34,
+   "planos": [
+    {
+     "lugar": "b_escadaria_segura",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.3,
+       0
+      ],
+      "dist": 4.8
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.45,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.7,
+        1.6,
+        0
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_porta_fogo",
+       "x": 0.65,
+       "y": 0,
+       "z": -0.5,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "balao",
+       "texto": "VOCÊ SABE?",
+       "de": "narrador",
+       "em": "sabe"
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "saída",
+     "lugar": "j_hall",
+     "camera": {
+      "plano": "geral",
+      "mira": [
+       0,
+       1.2,
+       0
+      ],
+      "dist": 3.6
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -0.3,
+       "z": 0,
+       "faz": "aponta",
+       "cara": "serio",
+       "para": [
+        0.4,
+        1.1,
+        -0.3
+       ]
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_porta_fogo",
+       "x": 0.4,
+       "y": 0,
+       "z": -0.3,
+       "esc": 0.9
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "SAÍDA",
+       "em": "saída",
+       "cor": "amarelo",
+       "tam": 100
+      }
+     ],
+     "sons": []
+    },
+    {
+     "em": "Vai",
+     "lugar": "liso",
+     "camera": {
+      "plano": "medio",
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.4
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "escreve",
+       "cara": "maroto"
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "objetos": [],
+     "textos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "z03",
@@ -889,7 +7997,110 @@
     "normal",
     "normal"
    ],
-   "pausa": 0.8
+   "pausa": 0.8,
+   "planos": [
+    {
+     "lugar": "j_praca",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 4.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": -1.8,
+       "z": 0,
+       "faz": "anda",
+       "cara": "feliz",
+       "vira": 1.0,
+       "mov": [
+        {
+         "em": 0,
+         "dur": 1.4,
+         "jeito": "reto",
+         "x": 0
+        },
+        {
+         "em": 1.4,
+         "dur": 0.25,
+         "vira": 0
+        }
+       ],
+       "muda": [
+        {
+         "em": 1.4,
+         "faz": "acena",
+         "cara": "feliz"
+        }
+       ]
+      }
+     ],
+     "textos": [],
+     "objetos": [],
+     "sons": []
+    },
+    {
+     "em": "Este",
+     "lugar": "liso",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "mira": [
+       0,
+       1.4,
+       0
+      ],
+      "dist": 3.8,
+      "zoom": 0.08,
+      "giro": 0.1
+     },
+     "gente": [
+      {
+       "quem": "narrador",
+       "x": 0,
+       "z": 0,
+       "faz": "parado",
+       "cara": "normal",
+       "vira": 0,
+       "mov": [
+        {
+         "em": 0.55,
+         "dur": 0.45,
+         "vira": -0.38
+        },
+        {
+         "em": 1.65,
+         "dur": 0.45,
+         "vira": 0
+        }
+       ]
+      }
+     ],
+     "textos": [
+      {
+       "tipo": "etiqueta",
+       "texto": "BRASIL SEM RESPOSTA",
+       "em": "Brasil",
+       "cor": "branco",
+       "tam": 96
+      }
+     ],
+     "fundo": {
+      "cor": "#33557a",
+      "cor2": "#416a94"
+     },
+     "objetos": [],
+     "sons": []
+    }
+   ]
   },
   {
    "id": "tela-final",
