@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T18:15-03:00",
+ "quando": "2027-01-01T20:46-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -271,27 +271,14 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Fernando de Noronha, a ilha-prisão",
-   "nota": 53,
-   "motivos": [
-    "5.800 leituras no mês",
-    "subiu 24% nesta semana"
-   ],
-   "buscas": [
-    "fernando de noronha fica onde"
-   ],
-   "resumo": "O paraíso já foi cadeia",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "Tiradentes: a cabeça que sumiu",
    "nota": 52,
    "motivos": [
     "4.001 leituras no mês"
    ],
    "buscas": [
-    "tiradentes",
     "tiradentes mg",
+    "tiradentes",
     "tiradentes online",
     "tiradentes ao vivo",
     "tiradentes historia",
@@ -302,6 +289,17 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "Fernando de Noronha, a ilha-prisão",
+   "nota": 52,
+   "motivos": [
+    "5.800 leituras no mês",
+    "subiu 24% nesta semana"
+   ],
+   "buscas": [],
+   "resumo": "O paraíso já foi cadeia",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "Chica da Silva",
    "nota": 52,
    "motivos": [
@@ -309,30 +307,13 @@
    ],
    "buscas": [
     "chica da silva",
-    "chica da silva novela completa",
     "chica da silva novela",
     "chica da silva filme",
     "chica da silva jorge ben",
-    "chica da silva música"
+    "chica da silva música",
+    "chica da silva abertura"
    ],
    "resumo": "A história real por trás da novela",
-   "categoria": "lugar misterioso"
-  },
-  {
-   "nome": "Fordlândia",
-   "nota": 51,
-   "motivos": [
-    "1.418 leituras no mês"
-   ],
-   "buscas": [
-    "fordlândia",
-    "fordlândia no pará",
-    "fordlândia hoje",
-    "fordlândia a cidade esquecida de henry ford",
-    "fordlândia documentário",
-    "fordlândia cidade fantasma"
-   ],
-   "resumo": "A cidade que o dono da Ford criou na Amazônia",
    "categoria": "lugar misterioso"
   },
   {
@@ -351,6 +332,23 @@
    "resumo": "Decolou no Paraná e se perdeu no mar, em 2008",
    "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
+   "nome": "Fordlândia",
+   "nota": 50,
+   "motivos": [
+    "1.418 leituras no mês"
+   ],
+   "buscas": [
+    "fordlândia",
+    "fordlândia no pará",
+    "fordlândia hoje",
+    "fordlândia a cidade esquecida de henry ford",
+    "fordlândia documentário",
+    "fordlândia cidade fantasma"
+   ],
+   "resumo": "A cidade que o dono da Ford criou na Amazônia",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Ronald Biggs no Rio",
@@ -794,24 +792,6 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
-   "nome": "A Cuca de verdade",
-   "nota": 35,
-   "motivos": [
-    "769 leituras no mês",
-    "assunto que rende no canal"
-   ],
-   "buscas": [
-    "cuca folclore",
-    "cuca folclore musica",
-    "cuca folclore desenho",
-    "cuca folclore sitio do picapáu amarelo",
-    "fantasia cuca folclore",
-    "apresentacao cuca folclore"
-   ],
-   "resumo": "De onde veio o monstro da canção de ninar",
-   "categoria": "lenda"
-  },
-  {
    "nome": "A pororoca",
    "nota": 35,
    "motivos": [
@@ -860,6 +840,24 @@
    "resumo": "Saiu do presídio pelo ar, em 1985",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "A Cuca de verdade",
+   "nota": 34,
+   "motivos": [
+    "769 leituras no mês",
+    "assunto que rende no canal"
+   ],
+   "buscas": [
+    "cuca folclore",
+    "cuca folclore musica",
+    "cuca folclore desenho",
+    "cuca folclore sitio do picapáu amarelo",
+    "fantasia cuca folclore",
+    "apresentacao cuca folclore"
+   ],
+   "resumo": "De onde veio o monstro da canção de ninar",
+   "categoria": "lenda"
   },
   {
    "nome": "O disco voador da Ilha da Trindade",
@@ -1298,10 +1296,10 @@
     "57 leituras no mês"
    ],
    "buscas": [
-    "ilha anchieta ubatuba",
     "ilha anchieta",
     "ilha anchieta ubatuba presidio",
     "ilha anchieta ubatuba história",
+    "ilha anchieta em ubatuba",
     "ilha anchieta ubatuba como chegar",
     "ilha anchieta sbc"
    ],
@@ -1381,15 +1379,15 @@
   }
  ],
  "alta": [
-  "granizo",
-  "a dona do pedaço",
-  "sport",
-  "mel maia",
-  "taison",
-  "ticiane pinheiro",
-  "paola oliveira",
-  "walter",
-  "carlos miguel",
-  "simepar"
+  "irã",
+  "lula veta",
+  "resumo da novela por você",
+  "igor gomes",
+  "bruno henrique",
+  "iran",
+  "geórgia",
+  "agatha moreira",
+  "christian horner",
+  "ja'kobi gillespie"
  ]
 }
