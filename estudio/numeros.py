@@ -10,6 +10,7 @@ from zoneinfo import ZoneInfo
 PASTA = Path(os.environ.get("DADOS", "docs"))
 ABERTO, COFRE, VELHO = PASTA / "numeros.json", PASTA / "cofre.json", Path("docs/cofre.json")
 USUARIO, VOLTAS, SP = "william", 600_000, ZoneInfo("America/Sao_Paulo")
+PT = ZoneInfo("America/Los_Angeles")
 b64, de64 = lambda b: base64.b64encode(b).decode(), base64.b64decode
 FONTES = {"SHORTS": "Feed dos Shorts", "YT_SEARCH": "Pesquisa do YouTube", "SUBSCRIBER": "Página inicial e inscrições", "RELATED_VIDEO": "Vídeos sugeridos", "YT_CHANNEL": "Página do canal", "EXT_URL": "Sites e aplicativos de fora", "NO_LINK_OTHER": "Direto ou desconhecido", "YT_OTHER_PAGE": "Outras páginas do YouTube", "PLAYLIST": "Playlists", "NOTIFICATION": "Notificações", "END_SCREEN": "Tela final", "HASHTAGS": "Hashtags", "ADVERTISING": "Anúncios pagos", "PROMOTED": "Divulgação do YouTube"}
 
@@ -52,6 +53,44 @@ def separa(linhas):
             "pagas": sum(r[1] for r in pago), "pagas_min": round(sum(r[2] for r in pago)), "medidas": sum(r[1] for r in linhas)}
 
 
+def por_dia(linhas):
+    """{dia: [visualizações, quantas foram de anúncio]}. linhas = [[dia, origem, visualizações]]."""
+    d = {}
+    for dia, origem, n in linhas:
+        x = d.setdefault(dia, [0, 0])
+        x[0] += n
+        x[1] += n if origem == "ADVERTISING" else 0
+    return d
+
+
+def parte_paga(v, dia):
+    """Quanto daquele dia foi anúncio, de 0 a 1. Dia que o YouTube ainda não fechou usa a média dos 2 últimos dias lidos; sem leitura por dia, usa a média do vídeo."""
+    d = v.get("dias_pagos") or {}
+    if not d:
+        return v.get("pagas", 0) / max(1, v.get("medidas", 0))
+    if dia > max(d):
+        u = [d[k] for k in sorted(d)[-2:]]
+        return sum(x[1] for x in u) / max(1, sum(x[0] for x in u))
+    return d[dia][1] / max(1, d[dia][0]) if dia in d else 0
+
+
+def so_de_graca(v):
+    """A série de visualizações sem as de anúncio. É ela que ensina o sistema: o que foi pago não mostra se o público gostou."""
+    if not v.get("pagas"):
+        return v["serie"]
+    dia = lambda m: datetime.fromtimestamp(m * 60, PT)  # o dia do YouTube Analytics vira no horário da Califórnia
+    fora, soma = [list(v["serie"][0])], v["serie"][0][1]
+    for (a, x), (b, y) in zip(v["serie"], v["serie"][1:]):
+        t = a
+        while t < b:
+            vira = int((dia(t).replace(hour=0, minute=0, second=0) + timedelta(days=1)).timestamp() // 60)
+            z = min(b, max(vira, t + 1))
+            soma += (y - x) * (z - t) / (b - a) * (1 - parte_paga(v, f"{dia(t):%Y-%m-%d}"))
+            t = z
+        fora.append([b, soma])
+    return fora
+
+
 def analytics(yt2, vid, inicio, fim):
     def q(m, d=None, **k):
         r = yt2.reports().query(ids="channel==MINE", startDate=inicio, endDate=fim, metrics=m, filters=";".join([f"video=={vid}"] + k.pop("f", [])), **({"dimensions": d} if d else {}), **k).execute()
@@ -64,17 +103,31 @@ def analytics(yt2, vid, inicio, fim):
             x["ficaram"] = round(100 * r[0][1] / r[0][0])
     except Exception as e:
         print("engagedViews:", type(e).__name__)
-    x |= separa(q("views,estimatedMinutesWatched", "insightTrafficSourceType", sort="-views"))
+    fontes = q("views,estimatedMinutesWatched", "insightTrafficSourceType", sort="-views")
+    x |= separa(fontes) | {"dias_pagos": {}}
+    publico = []
+    if x["pagas"]:  # quem viu por anúncio sai mais cedo: a retenção e a média usam só quem chegou de graça
+        publico = ["audienceType==ORGANIC"]
+        try:
+            x["dias_pagos"] = por_dia(q("views", "day,insightTrafficSourceType"))
+        except Exception as e:
+            print("anúncios por dia:", type(e).__name__)
+        livres = x["medidas"] - x["pagas"]
+        if livres > 0 and x.get("segundos"):
+            s = 60 * sum(f[2] for f in fontes if f[0] != "ADVERTISING") / livres
+            x["porcento"], x["segundos"] = x["porcento"] * s / x["segundos"], s
     x["pesquisas"] = [a for a, _ in q("views", "insightTrafficSourceDetail", sort="-views", maxResults=10, f=["insightTrafficSourceType==YT_SEARCH"])]
-    curva = [[float(a), float(b)] for a, b in q("audienceWatchRatio", "elapsedVideoTimeRatio")]
+    curva = [[float(a), float(b)] for a, b in q("audienceWatchRatio", "elapsedVideoTimeRatio", f=publico)]
     if len(curva) > 20:
         x["curva"] = [round(b, 3) for _, b in curva]  # 100 pontos, um para cada 1% do vídeo
         passos = [(curva[i][1] - curva[i + 5][1], curva[i][0]) for i in range(len(curva) - 5)]
         x["maior_queda"] = round(max(passos)[1], 2)
+    elif publico:
+        x |= {"curva": [], "maior_queda": 1}  # poucos de graça: melhor sem curva do que com a curva misturada de antes
     return x
 
 
-DETALHES = ("segundos", "porcento", "compartilhou", "inscritos", "origens", "pagas", "pagas_min", "medidas", "pesquisas", "curva", "maior_queda", "ficaram")
+DETALHES = ("segundos", "porcento", "compartilhou", "inscritos", "origens", "pagas", "pagas_min", "medidas", "dias_pagos", "pesquisas", "curva", "maior_queda", "ficaram")
 NOMES = {"curto": "Shorts", "longo": "vídeos longos"}
 milhar = lambda n: f"{round(n):,}".replace(",", ".")
 
@@ -113,10 +166,12 @@ def mede(videos, agora):
             v[nome] = None if x is None else round(v["visualizacoes"] - x)
         if v["hora"] is not None and v["hora_antes"] is not None:
             v["hora_antes"] -= v["hora"]
+        h, a = valor(v["livre"], t - 60), valor(v["livre"], t - 120)
+        v["hora_livre"] = None if h is None or a is None else [round(v["livre"][-1][1] - h), round(h - a)]
     for v in videos:
         ate = min(v["no_ar"], 2880)
-        outros = [x for o in videos if o is not v and o["tipo"] == v["tipo"] and o["no_ar"] >= ate and (x := valor(o["serie"], o["nasceu"] + ate)) is not None]
-        eu = valor(v["serie"], v["nasceu"] + ate)
+        outros = [x for o in videos if o is not v and o["tipo"] == v["tipo"] and o["no_ar"] >= ate and (x := valor(o["livre"], o["nasceu"] + ate)) is not None]
+        eu = valor(v["livre"], v["nasceu"] + ate)
         v["mesma_idade"] = [ate, round(eu), round(statistics.median(outros)), len(outros)] if ate >= 60 and outros and eu is not None else None
 
 
@@ -171,7 +226,7 @@ def retencao(v):
     trecho = lambda x: {"pontos": round(abs(x[0])), "seg": round(x[1]), "fala": x[2][:140], "cena": x[3].replace("_", " ")}
     perde, ganha = max(meio, default=None), min(meio, default=None)
     normal = statistics.median(x[0] for x in meio) if meio else 0
-    r = {"comeco_seg": comeco, "comeco": round(100 * em(comeco) / base), "metade": round(100 * em(total / 2) / base), "fim": round(100 * em(total * .93) / base), "certeza": v["visualizacoes"] >= 100}
+    r = {"comeco_seg": comeco, "comeco": round(100 * em(comeco) / base), "metade": round(100 * em(total / 2) / base), "fim": round(100 * em(total * .93) / base), "certeza": v["organicas"] >= 100}
     if perde and perde[0] >= 4 and perde[0] >= 2 * max(normal, 1):
         r["saiu"] = trecho(perde)
     if ganha and ganha[0] <= -2:
@@ -194,9 +249,9 @@ def decide(videos, agora, sem_video):
     """O que fazer agora, sempre com o número que levou à sugestão. Cada item: [urgência, título, motivo, tela do app]."""
     d = []
     for v in videos:
-        t, n = f"“{v['titulo']}”", v["visualizacoes"]
-        if v["hora"] is not None and v["hora_antes"] is not None and v["hora"] >= 20 and v["hora"] >= 1.5 * max(v["hora_antes"], 1):
-            d.append([3, f"{t} está acelerando", f"Ganhou {milhar(v['hora'])} visualizações na última hora, contra {milhar(v['hora_antes'])} na hora anterior. Boa hora para responder comentários e compartilhar o link.", "inicio"])
+        t, n = f"“{v['titulo']}”", v["organicas"]  # anúncio não entra nas decisões
+        if (h := v["hora_livre"]) and h[0] >= 20 and h[0] >= 1.5 * max(h[1], 1):
+            d.append([3, f"{t} está acelerando", f"Ganhou {milhar(h[0])} visualizações na última hora, contra {milhar(h[1])} na hora anterior. Boa hora para responder comentários e compartilhar o link.", "inicio"])
         if (m := v["mesma_idade"]) and m[3] >= 3:  # com menos de 3 para comparar, seria chute
             ate, eu, meio, q = m
             idade = f"{ate // 60} horas" if ate >= 120 else "1 hora"
@@ -238,7 +293,7 @@ def aprende(videos, agora):
             licoes.append(f"{nome[0].upper() + nome[1:]}: ainda é cedo para concluir. Preciso de 4 vídeos com 2 dias no ar e tenho {len(g)}.")
             continue
         dias = lambda v: min(14, max(2, (agora - datetime.fromisoformat(v["quando"])).days))
-        ritmo = {v["id"]: v["visualizacoes"] / dias(v) for v in g}
+        ritmo = {v["id"]: v["organicas"] / dias(v) for v in g}
         meio = max(statistics.median(ritmo.values()), 1)
         g.sort(key=lambda v: -ritmo[v["id"]])
         licoes.append(f"{nome[0].upper() + nome[1:]}: o que mais rende é “{g[0]['titulo']}”. O que menos rende é “{g[-1]['titulo']}”.")
@@ -257,7 +312,7 @@ def aprende(videos, agora):
             q = {k: sum(z["leitura"][0] == k for z in lidos) for k in ("comeco", "trecho", "ritmo", "bom")}
             pior = max(q, key=q.get)
             licoes.append(f"{nome[0].upper() + nome[1:]}, retenção: " + {"comeco": "o ponto fraco é o começo. A primeira cena precisa de mais ação.", "trecho": "o começo segura, mas um trecho no meio espanta. Cortar falas parecidas com as que derrubaram: ", "ritmo": "a perda é aos poucos. Encurtar falas e trocar de cena mais rápido.", "bom": "a maioria segura bem. Manter o jeito atual de desenhar e contar."}[pior] + ("; ".join(f"“{z['saiu']['fala'][:70]}”" for z in lidos if "saiu" in z)[:260] + "." if pior == "trecho" else "") + f" ({q[pior]} de {len(lidos)} vídeos)")
-        busca = [v["titulo"] for v in g if (o := v.get("origens")) and o[0][0] == "Pesquisa do YouTube"]
+        busca = [v["titulo"] for v in g if (o := [x for x in v.get("origens") or [] if x[0] != FONTES["ADVERTISING"]]) and o[0][0] == "Pesquisa do YouTube"]
         if busca:
             licoes.append(f"Achado principalmente pela pesquisa: “{busca[0]}”. Vale fazer mais temas parecidos.")
     for c, x in por_cat.items():
@@ -325,7 +380,7 @@ def main():
     canal = yt.channels().list(part="statistics", mine=True).execute()["items"][0]["statistics"]
     pode = any("yt-analytics" in s for s in info.get("scopes") or [])
     lido = antigo.get("detalhes")
-    hora_de_ler = pode and (not lido or agora - datetime.fromisoformat(lido) >= timedelta(minutes=175) or not any("pagas" in v for v in antes.values()))  # a última parte lê logo na primeira vez que existem anúncios
+    hora_de_ler = pode and (not lido or agora - datetime.fromisoformat(lido) >= timedelta(minutes=175) or not any("dias_pagos" in v for v in antes.values()))  # a última parte lê logo na primeira vez que existem anúncios
     yt2, hoje, videos = build("youtubeAnalytics", "v2", credentials=cred, cache_discovery=False) if hora_de_ler else None, f"{agora:%Y-%m-%d}", []
     hist = [h for h in antigo.get("historico", []) if h["dia"] != hoje][-89:]
     aviso = antigo.get("aviso", "") if pode and not hora_de_ler else "" if pode else "Falta a permissão nova na chave do YouTube."
@@ -349,6 +404,8 @@ def main():
                 yt2 = None
         videos.append(v)
     for v in videos:
+        v["livre"] = so_de_graca(v)
+        v["organicas"] = round(v["livre"][-1][1])
         if z := retencao(v):
             v["retencao"] = z
     if yt2:
@@ -358,8 +415,11 @@ def main():
     licoes, pesos = aprende(videos, agora)
     futuros = sorted(datetime.fromisoformat(v["quando"]) for v in json.loads(Path("docs/videos.json").read_text(encoding="utf-8")) if datetime.fromisoformat(v["quando"]) > agora)
     sem_video = "" if futuros and futuros[0] - agora <= timedelta(hours=24) else "Não há nada marcado para as próximas 24 horas. Aprove um vídeo na tela Início."
+    decisoes = decide(videos, minuto, sem_video)
+    for v in videos:
+        v.pop("livre")  # dá para refazer a cada leitura; não precisa ir para o app
     guarda({"quando": agora.isoformat(timespec="minutes"), "detalhes": lido, "completo": bool(lido), "aviso": aviso, "canal": {"inscritos": int(canal.get("subscriberCount", 0)), "visualizacoes": int(canal.get("viewCount", 0))},
-            "horas": por_hora(videos, minuto), "decisoes": decide(videos, minuto, sem_video), "videos": sorted(videos, key=lambda v: -v["visualizacoes"]), "historico": hist, "licoes": licoes, "semana": semana(videos, hist, int(canal.get("subscriberCount", 0)), agora)}, senha, sal)
+            "horas": por_hora(videos, minuto), "decisoes": decisoes, "videos": sorted(videos, key=lambda v: -v["visualizacoes"]), "historico": hist, "licoes": licoes, "semana": semana(videos, hist, int(canal.get("subscriberCount", 0)), agora)}, senha, sal)
     Path("docs/pesos.json").write_text(json.dumps(pesos, ensure_ascii=False), encoding="utf-8")
     Path("LICOES.md").write_text("# Lições tiradas dos números\n\nEscrito sozinho por `estudio/numeros.py`. Leia antes de escrever um roteiro novo.\n\n" + "".join(f"- {l}\n" for l in licoes), encoding="utf-8")
     print(f"{len(videos)} vídeos lidos. Detalhes lidos agora: {'sim' if yt2 else 'não'}. Trancado com senha: {'sim' if senha else 'não'}. {aviso}")

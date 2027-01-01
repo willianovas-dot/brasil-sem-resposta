@@ -109,3 +109,7 @@ Leia antes de escrever qualquer roteiro. Cada opinião do dono do canal e cada n
 - Confira a lenda antes de repetir: as treze almas no elevador e a casa do crime no mesmo terreno aparecem em muitos sites, mas quem pesquisou diz que não foi assim. O engano virou o gancho.
 - Objeto pronto pode ter outra coisa dentro (o cofre tem a taça da Copa). Olhe a foto antes de usar.
 - Cenas seguidas do mesmo prédio cansam: mude a distância, o andar marcado ou mostre o corte por dentro.
+
+## Anúncio não ensina (1/1/2027, pedido do William)
+- Visualização paga não mostra se o público gostou. As lições, os pesos dos temas, a comparação entre vídeos e a retenção usam só quem chegou de graça (`so_de_graca` em `estudio/numeros.py`).
+- O YouTube fecha os anúncios com 1 ou 2 dias de atraso. Até lá o sistema estima pela média dos 2 últimos dias: não tire conclusão forte de um vídeo anunciado ontem.
