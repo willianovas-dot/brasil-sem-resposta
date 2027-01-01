@@ -1,0 +1,69 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "j_telhado@tarde",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       0,
+       2.0,
+       0
+      ],
+      "dist": 4.3
+     },
+     "gente": [
+      {
+       "quem": "j_sargento",
+       "x": 0.75,
+       "z": 0.7,
+       "faz": "comemora",
+       "cara": "grito",
+       "y": 1.05,
+       "vira": -0.35,
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "b_helicoptero",
+       "x": 1.35,
+       "y": 2.95,
+       "z": -1.6,
+       "esc": 1.0,
+       "fora": true,
+       "cor": "#ffffff"
+      },
+      {
+       "tipo": "j_chamas",
+       "x": 0,
+       "y": 0.35,
+       "z": 0.2,
+       "esc": 1.5,
+       "fora": true
+      },
+      {
+       "tipo": "j_chamas",
+       "x": 0.3,
+       "y": 0.1,
+       "z": 1.2,
+       "esc": 1.1,
+       "fora": true,
+       "id": "b"
+      }
+     ],
+     "textos": []
+    }
+   ]
+  }
+ ]
+}

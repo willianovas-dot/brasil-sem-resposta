@@ -1,0 +1,55 @@
+{
+ "voz": "faber",
+ "falas": [
+  {
+   "id": "capa",
+   "texto": "",
+   "silencio": 1.0,
+   "planos": [
+    {
+     "lugar": "j_hall_fumaca",
+     "camera": {
+      "plano": "geral",
+      "livre": true,
+      "giro": 0,
+      "zoom": 0,
+      "fixo": true,
+      "mira": [
+       0,
+       1.45,
+       0
+      ],
+      "dist": 3.9
+     },
+     "gente": [
+      {
+       "quem": "j_jornalista",
+       "x": 1.75,
+       "z": 0.5,
+       "faz": "aponta",
+       "cara": "assustado",
+       "vira": -0.5,
+       "para": [
+        0.2,
+        1.4,
+        0
+       ],
+       "fora": true
+      }
+     ],
+     "objetos": [
+      {
+       "tipo": "j_elevador",
+       "x": 0.25,
+       "y": 0,
+       "z": -0.3,
+       "abre": -2,
+       "fora": true
+      }
+     ],
+     "textos": []
+    }
+   ]
+  }
+ ]
+}
