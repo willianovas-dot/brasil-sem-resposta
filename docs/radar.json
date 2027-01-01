@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T11:36-03:00",
+ "quando": "2027-01-01T14:30-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -73,7 +73,7 @@
   },
   {
    "nome": "Máscaras de Chumbo",
-   "nota": 61,
+   "nota": 62,
    "motivos": [
     "2.811 leituras no mês",
     "subiu 83% nesta semana"
@@ -253,20 +253,6 @@
    "categoria": "ovni"
   },
   {
-   "nome": "Fernando de Noronha, a ilha-prisão",
-   "nota": 54,
-   "motivos": [
-    "5.800 leituras no mês",
-    "subiu 24% nesta semana"
-   ],
-   "buscas": [
-    "fernando de noronha fica onde",
-    "fernando de noronha 2"
-   ],
-   "resumo": "O paraíso já foi cadeia",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "Revolta dos Malês",
    "nota": 54,
    "motivos": [
@@ -301,6 +287,17 @@
    "resumo": "Expuseram a cabeça num poste, e ela desapareceu",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Fernando de Noronha, a ilha-prisão",
+   "nota": 52,
+   "motivos": [
+    "5.800 leituras no mês",
+    "subiu 24% nesta semana"
+   ],
+   "buscas": [],
+   "resumo": "O paraíso já foi cadeia",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Chica da Silva",
@@ -372,21 +369,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "O milagre do Padre Cícero",
-   "nota": 50,
-   "motivos": [
-    "3.455 leituras no mês"
-   ],
-   "buscas": [
-    "padre cicero milagre da hostia",
-    "padre cícero padre cícero",
-    "milagres de padre cícero",
-    "padre cicero juazeiro"
-   ],
-   "resumo": "A hóstia que teria virado sangue, em 1889",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "A noiva de Paranapiacaba",
    "nota": 48,
    "motivos": [
@@ -434,12 +416,24 @@
     "caipora",
     "caipora caipora",
     "caipora assobiando",
-    "caipora na vida real",
     "caipora vs matinta",
+    "caipora na vida real",
     "caipora do mato"
    ],
    "resumo": "O dono da mata que engana o caçador",
    "categoria": "lenda"
+  },
+  {
+   "nome": "O milagre do Padre Cícero",
+   "nota": 47,
+   "motivos": [
+    "3.455 leituras no mês"
+   ],
+   "buscas": [
+    "padre cicero milagre da hostia"
+   ],
+   "resumo": "A hóstia que teria virado sangue, em 1889",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "O roubo do Banco Central",
@@ -602,22 +596,6 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "França Antártica",
-   "nota": 41,
-   "motivos": [
-    "693 leituras no mês",
-    "subiu 41% nesta semana"
-   ],
-   "buscas": [
-    "frança antartica",
-    "frança antártica e frança equinocial",
-    "a frança antártica",
-    "frança antartica e equinocial"
-   ],
-   "resumo": "Quando o Rio quase falou francês, em 1555",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "Chupacabra",
    "nota": 40,
    "motivos": [
@@ -643,6 +621,21 @@
     "pedra do inga mystery"
    ],
    "resumo": "Os desenhos que ninguém consegue ler, na Paraíba",
+   "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "França Antártica",
+   "nota": 40,
+   "motivos": [
+    "693 leituras no mês",
+    "subiu 41% nesta semana"
+   ],
+   "buscas": [
+    "frança antartica",
+    "frança antártica e frança equinocial",
+    "a frança antártica"
+   ],
+   "resumo": "Quando o Rio quase falou francês, em 1555",
    "categoria": "lugar misterioso"
   },
   {
@@ -768,24 +761,6 @@
    "categoria": "lenda"
   },
   {
-   "nome": "A Cuca de verdade",
-   "nota": 36,
-   "motivos": [
-    "769 leituras no mês",
-    "assunto que rende no canal"
-   ],
-   "buscas": [
-    "cuca folclore",
-    "cuca folclore musica",
-    "cuca folclore desenho",
-    "cuca folclore sitio do picapáu amarelo",
-    "fantasia cuca folclore",
-    "apresentacao cuca folclore"
-   ],
-   "resumo": "De onde veio o monstro da canção de ninar",
-   "categoria": "lenda"
-  },
-  {
    "nome": "A fuga da família real",
    "nota": 36,
    "motivos": [
@@ -815,6 +790,24 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
   },
   {
+   "nome": "A Cuca de verdade",
+   "nota": 35,
+   "motivos": [
+    "769 leituras no mês",
+    "assunto que rende no canal"
+   ],
+   "buscas": [
+    "cuca folclore",
+    "cuca folclore musica",
+    "cuca folclore desenho",
+    "cuca folclore sitio do picapáu amarelo",
+    "fantasia cuca folclore",
+    "apresentacao cuca folclore"
+   ],
+   "resumo": "De onde veio o monstro da canção de ninar",
+   "categoria": "lenda"
+  },
+  {
    "nome": "A pororoca",
    "nota": 35,
    "motivos": [
@@ -825,27 +818,11 @@
     "pororoca rio amazonas",
     "pororoca richard",
     "pororoca melody",
-    "pororocas parawaras",
-    "pororoca me leva"
+    "pororoca me leva",
+    "pororoca de chorume"
    ],
    "resumo": "A onda que sobe o rio e derruba barranco",
    "categoria": "lugar misterioso"
-  },
-  {
-   "nome": "O disco voador da Ilha da Trindade",
-   "nota": 34,
-   "motivos": [
-    "169 leituras no mês",
-    "subiu 21% nesta semana",
-    "aniversário em 15 dias"
-   ],
-   "buscas": [
-    "ovni ilha da trindade",
-    "ovni que apareceu no brasil",
-    "ovni entrando no mar"
-   ],
-   "resumo": "A foto tirada de um navio da Marinha, em 1958",
-   "categoria": "ovni"
   },
   {
    "nome": "Manuscrito 512",
@@ -881,20 +858,19 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Igatu, a cidade de pedra",
+   "nome": "O disco voador da Ilha da Trindade",
    "nota": 33,
    "motivos": [
-    "308 leituras no mês",
-    "subiu 37% nesta semana"
+    "169 leituras no mês",
+    "subiu 21% nesta semana",
+    "aniversário em 15 dias"
    ],
    "buscas": [
-    "igatu bahia",
-    "cidade de igatu bahia",
-    "igatu chapada diamantina",
-    "igatu chapada diamantina luzes"
+    "ovni ilha da trindade",
+    "ovni que apareceu no brasil"
    ],
-   "resumo": "O garimpo de diamante que virou ruína",
-   "categoria": "lugar misterioso"
+   "resumo": "A foto tirada de um navio da Marinha, em 1958",
+   "categoria": "ovni"
   },
   {
    "nome": "Edifício Andraus",
@@ -948,6 +924,21 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "Igatu, a cidade de pedra",
+   "nota": 32,
+   "motivos": [
+    "308 leituras no mês",
+    "subiu 37% nesta semana"
+   ],
+   "buscas": [
+    "igatu bahia",
+    "cidade de igatu bahia",
+    "igatu chapada diamantina"
+   ],
+   "resumo": "O garimpo de diamante que virou ruína",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "O castelinho da Rua Apa",
    "nota": 31,
    "motivos": [
@@ -963,24 +954,6 @@
    "resumo": "Três mortes e nenhuma resposta, em 1937",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "Dom Obá, o príncipe das ruas",
-   "nota": 31,
-   "motivos": [
-    "274 leituras no mês",
-    "subiu 22% nesta semana"
-   ],
-   "buscas": [
-    "dom obá",
-    "dom oba mangueira",
-    "dom oba ii",
-    "dom oba 2",
-    "dom oba femi",
-    "dom buya"
-   ],
-   "resumo": "O príncipe africano que visitava Dom Pedro II",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "O Plano Cohen",
@@ -1027,6 +1000,23 @@
    "categoria": "lenda"
   },
   {
+   "nome": "Dom Obá, o príncipe das ruas",
+   "nota": 30,
+   "motivos": [
+    "274 leituras no mês",
+    "subiu 22% nesta semana"
+   ],
+   "buscas": [
+    "dom obá",
+    "dom oba mangueira",
+    "dom oba ii",
+    "dom oba 2",
+    "dom oba femi"
+   ],
+   "resumo": "O príncipe africano que visitava Dom Pedro II",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "Caso Villas Boas",
    "nota": 29,
    "motivos": [
@@ -1042,20 +1032,6 @@
    "resumo": "O agricultor que disse ter entrado numa nave, em 1957",
    "categoria": "ovni",
    "cuidado": "Só a parte da nave, sem detalhe sexual"
-  },
-  {
-   "nome": "Pedra da Gávea",
-   "nota": 29,
-   "motivos": [
-    "582 leituras no mês"
-   ],
-   "buscas": [
-    "mistério da pedra da gávea",
-    "pedra da gávea carrasqueira",
-    "pedra da gavea trilha"
-   ],
-   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
-   "categoria": "lugar misterioso"
   },
   {
    "nome": "Roubo da taça da Copa",
@@ -1090,6 +1066,19 @@
    "resumo": "O roubo que parou o Rio, em 1960",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Pedra da Gávea",
+   "nota": 28,
+   "motivos": [
+    "582 leituras no mês"
+   ],
+   "buscas": [
+    "mistério da pedra da gávea",
+    "pedra da gávea carrasqueira"
+   ],
+   "resumo": "O rosto e as letras na pedra do Rio de Janeiro",
+   "categoria": "lugar misterioso"
   },
   {
    "nome": "Dana de Teffé",
@@ -1298,6 +1287,33 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
+   "nome": "Caso Barroso",
+   "nota": 16,
+   "motivos": [],
+   "buscas": [
+    "caso barroso",
+    "caso de ovnis no brasil",
+    "caso barroso quixada",
+    "caso feira de santana ufo"
+   ],
+   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
+   "categoria": "ovni"
+  },
+  {
+   "nome": "A preguiça gigante",
+   "nota": 15,
+   "motivos": [
+    "155 leituras no mês"
+   ],
+   "buscas": [
+    "preguiça gigante encontrada no brasil",
+    "preguiça gigante",
+    "preguiças gigantes do brasil"
+   ],
+   "resumo": "O bicho de 6 metros que andava pelo Brasil",
+   "categoria": "lugar misterioso"
+  },
+  {
    "nome": "O motim da Ilha Anchieta",
    "nota": 15,
    "motivos": [
@@ -1316,19 +1332,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "A preguiça gigante",
-   "nota": 14,
-   "motivos": [
-    "155 leituras no mês"
-   ],
-   "buscas": [
-    "preguiça gigante encontrada no brasil",
-    "preguiça gigante"
-   ],
-   "resumo": "O bicho de 6 metros que andava pelo Brasil",
-   "categoria": "lugar misterioso"
-  },
-  {
    "nome": "O navio Bahia",
    "nota": 14,
    "motivos": [
@@ -1341,17 +1344,6 @@
    "resumo": "O navio que explodiu depois do fim da guerra na Europa, em 1945",
    "categoria": "tragédia",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "Caso Barroso",
-   "nota": 14,
-   "motivos": [],
-   "buscas": [
-    "caso barroso",
-    "caso de abdução no brasil"
-   ],
-   "resumo": "O fazendeiro do Ceará que voltou diferente, em 1976",
-   "categoria": "ovni"
   },
   {
    "nome": "Voo VASP 169 e o OVNI",
@@ -1387,15 +1379,15 @@
   }
  ],
  "alta": [
-  "bristol city x west ham",
-  "globo.com",
-  "resultado lotofácil",
-  "login caixa loterias",
-  "al ahli",
-  "personnalité",
-  "transferência",
-  "valter walker",
-  "estreia",
-  "buzeira"
+  "all nassr",
+  "burnley x sheffield united",
+  "licença paternidade",
+  "tati machado",
+  "veto",
+  "poder judiciário",
+  "watford",
+  "ollie watkins",
+  "guaratuba",
+  "previsão do tempo porto seguro"
  ]
 }

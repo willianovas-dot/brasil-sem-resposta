@@ -74,7 +74,7 @@
   "cuidado": "Morte real: tom sério, sem piada com as vítimas",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 61,
+  "nota": 62,
   "pasta": "mascaras-de-chumbo, mascaras-de-chumbo-longo"
  },
  {
@@ -133,7 +133,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "pedra-da-gavea",
-  "nota": 29
+  "nota": 28
  },
  {
   "nome": "Serra Pelada",
@@ -200,7 +200,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "preguica-gigante",
-  "nota": 14
+  "nota": 15
  },
  {
   "nome": "O roubo do Banco Central",
@@ -265,7 +265,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 34
+  "nota": 33
  },
  {
   "nome": "A guerra da lagosta",
@@ -652,7 +652,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 11,
-  "nota": 54
+  "nota": 52
  },
  {
   "nome": "Furacão Catarina",
@@ -760,7 +760,7 @@
   "resumo": "A hóstia que teria virado sangue, em 1889",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 50
+  "nota": 47
  },
  {
   "nome": "A tragédia do circo de Niterói",
