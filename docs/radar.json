@@ -1,5 +1,5 @@
 {
- "quando": "2027-01-01T20:46-03:00",
+ "quando": "2027-01-01T23:58-03:00",
  "temas": [
   {
    "nome": "Césio 137",
@@ -72,26 +72,6 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Ratanabá",
-   "nota": 61,
-   "motivos": [
-    "1.413 leituras no mês",
-    "assunto que rende no canal",
-    "subiu 144% nesta semana"
-   ],
-   "buscas": [
-    "ratanabá cidade perdida na amazônia",
-    "ratanabá a cidade perdida",
-    "ratanabá na amazônia",
-    "ratanabá civilização antiga descoberta na amazônia",
-    "ratanabá news",
-    "ratanabá richard rasmussen"
-   ],
-   "resumo": "A cidade secreta da Amazônia que a internet inventou",
-   "categoria": "lenda",
-   "cuidado": "É boato: explicar por que é falso"
-  },
-  {
    "nome": "Máscaras de Chumbo",
    "nota": 60,
    "motivos": [
@@ -130,6 +110,25 @@
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva"
   },
   {
+   "nome": "Ratanabá",
+   "nota": 60,
+   "motivos": [
+    "1.413 leituras no mês",
+    "subiu 144% nesta semana"
+   ],
+   "buscas": [
+    "ratanabá cidade perdida na amazônia",
+    "ratanabá a cidade perdida",
+    "ratanabá na amazônia",
+    "ratanabá civilização antiga descoberta na amazônia",
+    "ratanabá news",
+    "ratanabá richard rasmussen"
+   ],
+   "resumo": "A cidade secreta da Amazônia que a internet inventou",
+   "categoria": "lenda",
+   "cuidado": "É boato: explicar por que é falso"
+  },
+  {
    "nome": "Operação Prato",
    "nota": 59,
    "motivos": [
@@ -146,25 +145,6 @@
    ],
    "resumo": "Militares investigam luzes no céu do Pará, em 1977",
    "categoria": "ovni"
-  },
-  {
-   "nome": "Matinta Pereira",
-   "nota": 59,
-   "motivos": [
-    "1.496 leituras no mês",
-    "assunto que rende no canal",
-    "subiu 65% nesta semana"
-   ],
-   "buscas": [
-    "matinta pereira",
-    "matinta pereira lenda",
-    "matinta pereira musica",
-    "matinta pereira assobio",
-    "matinta pereira canto",
-    "matinta pereira cidade invisível"
-   ],
-   "resumo": "A velha que assobia de noite e pede tabaco",
-   "categoria": "lenda"
   },
   {
    "nome": "Ilha das Cobras",
@@ -185,6 +165,24 @@
    "categoria": "lugar misterioso"
   },
   {
+   "nome": "Matinta Pereira",
+   "nota": 58,
+   "motivos": [
+    "1.496 leituras no mês",
+    "subiu 65% nesta semana"
+   ],
+   "buscas": [
+    "matinta pereira",
+    "matinta pereira musica",
+    "matinta pereira assobio",
+    "matinta pereira canto",
+    "matinta pereira cidade invisível",
+    "matinta pereira dpa"
+   ],
+   "resumo": "A velha que assobia de noite e pede tabaco",
+   "categoria": "lenda"
+  },
+  {
    "nome": "Lençóis Maranhenses",
    "nota": 58,
    "motivos": [
@@ -201,19 +199,6 @@
    ],
    "resumo": "O deserto que enche de lagoa",
    "categoria": "lugar misterioso"
-  },
-  {
-   "nome": "Loira do Banheiro",
-   "nota": 56,
-   "motivos": [
-    "763 leituras no mês",
-    "assunto que rende no canal",
-    "muito buscado no YouTube"
-   ],
-   "buscas": [],
-   "resumo": "A lenda que assustou todas as escolas do Brasil",
-   "categoria": "lenda",
-   "cuidado": "É lenda: deixar isso bem claro"
   },
   {
    "nome": "Bandido da Luz Vermelha",
@@ -233,6 +218,18 @@
    "resumo": "O ladrão que usava lanterna e virou filme",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Loira do Banheiro",
+   "nota": 55,
+   "motivos": [
+    "763 leituras no mês",
+    "muito buscado no YouTube"
+   ],
+   "buscas": [],
+   "resumo": "A lenda que assustou todas as escolas do Brasil",
+   "categoria": "lenda",
+   "cuidado": "É lenda: deixar isso bem claro"
   },
   {
    "nome": "ET de Varginha",
@@ -401,10 +398,9 @@
   },
   {
    "nome": "O bebê-diabo",
-   "nota": 47,
+   "nota": 46,
    "motivos": [
     "437 leituras no mês",
-    "assunto que rende no canal",
     "subiu 57% nesta semana"
    ],
    "buscas": [
@@ -420,10 +416,9 @@
   },
   {
    "nome": "Caipora",
-   "nota": 47,
+   "nota": 46,
    "motivos": [
     "1.004 leituras no mês",
-    "assunto que rende no canal",
     "subiu 23% nesta semana"
    ],
    "buscas": [
@@ -431,8 +426,8 @@
     "caipora caipora",
     "caipora vs matinta",
     "caipora assobiando",
-    "caipora x matinta pereira",
-    "caipora na vida real"
+    "caipora na vida real",
+    "caipora x matinta pereira"
    ],
    "resumo": "O dono da mata que engana o caçador",
    "categoria": "lenda"
@@ -456,44 +451,6 @@
    "cuidado": "Não citar nem acusar pessoa viva"
   },
   {
-   "nome": "O Papa-Figo",
-   "nota": 44,
-   "motivos": [
-    "340 leituras no mês",
-    "assunto que rende no canal",
-    "subiu 51% nesta semana"
-   ],
-   "buscas": [
-    "papa figo",
-    "papa figo do corre",
-    "papa figo meme",
-    "papa figo do morrao",
-    "papa figo filme",
-    "papa figo brega funk"
-   ],
-   "resumo": "O velho do saco que o Recife teme há cem anos",
-   "categoria": "lenda"
-  },
-  {
-   "nome": "Mapinguari",
-   "nota": 43,
-   "motivos": [
-    "1.704 leituras no mês",
-    "assunto que rende no canal"
-   ],
-   "buscas": [
-    "mapinguari",
-    "mapinguari da amazônia",
-    "mapinguari musica",
-    "mapinguari filmado",
-    "mapinguari a lenda",
-    "mapinguari catalendas"
-   ],
-   "resumo": "O monstro da Amazônia que cientista foi procurar",
-   "categoria": "lenda",
-   "cuidado": "É lenda: deixar isso bem claro"
-  },
-  {
    "nome": "Mengele escondido no Brasil",
    "nota": 43,
    "motivos": [
@@ -506,6 +463,24 @@
    "resumo": "O nazista mais procurado morava em São Paulo",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "O Papa-Figo",
+   "nota": 43,
+   "motivos": [
+    "340 leituras no mês",
+    "subiu 51% nesta semana"
+   ],
+   "buscas": [
+    "papa figo",
+    "papa figo do corre",
+    "papa figo meme",
+    "papa figo do morrao",
+    "papa figo filme",
+    "papa figo brega funk"
+   ],
+   "resumo": "O velho do saco que o Recife teme há cem anos",
+   "categoria": "lenda"
   },
   {
    "nome": "Furacão Catarina",
@@ -525,6 +500,24 @@
    "resumo": "O furacão que não devia existir no Brasil, em 2004",
    "categoria": "tragédia",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "Mapinguari",
+   "nota": 42,
+   "motivos": [
+    "1.704 leituras no mês"
+   ],
+   "buscas": [
+    "mapinguari",
+    "mapinguari da amazônia",
+    "mapinguari musica",
+    "mapinguari filmado",
+    "mapinguari a lenda",
+    "mapinguari catalendas"
+   ],
+   "resumo": "O monstro da Amazônia que cientista foi procurar",
+   "categoria": "lenda",
+   "cuidado": "É lenda: deixar isso bem claro"
   },
   {
    "nome": "Sambaquis, os morros de concha",
@@ -598,19 +591,6 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Chupacabra",
-   "nota": 40,
-   "motivos": [
-    "872 leituras no mês",
-    "assunto que rende no canal",
-    "muito buscado no YouTube"
-   ],
-   "buscas": [],
-   "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
-   "categoria": "lenda",
-   "cuidado": "É lenda: deixar isso bem claro"
-  },
-  {
    "nome": "Pedra do Ingá",
    "nota": 40,
    "motivos": [
@@ -641,23 +621,16 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Capelobo",
+   "nome": "Chupacabra",
    "nota": 39,
    "motivos": [
-    "374 leituras no mês",
-    "assunto que rende no canal",
-    "subiu 22% nesta semana"
+    "872 leituras no mês",
+    "muito buscado no YouTube"
    ],
-   "buscas": [
-    "capelobo",
-    "capelobo o filme",
-    "capelobo lenda",
-    "capelobo reggae",
-    "capelobo vs lobisomem",
-    "capelobo na vida real"
-   ],
-   "resumo": "Focinho de tamanduá e corpo de gente",
-   "categoria": "lenda"
+   "buscas": [],
+   "resumo": "O bicho que ninguém viu e todo mundo temia, nos anos 90",
+   "categoria": "lenda",
+   "cuidado": "É lenda: deixar isso bem claro"
   },
   {
    "nome": "A tragédia do circo de Niterói",
@@ -675,38 +648,21 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Iara, a mãe d'água",
-   "nota": 37,
+   "nome": "Capelobo",
+   "nota": 38,
    "motivos": [
-    "974 leituras no mês",
-    "assunto que rende no canal"
+    "374 leituras no mês",
+    "subiu 22% nesta semana"
    ],
    "buscas": [
-    "iara lenda",
-    "iara lenda indigena",
-    "iara lenda musica",
-    "iara lenda folclore",
-    "iara lenda infantil"
+    "capelobo",
+    "capelobo o filme",
+    "capelobo lenda",
+    "capelobo reggae",
+    "capelobo vs lobisomem",
+    "capelobo na vida real"
    ],
-   "resumo": "A sereia que canta no fundo do rio",
-   "categoria": "lenda"
-  },
-  {
-   "nome": "Vitória-régia: a índia e a lua",
-   "nota": 37,
-   "motivos": [
-    "923 leituras no mês",
-    "assunto que rende no canal"
-   ],
-   "buscas": [
-    "lenda da vitória régia turma do folclore",
-    "lenda da vitória régia",
-    "lenda da vitória régia para educação infantil",
-    "lenda da vitória-régia verdadeira",
-    "lenda da vitória-régia musica",
-    "lenda da vitória-régia teatro"
-   ],
-   "resumo": "A lenda da flor gigante da Amazônia",
+   "resumo": "Focinho de tamanduá e corpo de gente",
    "categoria": "lenda"
   },
   {
@@ -727,39 +683,36 @@
    "categoria": "lugar misterioso"
   },
   {
-   "nome": "Candiru",
-   "nota": 37,
+   "nome": "Iara, a mãe d'água",
+   "nota": 36,
    "motivos": [
-    "551 leituras no mês",
-    "assunto que rende no canal"
+    "974 leituras no mês"
    ],
    "buscas": [
-    "candiru",
-    "candiru peixe",
-    "candiru rio madeira",
-    "candiru açu",
-    "candiru studio",
-    "candiru atacando"
+    "iara lenda",
+    "iara lenda indigena",
+    "iara lenda musica",
+    "iara lenda folclore",
+    "iara lenda infantil"
    ],
-   "resumo": "O peixinho mais temido da Amazônia: o que é verdade?",
+   "resumo": "A sereia que canta no fundo do rio",
    "categoria": "lenda"
   },
   {
-   "nome": "Negrinho do Pastoreio",
+   "nome": "Vitória-régia: a índia e a lua",
    "nota": 36,
    "motivos": [
-    "502 leituras no mês",
-    "assunto que rende no canal"
+    "923 leituras no mês"
    ],
    "buscas": [
-    "negrinho do pastoreio",
-    "negrinho do pastoreio musica",
-    "negrinho do pastoreio lenda",
-    "negrinho do pastoreio turma do folclore",
-    "negrinho do pastoreio musica gaucha",
-    "negrinho do pastoreio história"
+    "lenda da vitória régia turma do folclore",
+    "lenda da vitória régia",
+    "lenda da vitória régia para educação infantil",
+    "lenda da vitória-régia verdadeira",
+    "lenda da vitória-régia musica",
+    "lenda da vitória-régia teatro"
    ],
-   "resumo": "A lenda que ajuda a achar o que você perdeu",
+   "resumo": "A lenda da flor gigante da Amazônia",
    "categoria": "lenda"
   },
   {
@@ -778,6 +731,23 @@
    "categoria": "lugar misterioso"
   },
   {
+   "nome": "Candiru",
+   "nota": 36,
+   "motivos": [
+    "551 leituras no mês"
+   ],
+   "buscas": [
+    "candiru",
+    "candiru rio madeira",
+    "candiru açu",
+    "candiru studio",
+    "candiru atacando",
+    "candiru fish"
+   ],
+   "resumo": "O peixinho mais temido da Amazônia: o que é verdade?",
+   "categoria": "lenda"
+  },
+  {
    "nome": "O avião da Varig que sumiu",
    "nota": 35,
    "motivos": [
@@ -790,6 +760,40 @@
    "resumo": "Um cargueiro cheio de quadros sumiu no Pacífico, em 1979",
    "categoria": "tragédia",
    "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas"
+  },
+  {
+   "nome": "Negrinho do Pastoreio",
+   "nota": 35,
+   "motivos": [
+    "502 leituras no mês"
+   ],
+   "buscas": [
+    "negrinho do pastoreio",
+    "negrinho do pastoreio musica",
+    "negrinho do pastoreio lenda",
+    "negrinho do pastoreio turma do folclore",
+    "negrinho do pastoreio musica gaucha",
+    "negrinho do pastoreio história"
+   ],
+   "resumo": "A lenda que ajuda a achar o que você perdeu",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "A Cuca de verdade",
+   "nota": 35,
+   "motivos": [
+    "769 leituras no mês"
+   ],
+   "buscas": [
+    "cuca folclore",
+    "cuca folclore musica",
+    "cuca folclore desenho",
+    "cuca folclore sitio do picapáu amarelo",
+    "fantasia cuca folclore",
+    "apresentacao cuca folclore"
+   ],
+   "resumo": "De onde veio o monstro da canção de ninar",
+   "categoria": "lenda"
   },
   {
    "nome": "A pororoca",
@@ -840,24 +844,6 @@
    "resumo": "Saiu do presídio pelo ar, em 1985",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
-  },
-  {
-   "nome": "A Cuca de verdade",
-   "nota": 34,
-   "motivos": [
-    "769 leituras no mês",
-    "assunto que rende no canal"
-   ],
-   "buscas": [
-    "cuca folclore",
-    "cuca folclore musica",
-    "cuca folclore desenho",
-    "cuca folclore sitio do picapáu amarelo",
-    "fantasia cuca folclore",
-    "apresentacao cuca folclore"
-   ],
-   "resumo": "De onde veio o monstro da canção de ninar",
-   "categoria": "lenda"
   },
   {
    "nome": "O disco voador da Ilha da Trindade",
@@ -975,34 +961,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "A perna cabeluda",
-   "nota": 30,
-   "motivos": [
-    "368 leituras no mês",
-    "assunto que rende no canal",
-    "subiu 30% nesta semana"
-   ],
-   "buscas": [],
-   "resumo": "O monstro que assustou o Recife nos anos 70",
-   "categoria": "lenda"
-  },
-  {
-   "nome": "Salamanca do Jarau",
-   "nota": 30,
-   "motivos": [
-    "388 leituras no mês",
-    "assunto que rende no canal"
-   ],
-   "buscas": [
-    "salamanca do jarau",
-    "salamanca do jarau musica",
-    "salamanca do jarau lenda",
-    "salamanca do jarau hino"
-   ],
-   "resumo": "A princesa lagartixa que guarda um tesouro no Sul",
-   "categoria": "lenda"
-  },
-  {
    "nome": "Dom Obá, o príncipe das ruas",
    "nota": 30,
    "motivos": [
@@ -1052,6 +1010,32 @@
    "resumo": "O roubo que parou o Rio, em 1960",
    "categoria": "crime",
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
+  },
+  {
+   "nome": "A perna cabeluda",
+   "nota": 29,
+   "motivos": [
+    "368 leituras no mês",
+    "subiu 30% nesta semana"
+   ],
+   "buscas": [],
+   "resumo": "O monstro que assustou o Recife nos anos 70",
+   "categoria": "lenda"
+  },
+  {
+   "nome": "Salamanca do Jarau",
+   "nota": 29,
+   "motivos": [
+    "388 leituras no mês"
+   ],
+   "buscas": [
+    "salamanca do jarau",
+    "salamanca do jarau musica",
+    "salamanca do jarau lenda",
+    "salamanca do jarau hino"
+   ],
+   "resumo": "A princesa lagartixa que guarda um tesouro no Sul",
+   "categoria": "lenda"
   },
   {
    "nome": "Caso Villas Boas",
@@ -1196,24 +1180,6 @@
    "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência."
   },
   {
-   "nome": "Romãozinho",
-   "nota": 21,
-   "motivos": [
-    "201 leituras no mês",
-    "assunto que rende no canal"
-   ],
-   "buscas": [
-    "romãozinho",
-    "romãozinho lenda",
-    "romãozinho lapada",
-    "romãozinho romãozinho",
-    "romãozinho lapada 2026",
-    "romãozinho da gaita"
-   ],
-   "resumo": "O menino levado que nunca morre",
-   "categoria": "lenda"
-  },
-  {
    "nome": "Velho Airão",
    "nota": 21,
    "motivos": [
@@ -1249,6 +1215,23 @@
    ],
    "resumo": "O francês que chegou antes da fama, em 1833",
    "categoria": "lugar misterioso"
+  },
+  {
+   "nome": "Romãozinho",
+   "nota": 20,
+   "motivos": [
+    "201 leituras no mês"
+   ],
+   "buscas": [
+    "romãozinho",
+    "romãozinho lenda",
+    "romãozinho lapada",
+    "romãozinho romãozinho",
+    "romãozinho lapada 2026",
+    "romãozinho da gaita"
+   ],
+   "resumo": "O menino levado que nunca morre",
+   "categoria": "lenda"
   },
   {
    "nome": "Sete Cidades do Piauí",
@@ -1296,10 +1279,10 @@
     "57 leituras no mês"
    ],
    "buscas": [
+    "ilha anchieta ubatuba",
     "ilha anchieta",
     "ilha anchieta ubatuba presidio",
     "ilha anchieta ubatuba história",
-    "ilha anchieta em ubatuba",
     "ilha anchieta ubatuba como chegar",
     "ilha anchieta sbc"
    ],
@@ -1379,15 +1362,15 @@
   }
  ],
  "alta": [
-  "irã",
-  "lula veta",
-  "resumo da novela por você",
-  "igor gomes",
-  "bruno henrique",
-  "iran",
-  "geórgia",
-  "agatha moreira",
-  "christian horner",
-  "ja'kobi gillespie"
+  "saeed jalili",
+  "dean wade",
+  "eurogamer",
+  "collin murray-boyles",
+  "namor",
+  "park bo-young",
+  "alerta pri",
+  "jazz x celtics",
+  "go ara",
+  "grok 5"
  ]
 }

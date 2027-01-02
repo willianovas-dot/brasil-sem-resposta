@@ -37,7 +37,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "cuidado": "É lenda: deixar isso bem claro",
-  "nota": 43,
+  "nota": 42,
   "escolhido": 2,
   "pasta": "mapinguari, mapinguari-longo"
  },
@@ -117,7 +117,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "loira-do-banheiro, loira-do-banheiro-longo",
-  "nota": 56
+  "nota": 55
  },
  {
   "nome": "Manuscrito 512",
@@ -160,7 +160,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "chupacabra",
-  "nota": 40
+  "nota": 39
  },
  {
   "nome": "O avião da Varig que sumiu",
@@ -178,7 +178,7 @@
   "curto": "agendado",
   "longo": "esperando aprovação",
   "pasta": "ratanaba, ratanaba-longo",
-  "nota": 61
+  "nota": 60
  },
  {
   "nome": "Pedra do Ingá",
@@ -677,7 +677,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 8,
-  "nota": 47
+  "nota": 46
  },
  {
   "nome": "Iara, a mãe d'água",
@@ -685,7 +685,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 7,
-  "nota": 37
+  "nota": 36
  },
  {
   "nome": "Negrinho do Pastoreio",
@@ -693,7 +693,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 6,
-  "nota": 36
+  "nota": 35
  },
  {
   "nome": "Capelobo",
@@ -701,7 +701,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 5,
-  "nota": 39
+  "nota": 38
  },
  {
   "nome": "O bebê-diabo",
@@ -709,7 +709,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 4,
-  "nota": 47
+  "nota": 46
  },
  {
   "nome": "Monte Roraima",
@@ -723,7 +723,7 @@
   "resumo": "A velha que assobia de noite e pede tabaco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 59
+  "nota": 58
  },
  {
   "nome": "Lençóis Maranhenses",
