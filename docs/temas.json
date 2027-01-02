@@ -27,7 +27,7 @@
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com a vítima",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 50,
+  "nota": 49,
   "escolhido": 3,
   "pasta": "padre-dos-baloes, padre-dos-baloes-longo"
  },
@@ -37,7 +37,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "cuidado": "É lenda: deixar isso bem claro",
-  "nota": 42,
+  "nota": 41,
   "escolhido": 2,
   "pasta": "mapinguari, mapinguari-longo"
  },
@@ -56,7 +56,7 @@
   "curto": "agendado",
   "longo": "esperando aprovação",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 76,
+  "nota": 79,
   "pasta": "cesio-137, cesio-137-longo"
  },
  {
@@ -65,7 +65,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas; não acusar pessoa viva",
-  "nota": 60,
+  "nota": 62,
   "pasta": "bateau-mouche, bateau-mouche-longo"
  },
  {
@@ -74,7 +74,7 @@
   "cuidado": "Morte real: tom sério, sem piada com as vítimas",
   "curto": "agendado",
   "longo": "agendado",
-  "nota": 60,
+  "nota": 40,
   "pasta": "mascaras-de-chumbo, mascaras-de-chumbo-longo"
  },
  {
@@ -83,7 +83,7 @@
   "curto": "agendado",
   "longo": "esperando aprovação",
   "cuidado": "Morte real: tom sério e respeitoso, sem piada com as vítimas",
-  "nota": 63,
+  "nota": 80,
   "pasta": "edificio-joelma, edificio-joelma-longo"
  },
  {
@@ -91,7 +91,7 @@
   "resumo": "A cidade que o dono da Ford criou na Amazônia",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 50,
+  "nota": 51,
   "pasta": "fordlandia"
  },
  {
@@ -99,7 +99,7 @@
   "resumo": "O explorador que sumiu procurando uma cidade perdida",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 27,
+  "nota": 25,
   "pasta": "coronel-fawcett"
  },
  {
@@ -107,7 +107,7 @@
   "resumo": "Caças atrás de luzes no céu, em 1986",
   "curto": "agendado",
   "longo": "na fila",
-  "nota": 23,
+  "nota": 28,
   "pasta": "noite-dos-ovnis"
  },
  {
@@ -117,7 +117,7 @@
   "curto": "agendado",
   "longo": "agendado",
   "pasta": "loira-do-banheiro, loira-do-banheiro-longo",
-  "nota": 55
+  "nota": 56
  },
  {
   "nome": "Manuscrito 512",
@@ -125,7 +125,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "manuscrito-512",
-  "nota": 34
+  "nota": 38
  },
  {
   "nome": "Pedra da Gávea",
@@ -142,7 +142,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "serra-pelada",
-  "nota": 65
+  "nota": 66
  },
  {
   "nome": "O Titanic brasileiro",
@@ -151,7 +151,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "titanic-brasileiro",
-  "nota": 32
+  "nota": 33
  },
  {
   "nome": "Chupacabra",
@@ -169,7 +169,7 @@
   "curto": "esperando aprovação",
   "longo": "agendado",
   "pasta": "aviao-varig, aviao-varig-longo",
-  "nota": 35
+  "nota": 33
  },
  {
   "nome": "Ratanabá",
@@ -186,7 +186,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "pedra-do-inga",
-  "nota": 40
+  "nota": 37
  },
  {
   "nome": "Macaco Tião",
@@ -200,7 +200,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "preguica-gigante",
-  "nota": 14
+  "nota": 13
  },
  {
   "nome": "O roubo do Banco Central",
@@ -265,7 +265,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "disco-da-trindade",
-  "nota": 33
+  "nota": 38
  },
  {
   "nome": "A guerra da lagosta",
@@ -310,7 +310,7 @@
   "curto": "agendado",
   "longo": "na fila",
   "pasta": "voo-varig-254",
-  "nota": 41
+  "nota": 37
  },
  {
   "nome": "Lampião e o filme",
@@ -343,7 +343,7 @@
   "curto": "esperando aprovação",
   "longo": "na fila",
   "pasta": "villas-boas",
-  "nota": 28
+  "nota": 30
  },
  {
   "nome": "Império do Acre",
@@ -652,7 +652,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 11,
-  "nota": 52
+  "nota": 54
  },
  {
   "nome": "Furacão Catarina",
@@ -669,7 +669,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 9,
-  "nota": 48
+  "nota": 50
  },
  {
   "nome": "Caipora",
@@ -685,7 +685,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 7,
-  "nota": 36
+  "nota": 37
  },
  {
   "nome": "Negrinho do Pastoreio",
@@ -701,7 +701,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "escolhido": 5,
-  "nota": 38
+  "nota": 39
  },
  {
   "nome": "O bebê-diabo",
@@ -712,32 +712,32 @@
   "nota": 46
  },
  {
+  "nome": "Lençóis Maranhenses",
+  "resumo": "O deserto que enche de lagoa",
+  "curto": "na fila",
+  "longo": "na fila",
+  "nota": 62
+ },
+ {
   "nome": "Monte Roraima",
   "resumo": "A montanha de topo reto que inspirou um mundo perdido",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 63
+  "nota": 59
  },
  {
   "nome": "Matinta Pereira",
   "resumo": "A velha que assobia de noite e pede tabaco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 58
- },
- {
-  "nome": "Lençóis Maranhenses",
-  "resumo": "O deserto que enche de lagoa",
-  "curto": "na fila",
-  "longo": "na fila",
-  "nota": 58
+  "nota": 56
  },
  {
   "nome": "Revolta dos Malês",
   "resumo": "O plano secreto escrito em árabe, em Salvador, 1835",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 54
+  "nota": 55
  },
  {
   "nome": "Tiradentes: a cabeça que sumiu",
@@ -753,7 +753,7 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 50
+  "nota": 51
  },
  {
   "nome": "O milagre do Padre Cícero",
@@ -775,7 +775,7 @@
   "resumo": "A onda que sobe o rio e derruba barranco",
   "curto": "na fila",
   "longo": "na fila",
-  "nota": 35
+  "nota": 33
  },
  {
   "nome": "A fuga de helicóptero do Escadinha",
@@ -783,6 +783,6 @@
   "curto": "na fila",
   "longo": "na fila",
   "cuidado": "Há vítimas ou crime real: conferir tudo em 2 fontes, sem deboche e sem mostrar violência.",
-  "nota": 34
+  "nota": 33
  }
 ]
