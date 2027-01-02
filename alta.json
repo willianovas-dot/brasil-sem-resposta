@@ -1,0 +1,185 @@
+{
+ "quando": "2027-01-02T06:58-03:00",
+ "alta": [
+  {
+   "nome": "alerta amarelo: tempestade",
+   "buscas": 10000,
+   "noticia": "Rio, SP e MG tem alerta de tempestade no primeiro fim de semana do ano; veja a previsão para todo o Brasil",
+   "link": "https://oglobo.globo.com/blogs/clima-extremo/post/2027/01/rio-sp-e-mg-tem-alerta-de-tempestade-no-primeiro-fim-de-semana-do-ano-veja-a-previsao-para-todo-o-brasil.ghtml",
+   "desde": "2027-01-02T06:58-03:00",
+   "combina": 0
+  },
+  {
+   "nome": "tempo sp",
+   "buscas": 1000,
+   "noticia": "Previsão do tempo hoje para São Paulo (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "link": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sao-paulo-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "desde": "2027-01-02T06:58-03:00",
+   "combina": 0
+  },
+  {
+   "nome": "clima tempo",
+   "buscas": 500,
+   "noticia": "Primeiro fim de semana do ano terá temporais em várias regiões; onda de calor persiste em parte do país",
+   "link": "https://g1.globo.com/meio-ambiente/noticia/2027/01/02/fim-de-semana-previsao-primeiro-ano.ghtml",
+   "desde": "2027-01-02T06:58-03:00",
+   "combina": 0
+  },
+  {
+   "nome": "previsão do tempo são paulo",
+   "buscas": 200,
+   "noticia": "Previsão do tempo hoje para Itaí (SP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "link": "https://g1.globo.com/sp/itapetininga-regiao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-itai-sp-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "desde": "2027-01-02T06:58-03:00",
+   "combina": 0
+  },
+  {
+   "nome": "previsao do tempo hoje",
+   "buscas": 200,
+   "noticia": "Previsão do tempo hoje para Palmeirópolis (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+   "link": "https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-palmeiropolis-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml",
+   "desde": "2027-01-02T06:58-03:00",
+   "combina": 0
+  },
+  {
+   "nome": "tempo hoje",
+   "buscas": 200,
+   "noticia": "Previsão do tempo hoje para Valparaíso de Goiás (GO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-valparaiso-de-goias-go-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "desde": "2027-01-02T06:58-03:00",
+   "combina": 0
+  },
+  {
+   "nome": "trem de pouso",
+   "buscas": 200,
+   "noticia": "Avião pousa de nariz nos EUA após falha no trem de pouso; 5 pessoas ficaram feridas",
+   "link": "https://g1.globo.com/mundo/noticia/2027/01/02/aviao-pousa-de-nariz-nos-eua-apos-falha-no-trem-de-pouso-5-pessoas-ficaram-feridas.ghtml",
+   "desde": "2027-01-02T06:58-03:00",
+   "combina": 0
+  },
+  {
+   "nome": "previsão do tempo praia grande",
+   "buscas": 100,
+   "noticia": "Previsão do tempo hoje para Itamarati (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "link": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-itamarati-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "desde": "2027-01-02T06:58-03:00",
+   "combina": 0
+  },
+  {
+   "nome": "fórmula 1",
+   "buscas": 100,
+   "noticia": "F1: Entenda novo acordo de Câmara com Ferrari após saída da Academia",
+   "link": "https://motorsport.uol.com.br/f1/news/f1-entenda-novo-acordo-de-camara-com-ferrari-apos-saida-da-academia/10885743/",
+   "desde": "2027-01-02T06:58-03:00",
+   "combina": 0
+  },
+  {
+   "nome": "tempo rio de janeiro",
+   "buscas": 100,
+   "noticia": "Frente fria faz temperatura cair a partir deste sábado, podendo trazer chuva e levar embora onda de calor extremo",
+   "link": "https://oglobo.globo.com/rio/noticia/2027/01/02/frente-fria-faz-temperatura-cair-a-partir-deste-sabado-podendo-trazer-chuva-e-levar-embora-onda-de-calor-extremo.ghtml",
+   "desde": "2027-01-02T06:58-03:00",
+   "combina": 0
+  }
+ ],
+ "nicho": [
+  {
+   "titulo": "OS MELHORES VÍDEOS DA LIGA MISTÉRIO! *Especial 2026",
+   "canal": "Xinglau",
+   "visualizacoes": 432794,
+   "por_hora": 21673,
+   "horas": 20,
+   "link": "https://youtu.be/3S3G6I6XDS4"
+  },
+  {
+   "titulo": "JOGUEI O MEU NOVO SERVIDOR DE ROBLOX COM A LIGA MISTÉRIO! *Roube um palhaço",
+   "canal": "Xinglau",
+   "visualizacoes": 881404,
+   "por_hora": 12968,
+   "horas": 68,
+   "link": "https://youtu.be/WMgVuwF69PA"
+  },
+  {
+   "titulo": "gente a lenda é do folclore brasileiro #naofloppa #fyp #foclore #lendas",
+   "canal": "Rarity",
+   "visualizacoes": 170339,
+   "por_hora": 3685,
+   "horas": 46,
+   "link": "https://youtu.be/H9EW4NVsmSw"
+  },
+  {
+   "titulo": "Trancaram ele no quarto. POR FORA 😰 A lenda do Lobisomem #shorts #terror",
+   "canal": "causoteca",
+   "visualizacoes": 196839,
+   "por_hora": 3681,
+   "horas": 53,
+   "link": "https://youtu.be/Kge6HpHckEw"
+  },
+  {
+   "titulo": "Como transformar seu avatar em um Ovni no Roblox",
+   "canal": "caleo",
+   "visualizacoes": 209769,
+   "por_hora": 2915,
+   "horas": 72,
+   "link": "https://youtu.be/tmRsdN4sMl0"
+  },
+  {
+   "titulo": "Curupira x Boitatá | Parte 3 #curupira #boitata #folclore #lendas #animação",
+   "canal": "Gameover0330",
+   "visualizacoes": 102318,
+   "por_hora": 2770,
+   "horas": 37,
+   "link": "https://youtu.be/_h1mfskrhYU"
+  },
+  {
+   "titulo": "Não aceite carona na lua cheia #fy #videosanimados #lobisomem #folclore",
+   "canal": "historietas do centro",
+   "visualizacoes": 167159,
+   "por_hora": 2471,
+   "horas": 68,
+   "link": "https://youtu.be/l-nt3-45L1E"
+  },
+  {
+   "titulo": "O Homem que Ela Esqueceu-  EP 02 — O passado escondido  #mininovelas #mistério #novelasbrasileiras",
+   "canal": "Novelas Intensas",
+   "visualizacoes": 73161,
+   "por_hora": 1220,
+   "horas": 60,
+   "link": "https://youtu.be/G3WmWKm4-J0"
+  },
+  {
+   "titulo": "Entrei no Jogo da liga mistério no Roblox! *Achei o Palhaço Detetive",
+   "canal": "Julio FMaker",
+   "visualizacoes": 64430,
+   "por_hora": 959,
+   "horas": 67,
+   "link": "https://youtu.be/HoVqPY6g2xs"
+  },
+  {
+   "titulo": "SALVEM A LIGA MISTÉRIO! OS RESGATES MAIS TENSOS DO XINGLAU",
+   "canal": "Xinglau Cortes",
+   "visualizacoes": 55832,
+   "por_hora": 916,
+   "horas": 61,
+   "link": "https://youtu.be/CwzfI1CINHM"
+  },
+  {
+   "titulo": "Krampus vs 5 pesadelos: você sobrevive? (Parte 55) #shorts",
+   "canal": "breu txt",
+   "visualizacoes": 51931,
+   "por_hora": 866,
+   "horas": 60,
+   "link": "https://youtu.be/V2Go_7bID0k"
+  },
+  {
+   "titulo": "🇧🇷 Brasil VS Japão 🇯🇵 # #folclore #curiosidades #lendas #japão",
+   "canal": "Causos da Mata",
+   "visualizacoes": 49113,
+   "por_hora": 758,
+   "horas": 65,
+   "link": "https://youtu.be/AUNq0yfmEQo"
+  }
+ ],
+ "nicho_quando": "2027-01-02T06:58-03:00",
+ "v": 2
+}
